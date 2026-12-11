@@ -1,0 +1,14 @@
+{
+  "owner_approved_at": null,
+  "owner_approval_reference": null,
+  "approved_policy_version": null,
+  "automatic_publication": false,
+  "provider": {"name": null, "service_address": null, "contact_email": null},
+  "responsible_editor": {"name": null, "service_address": null},
+  "privacy": {"controller": null, "host": null, "hosting_processing_confirmed": false, "contact_processing_confirmed": false},
+  "legal_pages": {
+    "de": {"impressum": [], "privacy": [], "editorial": []},
+    "en": {"impressum": [], "privacy": [], "editorial": []}
+  },
+  "article_approvals": {}
+}

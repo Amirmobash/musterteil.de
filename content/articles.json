@@ -1,0 +1,383 @@
+[
+  {
+    "slug": "rosenberger-gfc-expanded-beam-automotive",
+    "featured": true,
+    "organization": "Rosenberger Hochfrequenztechnik",
+    "country": "DE",
+    "category": "connectors",
+    "type": "product",
+    "model": "GFC® (Glass Fiber Connector)",
+    "freshness": "historical",
+    "source_date": "2026-10-01",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-11",
+    "published_at": null,
+    "de": {
+      "title": "Rosenberger GFC® koppelt Fahrzeugglasfasern mit Expanded Beam",
+      "summary": "Der Fahrzeugsteckverbinder vergrößert die optisch wirksame Fläche an der Trennstelle. Rosenberger veröffentlichte am 1. Oktober 2026 eine eigene Pressemitteilung. Das gemeinsame APXpress-Whitepaper nennt die Baureihe bereits.",
+      "principle": "Eine Optik weitet den Lichtstrahl vor der Trennstelle auf. Die Gegenoptik koppelt ihn wieder in die Faser ein. Die Faserendflächen berühren sich beim Stecken nicht. Ein Partikel gleicher Größe verdeckt damit einen kleineren Anteil der wirksamen Fläche als bei direkter Faserkopplung.",
+      "novelty": "Rosenberger überträgt das bekannte Expanded-Beam-Prinzip in ein für Fahrzeug-Kabelsätze und Serienmontage entwickeltes Stecksystem. Der Hersteller zeigt einen geraden Kabelstecker, eine gerade Kabelkupplung und einen gewinkelten Leiterplattenstecker. Der Flyer nennt für die Leiterplattenvariante einen integrierten elektrooptischen Wandler.",
+      "specifications": "Rosenberger gibt mehr als 50 Gbit/s auf Strecken bis 40 m und Konformität mit IEEE 802.3cz an. Die Norm spezifiziert Automotive-Ethernet-PHYs von 2,5 bis 50 Gbit/s. Die beiden Aussagen sind getrennt zu bewerten. Der Hersteller nennt OM3- und OM4-Multimodefasern bei 850 und 980 nm sowie bestandene Arizona-Dust- und Wassertests.",
+      "advantages": "Die größere wirksame Fläche verringert laut Hersteller den Einfluss von Staub und Fehlausrichtung. Die kontaktfreie Kopplung schont die Faserendflächen. Eine optische Datenstrecke ist gegenüber elektromagnetischer Einstrahlung entlang der Faser unempfindlich.",
+      "limitations": "Die zitierten Herstellerquellen enthalten keine vollständige Testmatrix für Datenrate, Distanz, Wellenlänge und Zahl der Steckstellen. Öffentliche Messreihen zur Einfügedämpfung nach Verschmutzung und Steckzyklen fehlen. Für die optische Schnittstelle sind passende Transceiver und ein Linkbudget erforderlich.",
+      "applications": "Backbone zwischen Zentralrechnern und Zonensteuergeräten, hochauflösende Kameras und Displays sowie redundante Datenstrecken in Fahrzeugen.",
+      "assessment": "Für einen Vergleich mit Physical Contact die Einfügedämpfung vor und nach definiertem Staubeintrag, nach Steckzyklen und unter Quer- oder Winkelversatz messen. Für eine automatisierte Kabelkonfektion sind Zentrierung, Sauberkeit der Optik und eine optische End-of-Line-Prüfung die entscheidenden Prüfpunkte.",
+      "maturity": "Vorgestelltes Produktsystem. Erstes Lieferdatum unbestätigt."
+    },
+    "en": {
+      "title": "Rosenberger GFC® brings expanded-beam coupling to vehicle fiber links",
+      "summary": "The vehicle connector uses a larger effective optical area at the mating interface. Rosenberger issued a dedicated press release on 1 October 2026. The earlier joint APXpress whitepaper already names the product family.",
+      "principle": "Optics expand the light beam before it crosses the interface. The receiving optics couple it back into the fiber. The fiber end faces do not touch when mated. A particle of a given size therefore obscures a smaller share of the effective area than at a physical-contact fiber interface.",
+      "novelty": "Rosenberger adapts established expanded-beam optics to a connector system designed for vehicle harnesses and volume assembly. It shows a straight cable plug, a straight cable coupler and an angled PCB connector. Its flyer identifies an integrated electro-optical converter in the PCB version.",
+      "specifications": "Rosenberger states more than 50 Gbit/s over distances up to 40 m and claims conformance to IEEE 802.3cz. The standard specifies automotive Ethernet PHYs from 2.5 through 50 Gbit/s. The two claims should be assessed independently. The manufacturer lists OM3 and OM4 multimode fiber at 850 and 980 nm and reports passing Arizona dust and water tests.",
+      "advantages": "Rosenberger attributes lower sensitivity to dust and misalignment to the increased effective area. Contactless optical coupling protects the fiber end faces. The fiber link itself is immune to electromagnetic pickup.",
+      "limitations": "The cited manufacturer sources do not publish a full test matrix for rate, distance, wavelength and connector count. Public insertion-loss results after contamination and mating cycles were not located. The interface still requires suitable transceivers and a link budget.",
+      "applications": "Backbone links between central compute units and zone controllers, high-resolution cameras and displays, and redundant in-vehicle links.",
+      "assessment": "For a comparison with physical contact, measure insertion loss before and after defined dust exposure, after repeated mating, and under lateral and angular misalignment. For automated harness manufacture, check alignment, optical cleanliness and optical end-of-line testing.",
+      "maturity": "Announced product system. First shipment date unconfirmed."
+    },
+    "image": {
+      "path": "assets/media/rosenberger-gfc-products.png",
+      "rights": "Rosenberger press release, page 2, allows free reuse of listed images with credit: Image: Rosenberger.",
+      "rights_url": "https://www.rosenberger.com/fileadmin/content/headquarter/News/2026/202610_Rosenberger_PM_GFC_EN.pdf#page=2",
+      "credit": "Image: Rosenberger",
+      "source_url": "https://www.rosenberger.com/fileadmin/content/headquarter/Products_Services/AUT_Data/GFC/GFC_-_Products.png",
+      "de": "Drei Varianten des Rosenberger GFC für Kabel und Leiterplatte",
+      "en": "Three Rosenberger GFC cable and PCB connector variants"
+    },
+    "figures": [
+      {
+        "path": "assets/media/rosenberger-gfc-expanded-beam.jpg",
+        "rights": "Rosenberger press release, page 2, allows free reuse of listed images with credit: Image: Rosenberger.",
+        "rights_url": "https://www.rosenberger.com/fileadmin/content/headquarter/News/2026/202610_Rosenberger_PM_GFC_EN.pdf#page=2",
+        "credit": "Image: Rosenberger",
+        "source_url": "https://www.rosenberger.com/fileadmin/content/headquarter/Products_Services/AUT_Data/GFC/GFC_Expanded_Beam_Principle_Text.jpg",
+        "de": "Herstellerzeichnung zum aufgeweiteten Strahl an der optischen Trennstelle",
+        "en": "Manufacturer drawing of the expanded beam at the optical interface"
+      }
+    ],
+    "sources": [
+      {"kind":"product","url":"https://www.rosenberger.com/de/produkt/gfc-optical-connectivity-in-vehicles/","de":"Herstellerprofil und Produktvarianten","en":"Manufacturer profile and product variants"},
+      {"kind":"publication","url":"https://www.rosenberger.com/news-events/news/gfc-optical-connectivity-in-vehicles/","de":"Originalmeldung und Pressebilder","en":"Original announcement and press images"},
+      {"kind":"publication","url":"https://www.rosenberger.com/fileadmin/content/headquarter/News/2026/202610_Rosenberger_PM_GFC_EN.pdf","de":"Datierte Pressemitteilung vom 1. Oktober 2026 mit Bildfreigabe","en":"Dated 1 October 2026 announcement and image permission"},
+      {"kind":"datasheet","url":"https://www.rosenberger.com/fileadmin/content/headquarter/Downloads/_Other/AUT_GFC_Flyer_2026.pdf","de":"Technischer Herstellerflyer","en":"Manufacturer technical flyer"},
+      {"kind":"publication","url":"https://iseled.com/files/daten/Images%20-%20News%20and%20Articles/APXpress%20Whitepaper%201.3.pdf#page=5","de":"Frühere GFC-Erwähnung im gemeinsamen APXpress-Whitepaper","en":"Earlier GFC reference in the joint APXpress whitepaper"},
+      {"kind":"standard","url":"https://standards.ieee.org/ieee/43/10918/","de":"IEEE 802.3cz-2023 im Normenkatalog","en":"IEEE 802.3cz-2023 in the standards catalogue"},
+      {"kind":"linkedin","url":"https://uk.linkedin.com/company/rosenberger-group","de":"Öffentlich indexierte GFC-Meldung von Rosenberger (Unternehmensseite)","en":"Publicly indexed Rosenberger GFC update (company page)"}
+    ]
+  },
+  {
+    "slug": "basf-ultramid-a-polyamide-cable-ties",
+    "organization": "BASF SE",
+    "country": "DE",
+    "category": "materials",
+    "type": "product",
+    "model": "Ultramid® A · A3W R01 UN / A3L HP BK464",
+    "freshness": "seven-days",
+    "source_date": "2026-12-08",
+    "event_date": null,
+    "discovered_at": "2026-12-11",
+    "published_at": null,
+    "de": {
+      "title": "BASF erweitert das PA66-Angebot für dünnwandige Kabelbinder",
+      "summary": "BASF meldet ein auf Kabelbinder und Befestigungsteile abgestimmtes Ultramid®-A-Angebot mit naturfarbenen und schwarzen Typen.",
+      "principle": "Das PA66 wird zum Kabelbinder spritzgegossen. Das flexible Band und die Sperrklinke am Kopf belasten den Werkstoff unterschiedlich. Für dünne Querschnitte sind reproduzierbare Formfüllung und Festigkeit nach der Konditionierung entscheidend.",
+      "novelty": "Die Entwicklung liegt in der an Fließverhalten und Bauteilanforderungen angepassten Werkstoffauswahl. Der Hersteller nennt dünnwandige Kabelbinder als Zielanwendung.",
+      "specifications": "In der Meldung sind A3W R01 UN und A3L HP BK464 eindeutig bezeichnet. BASF verweist auf UL Yellow Cards für verfügbare Typen. Karten- und Bauteilwerte wurden nicht unabhängig bestätigt.",
+      "advantages": "Weniger Material pro Bauteil ist möglich, wenn Band und Kopf ihre mechanischen Anforderungen bei reduzierten Querschnitten einhalten.",
+      "limitations": "Eine Materialkarte qualifiziert keinen beliebigen fertigen Kabelbinder. Die geeignete Wandstärke hängt unter anderem von Anschnitt, Werkzeug, Feuchtekonditionierung und Lastprofil ab.",
+      "applications": "Spritzgegossene Kabelbinder und Befestigungsteile für Kabelsätze.",
+      "assessment": "Mit identischen Werkzeugkavitäten und definierter Bauteilfeuchte die Formfüllung, Schwindung und Schleifenzugfestigkeit vergleichen. An gealterten Bindern zusätzlich die Haltekraft der Sperrklinke messen.",
+      "maturity": "Herstellerankündigung für ein kommerzielles Werkstoffportfolio."
+    },
+    "en": {
+      "title": "BASF expands its PA66 portfolio for thin-wall cable ties",
+      "summary": "BASF announced natural and black Ultramid® A grades tailored to cable ties and fastening parts.",
+      "principle": "PA66 is injection-molded into a tie. The flexible strap and the locking pawl load the polymer differently. Reliable mold filling and strength after conditioning are central to thin sections.",
+      "novelty": "The engineering change is a material selection tuned for flow and fastening-part performance. The manufacturer identifies thin-wall cable ties as a target application.",
+      "specifications": "A3W R01 UN and A3L HP BK464 are named consistently. BASF refers to UL Yellow Cards for available grades. The cards and molded-part values were not independently confirmed.",
+      "advantages": "A thinner section could reduce material per part if the strap and head retain their required mechanical performance.",
+      "limitations": "A material listing does not qualify every finished tie. Suitable wall thickness depends on the gate, mold, moisture conditioning and load profile, among other variables.",
+      "applications": "Injection-molded cable ties and fastening parts for harnesses.",
+      "assessment": "With matched tool cavities and controlled component moisture, compare filling, shrinkage and loop tensile strength. Measure pawl retention in aged ties as well.",
+      "maturity": "Manufacturer announcement for a commercial polymer portfolio."
+    },
+    "sources": [
+      {"kind":"publication","url":"https://www.basf.com/global/de/media/news-releases/2026/12/p209-26","de":"BASF-Originalmeldung mit Pressebild","en":"Original BASF announcement with press image (German)"},
+      {"kind":"publication","url":"https://www.basf.com/global/en/media/news-releases/2026/12/p209-26","de":"Englische BASF-Mitteilung","en":"BASF announcement in English"},
+      {"kind":"image","url":"https://www.basf.com/dam/jcr%3Aa77d870f-9172-4344-8a51-8dce16be4477/basf/www/global/press-photos/en/photos/2026/12/P209_26_Press_Photo_Ultramid_Cable_Ties.jpg","de":"Originalfoto von BASF","en":"Original BASF photograph"}
+    ]
+  },
+  {
+    "slug": "sanyo-denki-sanmotion-dual-probe-demo",
+    "organization": "SANYO DENKI",
+    "country": "JP",
+    "category": "quality",
+    "type": "concept",
+    "model": "SANMOTION C S100 · Dual XYZ Probe",
+    "freshness": "seven-days",
+    "source_date": null,
+    "event_date": "2026-12-09",
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-11",
+    "published_at": null,
+    "de": {
+      "title": "SANYO DENKI synchronisiert zwei Prüfköpfe über sechs EtherCAT-Achsen",
+      "summary": "Auf der SEMICON Japan vom 9. bis 11. Dezember 2026 zeigte SANYO DENKI eine parallele Prüfbewegung mit zwei XYZ-Sondengruppen.",
+      "principle": "Ein etablierter SANMOTION C S100 koordiniert zwei Gruppen mit je drei Bewegungsachsen. In der Demo bildet das die synchrone Bewegung zweier Prüfköpfe nach.",
+      "novelty": "Die Neuigkeit ist der gezeigte Aufbau. Der Controller S100 ist bereits in älteren Herstellerkatalogen dokumentiert.",
+      "specifications": "SANYO DENKI nennt sechs synchronisierte EtherCAT-Achsen und eine nachgebildete Prüfbewegung von rund 150 ms je Prüfpunkt. Die Veranstalterquelle bestätigt das Messefenster.",
+      "advantages": "Zwei abgestimmte Köpfe können parallele Prüfwege ermöglichen und Fahrzeit zwischen Prüfpositionen reduzieren.",
+      "limitations": "Die genannte Zeit betrifft die demonstrierte Bewegung. Messgeräteintegration, Kontaktierzeit, Wiederholgenauigkeit, Kollisionsschutz und produktionsnahe Ausbringung wurden nicht quantifiziert.",
+      "applications": "Als Prüfkonzept für parallel kontaktierte Stecker, Kabelsätze oder Leiterplatten.",
+      "assessment": "In einem Prüfstand parallel und sequenziell geführte Prüfköpfe vergleichen. Die Zykluszeit vom Einlegen bis zum erfassten Messergebnis messen und Wiederholbarkeit sowie Kontaktverschleiß separat erfassen.",
+      "maturity": "Messestand-Demonstration mit bestehendem Controller."
+    },
+    "en": {
+      "title": "SANYO DENKI synchronizes dual test probes across six EtherCAT axes",
+      "summary": "At SEMICON Japan on 9–11 December 2026, SANYO DENKI displayed a parallel inspection motion using two XYZ probe groups.",
+      "principle": "An existing SANMOTION C S100 coordinates two groups of three motion axes. The demo reproduces synchronized movement of two test heads.",
+      "novelty": "The new development is the demonstrated setup. Earlier manufacturer catalogues already document the S100 controller.",
+      "specifications": "SANYO DENKI reports six synchronized EtherCAT axes and a simulated inspection motion equivalent to around 150 ms per test point. The organizer confirms the exhibition dates.",
+      "advantages": "Coordinated heads can enable parallel probe paths and reduce travel between test positions.",
+      "limitations": "The quoted time refers to the demonstrated motion. Instrument integration, contact time, repeatability, collision management and production throughput were not quantified.",
+      "applications": "A test-cell concept for probing connectors, harnesses or PCBs in parallel.",
+      "assessment": "Compare simultaneous and sequential probe motion on a bench. Measure elapsed time from loading to recorded result and track repeatability and contact wear separately.",
+      "maturity": "Exhibition demonstration using an existing controller."
+    },
+    "sources": [
+      {"kind":"linkedin","url":"https://jp.linkedin.com/posts/sanyodenki-com_%E5%B1%B1%E6%B4%8B%E9%9B%BB%E6%B0%97%E3%81%AFsemicon-japan-2026%E3%81%AB%E5%87%BA%E5%B1%95%E4%B8%AD%E3%81%A7%E3%81%99-2%E7%B5%84%E3%81%AE-activity-7536331815595393024-lbov","de":"Öffentlicher Messebeitrag des Herstellers","en":"Manufacturer’s public exhibit post"},
+      {"kind":"product","url":"https://products.sanyodenki.com/ja/sanmotion/controller/c/","de":"Japanische Herstellerseite zum S100","en":"Japanese S100 manufacturer page"},
+      {"kind":"datasheet","url":"https://publish.sanyodenki.com/library/books/SANMOTION_C_S100_E/book/data/SANMOTION_C_S100_E.pdf#page=2","de":"Älterer technischer Katalog mit Originalabbildungen","en":"Earlier technical catalogue with original visuals"},
+      {"kind":"publication","url":"https://www.semi.org/jp/news-resources/press/20261208","de":"Messeankündigung von SEMI","en":"SEMI exhibition announcement"}
+    ]
+  },
+  {
+    "slug": "finest-robotic-precision-insertion-force-feedback",
+    "organization": "CAS / UCAS and research partners",
+    "country": "CN",
+    "category": "research",
+    "type": "research",
+    "model": "FINEST",
+    "freshness": "historical",
+    "source_date": "2026-12-03",
+    "discovered_at": "2026-12-11",
+    "published_at": null,
+    "de": {
+      "title": "FINEST prüft robotergeführtes Fügen mit Kraftfeedback",
+      "summary": "Eine chinesische Forschungsgruppe zeigt, wie ein Roboter beim Fügen im Submillimeterbereich auf seitlichen Versatz reagieren kann. Zum Preprint gehören ein öffentlicher Code und Originalvideos.",
+      "principle": "Trainingsdaten enthalten neben direkten Fügevorgängen auch Suchbewegungen mit Kontakt. Bei der Ausführung liefert eine Kraft-Moment-Schnittstelle Informationen für Korrekturbewegungen, wenn Teile an der Fügeöffnung anstoßen.",
+      "novelty": "Der Benchmark erlaubt kontrollierten Vergleich von direkter Einführung, explorativen Trainingsbewegungen und Kraftfeedback über verschiedene Fügespiele und Bauteilgeometrien.",
+      "specifications": "Das Projekt dokumentiert zehn Fügeaufgaben und 7.500 erfolgreiche Demonstrationstrajektorien. Die Autoren zeigen Simulationsergebnisse und ergänzende Versuche am Roboter. Das Datenpaket war am Prüftag als noch ausstehend markiert.",
+      "advantages": "Explorative Beispiele und Kraftfeedback verbesserten in den veröffentlichten Tests die Erfolgsrate bei engen Toleranzen. Die Versuchsergebnisse stützen eine gezielte Prüfung kraftgeführter Nachgiebigkeit.",
+      "limitations": "Ein Preprint und dessen Roboterexperimente ersetzen keine Validierung für Kontaktbeschädigung, Verriegelung, Taktzeit oder Materialvariation bei einem bestimmten Steckverbinder.",
+      "applications": "Konzeptvergleich für automatisches Pinnen, Fügen kleiner Baugruppen und Montage toleranzkritischer Steckverbinder.",
+      "assessment": "Mit einer bekannten Referenzmethode vergleichen. Bei Steckversuchen Versatz, Höchstkraft, Einrast-Erkennung und Schadensrate für jede Toleranzstufe separat erfassen.",
+      "maturity": "Forschungsbenchmark mit öffentlich zugänglichem Code und Roboterexperimenten."
+    },
+    "en": {
+      "title": "FINEST benchmarks robotic precision insertion with force feedback",
+      "summary": "A Chinese research team examined how robots can recover from small alignment errors during submillimeter assembly. Its preprint accompanies public code and original videos.",
+      "principle": "Training data includes exploratory contact motion as well as direct insertions. During execution, a force-torque interface informs corrective motion if a part touches the entrance to the mating feature.",
+      "novelty": "The benchmark provides controlled comparisons between direct insertion, exploratory demonstrations and force feedback across different clearances and mating geometries.",
+      "specifications": "The project documents ten insertion tasks and 7,500 successful demonstration trajectories. The authors report simulation results and complementary physical robot experiments. The data package was marked forthcoming at verification.",
+      "advantages": "In the published experiments, exploratory demonstrations and force feedback improved success under tight clearances. The experiments suggest a way to evaluate force-guided compliance on real parts.",
+      "limitations": "The preprint and robot experiments do not establish connector-specific cycle time, contact damage, locking performance or material variation in production.",
+      "applications": "Concept evaluation for automated pin insertion, small assemblies and connectors with tight alignment tolerances.",
+      "assessment": "Compare against an existing reference method. Measure offset, peak force, lock detection and damage rate independently at each tolerance setting.",
+      "maturity": "Research benchmark with public code and physical robot experiments."
+    },
+    "sources": [
+      {"kind":"publication","url":"https://arxiv.org/abs/2612.04960","de":"Originalpreprint vom 3. Dezember 2026","en":"Original 3 December 2026 preprint"},
+      {"kind":"publication","url":"https://awilekong.github.io/FINEST-Paper/","de":"Projektseite mit Versuchsaufnahmen","en":"Project site with experiment videos"},
+      {"kind":"video","url":"https://awilekong.github.io/FINEST-Paper/assets/V56.mp4","de":"Originalversuch auf dem Roboter (2× Wiedergabe)","en":"Original physical robot experiment (2× playback)"},
+      {"kind":"image","url":"https://awilekong.github.io/FINEST-Paper/assets/F06.webp","de":"Originalbild des Roboteraufbaus","en":"Original image of the robot setup"},
+      {"kind":"code","url":"https://github.com/Awilekong/FINEST","de":"Originalcode und Lizenz","en":"Original code and license"}
+    ]
+  },
+  {
+    "slug": "molex-us12825620b2-sealed-moving-contact",
+    "organization": "Molex, LLC",
+    "country": "US",
+    "category": "connectors",
+    "type": "patent",
+    "model": "US12825620B2",
+    "patent": "US12825620B2",
+    "patent_publication_date": "2025-03-06",
+    "patent_grant_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "source_date": "2025-03-06",
+    "discovered_at": "2026-12-10",
+    "published_at": null,
+    "de": {
+      "title": "Beweglicher Kontakt mit elastischer Abdichtung",
+      "summary": "Molex koppelt einen federnden Kontakthub mit einer elastischen Dichtung. Die US-Erteilung vom 8. Dezember betrifft eine bereits 2025 offengelegte Konstruktion.",
+      "principle": "Ein Kontakt und sein leitender Träger bewegen sich axial gemeinsam. Federnde Kontaktarme gleiten am Träger und schließen den Strompfad während des Hubs. Der Kontakt ist in die elastische Dichtung integriert.",
+      "novelty": "Anspruch 1 verbindet den beweglichen Träger, die gleitenden Kontaktarme und das elastische Dichtelement. So kann der Kontakthub innerhalb der gedichteten Anordnung stattfinden.",
+      "specifications": "Priorität 28.08.2023, US-Offenlegung 06.03.2025, US-Erteilung 08.12.2026. Schutzart, Stromtragfähigkeit und Hubwerte sind für ein Serienprodukt ungeklärt.",
+      "advantages": "Die Konstruktion könnte axiale Toleranzen ausgleichen und den Kontaktpfad bei der Bewegung erhalten.",
+      "limitations": "Dichtungsalterung, Gleitschichtverschleiß und Widerstandsdrift sind technische Prüfpunkte. Ein Serienmodell wurde nicht bestätigt.",
+      "applications": "Abgedichtete federnde Schnittstellen an modularen industriellen Geräten.",
+      "assessment": "Einen Prüfling beim wiederholten Hub mit Vierleiter-Messung und Leckprüfung gegen eine starre Dichtungsreferenz vergleichen. Druck und Weg gemeinsam erfassen, um Dichtungs- und Kontaktfehler zu trennen.",
+      "maturity": "Erteiltes US-Patent"
+    },
+    "en": {
+      "title": "Moving contact with an elastomeric seal",
+      "summary": "Molex combines a spring-driven contact stroke with an elastic seal. The US grant of 8 December covers an arrangement disclosed in 2025.",
+      "principle": "A contact and its conductive support travel axially together. Resilient contact arms slide over the support and complete the electrical path during travel. The contact is integrated into the seal.",
+      "novelty": "Claim 1 combines the moving support, sliding contact arms and elastic sealing member to accommodate contact travel within the sealed arrangement.",
+      "specifications": "Priority 28 August 2023, US application publication 6 March 2025, US grant 8 December 2026. A production product’s ingress rating, current limit and stroke remain unverified.",
+      "advantages": "The geometry could absorb axial tolerance while maintaining the current path during motion.",
+      "limitations": "Seal ageing, sliding-surface wear and resistance drift remain points to test. No production model was confirmed.",
+      "applications": "Sealed spring contacts in modular industrial equipment.",
+      "assessment": "Compare four-wire resistance and leakage over repeated strokes with a fixed-seal reference. Measure pressure and displacement together to separate sealing from contact failures.",
+      "maturity": "Granted US patent"
+    },
+    "sources": [
+      {
+        "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12825620-20261208.html",
+        "de": "US-Patenterteilung und Anspruch 1",
+        "en": "US grant and claim 1",
+        "kind": "patent"
+      },
+      {
+        "url": "https://patents.google.com/patent/US20250079753A1/en",
+        "de": "Offenlegung und Zeichnungen",
+        "en": "Published application and drawings",
+        "kind": "patent"
+      },
+      {
+        "url": "https://patentimages.storage.googleapis.com/e5/41/2c/eb1e803c9a7423/US20250079753A1-20250306-D00002.png",
+        "de": "Originalzeichnung",
+        "en": "Original drawing",
+        "kind": "image"
+      }
+    ]
+  },
+  {
+    "slug": "lumberg-3510-6-rast-2-5-retention-ribs",
+    "organization": "Lumberg",
+    "country": "DE",
+    "category": "connectors",
+    "type": "product",
+    "model": "3510-6",
+    "event_date": null,
+    "source_date": "2026-10-27",
+    "discovered_at": "2026-12-10",
+    "published_at": null,
+    "de": {
+      "title": "Halterippen am RAST-2,5-Steckverbinder Lumberg 3510-6",
+      "summary": "Geformte Rippen sollen den Steckverbinder besser an der Leiterplatte halten. Die Meldung vom Oktober 2026 beschreibt eine früher dokumentierte Variante.",
+      "principle": "Schneidklemmkontakte terminieren die Leitung. Die Baugruppe wird direkt auf die Leiterplattenkante gesteckt. Rippen und geschlossene Seitenwände ändern die Gehäusegeometrie.",
+      "novelty": "Laut Lumberg verbessern die speziell geformten Rippen den mechanischen Halt an der Leiterplatte. Die Kodierung ist für die konkrete Gegenstelle abzugleichen.",
+      "specifications": "2–20 Pole, Raster 2,5 mm, Leiterplatte 1,50 ± 0,14 mm. Herstellerwerte: höchstens 4,0 N Steckkraft und mindestens 0,5 N Ziehkraft je Pol. CuSn-Kontakt und PBT-Gehäuse.",
+      "advantages": "Eine höhere Haltekraft kann bei schwingungsbelasteten Baugruppen nützlich sein.",
+      "limitations": "Die Herstellerwerte belegen keinen Vergleichsvorteil. Ein Ausgabestand der Verarbeitungsanleitung führt das Modell bereits 2021.",
+      "applications": "Direktkontaktierung und konfektionierte Geräteleitungen für kompakte Baugruppen.",
+      "assessment": "3510 und 3510-6 bei minimaler und maximaler zulässiger Leiterplattendicke gegenprüfen. Neben Kraft auch Beschichtungsspuren und Kontaktunterbrechungen bei Vibration aufzeichnen.",
+      "maturity": "Dokumentierte Produktvariante"
+    },
+    "en": {
+      "title": "Retention ribs on the Lumberg 3510-6 RAST 2.5 connector",
+      "summary": "Shaped ribs are designed to retain the connector more securely at the board edge. The October 2026 announcement describes a variant documented earlier.",
+      "principle": "Insulation-displacement contacts terminate the wires. The assembly mates directly to a PCB edge. Retention ribs and closed sidewalls change the housing geometry.",
+      "novelty": "Lumberg says the shaped ribs improve mechanical retention at the PCB. The keying must be matched to the specific interface.",
+      "specifications": "2–20 circuits, 2.5 mm pitch and 1.50 ± 0.14 mm PCB thickness. Manufacturer rates insertion at no more than 4.0 N and withdrawal at no less than 0.5 N per contact. CuSn contacts and a PBT housing.",
+      "advantages": "Greater retention could help in equipment subject to vibration.",
+      "limitations": "Manufacturer limits do not establish a comparative gain. A revision of the processing manual already lists the model in 2021.",
+      "applications": "Direct-board connections and harnesses in compact appliances.",
+      "assessment": "Compare the 3510 and 3510-6 at both PCB thickness limits. Record force, plating marks and momentary continuity losses under vibration.",
+      "maturity": "Documented product variant"
+    },
+    "sources": [
+      {
+        "url": "https://www.lumberg.com/de/aktuelles/sitzt-besonders-fest-neuer-rast-2-5-steckverbinder-3510-6-von-lumberg",
+        "de": "Herstellermeldung",
+        "en": "Manufacturer announcement",
+        "kind": "publication"
+      },
+      {
+        "url": "https://www.lumberg.com/en/products/product/3510-6",
+        "de": "Produktdaten und Originalansicht",
+        "en": "Product data and original view",
+        "kind": "product"
+      },
+      {
+        "url": "https://downloads.lumberg.com/verarbeitungsanweisungen/v_351_352_de.pdf#page=11",
+        "de": "Verarbeitungsanleitung und Zeichnung",
+        "en": "Processing instructions and drawing",
+        "kind": "image"
+      }
+    ]
+  },
+  {
+    "slug": "windak-al60-inline-reel-handling",
+    "organization": "Windak",
+    "country": "EE",
+    "category": "winding",
+    "type": "machine",
+    "model": "AutoLoader AL60",
+    "event_date": "2025-05-13",
+    "source_date": "2025-05-22",
+    "discovered_at": "2026-12-10",
+    "published_at": null,
+    "de": {
+      "title": "Automatischer Trommelwechsel mit dem Windak AL60",
+      "summary": "Der AutoLoader AL60 automatisiert die Handhabung schwerer Kabeltrommeln an einer Linie. Windak führte ihn auf der Interwire vom 13. bis 15. Mai 2025 vor. Die separate Produktmeldung erschien am 22. Mai.",
+      "principle": "Pufferförderer stellen leere Trommeln bereit und führen volle ab. Die Anlage lädt, positioniert und entlädt rezeptgesteuert am Aufwickler.",
+      "novelty": "Im Mittelpunkt steht die Kopplung von Trommelbevorratung und Aufwickler, damit der nächste Wechsel weniger vom Zeitpunkt einer Staplerfahrt abhängt.",
+      "specifications": "Herstellerbereich: Trommeldurchmesser 500–1524 mm, Breite 305–915 mm, Gewicht bis rund 3,2 t. Im späteren Herstellerbericht werden Wechsel unter einer Minute genannt.",
+      "advantages": "Ein planbarer Wechsel könnte Geschwindigkeitsschwankungen der vorgeschalteten Extrusion und manuelle Schwerlastarbeit verringern.",
+      "limitations": "Die Wechselzeit und Produktionsvorteile sind Herstellerangaben. Kabelausschuss, Rüstzeit und Leistungsgrenzen hängen von der installierten Linie ab.",
+      "applications": "Kabelherstellung, Ummantelung und Inline-Aufwicklung schwerer Trommeln.",
+      "assessment": "Vom letzten stabilen Meter bis zum ersten stabilen Meter messen. Geschwindigkeit, Zug und Geometrie beim Trommelwechsel erfassen und Pufferstörungen separat zählen.",
+      "maturity": "Kommerziell angebotene Maschine"
+    },
+    "en": {
+      "title": "Automatic reel changeovers with the Windak AL60",
+      "summary": "The AutoLoader AL60 automates heavy cable drum handling at the take-up. Windak introduced it during Interwire on 13–15 May 2025. The separate product announcement followed on 22 May.",
+      "principle": "Buffer conveyors stage empty reels and take full reels away. The machine loads, positions and unloads them according to the recipe at the take-up.",
+      "novelty": "Staging reels beside the take-up makes the next changeover less dependent on the arrival of a forklift.",
+      "specifications": "Manufacturer range: reel diameter 500–1524 mm, overall width 305–915 mm and weight up to about 3.2 t. A later manufacturer report cites changeovers of under one minute.",
+      "advantages": "Predictable changes could reduce upstream extrusion speed variation and manual heavy handling.",
+      "limitations": "Changeover time and throughput gains are manufacturer claims. Trim loss, setup time and limits depend on the installed line.",
+      "applications": "Cable manufacture, jacketing and heavy-reel inline take-up.",
+      "assessment": "Measure from the last stable metre to the first stable metre after each change. Record speed, tension and geometry and count buffer-related interruptions separately.",
+      "maturity": "Commercially offered machine"
+    },
+    "sources": [
+      {
+        "url": "https://www.windakgroup.com/introducing-the-autoloader-al60-automate-your-reel-handling/",
+        "de": "Produktmeldung und Originalfotos",
+        "en": "Product announcement and original photographs",
+        "kind": "image"
+      },
+      {
+        "url": "https://www.windakgroup.com/windak-at-interwire-2025/",
+        "de": "Windaks Messebericht zur Einführung",
+        "en": "Windak's show report documenting introduction",
+        "kind": "publication"
+      },
+      {
+        "url": "https://www.windakgroup.com/reel-packaging/autoloader-al60-reel-handling-system/",
+        "de": "Technische Daten",
+        "en": "Technical specifications",
+        "kind": "product"
+      },
+      {
+        "url": "https://www.windakgroup.com/smarter-inline-reel-handling-with-autoloader-al60/",
+        "de": "Prozessbeschreibung des Herstellers",
+        "en": "Manufacturer process description",
+        "kind": "publication"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=yAu5XtNgGA0",
+        "de": "Herstellervideo zum AL60",
+        "en": "Manufacturer’s AL60 demonstration",
+        "kind": "video"
+      }
+    ]
+  }
+]
