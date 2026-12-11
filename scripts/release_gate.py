@@ -1,5 +1,6 @@
 """Fail closed unless the owner approved the policy and each included article passes review."""
 
+import argparse
 import hashlib
 import json
 import re
@@ -81,7 +82,12 @@ def validate_articles(config, records):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--automatic", action="store_true", help="Require standing publication authorization.")
+    args = parser.parse_args()
     try:
-        validate_release(Path(__file__).resolve().parents[1])
+        config = validate_release(Path(__file__).resolve().parents[1])
+        if args.automatic and config.get("automatic_publication") is not True:
+            raise ValueError("Standing publication authorization is missing.")
     except (OSError, ValueError) as error:
         raise SystemExit(str(error))
