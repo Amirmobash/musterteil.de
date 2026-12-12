@@ -402,6 +402,44 @@ class Magazine:
             listing += self.search(self.articles, lang)
         self.page(lang, route, title, title, listing, searchable=route == "archive")
 
+    def manufacturer_directory(self, lang, directory, groups):
+        cards = []
+        for name, destination, count in directory:
+            records = groups[name]
+            media = next((item["image"] for item in records if item.get("image")), None)
+            picture = figure(media, lang, lazy=True) if media else ""
+            region = " · ".join(dict.fromkeys(country_label(item["country"], lang) for item in records))
+            topics = " · ".join(dict.fromkeys(label(TAXONOMY, item["category"], lang) for item in records))
+            models = " · ".join(dict.fromkeys(item["model"] for item in records if item.get("model")))
+            model_line = f'<p class="maker-model">{esc(models)}</p>' if models else ""
+            count_label = tr(("Beiträge", "Articles"), lang)
+            cards.append(f'<article class="maker-card">{picture}<div class="maker-body">'
+                         f'<p class="eyebrow">{esc(region)}</p><h2><a href="{path_for(lang, destination)}">{esc(name)}</a></h2>'
+                         f'<p class="muted">{esc(topics)}</p>{model_line}'
+                         f'<p class="maker-count">{count} · {count_label}</p></div></article>')
+        intro = tr(("Technologien und Produkte der erfassten Organisationen. Öffnen Sie ein Profil für technische Details, Originalquellen und zugehörige Beiträge.",
+                    "Technologies and products from the organizations covered. Open a profile for technical details, original sources and related articles."), lang)
+        return f'<h1>{esc(label(NAV, "manufacturers", lang))}</h1><p class="directory-intro">{intro}</p><div class="manufacturer-directory">{"".join(cards)}</div>'
+
+    def manufacturer_profile(self, lang, title, records):
+        region = " · ".join(dict.fromkeys(country_label(item["country"], lang) for item in records))
+        topics = " · ".join(dict.fromkeys(label(TAXONOMY, item["category"], lang) for item in records))
+        count_label = tr(("Erfasste Beiträge", "Articles covered"), lang)
+        intro = f'<h1>{esc(title)}</h1><div class="maker-profile-meta"><span>{esc(region)}</span><span>{esc(topics)}</span><span>{count_label}: {len(records)}</span></div>'
+        items = []
+        for item in records:
+            prose = item[lang]
+            fields = "".join(f'<section><h3>{esc(tr(SECTION[field], lang))}</h3><p>{esc(prose[field])}</p></section>'
+                             for field in ("principle", "specifications", "applications") if prose.get(field))
+            model = f'<p class="maker-model"><strong>{tr(("Modell", "Model"), lang)}:</strong> {esc(item["model"])}</p>' if item.get("model") else ""
+            sources = "".join(f'<li>{uri_link(source["url"], source[lang])}</li>' for source in item.get("sources", []))
+            source_panel = f'<div class="profile-sources"><h3>{tr(("Originalquellen", "Original sources"), lang)}</h3><ul>{sources}</ul></div>' if sources else ""
+            image_note = ""
+            if not images_for(item) and sources:
+                image_note = f'<p class="image-note">{tr(("Keine freigegebene Abbildung verfügbar. Originalmaterial siehe Quellen.", "No cleared image available. See the sources for original material."), lang)}</p>'
+            items.append(f'<section class="profile-item">{self.card(item, lang)}<div class="profile-detail">{model}{fields}{image_note}{source_panel}</div></section>')
+        return intro + '<div class="profile-list">' + "".join(items) + '</div>'
+
     def directories(self, lang):
         organizations, countries, by_topic, by_type, years = (defaultdict(list) for _ in range(5))
         for item in self.articles:
@@ -427,9 +465,14 @@ class Magazine:
             directory = [(display(value), f"{route}/{key(value)}", len(groups[value])) for value in keys]
             if len({entry[1] for entry in directory}) != len(directory):
                 raise ValueError(f"Ambiguous directory keys under {route}")
-            self.index(lang, route, label(NAV, route, lang), directory)
+            if route == "manufacturers":
+                title = label(NAV, route, lang)
+                self.page(lang, route, title, title, self.manufacturer_directory(lang, directory, groups))
+            else:
+                self.index(lang, route, label(NAV, route, lang), directory)
             for value, (text, destination, _) in zip(keys, directory, strict=True):
-                self.page(lang, destination, text, text, f"<h1>{esc(text)}</h1>" + self.grid(groups[value], lang))
+                body = self.manufacturer_profile(lang, text, groups[value]) if route == "manufacturers" else f"<h1>{esc(text)}</h1>" + self.grid(groups[value], lang)
+                self.page(lang, destination, text, text, body)
 
     def daily(self, lang):
         field = "published_at" if self.release else "discovered_at"
