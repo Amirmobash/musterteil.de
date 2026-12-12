@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "mandatory_daily_languages": [
+    "de",
+    "en",
+    "zh-Hans",
+    "ja",
+    "ko",
+    "fr",
+    "it",
+    "es",
+    "ru",
+    "pt",
+    "tr",
+    "fa",
+    "he"
+  ],
+  "topic_ids": [
+    "cable-manufacturing",
+    "connector-assembly",
+    "crimping",
+    "stripping",
+    "marking",
+    "winding",
+    "reels",
+    "packaging",
+    "energy-chains",
+    "testing",
+    "contact-stamping",
+    "overmolding"
+  ],
+  "languages": [
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "seed": "Automatische Kontaktbestückung",
+      "topics": {
+        "cable-manufacturing": "Kabelherstellungsmaschine",
+        "connector-assembly": "Steckverbindermontage",
+        "crimping": "Crimpmaschine",
+        "stripping": "Abisoliermaschine",
+        "marking": "Kabelbeschriftungsmaschine",
+        "winding": "Kabelaufwickelmaschine",
+        "reels": "Kabeltrommel",
+        "packaging": "Kabelverpackungsmaschine",
+        "energy-chains": "Energiekette",
+        "testing": "Kabelprüfgerät",
+        "contact-stamping": "Stanzwerkzeug Kontakte",
+        "overmolding": "Umspritzen Steckverbinder"
+      }
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "seed": "Adaptive crimping applicator",
+      "topics": {
+        "cable-manufacturing": "cable manufacturing machine",
+        "connector-assembly": "automatic connector assembly",
+        "crimping": "automatic terminal crimping machine",
+        "stripping": "wire stripping machine",
+        "marking": "automatic cable labeling machine",
+        "winding": "cable coiling machine",
+        "reels": "cable reel",
+        "packaging": "cable packaging machine",
+        "energy-chains": "energy chain cable carrier",
+        "testing": "wire harness test equipment",
+        "contact-stamping": "terminal stamping die",
+        "overmolding": "connector overmolding"
+      }
+    },
+    {
+      "code": "zh-Hans",
+      "name": "简体中文",
+      "seed": "全自动端子压接机",
+      "topics": {
+        "cable-manufacturing": "电线电缆生产设备",
+        "connector-assembly": "连接器自动组装机",
+        "crimping": "端子压接机",
+        "stripping": "自动剥线机",
+        "marking": "电缆自动贴标机",
+        "winding": "电缆自动绕线机",
+        "reels": "电缆盘",
+        "packaging": "电缆包装机",
+        "energy-chains": "拖链",
+        "testing": "线束检测设备",
+        "contact-stamping": "端子冲压模具",
+        "overmolding": "连接器注塑成型"
+      }
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "seed": "コネクタ自動挿入装置",
+      "topics": {
+        "cable-manufacturing": "電線製造装置",
+        "connector-assembly": "コネクタ自動組立機",
+        "crimping": "端子圧着機",
+        "stripping": "電線皮むき機",
+        "marking": "ケーブル自動ラベル貼付機",
+        "winding": "ケーブル巻取機",
+        "reels": "ケーブルドラム",
+        "packaging": "ケーブル包装機",
+        "energy-chains": "ケーブルベア",
+        "testing": "ワイヤーハーネス検査装置",
+        "contact-stamping": "端子プレス金型",
+        "overmolding": "コネクタ射出成形"
+      }
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "seed": "자동 전선 압착기",
+      "topics": {
+        "cable-manufacturing": "전선 제조 설비",
+        "connector-assembly": "커넥터 자동 조립기",
+        "crimping": "단자 압착기",
+        "stripping": "전선 탈피기",
+        "marking": "케이블 자동 라벨링 장비",
+        "winding": "케이블 자동 권취기",
+        "reels": "케이블 드럼",
+        "packaging": "케이블 포장기",
+        "energy-chains": "케이블 캐리어",
+        "testing": "와이어 하네스 검사 장비",
+        "contact-stamping": "단자 프레스 금형",
+        "overmolding": "커넥터 사출 성형"
+      }
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "seed": "Machine de sertissage automatique",
+      "topics": {
+        "cable-manufacturing": "machine de fabrication de câbles",
+        "connector-assembly": "assemblage automatique de connecteurs",
+        "crimping": "presse de sertissage",
+        "stripping": "machine à dénuder les fils",
+        "marking": "machine d’étiquetage de câbles",
+        "winding": "enrouleuse de câbles",
+        "reels": "touret de câble",
+        "packaging": "machine d’emballage de câbles",
+        "energy-chains": "chaîne porte-câbles",
+        "testing": "testeur de faisceaux",
+        "contact-stamping": "outil de découpage de contacts",
+        "overmolding": "surmoulage de connecteurs"
+      }
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "seed": "Macchina aggraffatrice automatica",
+      "topics": {
+        "cable-manufacturing": "macchina produzione cavi",
+        "connector-assembly": "assemblaggio automatico connettori",
+        "crimping": "pressa crimpatrice",
+        "stripping": "spelafili automatico",
+        "marking": "etichettatrice per cavi",
+        "winding": "avvolgicavi automatico",
+        "reels": "bobina per cavi",
+        "packaging": "macchina imballaggio cavi",
+        "energy-chains": "catena portacavi",
+        "testing": "collaudo cablaggi",
+        "contact-stamping": "stampo tranciatura terminali",
+        "overmolding": "sovrastampaggio connettori"
+      }
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "seed": "Máquina bobinadora de cables",
+      "topics": {
+        "cable-manufacturing": "máquina fabricación de cables",
+        "connector-assembly": "ensamblaje automático de conectores",
+        "crimping": "máquina crimpadora de terminales",
+        "stripping": "peladora automática de cables",
+        "marking": "etiquetadora de cables",
+        "winding": "bobinadora automática de cables",
+        "reels": "carrete de cable",
+        "packaging": "máquina embalaje de cables",
+        "energy-chains": "cadena portacables",
+        "testing": "equipo de prueba de arneses",
+        "contact-stamping": "troquel de terminales",
+        "overmolding": "sobremoldeo de conectores"
+      }
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "seed": "Автоматическая опрессовка проводов",
+      "topics": {
+        "cable-manufacturing": "оборудование производства кабеля",
+        "connector-assembly": "автоматическая сборка разъёмов",
+        "crimping": "пресс для обжима клемм",
+        "stripping": "станок зачистки проводов",
+        "marking": "маркировка кабеля",
+        "winding": "станок намотки кабеля",
+        "reels": "кабельный барабан",
+        "packaging": "упаковка кабеля",
+        "energy-chains": "кабельная цепь",
+        "testing": "тестер жгутов проводов",
+        "contact-stamping": "штамп контактных клемм",
+        "overmolding": "литьё разъёмов под давлением"
+      }
+    },
+    {
+      "code": "pt",
+      "name": "Português",
+      "seed": "Máquina de enrolar cabos",
+      "topics": {
+        "cable-manufacturing": "máquina de fabricação de cabos",
+        "connector-assembly": "montagem automática de conectores",
+        "crimping": "máquina de crimpagem de terminais",
+        "stripping": "máquina de decapar fios",
+        "marking": "etiquetadora de cabos",
+        "winding": "bobinadeira automática de cabos",
+        "reels": "carretel de cabo",
+        "packaging": "máquina de embalagem de cabos",
+        "energy-chains": "esteira porta-cabos",
+        "testing": "teste de chicotes elétricos",
+        "contact-stamping": "estampo de terminais",
+        "overmolding": "sobremoldagem de conectores"
+      }
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "seed": "Otomatik kablo sarma makinesi",
+      "topics": {
+        "cable-manufacturing": "kablo üretim makinesi",
+        "connector-assembly": "otomatik konnektör montajı",
+        "crimping": "terminal krimpleme makinesi",
+        "stripping": "otomatik kablo soyma makinesi",
+        "marking": "kablo etiketleme makinesi",
+        "winding": "kablo sarma makinesi",
+        "reels": "kablo makarası",
+        "packaging": "kablo paketleme makinesi",
+        "energy-chains": "enerji zinciri",
+        "testing": "kablo demeti test cihazı",
+        "contact-stamping": "terminal pres kalıbı",
+        "overmolding": "konnektör enjeksiyon kalıplama"
+      }
+    },
+    {
+      "code": "fa",
+      "name": "فارسی",
+      "seed": "دستگاه اتوماتیک مونتاژ سوکت و سرسیم",
+      "topics": {
+        "cable-manufacturing": "ماشین آلات تولید سیم و کابل",
+        "connector-assembly": "دستگاه مونتاژ اتوماتیک کانکتور",
+        "crimping": "دستگاه پرس سرسیم",
+        "stripping": "دستگاه سیم لخت کن اتوماتیک",
+        "marking": "دستگاه چاپ و لیبل کابل",
+        "winding": "دستگاه سیم جمع کن و کابل پیچ",
+        "reels": "قرقره کابل",
+        "packaging": "دستگاه بسته بندی کابل",
+        "energy-chains": "زنجیر انرژی کابل",
+        "testing": "دستگاه تست دسته سیم",
+        "contact-stamping": "قالب پرس کنتاکت",
+        "overmolding": "تزریق پلاستیک سوکت"
+      }
+    },
+    {
+      "code": "he",
+      "name": "עברית",
+      "seed": "מכונת חיתוך וקילוף חוטים",
+      "topics": {
+        "cable-manufacturing": "מכונות לייצור כבלים",
+        "connector-assembly": "הרכבה אוטומטית של מחברים",
+        "crimping": "מכונת לחיצת סופיות",
+        "stripping": "מכונת קילוף חוטים",
+        "marking": "מכונת סימון כבלים",
+        "winding": "מכונת ליפוף כבלים",
+        "reels": "תוף כבלים",
+        "packaging": "מכונת אריזת כבלים",
+        "energy-chains": "שרשרת נשיאת כבלים",
+        "testing": "בודק צמות חיווט",
+        "contact-stamping": "תבנית הטבעה למגעים",
+        "overmolding": "הזרקת פלסטיק למחברים"
+      }
+    }
+  ],
+  "fallback_tiers": [
+    {
+      "id": "fresh",
+      "window_days": 1
+    },
+    {
+      "id": "recent",
+      "window_days": 7
+    },
+    {
+      "id": "deep",
+      "window_days": 30
+    },
+    {
+      "id": "extended",
+      "window_days": 90
+    },
+    {
+      "id": "archive",
+      "window_days": null
+    }
+  ],
+  "note": "Seeds are starting points, not a closed vocabulary. Expand each topic with local synonyms, product model numbers, machine builders, patents and country-specific terms."
+}

@@ -22,10 +22,15 @@ class Check(HTMLParser):
 pages={}
 for f in root.rglob('*.html'):
     c=Check(); c.feed(f.read_text()); pages[f]=c
-    assert c.lang==('en' if f.relative_to(root).parts[0]=='en' else 'de'),f
+    locales={'en','zh-Hans','ja','ko','fr','it','es','ru','pt','tr','fa','he'}
+    first=f.relative_to(root).parts[0]
+    assert c.lang==(first if first in locales else 'de'),f
     assert c.noindex,f
-    partner=(root/'en'/f.relative_to(root)) if c.lang=='de' else root.joinpath(*f.relative_to(root).parts[1:])
-    assert partner.is_file(),partner
+    if c.lang in ('de','en'):
+        partner=(root/'en'/f.relative_to(root)) if c.lang=='de' else root.joinpath(*f.relative_to(root).parts[1:])
+        assert partner.is_file(),partner
+    elif c.lang in ('fa','he'):
+        assert 'dir="rtl"' in f.read_text(),f
 for f,c in pages.items():
     for u in c.links:
         p=urlsplit(u)
@@ -35,4 +40,11 @@ for f,c in pages.items():
         assert target.is_file(),(f,u)
         if p.fragment and target in pages: assert p.fragment in pages[target].anchors,(f,u)
 ET.parse(root/'sitemap.xml')
-print(f'Validated {len(pages)} static bilingual HTML pages, internal paths, draft noindex, and prohibited tags.')
+import json
+matrix=json.loads((root/'research/languages.json').read_text())
+assert len(matrix['languages'])==13
+for entry in matrix['languages']:
+    lang=entry['code']
+    assert (root/('' if lang=='de' else lang)/'index.html').is_file(),lang
+    assert entry['seed'] and set(entry['topics'])==set(matrix['topic_ids']),lang
+print(f'Validated {len(pages)} static multilingual HTML pages, internal paths, draft noindex, and prohibited tags.')
