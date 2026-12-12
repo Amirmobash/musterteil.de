@@ -1,14 +1,33 @@
 # musterteil.de | Industrial Innovation Radar
-Bilingual static editorial preview (Deutsch / English). Curator: Amir Mobasheraghdam.
-This branch replaces the old 3D-print quotation application and all legacy assets, pricing, tests and tooling with a static magazine. No sales or browser tracking. Original history remains in Git.
-## Preview
-Serve the repository root with `python3 -m http.server 8000`; open http://localhost:8000/ and /en/. No dependencies. Run `python3 tests/check_site.py`.
-## Release blocked
-This is a public GitHub branch containing a non-deployed editorial preview, not a completed legally compliant publication. All HTML has noindex,nofollow; no analytics, scripts, external resources or forms. GitHub may log IPs. GitHub Pages settings and live response headers are not verified. Do not merge until owner confirms valid legal address and contact, responsible editor, completed GDPR notice including hosting/transfer details, article review and rights. Review domain and Pages deployment source. Preserve existing DNS; no domain changes in this branch.
-## Articles
-Five bilingual archival examples based on linked primary/patent or trade sources. No copied images: permissions were not verified. The date on each card refers to the source/event, not a new release today. All articles are AI-assisted drafts requiring review. The site does not perform research itself. Follow AGENTS.md to connect the existing Codex research workflow. No automatic publication configured.
-## SEO after release
-Remove draft notice and noindex only after approval. Verify production canonical host, HTTPS and hreflang; add Sitemap: https://musterteil.de/sitemap.xml to robots.txt; submit sitemap in Search Console. Add structured Article data when actual publication dates and editorial credits are known. No ranking guarantees.
 
-## Multilingual research expansion
-13 mandatory daily research languages, 12 topic seeds per language, plus the supplied example phrases in research/languages.json. DE/EN full articles; 11 other language homepage previews contain localized archival summaries with links to full DE/EN articles. Not full article translations. The deep-search skill defines escalation and legal/quality gates; it requires a live Codex runner and is not an active schedule. The site remains a non-deployed draft; no legal details were invented.
+German and English reporting on cables, connectors, energy chains and industrial production, with eleven further language editions. Research and curation by Amir Mobasheraghdam. The public catalogue contains AI-assisted editorial articles and their technical sources. The other editions retain their native archive summaries and link the full catalogue.
+
+## Build and preview
+
+Use Python 3.11 or newer. From this checkout run:
+
+```sh
+python scripts/build_magazine.py
+python tests/check_site.py dist
+python -m http.server 8000 --bind 127.0.0.1 --directory dist
+```
+
+Open [Deutsch](http://127.0.0.1:8000/) or [English](http://127.0.0.1:8000/en/). The homepage and archive contain text search and filters. Language switching stays on the equivalent page. The preview blocks indexing and emits empty RSS feeds. Only `dist` is served, which keeps the catalogue, scripts and private research material outside the site.
+
+On Windows, if the existing preview directory cannot be replaced, build and serve a fresh snapshot using `--output dist-preview-YYYY-MM-DD` or `--output dist-preview-YYYY-MM-DD-HHMMSS`. Use that same directory for the tests and preview server.
+
+For the browser smoke test, use Node.js and the Playwright package bundled with Codex, with Google Chrome installed. Set `MAGAZINE_PLAYWRIGHT_PATH` to an existing Playwright installation when running elsewhere.
+
+```sh
+node tests/check_browser.mjs dist
+```
+
+## Editorial catalogue
+
+The paired German and English article texts live in `content/articles.json`. Keep dates distinct for the social post, original publication, product introduction, patent publication or grant, discovery and site publication. Leave unverified dates empty. Add manufacturer, official patent, paper, drawing, image and technical video links as applicable. Run the build and site checks after editing the catalogue.
+
+Keep approved original images in `assets/media` with bilingual alt text, image credit, direct source URL and recorded republication permission. Put other visual material in the source list as an ordinary hyperlink. Search uses the loaded page and a local script. The site uses local styles and system fonts and makes no automatic third-party requests.
+
+## Production release
+
+The `--release` build requires approved articles and matching legal-page fingerprints. GitHub Pages publishes the static snapshot from the root of `main`. Run `python scripts/stage_site.py` to build, test and prepare the snapshot before committing. The [release procedure](docs/RELEASE.md) covers verification and rollback.
