@@ -1,0 +1,1069 @@
+{
+  "zh-Hans": {
+    "name": "简体中文",
+    "navigation": "语言版本",
+    "skip": "跳到正文",
+    "scope": "完整文章提供德语和英语版本。下列目录采用英文标题，历史摘要保留中文版。",
+    "latest": "最新一期",
+    "catalogue": "文章目录",
+    "legal": "编辑与法律信息",
+    "ai": "研究和撰写借助了人工智能。",
+    "title": "工业创新资讯",
+    "description": "电缆、连接器及工业制造技术",
+    "preview": "编辑预览，尚未发布。以下为档案摘要，完整文章暂为德语和英语。",
+    "credit": "研究与整理:",
+    "archive": "档案摘要",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "自动弹出的充电连接器",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "专利申请描述了解锁后自动机械分离的方案。",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "原始来源 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "原始来源 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "机器人电缆的针织屏蔽层",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D 使用针织屏蔽结构代替传统编织结构。",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "原始来源 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "原始来源 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "用于旋转运动的自支撑拖链",
+        "attribution": "igus · 2026-05-05",
+        "summary": "适用于安装空间有限的旋转机器人轴。",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "原始来源 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "原始来源 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "原始来源 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "双穿梭机构的导线加工",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "双穿梭机构输送导线，可选端部加工工位。",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "原始来源 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "原始来源 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Arduino 导线切割与剥皮项目",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "公开项目使用步进电机和人机界面进行导线加工。",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "原始来源 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "ja": {
+    "name": "日本語",
+    "navigation": "言語版",
+    "skip": "本文へ移動",
+    "scope": "記事の全文はドイツ語と英語で読めます。記事一覧は英語の見出しで、保存済みの要約は日本語で表示します。",
+    "latest": "最新号",
+    "catalogue": "記事一覧",
+    "legal": "編集・法的情報",
+    "ai": "調査と執筆にAIを活用しています。",
+    "title": "産業イノベーション情報",
+    "description": "電線・コネクタ・産業製造技術",
+    "preview": "編集プレビュー（未公開）。以下はアーカイブの要約です。全文はドイツ語と英語で提供しています。",
+    "credit": "調査・編集:",
+    "archive": "アーカイブ要約",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "自動排出式充電コネクタ",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "特許出願ではロック解除後の自動機械分離を説明しています。",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "原典 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "原典 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "ロボットケーブル用ニットシールド",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D は従来の編組ではなくニット構造のシールドを使用します。",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "原典 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "原典 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "回転運動用自立式ケーブルキャリア",
+        "attribution": "igus · 2026-05-05",
+        "summary": "設置空間の限られた回転ロボット軸向けです。",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "原典 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "原典 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "原典 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "2台のシャトルによる電線加工",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "2台のシャトルで電線を搬送し、端末加工を追加できます。",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "原典 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "原典 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Arduino 電線切断・皮むきプロジェクト",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "ステッピングモーターと操作画面を用いた公開プロジェクトです。",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "原典 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "ko": {
+    "name": "한국어",
+    "navigation": "언어별 판",
+    "skip": "본문으로 이동",
+    "scope": "전체 기사는 독일어와 영어로 제공됩니다. 기사 목록에는 영어 제목을 사용하며 기존 아카이브 요약은 한국어로 표시합니다.",
+    "latest": "최신호",
+    "catalogue": "기사 목록",
+    "legal": "편집 및 법적 정보",
+    "ai": "조사와 작성에 AI를 활용했습니다.",
+    "title": "산업 혁신 뉴스",
+    "description": "케이블·커넥터 및 산업 제조 기술",
+    "preview": "편집 미리보기 — 미발행. 아래는 아카이브 요약이며 전체 기사는 독일어와 영어로 제공됩니다.",
+    "credit": "조사 및 편집:",
+    "archive": "아카이브 요약",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "자동 분리형 충전 커넥터",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "특허 출원은 잠금 해제 후 자동 기계 분리를 설명합니다.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "원본 출처 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "원본 출처 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "로봇 케이블용 편직 차폐",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D는 기존 편조 대신 편직 차폐 구조를 사용합니다.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "원본 출처 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "원본 출처 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "회전 운동용 자립형 케이블 캐리어",
+        "attribution": "igus · 2026-05-05",
+        "summary": "설치 공간이 제한된 회전 로봇 축을 대상으로 합니다.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "원본 출처 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "원본 출처 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "원본 출처 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "두 셔틀을 이용한 전선 가공",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "두 셔틀이 전선을 운반하며 선택형 단말 가공이 가능합니다.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "원본 출처 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "원본 출처 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Arduino 전선 절단 및 탈피 프로젝트",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "스테퍼 모터와 HMI를 사용하는 공개 프로젝트입니다.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "원본 출처 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "fr": {
+    "name": "Français",
+    "navigation": "Éditions linguistiques",
+    "skip": "Aller au contenu",
+    "scope": "Les articles complets sont disponibles en allemand et en anglais. Le catalogue affiche les titres en anglais et les résumés d’archives restent en français.",
+    "latest": "Dernière édition",
+    "catalogue": "Catalogue des articles",
+    "legal": "Rédaction et informations légales",
+    "ai": "Recherche et rédaction assistées par IA.",
+    "title": "Actualités de l’innovation industrielle",
+    "description": "Câbles, connecteurs et technologies de fabrication",
+    "preview": "Aperçu éditorial non publié. Résumés d’archives ; articles complets en allemand et en anglais.",
+    "credit": "Recherche et sélection:",
+    "archive": "Résumés d’archives",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "Connecteur de charge à éjection automatique",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "Une demande de brevet décrit la séparation mécanique automatique après déverrouillage.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "Source originale 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "Source originale 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "Blindage tricoté pour câbles robotiques",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D remplace la tresse classique par une structure tricotée.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "Source originale 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "Source originale 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "Chaîne porte-câbles autoportante pour rotation",
+        "attribution": "igus · 2026-05-05",
+        "summary": "Solution destinée aux axes rotatifs avec espace limité.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "Source originale 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "Source originale 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "Source originale 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "Traitement des fils avec deux navettes",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "Deux navettes transportent les fils avec des postes de traitement optionnels.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "Source originale 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "Source originale 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Projet Arduino de coupe et dénudage",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "Projet public utilisant des moteurs pas à pas et une interface opérateur.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "Source originale 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "it": {
+    "name": "Italiano",
+    "navigation": "Edizioni linguistiche",
+    "skip": "Vai al contenuto",
+    "scope": "Gli articoli integrali sono disponibili in tedesco e in inglese. Il catalogo riporta i titoli inglesi e mantiene in italiano le sintesi d’archivio.",
+    "latest": "Ultima edizione",
+    "catalogue": "Catalogo degli articoli",
+    "legal": "Redazione e informazioni legali",
+    "ai": "Ricerca e scrittura assistite dall’IA.",
+    "title": "Notizie di innovazione industriale",
+    "description": "Cavi, connettori e tecnologie di produzione",
+    "preview": "Anteprima editoriale non pubblicata. Sintesi d’archivio; articoli completi in tedesco e inglese.",
+    "credit": "Ricerca e selezione:",
+    "archive": "Sintesi d’archivio",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "Connettore di ricarica a espulsione automatica",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "Una domanda di brevetto descrive la separazione meccanica automatica dopo lo sblocco.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "Fonte originale 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "Fonte originale 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "Schermatura a maglia per cavi robotici",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D utilizza una struttura a maglia invece della treccia tradizionale.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "Fonte originale 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "Fonte originale 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "Catena portacavi autoportante per rotazione",
+        "attribution": "igus · 2026-05-05",
+        "summary": "Soluzione per assi rotanti con spazio di installazione limitato.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "Fonte originale 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "Fonte originale 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "Fonte originale 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "Lavorazione dei fili con due navette",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "Due navette trasportano i fili con stazioni opzionali di lavorazione.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "Fonte originale 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "Fonte originale 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Progetto Arduino di taglio e spelatura",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "Progetto pubblico basato su motori passo-passo e interfaccia operatore.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "Fonte originale 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "name": "Español",
+    "navigation": "Ediciones por idioma",
+    "skip": "Ir al contenido",
+    "scope": "Los artículos completos están disponibles en alemán e inglés. El catálogo muestra los títulos en inglés y conserva los resúmenes de archivo en español.",
+    "latest": "Última edición",
+    "catalogue": "Catálogo de artículos",
+    "legal": "Redacción e información legal",
+    "ai": "Investigación y redacción asistidas por IA.",
+    "title": "Noticias de innovación industrial",
+    "description": "Cables, conectores y tecnologías de fabricación",
+    "preview": "Vista previa editorial sin publicar. Resúmenes de archivo; artículos completos en alemán e inglés.",
+    "credit": "Investigación y selección:",
+    "archive": "Resúmenes de archivo",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "Conector de carga con expulsión automática",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "Una solicitud de patente describe la separación mecánica automática tras el desbloqueo.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "Fuente original 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "Fuente original 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "Blindaje de punto para cables robóticos",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D sustituye el trenzado convencional por una estructura de punto.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "Fuente original 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "Fuente original 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "Cadena portacables autoportante para rotación",
+        "attribution": "igus · 2026-05-05",
+        "summary": "Solución destinada a ejes giratorios con espacio de montaje limitado.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "Fuente original 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "Fuente original 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "Fuente original 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "Procesamiento de hilos con dos lanzaderas",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "Dos lanzaderas transportan los hilos con estaciones opcionales de procesamiento.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "Fuente original 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "Fuente original 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Proyecto Arduino de corte y pelado",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "Proyecto público con motores paso a paso e interfaz de operador.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "Fuente original 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "name": "Русский",
+    "navigation": "Языковые версии",
+    "skip": "К основному содержанию",
+    "scope": "Полные статьи доступны на немецком и английском языках. В каталоге приведены английские заголовки, а архивные обзоры сохранены на русском.",
+    "latest": "Последний выпуск",
+    "catalogue": "Каталог статей",
+    "legal": "Редакция и правовая информация",
+    "ai": "При подготовке материалов использовался искусственный интеллект.",
+    "title": "Новости промышленных инноваций",
+    "description": "Кабели, разъёмы и производственные технологии",
+    "preview": "Редакционная версия не опубликована. Архивные обзоры; полные статьи на немецком и английском языках.",
+    "credit": "Исследование и подбор:",
+    "archive": "Архивные обзоры",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "Зарядный разъём с автоматическим выталкиванием",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "Патентная заявка описывает автоматическое механическое разъединение после разблокировки.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "Первоисточник 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "Первоисточник 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "Вязаный экран для роботизированных кабелей",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D использует вязаную структуру вместо обычной оплётки.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "Первоисточник 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "Первоисточник 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "Самонесущая кабельная цепь для вращения",
+        "attribution": "igus · 2026-05-05",
+        "summary": "Решение для вращающихся осей роботов с ограниченным пространством.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "Первоисточник 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "Первоисточник 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "Первоисточник 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "Обработка проводов двумя челноками",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "Два челнока перемещают провода; возможны дополнительные операции обработки.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "Первоисточник 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "Первоисточник 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Проект Arduino для резки и зачистки проводов",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "Открытый проект с шаговыми двигателями и интерфейсом оператора.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "Первоисточник 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "pt": {
+    "name": "Português",
+    "navigation": "Edições por idioma",
+    "skip": "Ir para o conteúdo",
+    "scope": "Os artigos completos estão disponíveis em alemão e inglês. O catálogo apresenta os títulos em inglês e mantém os resumos de arquivo em português.",
+    "latest": "Última edição",
+    "catalogue": "Catálogo de artigos",
+    "legal": "Redação e informações legais",
+    "ai": "Pesquisa e redação assistidas por IA.",
+    "title": "Notícias de inovação industrial",
+    "description": "Cabos, conectores e tecnologias de fabricação",
+    "preview": "Prévia editorial não publicada. Resumos de arquivo; artigos completos em alemão e inglês.",
+    "credit": "Pesquisa e curadoria:",
+    "archive": "Resumos de arquivo",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "Conector de carregamento com ejeção automática",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "Um pedido de patente descreve a separação mecânica automática após o desbloqueio.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "Fonte original 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "Fonte original 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "Blindagem tricotada para cabos robóticos",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D usa uma estrutura tricotada em vez da malha trançada convencional.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "Fonte original 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "Fonte original 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "Esteira porta-cabos autoportante para rotação",
+        "attribution": "igus · 2026-05-05",
+        "summary": "Solução para eixos rotativos com espaço de montagem limitado.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "Fonte original 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "Fonte original 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "Fonte original 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "Processamento de fios com duas lançadeiras",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "Duas lançadeiras transportam os fios, com estações opcionais de processamento.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "Fonte original 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "Fonte original 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Projeto Arduino de corte e decapagem",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "Projeto público com motores de passo e interface de operação.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "Fonte original 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "tr": {
+    "name": "Türkçe",
+    "navigation": "Dil seçenekleri",
+    "skip": "İçeriğe geç",
+    "scope": "Makalelerin tam metni Almanca ve İngilizce olarak yayımlanır. Katalogda İngilizce başlıklar, arşiv bölümünde ise Türkçe özetler yer alır.",
+    "latest": "Son sayı",
+    "catalogue": "Makale kataloğu",
+    "legal": "Editörlük ve yasal bilgiler",
+    "ai": "Araştırma ve yazımda yapay zekâ desteği kullanılmıştır.",
+    "title": "Endüstriyel inovasyon haberleri",
+    "description": "Kablo, konnektör ve üretim teknolojileri",
+    "preview": "Yayımlanmamış editoryal önizleme. Arşiv özetleri; tam makaleler Almanca ve İngilizcedir.",
+    "credit": "Araştırma ve derleme:",
+    "archive": "Arşiv özetleri",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "Otomatik çıkarma mekanizmalı şarj konnektörü",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "Patent başvurusu kilit açıldıktan sonra otomatik mekanik ayrılmayı açıklar.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "Orijinal kaynak 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "Orijinal kaynak 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "Robot kabloları için örme ekranlama",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D geleneksel örgü yerine örme ekran yapısı kullanır.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "Orijinal kaynak 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "Orijinal kaynak 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "Dönme hareketi için kendini taşıyan enerji zinciri",
+        "attribution": "igus · 2026-05-05",
+        "summary": "Sınırlı montaj alanına sahip döner robot eksenlerine yöneliktir.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "Orijinal kaynak 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "Orijinal kaynak 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "Orijinal kaynak 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "İki mekikli kablo işleme",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "İki mekik kabloları taşır; isteğe bağlı uç işleme istasyonları bulunur.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "Orijinal kaynak 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "Orijinal kaynak 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "Arduino kablo kesme ve soyma projesi",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "Step motorları ve operatör arayüzü kullanan açık proje.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "Orijinal kaynak 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "fa": {
+    "name": "فارسی",
+    "navigation": "نسخه‌های زبانی",
+    "skip": "رفتن به محتوا",
+    "scope": "متن کامل مقاله‌ها به آلمانی و انگلیسی در دسترس است. عنوان‌های فهرست به انگلیسی و خلاصه‌های آرشیوی به فارسی‌اند.",
+    "latest": "تازه‌ترین شماره",
+    "catalogue": "فهرست مقاله‌ها",
+    "legal": "تحریریه و اطلاعات حقوقی",
+    "ai": "پژوهش و نگارش با کمک هوش مصنوعی انجام شده است.",
+    "title": "اخبار نوآوری صنعتی",
+    "description": "کابل، کانکتور و فناوری‌های تولید",
+    "preview": "پیش‌نمایش تحریریه؛ منتشر نشده است. خلاصه‌های آرشیوی؛ متن کامل فعلاً به آلمانی و انگلیسی است.",
+    "credit": "تحقیق و گردآوری:",
+    "archive": "خلاصه‌های آرشیوی",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "اشتکر شارژ با پران خودکار",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "درخواست پتنت جداسازی مکانیکی خودکار پس از آزادشدن قفل را توضیح می‌دهد.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "منبع اصلی 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "منبع اصلی 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "شیلد بافتنی برای کابل رباتیک",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D از ساختار بافتنی به جای شیلد بافته‌شده متداول استفاده می‌کند.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "منبع اصلی 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "منبع اصلی 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "زنجیر انرژی خودنگهدار برای حرکت چرخشی",
+        "attribution": "igus · 2026-05-05",
+        "summary": "برای محورهای چرخشی ربات با فضای نصب محدود طراحی شده است.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "منبع اصلی 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "منبع اصلی 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "منبع اصلی 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "پردازش سیم با دو شاتل",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "دو شاتل سیم‌ها را منتقل می‌کنند و ایستگاه‌های پردازش انتهایی اختیاری هستند.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "منبع اصلی 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "منبع اصلی 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "پروژه آردوینو برش و لخت‌کردن سیم",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "پروژه عمومی با موتور پله‌ای و رابط کاربری.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "منبع اصلی 1 ↗"
+          }
+        ]
+      }
+    ]
+  },
+  "he": {
+    "name": "עברית",
+    "navigation": "מהדורות לפי שפה",
+    "skip": "דילוג לתוכן",
+    "scope": "המאמרים המלאים זמינים בגרמנית ובאנגלית. בקטלוג מופיעות הכותרות באנגלית, ותקצירי הארכיון נשמרו בעברית.",
+    "latest": "המהדורה האחרונה",
+    "catalogue": "קטלוג מאמרים",
+    "legal": "מערכת ומידע משפטי",
+    "ai": "המחקר והכתיבה נעשו בסיוע בינה מלאכותית.",
+    "title": "חדשות חדשנות תעשייתית",
+    "description": "כבלים, מחברים וטכנולוגיות ייצור",
+    "preview": "תצוגה מקדימה שלא פורסמה. תקצירי ארכיון; המאמרים המלאים בגרמנית ובאנגלית.",
+    "credit": "מחקר ואיסוף:",
+    "archive": "תקצירי ארכיון",
+    "archives": [
+      {
+        "slug": "auto-eject-connector",
+        "title": "מחבר טעינה עם פליטה אוטומטית",
+        "attribution": "Green Power · 2026-03-25",
+        "summary": "בקשת פטנט מתארת הפרדה מכנית אוטומטית לאחר שחרור הנעילה.",
+        "sources": [
+          {
+            "url": "https://patents.google.com/patent/EP4714728A1/en",
+            "label": "מקור מקורי 1 ↗"
+          },
+          {
+            "url": "https://patents.google.com/patent/WO2024205198A1/en",
+            "label": "מקור מקורי 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "mesh3d-cable-shield",
+        "title": "סיכוך סרוג לכבלים רובוטיים",
+        "attribution": "LAPP · 2026-11-24",
+        "summary": "mesh3D משתמש במבנה סרוג במקום סיכוך קלוע רגיל.",
+        "sources": [
+          {
+            "url": "https://www.lapp.com/de/de/presse/schirmungstechnologie-eroeffnet-neue-dimensionen-in-der-robotik/e/087733",
+            "label": "מקור מקורי 1 ↗"
+          },
+          {
+            "url": "https://robotik-produktion.de/allgemein/neue-schirmungstechnik-fuer-robotikleitungen/",
+            "label": "מקור מקורי 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "twisterchain-rotation",
+        "title": "שרשרת כבלים עצמאית לתנועה סיבובית",
+        "attribution": "igus · 2026-05-05",
+        "summary": "מיועד לצירי רובוט מסתובבים עם שטח התקנה מוגבל.",
+        "sources": [
+          {
+            "url": "https://presse.igus.de/maximale-bewegungsfreiheit-fuer-industrieroboter-freitragende-twisterchain-mit-600-drehwinkel/",
+            "label": "מקור מקורי 1 ↗"
+          },
+          {
+            "url": "https://press.igus.eu/maximum-freedom-of-movement-for-industrial-robots-self-supporting-twisterchain-with-a-rotation-angle-of-600/",
+            "label": "מקור מקורי 2 ↗"
+          },
+          {
+            "url": "https://www.computer-automation.de/e-mechanik-und-interfaces/igus-freitragend-und-mit-600--drehwinkel.htm",
+            "label": "מקור מקורי 3 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "wireterminal-x2000",
+        "title": "עיבוד חוטים באמצעות שתי עגלות",
+        "attribution": "SW Automatisierung · 2026-11-16",
+        "summary": "שתי עגלות מעבירות חוטים עם תחנות עיבוד אופציונליות.",
+        "sources": [
+          {
+            "url": "https://www.sw-wireterminal.com/wireterminal-x2000",
+            "label": "מקור מקורי 1 ↗"
+          },
+          {
+            "url": "https://www.automation.at/bericht/sps---smart-production-solutions/zwei-neuheiten-ein-anspruch-automatisierung-aus-der-praxis-_2026-11-16",
+            "label": "מקור מקורי 2 ↗"
+          }
+        ]
+      },
+      {
+        "slug": "diy-wire-processing",
+        "title": "פרויקט Arduino לחיתוך וקילוף חוטים",
+        "attribution": "sandy9159 / GitHub",
+        "summary": "פרויקט ציבורי המשתמש במנועי צעד ובממשק מפעיל.",
+        "sources": [
+          {
+            "url": "https://github.com/sandy9159/DIY-Wire-cutting-and-stripper-Machine-Arduino-project",
+            "label": "מקור מקורי 1 ↗"
+          }
+        ]
+      }
+    ]
+  }
+}

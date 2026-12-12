@@ -1,2 +1,4 @@
-node_modules/
-test-results/
+/dist/
+/dist-preview/
+/dist-preview-*/
+__pycache__/
