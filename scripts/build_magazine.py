@@ -54,12 +54,12 @@ COUNTRIES = {
     "CU": ("Kuba", "Cuba"), "RU": ("Russland", "Russia"),
     "EE": ("Estland", "Estonia"), "ES": ("Spanien", "Spain"),
     "FI": ("Finnland", "Finland"), "FR": ("Frankreich", "France"),
-    "GB": ("Vereinigtes Königreich", "United Kingdom"), "IL": ("Israel", "Israel"),
+    "GB": ("Vereinigtes Königreich", "United Kingdom"), "HR": ("Kroatien", "Croatia"), "IL": ("Israel", "Israel"),
     "IN": ("Indien", "India"), "IR": ("Iran", "Iran"),
     "IT": ("Italien", "Italy"), "JP": ("Japan", "Japan"),
     "KP": ("Nordkorea", "North Korea"), "KR": ("Südkorea", "South Korea"),
     "MY": ("Malaysia", "Malaysia"), "NL": ("Niederlande", "Netherlands"),
-    "NO": ("Norwegen", "Norway"), "RO": ("Rumänien", "Romania"),
+    "NO": ("Norwegen", "Norway"), "PL": ("Polen", "Poland"), "RO": ("Rumänien", "Romania"),
     "SE": ("Schweden", "Sweden"), "SG": ("Singapur", "Singapore"),
     "TW": ("Taiwan", "Taiwan"), "US": ("USA", "United States"),
     "ZZ": ("Nicht bestätigt", "Unconfirmed"),
@@ -172,6 +172,8 @@ def images_for(item):
 def figure(media, lang, *, lazy=False):
     load = ' loading="lazy"' if lazy else ""
     source = uri_link(media["source_url"], media["credit"])
+    if permissions := media.get("rights_url"):
+        source += " · " + uri_link(permissions, tr(("Nutzungsrechte", "Reuse rights"), lang))
     return (f'<figure class="evidence-image"><img src="/{esc(media["path"])}" alt="{esc(media[lang])}"{load}>'
             f'<figcaption>{source}</figcaption></figure>')
 
@@ -574,9 +576,12 @@ class Magazine:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--catalogue", type=Path, default=ROOT / "content" / "articles.json")
-    parser.add_argument("--output", choices=("dist", "dist-preview"), default="dist")
+    parser.add_argument("--output", default="dist",
+                        help="Output folder: dist, dist-preview, or dist-preview-YYYY-MM-DD[-HHMMSS].")
     parser.add_argument("--release", action="store_true", help="Require approved legal pages and article records.")
     args = parser.parse_args()
+    if not re.fullmatch(r"dist(?:-preview(?:-\d{4}-\d{2}-\d{2}(?:-\d{6})?)?)?", args.output):
+        parser.error("Choose dist or a supported dist-preview folder name inside this checkout.")
     release = None
     articles = validated_articles(args.catalogue)
     if args.release:

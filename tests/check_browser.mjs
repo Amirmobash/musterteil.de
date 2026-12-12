@@ -48,21 +48,28 @@ try {
     await page.locator("#search").waitFor();
     assert.equal(await page.locator("html").getAttribute("lang"), "de");
     assert.match(await page.locator("main h1").innerText(), /Industrie/);
-    assert(await page.locator("[data-article]").count() >= 5);
+    const cards = page.locator("[data-article]");
+    const visibleCards = page.locator("[data-article]:visible");
+    const gfcCard = cards.filter({ has: page.locator(`a[href="${article}"]`) });
+    const totalCards = await cards.count();
+    assert(totalCards >= 5);
     await page.locator("#search").fill("Rosenberger");
-    assert.equal(await page.locator("[data-article]:visible").count(), 1);
-    assert.match(await page.locator("[data-article]:visible").innerText(), /GFC/);
+    assert(await gfcCard.isVisible());
+    const matches = await visibleCards.allTextContents();
+    assert(matches.length > 0 && matches.length < totalCards);
+    assert(matches.every((text) => /Rosenberger/i.test(text)));
     await page.locator('[data-filter=category]').selectOption("winding");
-    assert.equal(await page.locator("[data-article]:visible").count(), 0);
+    assert.equal(await gfcCard.isVisible(), false);
+    assert.equal(await page.locator('[data-article]:visible:not([data-category="winding"])').count(), 0);
     await page.locator("#reset").click();
     await page.locator("#date-from").fill("2099-01-01");
-    assert.equal(await page.locator("[data-article]:visible").count(), 0);
+    assert.equal(await visibleCards.count(), 0);
     await page.locator("#reset").click();
     if (screenshots) {
         await mkdir(screenshots, { recursive: true });
         await page.screenshot({ path: resolve(screenshots, "desktop-de.png"), fullPage: true });
     }
-    await page.locator("[data-article] h3 a").filter({ hasText: /GFC/ }).click();
+    await gfcCard.locator(`a[href="${article}"]`).click();
     assert.equal(new URL(page.url()).pathname, article);
     const figures = page.locator("article figure");
     assert.equal(await figures.count(), 2);
@@ -71,7 +78,8 @@ try {
         await image.scrollIntoViewIfNeeded();
         await image.evaluate((img) => img.decode());
         assert(await image.evaluate((img) => img.naturalWidth > 100));
-        assert.match(await figure.locator("figcaption a").getAttribute("href"), /^https:\/\/www\.rosenberger\.com\//);
+        assert.match(await figure.getByRole("link", { name: "Image: Rosenberger" }).getAttribute("href"), /^https:\/\/www\.rosenberger\.com\//);
+        assert(await figure.getByRole("link", { name: "Nutzungsrechte" }).isVisible());
     }
     await page.locator("header .lang").click();
     assert.equal(new URL(page.url()).pathname, `/en${article}`);
@@ -79,8 +87,12 @@ try {
     assert.match(await page.locator("article").innerText(), /Research and curation: Amir Mobasheraghdam/);
     await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Archive" }).click();
     assert.equal(new URL(page.url()).pathname, "/en/archive/");
-    await page.locator('[data-filter=organization]').selectOption({ label: "Rosenberger Hochfrequenztechnik" });
-    assert.equal(await page.locator("[data-article]:visible").count(), 1);
+    const organization = "Rosenberger Hochfrequenztechnik";
+    const archiveGfc = cards.filter({ has: page.locator(`a[href="/en${article}"]`) });
+    const archiveExact = page.locator(`[data-article][data-organization="${organization}"]`);
+    await page.locator('[data-filter=organization]').selectOption({ label: organization });
+    assert(await archiveGfc.isVisible());
+    assert.equal(await visibleCards.count(), await archiveExact.count());
     assert.deepEqual(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie]), [0, 0, ""]);
     assert.deepEqual(await desktop.cookies(), []);
     assert.deepEqual(externals, []);
@@ -99,7 +111,7 @@ try {
     assert((await plain.goto(origin + "/en/archive/")).ok());
     assert.equal(await plain.locator("#search-controls").isVisible(), false);
     assert(await plain.locator("[data-article]:visible").count() >= 5);
-    await plain.locator("[data-article] h3 a").filter({ hasText: /GFC/ }).click();
+    await plain.locator(`[data-article] a[href="/en${article}"]`).click();
     assert.equal(new URL(plain.url()).pathname, `/en${article}`);
     console.log("Chromium checked German and English home, search, archive, article artwork, language switching, first-party requests and mobile layout.");
 } finally {

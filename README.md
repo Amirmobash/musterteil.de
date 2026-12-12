@@ -14,6 +14,8 @@ python -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 Open [Deutsch](http://127.0.0.1:8000/) or [English](http://127.0.0.1:8000/en/). The homepage and archive contain text search and filters. Language switching stays on the equivalent page. The preview blocks indexing and emits empty RSS feeds. Only `dist` is served, which keeps the catalogue, scripts and private research material outside the site.
 
+On Windows, if the existing preview directory cannot be replaced, build and serve a fresh snapshot using `--output dist-preview-YYYY-MM-DD` or `--output dist-preview-YYYY-MM-DD-HHMMSS`. Use that same directory for the tests and preview server.
+
 For the browser smoke test, use Node.js and the Playwright package bundled with Codex, with Google Chrome installed. Set `MAGAZINE_PLAYWRIGHT_PATH` to an existing Playwright installation when running elsewhere.
 
 ```sh

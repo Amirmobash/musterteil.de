@@ -140,6 +140,7 @@ def verify(root, release):
             assert {source["url"] for source in entry["sources"]}.issubset(article.sources), path
             for image in ([entry["image"]] if entry.get("image") else []) + entry.get("figures", []):
                 assert "/" + image["path"] in article.images and image["source_url"] in article.sources, path
+                assert not image.get("rights_url") or image["rights_url"] in article.sources, path
             if release:
                 assert article.date_published == entry["published_at"] and article.date_published, path
     sitemap = ET.parse(root / "sitemap.xml")

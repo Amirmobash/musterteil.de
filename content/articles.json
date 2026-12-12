@@ -69,6 +69,57 @@
     ]
   },
   {
+    "slug": "source-robotics-stepfoc-v111-2026-12-08",
+    "organization": "Source Robotics",
+    "country": "HR",
+    "category": "automation",
+    "type": "open-source",
+    "model": "STEPFOC V111 · MSG gripper",
+    "freshness": "within-7d",
+    "source_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "STEPFOC V111 korrigiert die Kalibrierfreigabe eines Schrittmotor-Greifers",
+      "summary": "Source Robotics veröffentlichte am 8. Dezember die Firmware V111 für den STEPFOC-Antrieb des vorhandenen MSG-Greifers.",
+      "principle": "Der Antrieb kann einen frei drehenden Motor über CAN kalibrieren und das Ergebnis prüfen. Am montierten MSG meldet die getrennte Greiferkalibrierung erst nach erfolgreichem Abschluss einen kalibrierten Zustand.",
+      "novelty": "V111 ergänzt Bewegungsinterpolation und eine Kompensation periodischer Drehmomentschwankungen.",
+      "specifications": "Das Release dokumentiert CAN-Kalibrierung, Selbstprüfung sowie konfigurierbare Strom- und Geschwindigkeitsgrenzen.",
+      "advantages": "Ein verlässlicher Kalibrierstatus lässt sich für die Ablaufsteuerung in einer Zelle nutzen.",
+      "limitations": "Der Hersteller veröffentlicht keine Messreihen zur Kabelhandhabung. Die einstellbaren Grenzwerte belegen keine zertifizierte Sicherheitsfunktion.",
+      "applications": "Versuchsaufbauten für das Greifen und Zuführen flexibler Leitungen.",
+      "assessment": "Ende der Kalibrierung separat prüfen und Greifkraft, Wiederholgenauigkeit sowie Schlupf bei unterschiedlichen Kabeldurchmessern messen.",
+      "maturity": "Veröffentlichte Open-Source-Firmware für bestehende Greiferhardware."
+    },
+    "en": {
+      "title": "STEPFOC V111 fixes calibration status for a stepper-driven gripper",
+      "summary": "On 8 December, Source Robotics released the V111 firmware for the STEPFOC drive used in its existing MSG gripper.",
+      "principle": "The drive can calibrate and check a freely turning motor over CAN. On an assembled MSG, the separate gripper calibration now reports a calibrated state only after successful completion.",
+      "novelty": "V111 adds motion interpolation and compensation for periodic torque ripple, among other updates.",
+      "specifications": "The release documents CAN calibration, self-checks, and configurable current and speed limits.",
+      "advantages": "A reliable calibration state can inform the automation cell's operating sequence.",
+      "limitations": "The manufacturer publishes no cable-handling measurements. Configurable limits do not establish a certified safety function.",
+      "applications": "Experimental gripping and feeding of flexible wires.",
+      "assessment": "Verify the end of calibration separately and measure grip force, repeatability and slip across cable diameters.",
+      "maturity": "Released open-source firmware for existing gripper hardware."
+    },
+    "image": {
+      "path":"assets/media/source-robotics-msg-gripper.webp",
+      "rights":"Source Robotics documentation explicitly licenses its text and images under CC BY-SA 4.0. Original image, unchanged.",
+      "rights_url":"https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit":"Source Robotics d.o.o. · CC BY-SA 4.0",
+      "source_url":"https://docs.source-robotics.com/assets/products/msg.webp",
+      "de":"MSG-Schrittmotor-Greifer von Source Robotics",
+      "en":"Source Robotics MSG stepper-driven gripper"
+    },
+    "sources": [
+      {"kind":"code","url":"https://github.com/Source-Robotics/STEPFOC-stepper-controller/releases/tag/V111","de":"Releasenotizen und Firmware-Quellcode","en":"Release notes and firmware source code"},
+      {"kind":"product","url":"https://docs.source-robotics.com/#whats-new","de":"Herstellerdokumentation zum Release und Greifer","en":"Manufacturer documentation for the release and gripper"},
+      {"kind":"video","url":"https://www.youtube.com/watch?v=EosuDy-heqM","de":"Herstellervideo zur vorhandenen MSG-Hardware","en":"Manufacturer video of the existing MSG hardware"}
+    ]
+  },
+  {
     "slug": "basf-ultramid-a-polyamide-cable-ties",
     "organization": "BASF SE",
     "country": "DE",
@@ -377,6 +428,1517 @@
         "de": "Herstellervideo zum AL60",
         "en": "Manufacturer’s AL60 demonstration",
         "kind": "video"
+      }
+    ]
+  },
+  {
+    "slug": "patent-us20240283198a1-us12825636b2-grant-2026-12-08",
+    "featured": false,
+    "organization": "Tyco Electronics Holdings (Bermuda) No. 7 Limited / Tyco Electronics (Shanghai) Co. Ltd.",
+    "country": "CN",
+    "category": "connectors",
+    "type": "patent",
+    "model": "US12825636B2",
+    "freshness": "within-7d",
+    "source_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "patent_publication_date": "2024-08-22",
+    "patent_grant_date": "2026-12-08",
+    "de": {
+      "title": "US12825636B2 · Mehrpunkt-Massekontakt im Steckverbinder",
+      "summary": "Die USA erteilten das Patent am 8. Dezember 2026. Die früheste belegte Offenlegung in der Familie ist US20240283198A1 vom 2024-08-22.",
+      "principle": "Ein Mittelschirm trennt zwei Kontaktreihen. Ein gemeinsames Masseelement berührt einen ausgewählten Massekontakt an mindestens zwei Stellen.",
+      "novelty": "Entscheidend sind mindestens zwei Berührstellen eines gemeinsamen Masseelements am zugeordneten Massekontakt.",
+      "specifications": "Priorität CN202310143692.4 vom 2023-02-20. Familie 92303677.",
+      "advantages": "Mehrere Kontaktstellen können den Rückstrompfad gegenüber Toleranzschwankungen robuster machen.",
+      "limitations": "Amtsblatt und frühere Offenlegung belegen den Gegenstand. Daten zum Einsatz im Serienbetrieb fehlen.",
+      "applications": "Leiterplattenstecker mit dichten Signalreihen.",
+      "assessment": "S-Parameter und Massekontinuität bei verändertem Toleranzspiel und nach Steckzyklen messen.",
+      "maturity": "Erteiltes US-Patent."
+    },
+    "en": {
+      "title": "US12825636B2 · A connector with a multipoint ground contact",
+      "summary": "The U.S. granted the patent on December 8, 2026. The earliest verified family publication is US20240283198A1 from 2024-08-22.",
+      "principle": "A central shield separates two terminal arrays. A common grounding member touches a selected ground terminal at two or more points.",
+      "novelty": "The distinguishing feature is contact at two or more points on the corresponding terminal by a shared ground member.",
+      "specifications": "Priority CN202310143692.4, 2023-02-20. Family 92303677.",
+      "advantages": "Multiple contact points may make the return path less sensitive to tolerances.",
+      "limitations": "The Gazette and prior disclosure document the design. Production performance data remains unverified.",
+      "applications": "Board connectors with dense signal arrays.",
+      "assessment": "Measure inter-row S-parameters and ground continuity across tolerances and mating cycles.",
+      "maturity": "Granted U.S. patent."
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12825636-20261208.html",
+        "de": "USPTO-Amtsblatt mit Anspruch 1",
+        "en": "USPTO Official Gazette and claim 1"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/US20240283198A1/en",
+        "de": "Frühe Veröffentlichung der Patentfamilie mit Zeichnungen",
+        "en": "Early family publication and drawings"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://patentimages.storage.googleapis.com/31/c2/c7/3b04bf924d424b/US20240283198A1.pdf#page=4",
+        "de": "Originalfiguren der US-Offenlegung",
+        "en": "Original U.S. application figures"
+      }
+    ]
+  },
+  {
+    "slug": "patent-cn118281592a-us12825605b2-grant-2026-12-08",
+    "featured": false,
+    "organization": "Tyco Electronics (Shanghai) Co. Ltd.",
+    "country": "CN",
+    "category": "contacts",
+    "type": "patent",
+    "model": "US12825605B2",
+    "freshness": "within-7d",
+    "source_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "patent_publication_date": "2024-07-02",
+    "patent_grant_date": "2026-12-08",
+    "de": {
+      "title": "US12825605B2 · Lamellenkontakt mit Schweißzone zwischen zwei Körpern",
+      "summary": "Die USA erteilten das Patent am 8. Dezember 2026. Die früheste belegte Offenlegung in der Familie ist CN118281592A vom 2024-07-02.",
+      "principle": "Zwei benachbarte flache Körper eines Kontaktstapels bilden einen Schlitz für die Gegenlamelle und fassen den schweißbaren Kabelabschnitt zwischen sich.",
+      "novelty": "Der Leiterschweißbereich liegt zwischen den Körpern, die zugleich den Steckschlitz bilden.",
+      "specifications": "Priorität CN202211724032.7 vom 2022-12-30. Familie 91632606.",
+      "advantages": "Die gemeinsame Geometrie legt die Lage der Schweißzone relativ zum Steckkontakt fest.",
+      "limitations": "Amtsblatt und frühere Offenlegung belegen den Gegenstand. Daten zum Einsatz im Serienbetrieb fehlen.",
+      "applications": "Geschweißte Kabelanschlüsse mit Flachkontakt.",
+      "assessment": "Auszugskraft und Übergangswiderstand an Schweißproben und am fertigen Kontakt vergleichen.",
+      "maturity": "Erteiltes US-Patent."
+    },
+    "en": {
+      "title": "US12825605B2 · Blade contact with a weld zone between two bodies",
+      "summary": "The U.S. granted the patent on December 8, 2026. The earliest verified family publication is CN118281592A from 2024-07-02.",
+      "principle": "Two adjacent planar bodies in a contact stack form a slot for a mating blade and capture the weldable cable segment between them.",
+      "novelty": "The conductor weld area lies between the same bodies that form the mating slot.",
+      "specifications": "Priority CN202211724032.7, 2022-12-30. Family 91632606.",
+      "advantages": "The shared geometry fixes the location of the weld zone relative to the mating contact.",
+      "limitations": "The Gazette and prior disclosure document the design. Production performance data remains unverified.",
+      "applications": "Welded cable terminations with blade interfaces.",
+      "assessment": "Compare weld pull-out force and contact resistance on coupons and complete terminals.",
+      "maturity": "Granted U.S. patent."
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12825605-20261208.html",
+        "de": "USPTO-Amtsblatt mit Anspruch 1",
+        "en": "USPTO Official Gazette and claim 1"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/CN118281592A/zh",
+        "de": "Frühe Veröffentlichung der Patentfamilie mit Zeichnungen",
+        "en": "Early family publication and drawings"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://patentimages.storage.googleapis.com/ff/83/d1/e8284d4bbfa4d8/US20240222883A1.pdf",
+        "de": "US-Offenlegung mit Zeichnungen",
+        "en": "U.S. application and drawings"
+      }
+    ]
+  },
+  {
+    "slug": "patent-cn116937258a-us12825634b2-grant-2026-12-08",
+    "featured": false,
+    "organization": "Dongguan Luxshare Technologies Co. Ltd.",
+    "country": "CN",
+    "category": "connectors",
+    "type": "patent",
+    "model": "US12825634B2",
+    "freshness": "within-7d",
+    "source_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "patent_publication_date": "2023-10-24",
+    "patent_grant_date": "2026-12-08",
+    "de": {
+      "title": "US12825634B2 · Vierseitige Schirmung mit Stirnkontakt zur Masseplatte",
+      "summary": "Die USA erteilten das Patent am 8. Dezember 2026. Die früheste belegte Offenlegung in der Familie ist CN116937258A vom 2023-10-24.",
+      "principle": "Vier Schirmbleche umgeben benachbarte Signalanschlüsse. Ein Vorsprung am zweiten Blech berührt die Stirnfläche der Masseplatte des Gegensteckers.",
+      "novelty": "Die zweite Schirmlasche schließt am Endbereich der Masseplatte des Gegensteckers an.",
+      "specifications": "Priorität CN202311007267.9 vom 2023-08-10. Familie 88389702.",
+      "advantages": "Die Geometrie definiert die Schirmverbindung an der gesteckten Schnittstelle.",
+      "limitations": "Amtsblatt und frühere Offenlegung belegen den Gegenstand. Daten zum Einsatz im Serienbetrieb fehlen.",
+      "applications": "Hochgeschwindigkeitsstecker mit Paarschirmung.",
+      "assessment": "Nah- und Fernnebensprechen sowie Schirmwiderstand über Stecktiefe und Toleranzlage messen.",
+      "maturity": "Erteiltes US-Patent."
+    },
+    "en": {
+      "title": "US12825634B2 · Four-sided shielding with an end contact to the ground plate",
+      "summary": "The U.S. granted the patent on December 8, 2026. The earliest verified family publication is CN116937258A from 2023-10-24.",
+      "principle": "Four shield sheets surround neighboring signal terminals. A projection on the second sheet touches the end face of the mating ground plate.",
+      "novelty": "The second shield sheet connects at the end of the mating ground plate.",
+      "specifications": "Priority CN202311007267.9, 2023-08-10. Family 88389702.",
+      "advantages": "The geometry defines how the shield connects across the mated interface.",
+      "limitations": "The Gazette and prior disclosure document the design. Production performance data remains unverified.",
+      "applications": "High-speed connectors with shielding around signal pairs.",
+      "assessment": "Measure near- and far-end crosstalk and shield resistance across mating depths and tolerances.",
+      "maturity": "Granted U.S. patent."
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12825634-20261208.html",
+        "de": "USPTO-Amtsblatt mit Anspruch 1",
+        "en": "USPTO Official Gazette and claim 1"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/CN116937258A/zh",
+        "de": "Frühe Veröffentlichung der Patentfamilie mit Zeichnungen",
+        "en": "Early family publication and drawings"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://patentimages.storage.googleapis.com/f8/15/8c/c590c9bcf31d5f/US20250055228A1.pdf",
+        "de": "US-Offenlegung mit Schirmzeichnungen",
+        "en": "U.S. application and shielding drawings"
+      }
+    ]
+  },
+  {
+    "slug": "patent-ep4465777a1-us12826802b2-grant-2026-12-08",
+    "featured": false,
+    "organization": "Aptiv Technologies AG",
+    "country": "CH",
+    "category": "cable",
+    "type": "patent",
+    "model": "US12826802B2",
+    "freshness": "within-7d",
+    "source_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "patent_publication_date": "2024-11-20",
+    "patent_grant_date": "2026-12-08",
+    "de": {
+      "title": "US12826802B2 · Integrierter Kabelhaltehaken am Steuergerät",
+      "summary": "Die USA erteilten das Patent am 8. Dezember 2026. Die früheste belegte Offenlegung in der Familie ist EP4465777A1 vom 2024-11-20.",
+      "principle": "Ein einzelner integrierter Überhanghaken hält das Kabel am Eintritt in die Gehäusekavität des Steuergeräts.",
+      "novelty": "Der einzelne Überhang sitzt unmittelbar am Übergang vom Kabelkanal zur Kavität.",
+      "specifications": "Priorität EP23173779 vom 2023-05-16. Familie 86386768.",
+      "advantages": "Die integrierte Halterung kann einen separaten Befestiger ersetzen und begrenzt die Bewegungsfreiheit des Kabels.",
+      "limitations": "Amtsblatt und frühere Offenlegung belegen den Gegenstand. Daten zum Einsatz im Serienbetrieb fehlen.",
+      "applications": "Kabelführung am Eintritt eines Steuergerätegehäuses.",
+      "assessment": "Montage- und Auszugskraft, Biegeradius und Scheuerstellen nach Vibration prüfen.",
+      "maturity": "Erteiltes US-Patent."
+    },
+    "en": {
+      "title": "US12826802B2 · An integrated hook retains cable at an ECU",
+      "summary": "The U.S. granted the patent on December 8, 2026. The earliest verified family publication is EP4465777A1 from 2024-11-20.",
+      "principle": "A single integral overhanging hook retains the cable where it enters the control unit cavity.",
+      "novelty": "The single overhang sits where the cable channel opens into the cavity.",
+      "specifications": "Priority EP23173779, 2023-05-16. Family 86386768.",
+      "advantages": "The integrated retainer may replace a separate fastener and constrains cable movement.",
+      "limitations": "The Gazette and prior disclosure document the design. Production performance data remains unverified.",
+      "applications": "Internal cable routing at a control-unit enclosure entry.",
+      "assessment": "Check insertion and pull-out force, bend radius, and chafe marks after vibration.",
+      "maturity": "Granted U.S. patent."
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12826802-20261208.html",
+        "de": "USPTO-Amtsblatt mit Anspruch 1",
+        "en": "USPTO Official Gazette and claim 1"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/EP4465777A1/en",
+        "de": "Frühe Veröffentlichung der Patentfamilie mit Zeichnungen",
+        "en": "Early family publication and drawings"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://patentimages.storage.googleapis.com/82/6b/a7/2e34aa9be7643f/EP4465777A1.pdf",
+        "de": "Originale EPO-Offenlegung mit Zeichnungen",
+        "en": "Original EPO publication and drawings"
+      }
+    ]
+  },
+  {
+    "slug": "patent-us20240243491a1-us12825607b2-grant-2026-12-08",
+    "featured": false,
+    "organization": "Hubbell Incorporated",
+    "country": "US",
+    "category": "contacts",
+    "type": "patent",
+    "model": "US12825607B2",
+    "freshness": "within-7d",
+    "source_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "patent_publication_date": "2024-07-18",
+    "patent_grant_date": "2026-12-08",
+    "de": {
+      "title": "US12825607B2 · Leiterklemmung mit stumpfem Stift und Vertiefung",
+      "summary": "Die USA erteilten das Patent am 8. Dezember 2026. Die früheste belegte Offenlegung in der Familie ist US20240243491A1 vom 2024-07-18.",
+      "principle": "Zwei Kanäle kreuzen sich im Grundkörper. Ein separater Stift läuft in einem Kanal und drückt mit seinem stumpfen Ende den Leiter im anderen Kanal in eine Vertiefung.",
+      "novelty": "Die Druckgeometrie positioniert den Leiter über einer Vertiefung und legt den Kraftangriff fest.",
+      "specifications": "Priorität US63/438,593 vom 2023-01-12. Familie 91854019.",
+      "advantages": "Die Geometrie setzt auf lokale Verformung und mechanischen Halt des Leiters.",
+      "limitations": "Amtsblatt und frühere Offenlegung belegen den Gegenstand. Daten zum Einsatz im Serienbetrieb fehlen.",
+      "applications": "Leiteranschlüsse in kompakten Verbindungsgehäusen.",
+      "assessment": "Setzkraft, Auszugskraft und Übergangswiderstand für zugelassene Querschnitte nach Feuchtezyklen ermitteln.",
+      "maturity": "Erteiltes US-Patent."
+    },
+    "en": {
+      "title": "US12825607B2 · A blunt pin clamps a conductor into a recess",
+      "summary": "The U.S. granted the patent on December 8, 2026. The earliest verified family publication is US20240243491A1 from 2024-07-18.",
+      "principle": "Two passages intersect in the rod body. A separate pin runs in one passage and presses the conductor in the other into a recess with its blunt end.",
+      "novelty": "The pressure geometry places the conductor above a recess and defines where the force acts.",
+      "specifications": "Priority US63/438,593, 2023-01-12. Family 91854019.",
+      "advantages": "The geometry relies on local deformation and mechanical retention of the conductor.",
+      "limitations": "The Gazette and prior disclosure document the design. Production performance data remains unverified.",
+      "applications": "Conductor termination in compact connector bodies.",
+      "assessment": "Check installation force, pull-out force and electrical resistance for supported gauges after humidity cycling.",
+      "maturity": "Granted U.S. patent."
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12825607-20261208.html",
+        "de": "USPTO-Amtsblatt mit Anspruch 1",
+        "en": "USPTO Official Gazette and claim 1"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/US20240243491A1/en",
+        "de": "Frühe Veröffentlichung der Patentfamilie mit Zeichnungen",
+        "en": "Early family publication and drawings"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/WO2024151824A1/en",
+        "de": "Parallele WO-Veröffentlichung vom selben Tag",
+        "en": "Parallel WO publication on the same day"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://patentimages.storage.googleapis.com/5b/c1/d8/a65cffbfd7cf69/US20240243491A1.pdf",
+        "de": "Originale US-Offenlegung mit Zeichnungen",
+        "en": "Original U.S. publication and drawings"
+      }
+    ]
+  },
+  {
+    "slug": "patent-wo2022014520a1-us12822367b2-grant-2026-12-08",
+    "featured": false,
+    "organization": "FANUC Corporation",
+    "country": "JP",
+    "category": "automation",
+    "type": "patent",
+    "model": "US12822367B2",
+    "freshness": "within-7d",
+    "source_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "patent_publication_date": "2022-01-20",
+    "patent_grant_date": "2026-12-08",
+    "de": {
+      "title": "US12822367B2 · Kabelsatzgreifer für enge Steckräume",
+      "summary": "Die USA erteilten das Patent am 8. Dezember 2026. Die früheste belegte Offenlegung in der Familie ist WO2022014520A1 vom 2022-01-20.",
+      "principle": "Ein Niederhalter drückt das Gehäuse auf die Ablage. Die hintere Zange hält den Kabelsatz, die vordere Zange greift ihn und stützt das Steckgehäuse mit zwei Druckflächen von hinten ab.",
+      "novelty": "Der Greifer stützt das Steckgehäuse von hinten, während die Zangen an der Leitung ansetzen.",
+      "specifications": "Priorität JP2020-122742 vom 2020-07-17. Familie 79554838.",
+      "advantages": "Die Seiten des Gehäuses bleiben zum Einstecken in engen Schächten frei.",
+      "limitations": "Der Amtsblatteintrag war über das FANUC-Register erreichbar. Die Schrift enthält keine Erprobung im Serienbetrieb.",
+      "applications": "Robotergestütztes Stecken in engen Gehäusen und dichten Feldern.",
+      "assessment": "Winkelfehler, benötigten Freiraum, Steckkraft und Fehlgriffe über mehrere Gehäusegrößen messen.",
+      "maturity": "Erteiltes US-Patent."
+    },
+    "en": {
+      "title": "US12822367B2 · A harness gripper for tight mating spaces",
+      "summary": "The U.S. granted the patent on December 8, 2026. The earliest verified family publication is WO2022014520A1 from 2022-01-20.",
+      "principle": "A hold-down pin presses the housing against a work surface. A rear chuck holds the harness while a front chuck grips it and pushes the housing from behind with two pressing faces.",
+      "novelty": "The gripper supports the housing from behind while the chucks act on the harness.",
+      "specifications": "Priority JP2020-122742, 2020-07-17. Family 79554838.",
+      "advantages": "The housing sides remain clear for insertion in tight bays.",
+      "limitations": "The Gazette entry opened via the FANUC assignee index. The specification provides no production trial.",
+      "applications": "Robotic connector insertion in narrow enclosures and dense panels.",
+      "assessment": "Measure angle error, clearance, insertion force and missed grasps across housing sizes.",
+      "maturity": "Granted U.S. patent."
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12822367-20261208.html",
+        "de": "Wiedergefundener USPTO-Amtsblatteintrag mit Anspruch 1",
+        "en": "Recovered USPTO Official Gazette entry with claim 1"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patentimages.storage.googleapis.com/55/9d/e4/69dd6ebe20c629/WO2022014520A1.pdf",
+        "de": "Frühe Veröffentlichung der Patentfamilie mit Zeichnungen",
+        "en": "Early family publication and drawings"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://patentimages.storage.googleapis.com/fc/32/cc/c9312734d61ad4/US20230330867A1.pdf",
+        "de": "US-Offenlegungsschrift mit Greifersequenz",
+        "en": "U.S. application drawings and gripper sequence"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.justia.com/patent/12822367",
+        "de": "Ergänzender vollständiger Patentabdruck",
+        "en": "Supplementary full reproduction of the grant"
+      }
+    ]
+  },
+  {
+    "slug": "patent-cn118693556a-us12825608b2-grant-2026-12-08",
+    "featured": false,
+    "organization": "TE Connectivity Solutions GmbH",
+    "country": "CH",
+    "category": "connectors",
+    "type": "patent",
+    "model": "US12825608B2",
+    "freshness": "within-7d",
+    "source_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "patent_publication_date": "2024-09-24",
+    "patent_grant_date": "2026-12-08",
+    "de": {
+      "title": "US12825608B2 · Rastnase hält Gewindebuchse im Hochstromverbinder",
+      "summary": "Die USA erteilten das Patent am 8. Dezember 2026. Die früheste geprüfte Familienoffenlegung ist CN118693556A vom 24. September 2024.",
+      "principle": "Eine Rastnase an der Zuführöffnung hält Steckerteil und Gewindebuchse im Gehäuse. Die Buchse stützt sich auf der zum Innenraum weisenden Fläche der Rastnase ab.",
+      "novelty": "Die Buchse ist selbst Teil der mechanischen Haltekette für das vormontierte Steckerteil.",
+      "specifications": "Priorität DE102023107388.5 vom 23. März 2023. Familie 90361125.",
+      "advantages": "Die Halterung kann den Transport oder Einbau der vormontierten Einheit unterstützen.",
+      "limitations": "Serienmessungen zu Drehmoment, Strombelastbarkeit und Montagezeit sind nicht belegt.",
+      "applications": "Hochstrom-Modulanschlüsse in Elektrofahrzeugen.",
+      "assessment": "Haltekraft der Buchse und Verschiebung des Steckerteils beim Anziehen über Toleranzlagen und nach Temperaturzyklen prüfen.",
+      "maturity": "Erteiltes US-Patent."
+    },
+    "en": {
+      "title": "US12825608B2 · A latch retains the threaded socket in a high-current connector",
+      "summary": "The U.S. granted the patent on December 8, 2026. The earliest verified family disclosure is CN118693556A, dated September 24, 2024.",
+      "principle": "A lug at the feed opening retains the connector portion and threaded socket inside the housing. The socket bears against the lug’s inward-facing surface.",
+      "novelty": "The threaded socket itself participates in retaining the preassembled connector portion.",
+      "specifications": "Priority DE102023107388.5, March 23, 2023. Family 90361125.",
+      "advantages": "The retainer can support handling and installation of the preassembled unit.",
+      "limitations": "Production measurements of torque, current capacity and assembly time remain unverified.",
+      "applications": "High-current module interconnects in electric vehicles.",
+      "assessment": "Check socket retention and connector displacement during tightening across tolerance limits and after thermal cycling.",
+      "maturity": "Granted U.S. patent."
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12825608-20261208.html",
+        "de": "USPTO-Amtsblatt mit Anspruch 1",
+        "en": "USPTO Official Gazette and claim 1"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/CN118693556A/en",
+        "de": "Früheste geprüfte Offenlegung der Familie",
+        "en": "Earliest verified family disclosure"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://patents.google.com/patent/DE102023107388A1/en",
+        "de": "Deutsche Prioritätsfamilie und Zeichnungen",
+        "en": "German priority family and drawings"
+      }
+    ]
+  },
+  {
+    "slug": "modelithics-complete-ads-26-8-connector-models-2026-12-10",
+    "featured": false,
+    "organization": "Modelithics",
+    "country": "US",
+    "category": "connectors",
+    "type": "product",
+    "model": "Modelithics COMPLETE for Keysight ADS v26.8",
+    "freshness": "within-7d",
+    "source_date": "2026-12-11",
+    "event_date": "2026-12-10",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Modelithics ergänzt ADS um 13 Steckverbindermodelle",
+      "summary": "Die COMPLETE-Bibliothek v26.8 ergänzt zwölf Hochgeschwindigkeitsmodelle von IEH und ein SMA-Modell von SV Microwave.",
+      "principle": "Die Modelle bilden das elektrische Verhalten von Bauteilen in der RF- und Mikrowellensimulation ab.",
+      "novelty": "Die Ergänzung erweitert die Modellabdeckung vorhandener Steckverbinder im Bibliotheksrelease.",
+      "specifications": "Modelithics bezeichnet die neuen Modelle als messbasiert. Der Index datiert die Versionshinweise auf den 10. Dezember, die Pressemitteilung auf den 11. Dezember.",
+      "advantages": "Entwickler können die Steckstelle bei der Simulation vollständiger Signalketten berücksichtigen.",
+      "limitations": "Die Detailhinweise erfordern eine Anmeldung. Einzelne Typnummern, Gültigkeitsbereiche und die Uhrzeit der Veröffentlichung blieben offen.",
+      "applications": "RF-Module, Hochgeschwindigkeits-Boardverbindungen und SMA-Schnittstellen.",
+      "assessment": "Die simulierte Antwort mit VNA-Messungen am Muster und konsistenten Referenzebenen vergleichen.",
+      "maturity": "Vom Hersteller angekündigter Bibliotheksrelease."
+    },
+    "en": {
+      "title": "Modelithics adds 13 connector models to ADS",
+      "summary": "COMPLETE Library v26.8 adds twelve IEH high-speed connector models and one SMA model from SV Microwave.",
+      "principle": "The models represent the electrical behavior of components in RF and microwave simulations.",
+      "novelty": "The library update expands modeling coverage for existing connectors.",
+      "specifications": "Modelithics describes the new models as measurement-based. Its index dates the release notes to December 10 and the press release to December 11.",
+      "advantages": "Designers can include connector behavior in simulations of complete signal paths.",
+      "limitations": "The detailed notes require login. Individual part numbers, validity ranges and the publication time remain unverified.",
+      "applications": "RF modules, high-speed board connections and SMA interfaces.",
+      "assessment": "Compare the simulated response with VNA measurements on a sample using consistent reference planes.",
+      "maturity": "Library release announced by the vendor."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.modelithics.com/download/press-release/34665/261211_Modelithics_COMPLETE_ADS_v26.8_Final.pdf/#page=1",
+        "de": "Pressemitteilung vom 11. Dezember",
+        "en": "December 11 release announcement"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.modelithics.com/literature/release-notes/",
+        "de": "Index der Versionshinweise vom 10. Dezember",
+        "en": "December 10 release-note index"
+      }
+    ]
+  },
+  {
+    "slug": "integral-ai-romado-tangled-wire-2024-10-14",
+    "featured": false,
+    "organization": "Integral AI",
+    "country": "JP",
+    "category": "research",
+    "type": "research",
+    "model": "Integral AI · ROMADO tangled-wire handling",
+    "freshness": "historical",
+    "source_date": "2024-10-14",
+    "event_date": "2024-10-14",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Integral AI erprobt die Handhabung verwickelter Leitungen mit zwei Robotern",
+      "summary": "Die Arbeitsgruppe zeigte das Verfahren im Oktober 2024 auf dem ROMADO-Workshop. Der Vorabdruck wurde am 10. Dezember 2026 um 15:12:47 UTC hinterlegt.",
+      "principle": "Ein mit synthetischen RGB-D-Bildern trainiertes Modell wählt den Griffpunkt. Ein zweiter Roboter dreht den Steckverbinder in die Einführrichtung.",
+      "novelty": "Das Laborsystem verbindet Greifen, Ausrichten, Einstecken und Aufhängen zu einem durchgängigen Versuch.",
+      "specifications": "Die Autoren berichten 8 von 10 Griffen am ausgewählten Draht und 7 von 10 vollständige Abläufe. Der angegebene Ablauf dauerte 2 Minuten und 11 Sekunden.",
+      "advantages": "Zwei unterschiedliche Greiffinger ermöglichen die getrennte Handhabung von Leitung und Stecker.",
+      "limitations": "Die Stichprobe ist klein. Fehler traten bei der Übergabe und am Haken auf. Leichtere Versuche haben separate Ergebnisse.",
+      "applications": "Vereinzelung und Handhabung von Leitungen in Kabelsatz-Pilotzellen.",
+      "assessment": "Erfolgsquote und Wiederanlaufzeit je Prozessschritt über definierte Packungsdichten und Steckertypen ermitteln.",
+      "maturity": "Experimentelles Forschungssystem."
+    },
+    "en": {
+      "title": "Integral AI tests two-robot handling of tangled wires",
+      "summary": "The team presented the method at the ROMADO workshop in October 2024. The preprint was deposited on December 10, 2026 at 15:12:47 UTC.",
+      "principle": "A model trained on synthetic RGB-D images selects the grasp point. A second robot turns the connector into the insertion orientation.",
+      "novelty": "The laboratory system combines picking, alignment, insertion and hanging in one experiment.",
+      "specifications": "The authors report 8 of 10 grasps of the selected wire and 7 of 10 complete sequences. The reported sequence took 2 minutes and 11 seconds.",
+      "advantages": "Two finger types let the robots handle the wire and connector separately.",
+      "limitations": "The sample is small. Failures occurred at handoff and hooking. Easier trials have separate results.",
+      "applications": "Wire singulation and handling in harness pilot cells.",
+      "assessment": "Measure the success rate and recovery time at each step across defined packing densities and connector types.",
+      "maturity": "Experimental research system."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.integral.ai/news/integral-ai-presented-wire-handling-skill-at-iros-2024-romado-workshop",
+        "de": "Originalbericht zum Workshop",
+        "en": "Original workshop report"
+      },
+      {
+        "kind": "research",
+        "url": "https://arxiv.org/abs/2612.16904",
+        "de": "Vorabdruck, am 10. Dezember 2026 hinterlegt",
+        "en": "Preprint deposited December 10, 2026"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://arxiv.org/html/2612.16904v1",
+        "de": "Versuchsaufbau und Originalabbildungen",
+        "en": "Experimental setup and original figures"
+      }
+    ]
+  },
+  {
+    "slug": "erko-omron-i4l-loose-terminal-cell-2026-02-17",
+    "featured": false,
+    "organization": "ERKO Robotics / OMRON",
+    "country": "PL",
+    "category": "assembly",
+    "type": "machine",
+    "model": "ERKO / OMRON · i4L flexible terminal handling",
+    "freshness": "historical",
+    "source_date": "2026-02-17",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "ERKO und OMRON führen lose Terminals per SCARA zu",
+      "summary": "Eine Fallstudie vom 17. Februar 2026 beschreibt die flexible Kabelkonfektionszelle von ERKO.",
+      "principle": "Das FH-Bildverarbeitungssystem ermittelt die Lage loser Terminals. Der i4L-SCARA entnimmt sie aus der Zuführung für den Crimpschritt.",
+      "novelty": "Die Zelle kombiniert die flexible Terminalzuführung mit Schneiden, Abisolieren, Kennzeichnen und Crimpen.",
+      "specifications": "OMRON nennt bis zu 200 Stück pro Stunde und veröffentlicht keinen Produktmix oder Messablauf für diese Angabe.",
+      "advantages": "Die Zuführung soll mehrere Terminalvarianten in einer Arbeitszelle unterstützen.",
+      "limitations": "Ausschuss, Wechselzeit, Verfügbarkeit und Verteilung der Crimpqualität bleiben offen.",
+      "applications": "Kabelkonfektion mit mehreren Terminal- und Leitungsvarianten.",
+      "assessment": "Wechselzeit und Stauquote je Terminalsorte messen und den Crimp per Schliffbild und Auszug prüfen.",
+      "maturity": "Industrieller Anwendungsfall laut Systempartner."
+    },
+    "en": {
+      "title": "ERKO and OMRON feed loose terminals with a SCARA robot",
+      "summary": "A February 17, 2026 case study describes ERKO’s flexible cable processing cell.",
+      "principle": "The FH vision system detects the pose of loose terminals. An i4L SCARA takes parts from the feeder for crimping.",
+      "novelty": "The cell combines flexible terminal presentation with cutting, stripping, marking and crimping.",
+      "specifications": "OMRON reports up to 200 pieces per hour and provides no product mix or test protocol for that figure.",
+      "advantages": "The feeder is designed to support several terminal variants in one workcell.",
+      "limitations": "Reject rates, changeover time, availability and crimp-quality distributions remain unreported.",
+      "applications": "Cable processing across multiple terminal and wire variants.",
+      "assessment": "Measure changeover time and jams by terminal type, and inspect crimps by sectioning and pull testing.",
+      "maturity": "Industrial case study from the system partner."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://robotics.omron.com/case-studies/cable-harness-automation-omron-erko/",
+        "de": "Datierte Original-Fallstudie",
+        "en": "Dated original case study"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://robotics.omron.com/wp-content/uploads/2026/01/Erko-and-OMRON-Case-Study_PL.pdf",
+        "de": "Polnische Fassung mit Zellaufbau",
+        "en": "Polish edition with workcell layout"
+      },
+      {
+        "kind": "video",
+        "url": "https://vimeo.com/1151742087",
+        "de": "Originalvideo von OMRON",
+        "en": "Original OMRON video"
+      }
+    ]
+  },
+  {
+    "slug": "chalmers-fau-vision-clamp-harness-assembly-2026-07-23",
+    "featured": false,
+    "organization": "Chalmers University of Technology / FAU",
+    "country": "SE",
+    "category": "research",
+    "type": "research",
+    "model": "Chalmers / FAU · Vision-assisted harness clamp installation",
+    "freshness": "historical",
+    "source_date": "2026-07-23",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Roboterhilfe beim Kabelsatzclip entlastet die Hand und verlängert den Einbau",
+      "summary": "Chalmers und FAU verglichen in Labor und Fahrzeugkarosserie das Einsetzen eines Kabelsatzclips von Hand und mit Roboterhilfe.",
+      "principle": "Bildverarbeitung verfolgt Hand und markierten Clip. Der Mensch positioniert den Clip, der Roboter drückt ihn auf den Bolzen.",
+      "novelty": "Die Studie prüft eine Aufgabenteilung mit manueller Positionierung und maschineller Kraft in einer Karosserie.",
+      "specifications": "20 Personen absolvierten insgesamt 400 Versuche. In der Karosserie sank die mittlere Handbeschwerde von 5,10 auf 3,45, die mittlere Zeit stieg von 4,617 auf 14,637 Sekunden.",
+      "advantages": "Der Aufbau verringerte die lokale Handbeanspruchung im untersuchten Szenario.",
+      "limitations": "Die Stichprobe war eine Gelegenheitsstichprobe. Der Unterschied in der Erfolgsquote war statistisch nicht signifikant.",
+      "applications": "Clipmontage für Kabelsätze in der Fahrzeugendmontage.",
+      "assessment": "Kraft, Taktzeit und Platzbedarf an mehreren Clippositionen unter Schichtbedingungen erfassen.",
+      "maturity": "Experimentelle Studie, online erschienen am 23. Juli 2026."
+    },
+    "en": {
+      "title": "Robot assistance reduces hand discomfort and slows harness clip installation",
+      "summary": "Chalmers and FAU compared manual and robot-assisted harness clip insertion in a lab and on a vehicle body.",
+      "principle": "Vision tracks the hand and marked clip. The operator positions the clip and the robot presses it onto the stud.",
+      "novelty": "The study evaluates a division of labor that combines manual positioning and robotic force in a vehicle body.",
+      "specifications": "Twenty participants completed 400 trials. On the vehicle body, mean hand discomfort fell from 5.10 to 3.45 and mean time rose from 4.617 to 14.637 seconds.",
+      "advantages": "The setup reduced local hand strain in the reported scenario.",
+      "limitations": "The study used a convenience sample. The difference in success rate was statistically insignificant.",
+      "applications": "Harness clip installation in automotive final assembly.",
+      "assessment": "Measure force, time and clearance across several clip positions under shift conditions.",
+      "maturity": "Experimental study, published online July 23, 2026."
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://research.chalmers.se/en/publication/553103",
+        "de": "Forschungsnachweis und DOI",
+        "en": "Research record and DOI"
+      },
+      {
+        "kind": "drawing",
+        "url": "https://research.chalmers.se/publication/553103/file/553103_Fulltext.pdf#page=6",
+        "de": "Originalstudie mit Versuchsabbildungen",
+        "en": "Original study and experiment figures"
+      },
+      {
+        "kind": "research",
+        "url": "https://github.com/HWANG7308/ClampTracking",
+        "de": "Quellcode-Repository der Autoren",
+        "en": "Authors’ source repository"
+      }
+    ]
+  },
+  {
+    "slug": "nexans-weyburn-cv-armouring-stranding-plan-2026-12-01",
+    "featured": false,
+    "organization": "Nexans Canada",
+    "country": "CA",
+    "category": "manufacturing",
+    "type": "concept",
+    "model": "Nexans Weyburn · CV, armouring and stranding lines",
+    "freshness": "historical",
+    "source_date": "2026-12-01",
+    "event_date": "2026-11-27",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Nexans plant drei neue Fertigungslinien in Weyburn",
+      "summary": "Die Meldung vom 1. Dezember beschreibt den Ausbau des kanadischen Kabelwerks. Die Erklärung trägt die Datumszeile 30. November.",
+      "principle": "Verseilen formt den Leiteraufbau. In der CV-Linie erfolgt die kontinuierliche Vernetzung geeigneter Isolierung. Die Armierung ergänzt mechanischen Schutz.",
+      "novelty": "Der Ausbau bündelt drei zusätzliche Fertigungsstufen am bestehenden Standort.",
+      "specifications": "Nexans benennt eine CV-, eine Armierungs- und eine Verseillinie. Durchmesserbereiche und Produktionsleistung fehlen in der Meldung.",
+      "advantages": "Der Hersteller erwartet zusätzliche lokale Kabelkapazität.",
+      "limitations": "Die Quelle beschreibt einen Ausbauplan. Maschinenmodelle, Produktmix und Inbetriebnahme bleiben offen.",
+      "applications": "Kabel für Stromverteilung und Infrastruktur.",
+      "assessment": "Nach Installation Leitergeometrie, Isolationsgleichmäßigkeit, Armierungsabdeckung und Durchsatz separat abnehmen.",
+      "maturity": "Angekündigter Fabrikausbau."
+    },
+    "en": {
+      "title": "Nexans plans three new cable production lines in Weyburn",
+      "summary": "The December 1 post describes an expansion of the Canadian cable plant. The statement is datelined November 30.",
+      "principle": "Stranding forms the conductor structure. The CV line continuously cures suitable insulation. Armouring adds mechanical protection.",
+      "novelty": "The expansion adds capacity in three distinct production stages at the existing site.",
+      "specifications": "Nexans specifies a CV line, an armouring line and a stranding line. It gives no diameter ranges or production rates.",
+      "advantages": "The company expects to increase local cable production capacity.",
+      "limitations": "The source describes an expansion plan. Machine models, product mix and commissioning remain open.",
+      "applications": "Power distribution and infrastructure cables.",
+      "assessment": "After installation, verify conductor geometry, insulation uniformity, armour coverage and throughput separately.",
+      "maturity": "Announced factory expansion."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.nexans.ca/en/News/news/details/2026/12/Expansion-of-Nexans-Weyburn-Saskatchewan-Plant.html",
+        "de": "Originalmeldung und Ausbauumfang",
+        "en": "Original announcement and expansion scope"
+      }
+    ]
+  },
+  {
+    "slug": "binder-b23-523-one-cable-automation-2026-05-05",
+    "featured": false,
+    "organization": "Franz Binder GmbH & Co. Elektrische Bauelemente KG",
+    "country": "DE",
+    "category": "connectors",
+    "type": "product",
+    "model": "binder B23 · Serie 523",
+    "freshness": "historical",
+    "source_date": "2026-05-13",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "binder B23 bündelt Leistung und Ethernet mit Feldanschluss",
+      "summary": "Die Mitteilung aus Neckarsulm trägt den 5. Mai 2026. Die Herstellerseite ist auf den 13. Mai datiert.",
+      "principle": "Ein Bajonett verriegelt das Steckpaar. Ein geschirmter Datenpfad und die Leistungskontakte teilen sich die Schnittstelle.",
+      "novelty": "Die Serie 523 bietet eine feldkonfektionierbare Schraubklemmenvariante und Flanschversionen mit Litzen oder THT-Kontakten.",
+      "specifications": "Laut binder bis zu 28 A und 630 V, geschirmtes Cat5-Ethernet und EtherCAT bis 100 Mbit/s sowie Schnittstelle nach IEC 61076-2-118.",
+      "advantages": "Ein Anschluss für Leistung und Daten kann den Verdrahtungsaufwand an dezentralen Antrieben verringern.",
+      "limitations": "Die Grenzwerte und Schutzart hängen von der Konfiguration ab. Der Hersteller veröffentlicht keine unabhängige EMV-Messreihe und kein verifiziertes Erstlieferdatum.",
+      "applications": "Servoantriebe, Roboter und modulare Maschinen.",
+      "assessment": "Montagezeit, Kabelzug und Datenfehler unter Last gegen eine vergleichbare Zweikabellösung messen.",
+      "maturity": "Kommerziell angekündigte Serie mit bestellbaren Artikelnummern. Erstlieferdatum offen."
+    },
+    "en": {
+      "title": "binder B23 combines power and Ethernet in a field-wireable connector",
+      "summary": "The Neckarsulm press release is dated 5 May 2026. The manufacturer's website dates the notice to 13 May.",
+      "principle": "A bayonet locks the mating pair. The shielded data path and power contacts share one interface.",
+      "novelty": "Series 523 offers a field-wireable screw-terminal version and panel versions with leads or through-hole contacts.",
+      "specifications": "Binder specifies up to 28 A and 630 V, shielded Cat5 Ethernet and EtherCAT up to 100 Mbit/s, and an IEC 61076-2-118 interface.",
+      "advantages": "A shared interface for power and data can reduce wiring at decentralized drives.",
+      "limitations": "Limits and ingress ratings depend on configuration. The manufacturer provides no independent EMC series or confirmed first delivery date.",
+      "applications": "Servo drives, robots and modular machines.",
+      "assessment": "Compare wiring time, cable pull resistance and data errors under load with an equivalent two-cable installation.",
+      "maturity": "Commercially announced series with orderable part numbers. First delivery date unconfirmed."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.binder-connector.com/de/news/b23-steckverbinder-fuer-one-cable-automation",
+        "de": "Herstellermeldung mit Produktbildern",
+        "en": "Manufacturer announcement with product images"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.binder-connector.com/uk/news/b23-connector-for-one-cable-automation",
+        "de": "Englische Meldung und Artikelnummern",
+        "en": "English announcement and part numbers"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.binder-connector.com/de/b23-hybrid-steckverbinder",
+        "de": "Technische Produktübersicht",
+        "en": "Technical product overview"
+      }
+    ]
+  },
+  {
+    "slug": "rosenberger-hyspeedvision-hyv-machine-vision-2026-05-05",
+    "featured": false,
+    "organization": "Rosenberger Hochfrequenztechnik GmbH & Co. KG",
+    "country": "DE",
+    "category": "connectors",
+    "type": "product",
+    "model": "Rosenberger HySpeedVision (HYV)",
+    "freshness": "historical",
+    "source_date": "2026-05-05",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Rosenberger HYV führt Kameradaten und Versorgung über M12",
+      "summary": "Die Pressemitteilung ist auf den 5. Mai datiert. Der Webbeitrag folgte am 18. Juni 2026. Die Baureihe war bereits im November 2025 öffentlich dokumentiert.",
+      "principle": "Vier Leistungskontakte und zwei Hochgeschwindigkeits-Signalkontakte sitzen in einer geschirmten M12-Schnittstelle für eine Punkt-zu-Punkt-Verbindung.",
+      "novelty": "Rosenberger verbindet eine industrielle, bewegungstaugliche Kabelkonfektion mit einer dazugehörigen Leiterplattenschnittstelle für Machine Vision.",
+      "specifications": "Rosenberger nennt bis 12 Gbit/s auf bis zu 12 m mit GMSL3, Versorgung bis 1,5 A bei 24 V und IP67. Der Flyer nennt eine Million Zyklen jeweils für Kettenbiegung bei 15 × Außendurchmesser und Torsion von ±180° über 1 m.",
+      "advantages": "Eine Leitung kann den Kabelbedarf an Kameraköpfen und in bewegten Achsen senken.",
+      "limitations": "Der Reichweitenwert gilt für GMSL3. Öffentliche Vergleichsmessungen und Erstlieferdatum sind unbestätigt.",
+      "applications": "Industrielle Bildverarbeitung, Roboterkameras und Inline-Prüfung.",
+      "assessment": "Bitfehlerrate und Einfügedämpfung am vollständigen Link unter gleichzeitiger Versorgung sowie vor und nach Biege- und Torsionszyklen prüfen.",
+      "maturity": "Vorgestelltes Produktsystem. Erstlieferdatum offen."
+    },
+    "en": {
+      "title": "Rosenberger HYV carries camera data and power over M12",
+      "summary": "The press release is dated 5 May. The manufacturer posted the web article on 18 June 2026. The family was publicly documented in November 2025.",
+      "principle": "Four power contacts and two high-speed signal contacts share a shielded M12 interface for a point-to-point connection.",
+      "novelty": "Rosenberger pairs a cable assembly designed for motion with a matching PCB interface for machine vision.",
+      "specifications": "Rosenberger specifies up to 12 Gbit/s over up to 12 m with GMSL3, power up to 1.5 A at 24 V, and IP67. The flyer lists one million cycles each for cable-carrier bending at 15 × outside diameter and torsion of ±180° over 1 m.",
+      "advantages": "One cable can simplify routing at camera heads and moving axes.",
+      "limitations": "The reach figure is GMSL3-specific. Public comparative data and the first delivery date remain unconfirmed.",
+      "applications": "Machine vision, robot-mounted cameras and inline inspection.",
+      "assessment": "Measure bit-error rate and insertion loss across the entire powered link before and after bending and torsion cycles.",
+      "maturity": "Announced product system. First delivery date unconfirmed."
+    },
+    "image": {
+      "path": "assets/media/rosenberger-hyv-machine-vision.jpg",
+      "rights": "Rosenberger SPS 2026 press release, page 2, permits reuse of the listed HySpeedVision press image with credit.",
+      "rights_url": "https://www.rosenberger.com/fileadmin/content/headquarter/News/2026/202611_Rosenberger_PM_SPS_2026_EN.pdf#page=2",
+      "credit": "Image: Rosenberger",
+      "source_url": "https://www.rosenberger.com/fileadmin/content/headquarter/Products_Services/MI/HySpeedVision/HySpeedVision_Solution_for_machine_vision.jpg",
+      "de": "HySpeedVision-Hybridsteckverbinder für Machine Vision",
+      "en": "HySpeedVision hybrid connectors for machine vision"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.rosenberger.com/fileadmin/content/headquarter/News/2026/HYV_Press_Release_EN.pdf",
+        "de": "Pressemitteilung vom 5. Mai mit Bildmaterial",
+        "en": "5 May press release with imagery"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.rosenberger.com/news-events/news/hyspeedvision-hyv-hybrid-connector-solutions-for-machine-vision-systems/",
+        "de": "Herstellerbeitrag zur Schnittstelle",
+        "en": "Manufacturer article on the interface"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.rosenberger.com/product/hyspeedvision-hyv/",
+        "de": "Originales Produktprofil",
+        "en": "Original product profile"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://www.rosenberger.com/fileadmin/content/headquarter/Downloads/_Other/HySpeedVision_Flyer_2025_EN.pdf#page=3",
+        "de": "Technischer HYV-Flyer",
+        "en": "Technical HYV flyer"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.industrial-production.de/elektromechanik/steckverbinder-fuer-die-industrie--automatisierung--robotik--und-industrielle-netzwerke.htm",
+        "de": "Frühere Berichterstattung zur Baureihe vom November 2025",
+        "en": "Earlier coverage of the family in November 2025"
+      }
+    ]
+  },
+  {
+    "slug": "bizlink-cleandp-flexible-sleeve-2026-09-01",
+    "featured": false,
+    "organization": "BizLink Factory Automation & Machinery",
+    "country": "DE",
+    "category": "energy-chains",
+    "type": "product",
+    "model": "BizLink cleanDP",
+    "freshness": "historical",
+    "source_date": "2026-09-01",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "BizLink cleanDP führt Robotermedien mit einer elastischen Reinraumhülle",
+      "summary": "BizLink stellte cleanDP am 1. September 2026 für reinraumsensible Roboterbewegungen vor.",
+      "principle": "Eine elastische Hülle führt Strom-, Daten- und Signalleitungen sowie Medienschläuche. Ihre Rückstellkraft hält das Bündel bei kurzen Verfahrwegen in Position.",
+      "novelty": "Die Kombination aus partikelarmen Werkstoffen und passiver Rückstellung richtet sich an Rein- und Trockenräume mit kurzen Bewegungen.",
+      "specifications": "BizLink berichtet von Eignung für ISO-Klasse 1 im atmosphärischen Reinraum und ISO-Klasse 4 im Trockenreinraum. Fraunhofer IPA prüfte laut Anbieter einen Stäubli TX2-90 LSCR bei Pick-and-place und 100 Prozent Robotergeschwindigkeit.",
+      "advantages": "Eine separate mechanische Rückführung entfällt. Der Anbieter beschreibt die Hülle als nachrüstbar und wartungsfreundlich.",
+      "limitations": "Ein öffentlich zugänglicher Originalprüfbericht für cleanDP wurde nicht gefunden. Die Aussagen gelten für den beschriebenen Prüfaufbau.",
+      "applications": "Waferhandling, Elektronikmontage und Batterieproduktion im Trockenraum.",
+      "assessment": "Partikelzahl und mechanischen Verschleiß bei realem Füllgrad, Bewegungsprofil und wiederholtem Hüllenwechsel messen.",
+      "maturity": "Angekündigte, anwendungsspezifisch konfigurierte Lösung."
+    },
+    "en": {
+      "title": "BizLink cleanDP routes robot services in an elastic cleanroom sleeve",
+      "summary": "BizLink announced cleanDP for particle-sensitive robotic motion on 1 September 2026.",
+      "principle": "An elastic sleeve routes power, data and signal cables alongside process hoses. The sleeve's restoring force positions the bundle over short movements.",
+      "novelty": "The combination of low-particle materials and passive retraction serves cleanrooms and dry cleanrooms with short movement ranges.",
+      "specifications": "BizLink reports suitability for ISO Class 1 atmospheric cleanrooms and ISO Class 4 dry cleanrooms. It says Fraunhofer IPA used a Stäubli TX2-90 LSCR at 100 percent speed for pick and place.",
+      "advantages": "The concept avoids a separate mechanical retractor. The supplier describes it as retrofit-capable and serviceable.",
+      "limitations": "No public original cleanDP laboratory report was located. The reported results apply to the stated test setup.",
+      "applications": "Wafer handling, electronics assembly and dry-room battery production.",
+      "assessment": "Measure particle counts and mechanical wear under actual bundle fill, robot motion and repeated sleeve replacement.",
+      "maturity": "Announced, application-configured system."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://factory-automation-machinery.bizlinktech.com/news/article/bizlink-introduces-cleandp-for-cleanroom-dry-cleanroom-automation/",
+        "de": "Hersteller meldet cleanDP am 1. September",
+        "en": "Manufacturer announces cleanDP on 1 September"
+      },
+      {
+        "kind": "product",
+        "url": "https://factory-automation-machinery.bizlinktech.com/products-services/robotics/cable-management-systems/bizlink-cleandp/",
+        "de": "Produktbeschreibung mit Prüfaufbau",
+        "en": "Product details and test setup"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://factory-automation-machinery.bizlinktech.com/fileadmin/dateien/Bilder_Pool_Webseiten/Factory_Automation/publications/cleandp-cable-media-routing-cleanroom-automation-en.pdf",
+        "de": "Illustrierter Herstellerflyer",
+        "en": "Illustrated manufacturer flyer"
+      },
+      {
+        "kind": "publication",
+        "url": "https://factory-automation-machinery.bizlinktech.com/imprint",
+        "de": "Rechtsträger der deutschen Robotiksparte",
+        "en": "Legal identity of the German robotics publisher"
+      }
+    ]
+  },
+  {
+    "slug": "kinsun-m12-push-pull-idc-development-2026-07-03",
+    "featured": false,
+    "organization": "KINSUN Industries Inc.",
+    "country": "TW",
+    "category": "connectors",
+    "type": "product",
+    "model": "KINSUN M12 Push-Pull IDC",
+    "freshness": "historical",
+    "source_date": "2026-07-03",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "KINSUN plant M12 Push-Pull mit IDC-Feldanschluss",
+      "summary": "KINSUN meldete die Entwicklung am 3. Juli und plant den Verkaufsstart für das erste Quartal 2027.",
+      "principle": "Die Steckhälften verriegeln durch Einschieben. Eine Schneidklemme stellt beim Konfektionieren den Kontakt durch die Leiterisolierung her.",
+      "novelty": "Die Juli-Meldung ergänzt die bereits im Januar vorgestellte Push-Pull-Produktfamilie um den IDC-Feldanschluss.",
+      "specifications": "Angekündigt sind A-, D- und X-Codierung und eine Schnittstelle nach IEC 61076-2-010 laut Hersteller.",
+      "advantages": "Schnellverriegelung und IDC können den Zugang und die Feldkonfektionierung in engen Einbauräumen vereinfachen.",
+      "limitations": "Aderbereich, Steckzyklen, unabhängige Messdaten und eine tatsächliche Auslieferung wurden nicht bestätigt.",
+      "applications": "Industrielles Ethernet, Sensorschnittstellen und Automatisierungsnetze.",
+      "assessment": "Nach Bekanntgabe des Leitungsbereichs Zugkraft, Fehlerrate der Konfektionierung und Übertragungseigenschaften prüfen.",
+      "maturity": "Entwicklungsankündigung. Verkaufsstart geplant für Q1 2027."
+    },
+    "en": {
+      "title": "KINSUN plans an M12 push-pull connector with field IDC termination",
+      "summary": "KINSUN announced development on 3 July with a planned sales launch in the first quarter of 2027.",
+      "principle": "The connector locks on insertion. An insulation-displacement contact reaches the conductor through the insulation during assembly.",
+      "novelty": "The July announcement adds field IDC termination to the push-pull product family announced in January.",
+      "specifications": "KINSUN plans A, D and X coding and claims an IEC 61076-2-010 interface.",
+      "advantages": "Push-pull locking and IDC can simplify field access and termination in confined spaces.",
+      "limitations": "Supported wire sizes, mating cycles, independent test data and actual shipments remain unverified.",
+      "applications": "Industrial Ethernet, sensor interfaces and automation networks.",
+      "assessment": "Once the supported wire range is known, test pullout, assembly defects and signal transmission.",
+      "maturity": "Development announcement. Sales launch planned for Q1 2027."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.kinsun.com/zh-TW/news/KINSUN-news-2026-004.html",
+        "de": "Entwicklungsmeldung mit Produktfoto",
+        "en": "Development notice with product photo"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kinsun.com/zh-TW/news/KINSUN-news-2026-001.html",
+        "de": "Frühere Push-Pull-Serie",
+        "en": "Earlier Push-Pull series"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kinsun.com/en/news/KINSUN-news-2026-004.html",
+        "de": "Englische Entwicklungsmeldung",
+        "en": "English development notice"
+      }
+    ]
+  },
+  {
+    "slug": "jae-kn07-hybrid-robot-connector-2026-05-20",
+    "featured": false,
+    "organization": "Japan Aviation Electronics Industry, Ltd.",
+    "country": "JP",
+    "category": "connectors",
+    "type": "product",
+    "model": "JAE KN07",
+    "freshness": "historical",
+    "source_date": "2026-05-20",
+    "event_date": null,
+    "product_introduction_date": "2026-05-20",
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "JAE KN07 verdichtet Leistungs- und Signalkontakte für Roboter",
+      "summary": "JAE gab den Verkaufsstart des KN07 am 20. Mai 2026 bekannt.",
+      "principle": "Der Stecker rastet beim Einschieben fühlbar ein. Die Leitungen werden mit Crimpkontakten angeschlossen.",
+      "novelty": "JAE kombiniert bis zu 72 Kontaktpositionen mit einem gerundeten Aluminiumgehäuse und einem Einrastmechanismus für kompakte Roboter.",
+      "specifications": "Angegeben sind 32 Leistungspositionen mit 10 A bei 250 V AC je Position und 40 Signalpositionen mit 4 A bei 50 V DC, IP67 und Kabelaußendurchmesser 22,3 bis 23,3 mm.",
+      "advantages": "Die hohe Packungsdichte verbessert den Platzbedarf bei kompakten und gemeinsam für Leistung und Signale belegten Schnittstellen.",
+      "limitations": "Die Herstellerwerte je Position belegen keine gleichzeitige Vollbestromung. Der Baugrößenvergleich stammt von JAE.",
+      "applications": "Kleine und mittelgroße Roboter, Werkzeugmaschinen und Automatisierungsanlagen.",
+      "assessment": "Temperaturanstieg mit realer Kontaktbelegung sowie Einrastkraft, Crimpqualität und Wartungstakt prüfen.",
+      "maturity": "Verkaufsstart laut Hersteller am 20. Mai 2026."
+    },
+    "en": {
+      "title": "JAE KN07 packs power and signal contacts into a robot interface",
+      "summary": "JAE announced the start of KN07 sales on 20 May 2026.",
+      "principle": "The connector engages with tactile feedback on insertion. Crimp contacts terminate the wires.",
+      "novelty": "JAE combines up to 72 contact positions, a rounded aluminum enclosure and a push latch for compact robots.",
+      "specifications": "Published ratings are 32 power positions at 10 A and 250 V AC each, 40 signal positions at 4 A and 50 V DC, IP67 and a 22.3 to 23.3 mm cable outside diameter.",
+      "advantages": "Dense contact placement helps fit a shared power and signal interface into compact assemblies.",
+      "limitations": "The manufacturer's per-position ratings do not establish simultaneous full loading. The size comparison is JAE's own.",
+      "applications": "Small and medium robots, machine tools and automated systems.",
+      "assessment": "Test temperature rise with the actual contact load, plus latch force, crimp quality and maintenance cycle time.",
+      "maturity": "Manufacturer-announced sales start on 20 May 2026."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.jae.com/en/topics/detail/id=116244",
+        "de": "Originale Produkteinführung und Prüfdaten",
+        "en": "Original product release and rated specifications"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.jae.com/topics/detail/id%3D116244",
+        "de": "Japanische Herstellerveröffentlichung",
+        "en": "Japanese manufacturer release"
+      },
+      {
+        "kind": "image",
+        "url": "https://www.jae.com/files/user/NewsRelease/EN/KN07-1_en.png?v=1779154229",
+        "de": "Herstellerzeichnung zum Baugrößenvergleich",
+        "en": "Manufacturer drawing comparing size"
+      }
+    ]
+  },
+  {
+    "slug": "kel-fg-drawer-connector-sale-2026-06-26",
+    "featured": false,
+    "organization": "KEL Corporation",
+    "country": "JP",
+    "category": "connectors",
+    "type": "product",
+    "model": "KEL FG · FG01 / FG11",
+    "freshness": "historical",
+    "source_date": "2026-06-26",
+    "event_date": null,
+    "product_introduction_date": "2026-06-26",
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "KEL FG kombiniert Blindstecken und 50 A je Leistungskontakt",
+      "summary": "KEL meldete den Verkauf am 26. Juni 2026. Die Entwicklung hatte das Unternehmen am 31. März angekündigt.",
+      "principle": "Ein Einführmechanismus zentriert das Steckpaar. Eine kleinere bewegliche Schraubaufnahme am Stecker nimmt getrennt Versatz auf. Unterschiedliche wirksame Kontaktlängen erlauben zeitversetzten Kontakt.",
+      "novelty": "FG01 und FG11 verbinden zwei Leistungspole und sechs Signalkontakte. KEL nennt acht Berührpunkte je Leistungskontakt.",
+      "specifications": "KEL gibt 50 A je Leistungskontakt mit AWG 6, 40 A mit AWG 8, Einführversatz ±3,5 mm in X und ±2,8 mm in Y, separate Schwimmung bis ±0,7 mm in XY und 500 Steckzyklen an.",
+      "advantages": "Die mechanische Führung erleichtert verdecktes Stecken bei wechselbaren Baugruppen mit Leistungs- und Signalanschluss.",
+      "limitations": "Die Toleranzwerte beschreiben unterschiedliche Funktionen. Zulässige Unterlasttrennung und gleichzeitige Vollbestromung sind aus diesen Angaben nicht ableitbar.",
+      "applications": "Wechselbatterien in Industrieausrüstung, USV und Landmaschinen.",
+      "assessment": "Einsteckkraft, Kontaktreihenfolge, Temperaturanstieg und Kontaktwiderstand im zulässigen Toleranzfeld messen.",
+      "maturity": "Verkaufsstart laut datiertem KEL-Index am 26. Juni 2026."
+    },
+    "en": {
+      "title": "KEL FG combines blind mating and 50 A per power contact",
+      "summary": "KEL announced sales on 26 June 2026, following its 31 March development notice.",
+      "principle": "A lead-in guide aligns the mating pair. A separate floating screw mount at the plug absorbs smaller offsets. Different effective mating lengths support staggered contact.",
+      "novelty": "FG01 and FG11 combine two power contacts and six signal contacts. KEL specifies eight touch points on each power contact.",
+      "specifications": "KEL reports 50 A per power contact with AWG 6, 40 A with AWG 8, lead-in allowance of ±3.5 mm in X and ±2.8 mm in Y, separate mounting float up to ±0.7 mm in XY, and 500 mating cycles.",
+      "advantages": "Guided blind mating can simplify replaceable units with shared power and signal connectivity.",
+      "limitations": "The offset limits describe distinct functions. The data do not establish load breaking or simultaneous full current on all contacts.",
+      "applications": "Replaceable batteries in industrial equipment, backup power and agricultural machines.",
+      "assessment": "Measure insertion force, contact sequence, temperature rise and contact resistance across the design tolerance range.",
+      "maturity": "Sales start recorded in KEL's dated index on 26 June 2026."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/news_detail/id=12832",
+        "de": "Originale Verkaufsankündigung",
+        "en": "Original sales announcement"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/product_news/?pageID=1+",
+        "de": "Datierter Nachrichtenindex von KEL",
+        "en": "Dated KEL news index"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/news_detail/id=12809",
+        "de": "Vorherige Entwicklungsmeldung",
+        "en": "Earlier development notice"
+      },
+      {
+        "kind": "image",
+        "url": "https://www.kel.jp/files/user/202603311201_1-600x0.jpg?v=1774926093",
+        "de": "Originales Produktfoto",
+        "en": "Original product photograph"
+      }
+    ]
+  },
+  {
+    "slug": "kel-fwsa-ip67-drawer-connector-sale-2026-08-03",
+    "featured": false,
+    "organization": "KEL Corporation",
+    "country": "JP",
+    "category": "connectors",
+    "type": "product",
+    "model": "KEL FWSA · 2.0 mm IP67",
+    "freshness": "historical",
+    "source_date": "2026-08-03",
+    "event_date": null,
+    "product_introduction_date": "2026-08-03",
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "KEL FWSA dichtet einen 2-mm-Docking-Steckverbinder ab",
+      "summary": "KEL meldete am 3. August 2026 den Verkaufsstart der zuvor entwickelten FWSA-Serie.",
+      "principle": "Die Einführführung zentriert beim Blindstecken. Eine bewegliche Aufnahme nimmt weiteren lokalen Versatz auf. Integrierte Silikondichtungen schützen Leitung und Schnittstelle.",
+      "novelty": "FWSA kombiniert eine Steckverbindung im 2-mm-Raster mit Dichtungen und mechanischem Toleranzausgleich für Außenbaugruppen.",
+      "specifications": "Herstellerangaben sind IP67, maximal 2,5 A je Kontakt mit AWG 26, Einführversatz ±1,5 mm und separat bis ±1,0 mm Befestigungsausgleich in XY sowie 50 Steckzyklen.",
+      "advantages": "Das Konzept vereinfacht tauschbare Baugruppen, bei denen der Anschluss im Gehäuse schwer sichtbar ist.",
+      "limitations": "Die Versatzwerte beziehen sich auf verschiedene Mechanismen. Unabhängige Messreihen zur Dichtwirkung nach wiederholter Beanspruchung fehlen.",
+      "applications": "Außenlüfter, Überwachungskameras und verteilte Außensensoren.",
+      "assessment": "Dichtwirkung und Kontaktwiderstand nach Steckzyklen und an den Grenzen des Lagespiels prüfen.",
+      "maturity": "Verkaufsstart laut Hersteller am 3. August 2026. Frühere Entwicklungsstufe dokumentiert."
+    },
+    "en": {
+      "title": "KEL FWSA seals a 2 mm blind-mate connector",
+      "summary": "KEL announced sales of the previously disclosed FWSA family on 3 August 2026.",
+      "principle": "A guide aligns the interface during blind mating. A floating mount takes up smaller local offsets. Integrated silicone seals protect cable entries and the interface.",
+      "novelty": "FWSA combines a 2 mm pitch with sealing and alignment compensation for modules used outdoors.",
+      "specifications": "KEL specifies IP67, up to 2.5 A per contact with AWG 26, lead-in offset of ±1.5 mm and separately up to ±1.0 mm of mounting float in XY, and 50 mating cycles.",
+      "advantages": "This arrangement helps with replaceable modules where the connector is hard to see inside a housing.",
+      "limitations": "The offset limits refer to different mechanisms. Independent data on sealing after repeated environmental stress were not located.",
+      "applications": "Outdoor fans, surveillance cameras and distributed outdoor sensors.",
+      "assessment": "Test sealing and contact resistance after mating cycles and at the limits of alignment tolerance.",
+      "maturity": "Manufacturer-announced sales start on 3 August 2026. Earlier development is documented."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/news_detail/id=12840",
+        "de": "Originale Verkaufsankündigung mit Foto",
+        "en": "Original sales announcement with photo"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/product_news/?pageID=1+",
+        "de": "Datierter Produktindex mit Vorentwicklung",
+        "en": "Dated product index with prior development"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.kel.jp/product/products/contents_type%3D46",
+        "de": "Technische Produktübersicht",
+        "en": "Technical product overview"
+      }
+    ]
+  },
+  {
+    "slug": "sumitomo-filasense-piezoelectric-wire-robonext-2026-11-30",
+    "featured": false,
+    "organization": "Sumitomo Electric Industries, Ltd.",
+    "country": "JP",
+    "category": "materials",
+    "type": "research",
+    "model": "Filasense® · Thin piezoelectric sensing wire",
+    "freshness": "historical",
+    "source_date": "2026-11-30",
+    "event_date": "2026-12-02",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Sumitomo Electric Filasense®: piezoelektrischer Sensordraht mit 0,13 mm Durchmesser",
+      "summary": "Sumitomo Electric kündigte Filasense am 30. November 2026 für die RoboNext an. Der japanische Entwicklungsbericht war bereits im Januar erschienen.",
+      "principle": "Ein hochfester kupferummantelter TCC-Stahlkern bildet die Innenelektrode. Darauf folgen PVDF, eine Außenelektrode und ein Isoliermantel. Dynamischer Druck erzeugt elektrische Ladung.",
+      "novelty": "Der nähfadenfeine Aufbau ermöglicht die Integration in Stoffe und gekrümmte Bauteile. Der Hersteller demonstriert genähte Muster und eine räumliche Stoßerkennung mit einem 4×4-Gitter.",
+      "specifications": "Im Herstellerbericht stehen 0,13 mm Durchmesser, über 4 N Bruchlast, über 2 % Bruchdehnung und 1 bis 10 pC/N für d33. Der Stoßversuch verwendet 40 g Fallmasse und 100 mm Fallhöhe.",
+      "advantages": "Der Draht kann einen kontinuierlichen Sensorpfad über eine Fläche bilden und passt in enge Einbauräume.",
+      "limitations": "Die tabellierten Werte von PVDF- und PZT-Folien liegen höher und stammen aus anderen Probengeometrien. Daten zur Dauerbiegefestigkeit und ein Liefertermin fehlen.",
+      "applications": "Taktile Robotik, Sensorik in Textilien und Prüfung auf Oberflächenunebenheiten.",
+      "assessment": "Signal-Rausch-Verhältnis und Empfindlichkeitsdrift vor und nach kontrollierten Biege- und Nähzyklen bei definiertem Stoß messen.",
+      "maturity": "Entwicklungsmuster mit Hersteller-Prüfbericht und bestätigter früherer Ausstellung."
+    },
+    "en": {
+      "title": "Sumitomo Electric Filasense® makes a piezoelectric sensing wire 0.13 mm thick",
+      "summary": "Sumitomo Electric announced Filasense for RoboNext on 30 November 2026. Its Japanese development paper had already appeared in January.",
+      "principle": "A high-strength copper-clad TCC steel core is the inner electrode. A PVDF layer, outer electrode and insulating sheath surround it. Dynamic pressure generates charge.",
+      "novelty": "The sewing-thread scale enables integration into fabrics and curved parts. The manufacturer demonstrated sewn patterns and impact localisation with a 4×4 grid.",
+      "specifications": "The manufacturer reports 0.13 mm diameter, breaking load above 4 N, elongation at break above 2% and d33 of 1–10 pC/N. Its impact test drops a 40 g mass from 100 mm.",
+      "advantages": "The wire can form a continuous sensing path across a surface and fit in confined spaces.",
+      "limitations": "The paper lists higher PVDF and PZT sheet values for different specimen geometries. Repeated-bending durability and a shipment date are unconfirmed.",
+      "applications": "Robotic touch sensing, instrumented textiles and surface-irregularity detection.",
+      "assessment": "Measure signal-to-noise ratio and sensitivity drift before and after controlled bending and sewing cycles using a calibrated impact.",
+      "maturity": "Development sample with manufacturer test evidence and a confirmed earlier exhibit."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://sumitomoelectric.com/jp/press/2026/11/prs140",
+        "de": "Datierte RoboNext-Mitteilung",
+        "en": "Dated RoboNext announcement"
+      },
+      {
+        "kind": "publication",
+        "url": "https://sumitomoelectric.com/jp/rd/technical-reviews/j208",
+        "de": "Technischer Originalbericht J208-22 vom Januar 2026",
+        "en": "Original January 2026 technical report J208-22"
+      },
+      {
+        "kind": "publication",
+        "url": "https://sumitomoelectric.com/sites/default/files/2026-04/download_documents/E102-22.pdf",
+        "de": "Englische Fassung mit Aufbau und Messreihen",
+        "en": "English report with construction and measurements"
+      },
+      {
+        "kind": "publication",
+        "url": "https://monoist.itmedia.co.jp/mn/articles/2606/11/news018.html",
+        "de": "Unabhängiger Bericht über die frühere Ausstellung",
+        "en": "Independent report on the earlier exhibit"
+      },
+      {
+        "kind": "image",
+        "url": "https://sumitomoelectric.com/jp/sites/japan/files/styles/crop_sei_cp_656x410/public/2026-11/products/overview_card/image15_0.jpeg?itok=WXEYsa46",
+        "de": "Originales Produktfoto von Sumitomo Electric",
+        "en": "Original Sumitomo Electric product photo"
+      }
+    ]
+  },
+  {
+    "slug": "singcheer-sps400-tapered-spool-winder-disclosure-2025-12-25",
+    "featured": false,
+    "organization": "Jiangsu Singcheer Intelligent Manufacturing Technology Co., Ltd.",
+    "country": "CN",
+    "category": "winding",
+    "type": "machine",
+    "model": "SINGCHEER SPS400 tapered-spool winding system",
+    "freshness": "historical",
+    "source_date": "2025-12-25",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "SINGCHEER SPS400 wickelt Fahrzeugleitungen auf wiederverwendbare Konusspulen",
+      "summary": "Der Wickler SPS400 führt runde Leitungen auf stapelbare Konusspulen. Ein Emittentenprospekt vom 25. Dezember 2025 dokumentiert die Baureihe.",
+      "principle": "Der Abzug synchronisiert die Wickeleinheit mit dem Linienzulauf. Eine kontrollierte Verlegung baut eine konische Wicklung auf. Der Herstellerprospekt beschreibt einen Spulenwechsel bei laufender Linie.",
+      "novelty": "Das Konzept verbindet die Online-Wicklung mit wiederverwendbaren, kompakt stapelbaren Leerspulen.",
+      "specifications": "Die Modellseite nennt 1–5 mm Leitungsdurchmesser, 0,22–6,0 mm² Leiterquerschnitt und 8–80 N Zugkraft. Die Längenmesstoleranz beträgt laut Prospekt ±0,3 %.",
+      "advantages": "Die Spulenform reduziert das Stapelvolumen leerer Gebinde. Geordnete Wicklung erleichtert das spätere Abspulen.",
+      "limitations": "Die Modellseite nennt maximal 1.500 m/min, der Prospekt von Oktober 2026 1.600 m/min. Ausführungen und Bedingungen für die jeweiligen Werte bleiben offen.",
+      "applications": "Fahrzeug- und Elektronikleitungen am Ende von Extrusions- oder Vernetzungslinien.",
+      "assessment": "Zugspitzen beim Spulenwechsel, Längenfehler und Verhedderungen beim Abspulen unter identischer Linienlast messen.",
+      "maturity": "Katalogmaschine. Erstes Lieferdatum unbestätigt."
+    },
+    "en": {
+      "title": "SINGCHEER SPS400 winds automotive wire onto reusable tapered spools",
+      "summary": "The SPS400 winds round wire onto stackable tapered spools. An issuer prospectus dated 25 December 2025 documents the system.",
+      "principle": "The capstan synchronises the winder with line feed. Controlled winding lays the wire in a tapered pattern. The issuer prospectus describes spool changes without stopping the line.",
+      "novelty": "The system combines in-line winding with reusable empty spools that can be stacked compactly.",
+      "specifications": "The model page lists 1–5 mm wire diameter, 0.22–6.0 mm² conductor area and 8–80 N tension. The prospectus states ±0.3% length measurement tolerance.",
+      "advantages": "The taper reduces empty-spool stacking volume. A controlled lay helps with subsequent unwinding.",
+      "limitations": "The model page lists a maximum of 1,500 m/min and the October 2026 prospectus lists 1,600 m/min. Neither establishes the corresponding configuration or test conditions.",
+      "applications": "Automotive and electronics wire at the end of extrusion or cross-linking lines.",
+      "assessment": "Measure tension transients at spool change, length error and unwinding tangles under the same line load.",
+      "maturity": "Catalogue machine. First shipment date unconfirmed."
+    },
+    "sources": [
+      {
+        "kind": "product",
+        "url": "https://www.singcheer.com/zhuiduxianzhoushouxianji",
+        "de": "SPS400-Modellseite mit Foto und technischen Daten",
+        "en": "Exact SPS400 model page with photograph and technical data"
+      },
+      {
+        "kind": "publication",
+        "url": "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202512251807999108&pageIndex=21",
+        "de": "Emittentenprospekt vom 25. Dezember 2025, Spiegel",
+        "en": "25 December 2025 issuer prospectus, mirror"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.bse.cn/disclosure/2026/2026-10-30/1793362990579_897948.pdf#page=80",
+        "de": "Emittentenprospekt bei der Pekinger Börse, Seite 80",
+        "en": "Issuer prospectus hosted by Beijing Stock Exchange, page 80"
+      },
+      {
+        "kind": "image",
+        "url": "https://www.singcheer.com/uploads/allimg/20250826/4af5399b6916815265c5e5791fb0ffa4.png",
+        "de": "Originalfoto SPS400",
+        "en": "Original SPS400 photograph"
+      }
+    ]
+  },
+  {
+    "slug": "harmontronics-wf163-cm-series-harness-machines-2026-08-21",
+    "featured": false,
+    "organization": "Suzhou Harmontronics Automation Technology Co., Ltd.",
+    "country": "CN",
+    "category": "crimping",
+    "type": "machine",
+    "model": "Harmontronics WF-163 and CM crimping series",
+    "freshness": "historical",
+    "source_date": "2026-08-21",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Harmontronics veröffentlicht WF-163 und CM als Einzelsysteme für die Kabelkonfektion",
+      "summary": "Der Halbjahresbericht vom 21. August 2026 meldet die abgeschlossene formale Freigabe mehrerer Einzelmaschinen, darunter der Abwickler WF-163 und die CM-Crimppressen.",
+      "principle": "Der WF-163 führt Leitung von der Spule zur nächsten Station. Die CM-Pressen unterstützen mechanische und pneumatische Standardwerkzeuge und bieten Schnittstellen für verschiedene Kraftüberwachungssysteme.",
+      "novelty": "Der Anbieter standardisiert den Leitungszulauf und den Crimpvorgang in getrennten Maschinen, die in eine Linie eingebunden werden können.",
+      "specifications": "Der WF-163 ist für 1–6 mm Leitungsdurchmesser, 400–800 mm Spulendurchmesser und 400 kg Spulenmasse mit bis zu 3 m/s Zulauf angegeben. Vier CM-Ausführungen bieten bis 20 kN, 30 oder 40 mm Hub sowie AC- oder Servoantrieb.",
+      "advantages": "Separate Maschinenauswahl erleichtert die Anpassung von Spulengröße, Pressenhub und Werkzeugen an die Linie.",
+      "limitations": "Veröffentlichte Angaben zu Zugschwankungen, Fehlererkennung und Gutteilausbeute fehlen. Die einzelnen Freigabedaten sind offen.",
+      "applications": "Leitungszuführung und Anschlusscrimpen für Fahrzeug- und Elektronikkabelsätze.",
+      "assessment": "Zugschwankungen beim Anfahren mit voller und leerer Spule messen. Kraftüberwachung mit Schliffbildern und Auszugskrafttests kalibrieren.",
+      "maturity": "Formale Veröffentlichung in der ersten Jahreshälfte gemeldet. Einzeltermine unbestätigt."
+    },
+    "en": {
+      "title": "Harmontronics details WF-163 and CM as standalone wire harness machines",
+      "summary": "The 21 August 2026 interim report records completed formal releases of several standalone machines, including the WF-163 pre-feeder and CM crimp presses.",
+      "principle": "The WF-163 feeds wire from a reel to the next station. CM presses support standard mechanical or pneumatic tooling and provide interfaces for multiple force-monitoring systems.",
+      "novelty": "The manufacturer standardises wire feeding and crimping as separate machines that can be integrated into a line.",
+      "specifications": "The WF-163 is rated for 1–6 mm wire diameter, 400–800 mm reel diameter and 400 kg reel mass at speeds up to 3 m/s. Four CM versions offer up to 20 kN, 30 or 40 mm stroke, and AC or servo drive.",
+      "advantages": "Choosing the stations separately helps match spool size, stroke and tooling to the line.",
+      "limitations": "Public data on tension variation, defect detection and good-part yield were unconfirmed. Individual release dates are open.",
+      "applications": "Feeding and terminal crimping for automotive and electronics harnesses.",
+      "assessment": "Measure starting tension with full and depleted reels. Calibrate force monitoring against microsections and terminal pull tests.",
+      "maturity": "Formal releases reported in the half-year update. Individual dates unconfirmed."
+    },
+    "sources": [
+      {
+        "kind": "product",
+        "url": "https://www.htsm.com/product/80.html",
+        "de": "WF-163 Modellseite und Herstellerbild",
+        "en": "WF-163 model page and manufacturer image"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.htsm.com/en/products/cable-harness-assembly-line/crimping-machine",
+        "de": "CM-Baureihe, Datenblätter und Modelle",
+        "en": "CM range, model specifications and brochures"
+      },
+      {
+        "kind": "publication",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225487731.PDF",
+        "de": "Halbjahresbericht des Emittenten",
+        "en": "Issuer interim report"
+      },
+      {
+        "kind": "publication",
+        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12512808&stockid=688022",
+        "de": "Lesbare Spiegelkopie des Emittentenberichts",
+        "en": "Accessible mirror of the issuer report"
+      }
+    ]
+  },
+  {
+    "slug": "zhaoke-julu-w725l-uv-marking-stripper-catalogue-2026-09-03",
+    "featured": false,
+    "organization": "Kunshan Zhaoke Machinery Co., Ltd.",
+    "country": "CN",
+    "category": "marking",
+    "type": "machine",
+    "model": "Zhaoke / Julu W725L dual-wire UV marking stripper",
+    "freshness": "historical",
+    "source_date": "2026-09-03",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Zhaoke W725L kombiniert UV-Kennzeichnung mit dem Abisolieren zweier Leitungen",
+      "summary": "Der Herstellerindex datiert den W725L auf den 3. September 2026. Die Maschine längt Leitungen ab, isoliert beide Enden ab und markiert die Ummantelung mit einem UV-Laser.",
+      "principle": "Ein Bandvorschub und gegenläufige Spindeln halten die Leitung auf der Mittellinie. Ein Servoantrieb bewegt den Messerhalter. Der Laser arbeitet bei 355 nm.",
+      "novelty": "Die Anlage bündelt Zuschnitt, beidseitiges Abisolieren und Kennzeichnung für bis zu zwei Leitungen in einer Station.",
+      "specifications": "Der Hersteller nennt 2–70 mm² für eine Leitung und 2–25 mm² im Zweileitungsbetrieb. Der Laser hat 5 W, eine 10-W-Ausführung ist optional.",
+      "advantages": "Die Kombination spart Handhabung zwischen den Prozessschritten. Gespeicherte Rezepte erleichtern einen reproduzierbaren Wechsel.",
+      "limitations": "Öffentliche Messwerte zu Takt, Markierungsbeständigkeit und Isolationsschäden fehlen. Julu führt dasselbe Modellkonzept als JL-W725L. Das Indexdatum belegt das Katalogangebot.",
+      "applications": "Leitungsvorbereitung und Rückverfolgbarkeit in der Kabelkonfektion.",
+      "assessment": "Lesbarkeit und Abriebfestigkeit je Mantelwerkstoff prüfen. Isolationsintegrität und Abisolierqualität am gleichen Los messen.",
+      "maturity": "Katalogmaschine. Erstes Lieferdatum unbestätigt."
+    },
+    "en": {
+      "title": "Zhaoke W725L adds UV identification to dual-wire stripping",
+      "summary": "The manufacturer catalogue index dates the W725L to 3 September 2026. The machine cuts wire to length, strips both ends and marks the jacket with a UV laser.",
+      "principle": "Belt feed and opposing screws hold the wire on centre. A servo moves the blade carrier. The laser operates at 355 nm.",
+      "novelty": "The machine combines cutting, stripping both ends and marking for up to two wires at a single station.",
+      "specifications": "The vendor lists 2–70 mm² in single-wire mode and 2–25 mm² in dual-wire mode. The laser is rated at 5 W with a 10 W option.",
+      "advantages": "The combination reduces handling between operations. Saved recipes support repeatable changeovers.",
+      "limitations": "Public cycle-time, marking durability and insulation damage measurements are unconfirmed. Julu lists the same model concept as JL-W725L. The index date documents the catalogue listing.",
+      "applications": "Wire preparation and traceability in harness assembly.",
+      "assessment": "Check readability and abrasion resistance on each jacket material. Measure insulation integrity and strip quality on the same batch.",
+      "maturity": "Catalogue machine. First shipment date unconfirmed."
+    },
+    "sources": [
+      {
+        "kind": "product",
+        "url": "https://www.boxianji.com/product/920.html",
+        "de": "ZK-W725L-Modellseite mit Foto",
+        "en": "Exact ZK-W725L product page and photograph"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.boxianji.com/",
+        "de": "Datierter Zhaoke-Produktindex",
+        "en": "Dated Zhaoke catalogue index"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.julu.com/product/list-137.html",
+        "de": "JL-W725L im Julu-Katalog",
+        "en": "JL-W725L in the Julu catalogue"
+      }
+    ]
+  },
+  {
+    "slug": "phoenix-contact-heavycon-ck16-selective-gold-crimp-2026-09-24",
+    "featured": false,
+    "organization": "Phoenix Contact GmbH & Co. KG",
+    "country": "DE",
+    "category": "contacts",
+    "type": "product",
+    "model": "Phoenix Contact HEAVYCON CK1,6 partially gold-plated crimp contacts",
+    "freshness": "historical",
+    "source_date": "2026-09-24",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": null,
+    "de": {
+      "title": "Phoenix Contact ergänzt HEAVYCON CK1,6 um teilvergoldete Crimpkontakte",
+      "summary": "Die Mitteilung vom 24. September 2026 stellt gestanzte und gerollte CK1,6-Kontakte mit angepasster Teilvergoldung vor.",
+      "principle": "Die gestanzten Kontakte werden gerollt und partiell vergoldet. Bandware läuft in die automatisierte Crimpstation, Einzelkontakte sind für manuelle Konfektionierung vorgesehen.",
+      "novelty": "Die Änderung betrifft die selektive Vergoldung der gestanzten und gerollten Ausführung. Ein früherer Katalog führt bereits CK1,6-Bandware und gedrehte Goldkontakte.",
+      "specifications": "Der ältere Katalog weist 1,6 mm Kontaktdurchmesser aus. Der Hersteller nennt die Kompatibilität mit HEAVYCON-Einsätzen und Modulen, aber keine neuen Artikelnummern, Schichtdicken oder Goldmengen.",
+      "advantages": "Selektive Beschichtung kann den Goldverbrauch senken. Bandware lässt sich automatisiert zuführen.",
+      "limitations": "Vergleichsmessungen zur Korrosionsbeständigkeit und die genauen Leiterquerschnittsfenster der neuen Varianten fehlen in der Meldung.",
+      "applications": "Automatisierte Kabelkonfektion und Feldmontage für schwere Industriesteckverbinder.",
+      "assessment": "Für konkrete Artikelnummern die lokale Schichtdicke, Kontaktwiderstand nach Steck- und Korrosionsprüfung, Auszugskraft und Bandzuführung vergleichen.",
+      "maturity": "Angekündigte Produktrevision. Genauer Liefertermin unbestätigt."
+    },
+    "en": {
+      "title": "Phoenix Contact adds selectively gold-plated HEAVYCON CK1,6 crimp contacts",
+      "summary": "The 24 September 2026 announcement details stamped and rolled CK1,6 contacts with revised partial gold plating.",
+      "principle": "The contacts are stamped, rolled and selectively gold-plated. Strip-fed parts serve automated crimping and loose parts serve manual assembly.",
+      "novelty": "The change concerns the selective gold finish on the stamped and rolled offering. An earlier catalogue already lists CK1,6 on strip and turned gold contacts.",
+      "specifications": "The earlier catalogue lists a 1.6 mm contact diameter. The announcement states compatibility with HEAVYCON inserts and modules and does not specify the new part numbers, thickness or gold savings.",
+      "advantages": "Selective plating can reduce gold consumption. Strip delivery enables automated feeding.",
+      "limitations": "The release provides no comparative corrosion data or exact conductor cross-section windows for the new variants.",
+      "applications": "Automated harness manufacture and field assembly for heavy-duty industrial connectors.",
+      "assessment": "For specific parts, compare local coating thickness, contact resistance after mating and corrosion tests, crimp pull force and strip feeding.",
+      "maturity": "Announced revision. Exact first shipment date unconfirmed."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.phoenixcontact.com/de-de/events-und-news/news/neue-teilvergoldete-crimpkontakte-fuer-schwere-steckverbinder-mehr-effizienz-fuer-automatisierte-fertigungsprozesse",
+        "de": "Datierte Originalmeldung zum CK1,6",
+        "en": "Dated CK1,6 manufacturer announcement"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.phoenixcontact.com/en-ca/events-and-news/news/new-partially-gold-plated-crimp-contacts-for-heavy-duty-connectors-greater-efficiency-for-automated-manufacturing-processes",
+        "de": "Englische Herstellermeldung",
+        "en": "English manufacturer release"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://assets.phoenixcontact.com/file/8588d38c-d47a-40b7-8f2c-e6da6dc12188/media/original?US_HEAVYCON-brochure_20250318_1258364-03.pdf=#page=59",
+        "de": "Älterer Katalog mit CK1,6-Bandware und gedrehten vergoldeten Kontakten",
+        "en": "Earlier catalogue with CK1,6 strip and turned gold-plated contacts"
+      },
+      {
+        "kind": "image",
+        "url": "https://caas.phoenixcontact.com/caas/v1/stable/media/1300648/full/b500?format=jpg",
+        "de": "Originalfoto der teilvergoldeten Kontakte",
+        "en": "Original photograph of the partially plated contacts"
       }
     ]
   }
