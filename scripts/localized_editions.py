@@ -12,10 +12,10 @@ CURATOR = "Amir Mobasheraghdam"
 EDITIONS = {
     "de": "Deutsch", "en": "English", "zh-Hans": "简体中文", "ja": "日本語",
     "ko": "한국어", "fr": "Français", "it": "Italiano", "es": "Español",
-    "ru": "Русский", "pt": "Português", "tr": "Türkçe", "fa": "فارسی", "he": "עברית",
+    "ru": "Русский", "pt": "Português", "tr": "Türkçe", "fa": "فارسی",
 }
 FULL_EDITIONS = ("de", "en")
-RTL = {"fa", "he"}
+RTL = {"fa"}
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 CSP = (
     "default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; "
@@ -149,7 +149,7 @@ def render_locale(code, locale, catalogue, destination, release):
 
 
 def generate_localized_editions(root, destination, articles, *, release):
-    """Write the 11 summary editions and return the generated homepage routes."""
+    """Write the 10 summary editions and return the generated homepage routes."""
     data = root / "research" / "locale_editions.json"
     locales = json.loads(data.read_text(encoding="utf-8"))
     expected = set(EDITIONS) - set(FULL_EDITIONS)
