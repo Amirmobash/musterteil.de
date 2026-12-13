@@ -25,3 +25,6 @@ Record search date/time, language, countries, source family, exact query, window
 
 ## Publication
 Maintain DE/EN full articles and localized public summaries for the other 11 language editions; progressively generate complete translations when verified and approved, keeping same stable article IDs, links and factual metadata. Do not publish private Persian reports. No machine-translation widgets, tracking, cookies, registration or sales. Use real local images only when rights established; links below images. Update language navigation and hreflang only for equivalent versions, canonical and sitemap for released pages. Verify Hebrew/Persian RTL and all 13 scripts. Never deploy past the AGENTS.md legal/editorial gate.
+
+## Public language policy
+Publish only de, en, zh-Hans, ja, ko, fr, it, es, ru, pt, tr, fa (12 website editions). No public Hebrew pages, language selectors or SEO entries. Retain all worldwide source research, including Hebrew-language sources. This overrides earlier public translation targets; Persian remains RTL.

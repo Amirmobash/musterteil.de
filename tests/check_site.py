@@ -134,6 +134,7 @@ def internal_target(root, page, url):
 def verify(root, release):
     pages = {path: Page(path) for path in root.rglob("*.html")}
     assert pages and root / "index.html" in pages and root / "en" / "index.html" in pages
+    assert not (root / "he").exists(), "Removed public edition must not be generated"
     legal_pages = {route: pages[legal_path(root, route)] for route in LEGAL_ROUTES}
     protected = set().union(*(p.mail_links for p in legal_pages.values()))
     for page in legal_pages.values():
@@ -228,7 +229,7 @@ def main():
     parser.add_argument("--release", action="store_true")
     args = parser.parse_args()
     pages, articles = verify(args.root.resolve(), args.release)
-    print(f"Validated {pages} pages, 13 language editions and {articles} bilingual article pairs, including legal isolation and crawl rules.")
+    print(f"Validated {pages} pages, 12 language editions and {articles} bilingual article pairs, including legal isolation and crawl rules.")
 
 
 if __name__ == "__main__":

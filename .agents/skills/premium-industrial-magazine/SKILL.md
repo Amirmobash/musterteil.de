@@ -26,3 +26,6 @@ White surfaces, accessible dark text and orange accents (#f36c18 decorative, #ad
 
 ## Acceptance and legal gate
 Run stage_site.py and check_site.py, browser tests at desktop/tablet/mobile, no cookies/storage/tracking requests, check actual links and images. Measure image coverage, full translation coverage (per article x language), technical section completeness, actual source availability and duplicate rates; never declare success on superficial file counts. Maintain GDPR/DDG/MStV/UrhG checks, actual legal notices, privacy and AI disclosure, source attribution, rights and true dates. Historical technology dates are distinct from actual article publication dates. No additional payment. Publish only verified approved changes; preserve rollback. If a legal or source blocker exists, keep the previous working site and report it, while continuing feasible work.
+
+## Public language policy
+Publish only de, en, zh-Hans, ja, ko, fr, it, es, ru, pt, tr, fa (12 website editions). No public Hebrew pages, language selectors or SEO entries. Retain all worldwide source research, including Hebrew-language sources. This overrides earlier public translation targets; Persian remains RTL.
