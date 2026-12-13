@@ -64,3 +64,23 @@ footer{background:#fafafa;border-top:2px solid var(--orange)}
 .topics a:hover,.topics a[aria-current]{border-color:var(--orange);color:var(--accent);background:var(--soft)}
 @media(max-width:700px){.top{min-height:68px}.profile-item{grid-template-columns:1fr}.profile-detail{border-inline-start:0;border-top:1px solid var(--line)}.navline a{padding:.45rem 0}.manufacturer-directory{gap:.9rem}.hero{margin:1.2rem 0}.feature .evidence-image img{max-height:20rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* White/orange editorial navigation and visible original evidence. */
+:root{--accent:#a83d00;--orange:#f36c18;--paper:#fff;--bg:#fff;--ink:#17212b;--soft:#fff6ee}
+.masthead,header{background:#fff;color:var(--ink);border-top:5px solid var(--orange)}
+.top{border-top:0}.navline{border-bottom:3px solid var(--orange)}
+.article-languages{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.1rem auto .5rem;max-width:864px}
+.article-languages a,.article-languages span{display:inline-block;padding:.32rem .62rem;border:1px solid #e8dfd8;border-radius:4px;color:var(--ink);font-size:.82rem;text-decoration:none}
+.article-languages a[aria-current],.article-languages a:hover{background:#fff1e5;border-color:#c94c08;color:#a83d00}
+.article-languages span{color:#626b73;background:#f6f7f8;border-style:dashed}
+.translation-note{max-width:864px;margin:.2rem auto;font-size:.81rem;color:#505b65}
+.source-highlight{margin:1.3rem 0;border:1px solid #f0cdb5;border-inline-start:5px solid var(--orange);background:var(--soft);padding:1rem 1.1rem;border-radius:5px}
+.source-highlight h2{margin:0 0 .7rem;font-size:1.18rem;letter-spacing:0}
+.source-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:.75rem}
+.source-actions a{background:#fff;border:1px solid #d88a59;border-radius:4px;padding:.55rem .75rem;font-weight:650;overflow-wrap:anywhere;max-width:100%}
+.source-highlight .image-note{background:#fff;border-inline-start:0;padding:.6rem .7rem;margin:.5rem 0}
+.source-more{margin:.5rem 0 0;font-size:.9rem}
+.about-link{margin:1rem 0;text-align:end;font-weight:700}
+.about-profile li{margin:.8rem 0;overflow-wrap:anywhere}
+.about-profile .lead{color:var(--accent)}
+@media(max-width:600px){.source-highlight{padding:.75rem}.source-actions{display:grid}.article-languages{gap:.3rem}.article-languages a,.article-languages span{font-size:.8rem;padding:.28rem .48rem}}

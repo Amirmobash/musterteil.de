@@ -1,0 +1,98 @@
+"""Render source-first full articles from approved catalogue and localized records."""
+import json
+import re
+from html import escape
+from urllib.parse import urlsplit
+from release_gate import article_hash
+
+DOMAIN = "https://musterteil.de"
+def esc(value):
+    return escape(str(value), quote=True)
+
+def route(lang, segment=""):
+    return "/" + ("" if lang == "de" else lang + "/") + (segment + "/" if segment else "")
+
+def ext(url, label):
+    p = urlsplit(url)
+    if p.scheme != "https" or not p.hostname or p.username is not None:
+        raise ValueError("Invalid source URL")
+    return f'<a href="{esc(url)}" rel="noopener noreferrer" referrerpolicy="no-referrer">{esc(label)}</a>'
+
+def render(template, data, item, lang, langs, release):
+    ui, keys, names = data["ui"][lang], data["keys"], data["names"]
+    entry = data["articles"].get(item["slug"], {})
+    fallback = lang not in {"de", "en"}
+    base = "de" if lang == "de" else "en"
+    prose = entry["versions"][lang] if fallback else item[lang]
+    if not all(isinstance(prose.get(k), str) and prose[k].strip() for k in keys):
+        raise ValueError("Incomplete article translation")
+    segment = "articles/" + item["slug"]
+    here, other = route(lang, segment), "en" if lang == "de" else "de"
+    labels = entry.get("source_labels", {}).get(lang, [ui[24],ui[25]]) if fallback else [s[lang] for s in item["sources"]]
+    if len(labels) != len(item["sources"]):
+        raise ValueError("Missing localized source labels")
+    switches = []
+    for code, name in names.items():
+        current = ' aria-current="page"' if code == lang else ""
+        switches.append(f'<a href="{route(code, segment)}" lang="{code}" hreflang="{code}"{current}>{esc(name)}</a>' if code in langs else f'<span lang="{code}" aria-disabled="true">{esc(name)}</span>')
+    note = f'<p class="translation-note">{esc(ui[10])}</p>' if len(langs)<len(names) else ""
+    nav = f'<nav class="article-languages" aria-label="{esc(ui[9])}">{"".join(switches)}</nav>{note}'
+    alts = "\n".join(f'<link rel="alternate" hreflang="{code}" href="{DOMAIN}{route(code, segment)}">' for code in langs) + f'\n<link rel="alternate" hreflang="x-default" href="{DOMAIN}{route("de", segment)}">'
+    prim = [(s,i) for i,s in enumerate(item["sources"]) if s["kind"] not in {"linkedin","secondary","image","drawing","video"}][:2]
+    first = "".join(ext(s["url"],labels[i]) for s,i in prim)
+    image_note = f'<p class="image-note">{esc(ui[8])}</p>' if not item.get("image") else ""
+    related = f'<p>{ext(entry["related_visual_url"],ui[23])}</p>' if entry.get("related_visual_url") else ""
+    panel = f'<aside class="source-highlight"><h2>{esc(ui[7])}</h2><div class="source-actions">{first}</div>{image_note}{related}<p class="source-more"><a href="#original-sources">{esc(ui[7])} ↓</a></p></aside>'
+    facts = ""
+    for i,k in enumerate(("published_at","source_date","event_date","discovered_at")):
+        if item.get(k):
+            prop = ' itemprop="datePublished"' if k=="published_at" else ""
+            facts += f'<div><dt>{esc(ui[17+i])}</dt><dd><time datetime="{esc(item[k])}"{prop}>{esc(item[k])}</time></dd></div>'
+    for k,h in data["date_extras"].get(lang,{}).items():
+        if k in item:
+            value = f'<time datetime="{esc(item[k])}">{esc(item[k])}</time>' if item.get(k) else esc(ui[22])
+            facts += f'<div><dt>{esc(h)}</dt><dd>{value}</dd></div>'
+    if item.get("model"):
+        facts += f'<div><dt>{esc(ui[21])}</dt><dd>{esc(item["model"])}</dd></div>'
+    if item.get("patent"):
+        facts += f'<div><dt>Patent</dt><dd>{esc(item["patent"])}</dd></div>'
+    media = ([item["image"]] if item.get("image") else []) + item.get("figures",[])
+    images = ""
+    for i,im in enumerate(media):
+        alt = im.get(lang) if not fallback else entry.get("image_alt",{}).get(lang,[])[i]
+        if not alt:
+            raise ValueError("Missing localized image caption")
+        load = ' loading="lazy"' if i else ""
+        rights = " · " + ext(im["rights_url"], "Nutzungsrechte" if lang=="de" else "Reuse rights" if lang=="en" else im["rights"]) if im.get("rights_url") else ""
+        images += f'<figure class="evidence-image"><img src="/{esc(im["path"])}" alt="{esc(alt)}"{load}><figcaption>{ext(im["source_url"],im["credit"])}{rights}</figcaption></figure>'
+    sections = "".join(f'<section><h2>{esc(ui[i])}</h2><p>{esc(prose[k])}</p></section>' for i,k in enumerate(keys[2:9]))
+    social = f'<meta property="article:published_time" content="{esc(item["published_at"])}">' if release else ""
+    if release and item.get("image"):
+        social += f'\n<meta property="og:image" content="{DOMAIN}/{esc(item["image"]["path"])}">'
+    suffix = " (EN)" if fallback else ""
+    links = "".join(f'<a href="{route(base,s)}">{esc(n)}{suffix}</a>' for s,n in data["header_nav"][base])
+    legal_base = "de" if fallback else base
+    legal_suffix = " (DE)" if fallback else ""
+    vals = {"LANG":lang,"DIR":"rtl" if lang in {"fa","he"} else "ltr","ROBOTS":"index,follow" if release else "noindex,nofollow","TITLE":esc(prose["title"]),"SUMMARY":esc(prose["summary"]),"ROUTE":here,"ALTERNATES":alts,"SOCIAL":social,"HOME":route(lang),"OTHER":route(other,segment),"OTHER_LANG":other,"OTHER_NAME":other.upper(),"HOME_LABEL":esc(ui[14]),"HEADER_NAV":links,"ABOUT_ROUTE":route(base,"editorial"),"ABOUT":esc(ui[11])+suffix,"LANG_NAV":nav,"MATURITY":esc(prose["maturity"]),"ORG":esc(item["organization"]),"CREDIT":esc(ui[12]),"AI":esc(ui[13]),"PANEL":panel,"FACTS":facts,"IMAGES":images,"SECTIONS":sections,"SOURCE_TITLE":esc(ui[7]),"SOURCES":"".join(f'<li>{ext(s["url"],label)}</li>' for s,label in zip(item["sources"],labels)),"LEGAL_ROUTE":route(legal_base,"impressum"),"PRIVACY_ROUTE":route(legal_base,"privacy"),"LEGAL":esc(ui[15])+legal_suffix,"PRIVACY":esc(ui[16])+legal_suffix}
+    return re.sub(r'\[\[([A-Z_]+)\]\]',lambda m:vals[m.group(1)],template)
+
+def enhance_articles(root, destination, articles, release):
+    data = json.loads((root / "content/article_locales.json").read_text(encoding="utf-8"))
+    template = (root / "templates/article.html").read_text(encoding="utf-8")
+    new_routes = set()
+    for item in articles:
+        if not item.get("sources"):
+            continue
+        slug = item["slug"]
+        entry = data["articles"].get(slug)
+        if entry and entry["source_sha256"] != article_hash(item):
+            raise ValueError("Translation source changed: "+slug)
+        versions = entry["versions"] if entry else {}
+        langs = [l for l in data["names"] if l in {"de","en"} or l in versions]
+        for lang in langs:
+            here = route(lang,"articles/"+slug)
+            target = destination / here.strip("/") / "index.html"
+            target.parent.mkdir(parents=True,exist_ok=True)
+            target.write_text(render(template,data,item,lang,langs,release),encoding="utf-8")
+            new_routes.add(here)
+    return new_routes

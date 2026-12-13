@@ -17,6 +17,7 @@ from xml.etree import ElementTree as ET
 
 from localized_editions import edition_alternates, edition_navigation, generate_localized_editions
 from release_gate import LEGAL_ROUTES, legal_path
+from article_enhancements import enhance_articles
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -609,6 +610,7 @@ class Magazine:
                 self.write_article(item, lang)
             self.feed(lang)
         self.routes.update(generate_localized_editions(ROOT, self.path, self.articles, release=bool(self.release)))
+        self.routes.update(enhance_articles(ROOT, self.path, self.articles, bool(self.release)))
         sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
         published = {path_for(lang, f'articles/{item["slug"]}'): item["published_at"]
                      for lang in ("de", "en") for item in self.articles} if self.release else {}

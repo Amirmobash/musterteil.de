@@ -156,6 +156,15 @@ def verify(root, release):
             assert page.alternates == home_alternates, path
             if page.lang in RTL:
                 assert page.direction == "rtl", path
+        elif re.fullmatch(r"/(?:[^/]+/)?articles/[^/]+/", original):
+            slug = original.rstrip("/").split("/")[-1]
+            segment = "articles/" + slug
+            assert page.lang in EDITIONS and original == edition_path(page.lang, segment), path
+            expected = {code: DOMAIN + edition_path(code, segment) for code in EDITIONS if root / edition_path(code, segment).strip("/") / "index.html" in pages}
+            expected["x-default"] = DOMAIN + edition_path("de", segment)
+            assert page.alternates == expected, path
+            if page.lang in RTL:
+                assert page.direction == "rtl", path
         else:
             de = "/" + original.removeprefix("/en/") if original.startswith("/en/") else original
             en = "/en" + de
@@ -184,7 +193,11 @@ def verify(root, release):
     substantive = catalogue if not release else [entry for entry in catalogue if (root / "articles" / entry["slug"] / "index.html").exists()]
     assert substantive, "The magazine needs verified catalogue articles."
     for entry in substantive:
-        paths = [root / prefix / "articles" / entry["slug"] / "index.html" for prefix in ("", "en")]
+        paths = [root / edition_path(code, "articles/" + entry["slug"]).strip("/") / "index.html" for code in EDITIONS]
+        paths = [p for p in paths if p in pages]
+        assert len(paths) >= 2
+        for path in paths:
+            assert "source-highlight" in pages[path].html and "article-languages" in pages[path].html, path
         for path in paths:
             article = pages[path]
             assert {source["url"] for source in entry["sources"]}.issubset(article.sources), path
