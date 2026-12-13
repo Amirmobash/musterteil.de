@@ -95,4 +95,20 @@ def enhance_articles(root, destination, articles, release):
             target.parent.mkdir(parents=True,exist_ok=True)
             target.write_text(render(template,data,item,lang,langs,release),encoding="utf-8")
             new_routes.add(here)
+    profiles = json.loads((root / "content/about_editorial.json").read_text(encoding="utf-8"))
+    for lang, profile in profiles.items():
+        page = destination / route(lang, "editorial").strip("/") / "index.html"
+        html = page.read_text(encoding="utf-8")
+        title = "Über mich – Amir Mobasheraghdam" if lang == "de" else "About me – Amir Mobasheraghdam"
+        html = re.sub(r'<article class="article">[\s\S]*?</article>', lambda _: profile, html, count=1)
+        html = re.sub(r'<title>[^<]*</title>', lambda _: f'<title>{esc(title)} · musterteil.de</title>', html, count=1)
+        for key in ('name="description"', 'property="og:title"', 'property="og:description"'):
+            html = re.sub(r'(<meta ' + key + r' content=")[^"]*"', lambda m: m.group(1) + esc(title) + '"', html, count=1)
+        page.write_text(html, encoding="utf-8")
+        home = destination / route(lang).strip("/") / "index.html"
+        html = home.read_text(encoding="utf-8")
+        label = "Über mich" if lang == "de" else "About me"
+        profile_link = f'<p class="about-link"><a href="{route(lang,"editorial")}">{label}</a></p>'
+        html = html.replace('<main id="main" class="wrap">', '<main id="main" class="wrap">' + profile_link, 1)
+        home.write_text(html, encoding="utf-8")
     return new_routes
