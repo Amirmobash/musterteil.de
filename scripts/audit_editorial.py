@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from collections import Counter
 ROOT = Path(__file__).resolve().parents[1]
-LANGS = ("de", "en", "zh-Hans", "ja", "ko", "fr", "it", "es", "ru", "pt", "tr", "fa", "he")
+LANGS = ("de", "en", "zh-Hans", "ja", "ko", "fr", "it", "es", "ru", "pt", "tr", "fa")
 FIELDS = ("title", "summary", "principle", "novelty", "specifications", "advantages", "limitations", "applications", "assessment", "maturity")
 def main():
     rows = json.loads((ROOT / "content/articles.json").read_text(encoding="utf-8"))

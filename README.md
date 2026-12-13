@@ -1,6 +1,6 @@
 # musterteil.de | Industrial Innovation Radar
 
-German and English reporting on cables, connectors, energy chains and industrial production, with eleven further language editions. Research and curation by Amir Mobasheraghdam. The public catalogue contains AI-assisted editorial articles and their technical sources. The other editions retain their native archive summaries and link the full catalogue.
+German and English reporting on cables, connectors, energy chains and industrial production, with ten further language editions. Research and curation by Amir Mobasheraghdam. The public catalogue contains AI-assisted editorial articles and their technical sources. The other editions retain their native archive summaries and link the full catalogue.
 
 ## Build and preview
 
