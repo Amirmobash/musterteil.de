@@ -338,7 +338,7 @@ class Magazine:
         date_field = "published_at" if self.release else "source_date"
         dated = item.get(date_field)
         date_html = self.article_date(item, date_field, lang) if dated else ""
-        org = item["organization"]
+        org = organization_name(item["organization"])
         fields = {"category": item["category"], "country": item["country"], "organization": org,
                   "type": item["type"], "date": item.get("source_date") or ""}
         attributes = "" if featured else " data-article " + " ".join(
@@ -364,10 +364,11 @@ class Magazine:
         return f'<div class="grid">{"".join(self.card(item, lang) for item in items)}</div>'
 
     def search(self, items, lang):
+        organizations = {organization_name(item["organization"]) for item in items}
         filters = {
             "category": (("Technologie", "Technology"), {i["category"]: label(TAXONOMY, i["category"], lang) for i in items}),
             "country": (("Land", "Country"), {i["country"]: country_label(i["country"], lang) for i in items}),
-            "organization": (("Organisation", "Organization"), {i["organization"]: i["organization"] for i in items}),
+            "organization": (("Organisation", "Organization"), {name: name for name in organizations}),
             "type": (("Beitragsart", "Article type"), {i["type"]: label(TYPES, i["type"], lang) for i in items}),
         }
         controls = []

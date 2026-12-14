@@ -153,10 +153,11 @@ try {
     assert.match(await page.locator("article").innerText(), /Research and curation: Amir Mobasheraghdam/);
     await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Archive" }).click();
     assert.equal(new URL(page.url()).pathname, "/en/archive/");
-    const organization = "Rosenberger Hochfrequenztechnik";
+    const organization = "Rosenberger Hochfrequenztechnik GmbH & Co. KG";
     const archiveGfc = cards.filter({ has: page.locator(`a[href="/en${article}"]`) });
     const archiveExact = page.locator(`[data-article][data-organization="${organization}"]`);
     await page.locator('[data-filter=organization]').selectOption({ label: organization });
+    assert.equal(await page.locator('[data-filter=organization] option').filter({ hasText: /^Rosenberger/ }).count(), 1);
     assert(await archiveGfc.isVisible());
     assert.equal(await visibleCards.count(), await archiveExact.count());
     assert.deepEqual(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie]), [0, 0, ""]);
