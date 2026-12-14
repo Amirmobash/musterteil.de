@@ -1,0 +1,271 @@
+{
+  "rosenberger-gfc-expanded-beam-automotive": {
+    "source_sha256": "df40ab5dc84bc40a17c2243c7eaf0a7bfe3375d3e51dd137900809ac61be19c6",
+    "versions": {
+      "zh-Hans": {
+        "country_name": "德国",
+        "title": "Rosenberger GFC® 将扩束耦合用于车载光纤链路",
+        "summary": "该连接器扩大了对接界面的有效光学面积。Rosenberger 于 2026 年 10 月 1 日发布了专门的新闻稿。更早的 APXpress 联合白皮书已提及该系列。",
+        "maturity": "已公布的产品系统。首次交付日期尚未确认。",
+        "principle": "光学元件在光束跨过连接界面之前将其扩展，接收端光学元件再将光耦合进光纤。插合时光纤端面不接触。与物理接触式接口相比，同样大小的颗粒遮挡的有效面积比例更小。",
+        "novelty": "Rosenberger 将已有的扩束光学原理用于面向汽车线束和批量装配的连接系统。厂商展示了直式线缆插头、直式线缆耦合器和弯角 PCB 连接器。产品资料注明 PCB 版本集成了光电转换器。",
+        "specifications": "Rosenberger 宣称，在最长 40 m 的距离上速率超过 50 Gbit/s，并符合 IEEE 802.3cz。该标准规定的是 2.5 至 50 Gbit/s 的车载以太网 PHY，应分别评估这两项声明。厂商列出使用 850 和 980 nm 的 OM3、OM4 多模光纤，并报告通过亚利桑那试验粉尘和水试验。",
+        "advantages": "厂商认为，更大的有效面积使连接器对粉尘和错位不那么敏感。无接触耦合保护光纤端面。光纤链路本身不受电磁感应干扰。",
+        "limitations": "所引厂商资料没有给出速率、距离、波长和连接点数量的完整试验矩阵。未找到污染后和反复插拔后的公开插入损耗数据。应用时仍需匹配的光收发器和链路预算。",
+        "applications": "车内中央计算单元与区域控制器间的骨干链路、高分辨率摄像头和显示设备，以及冗余数据链路。",
+        "assessment": "与物理接触式方案比较时，应测量规定粉尘暴露前后、反复插拔后以及存在横向或角度偏差时的插入损耗。在线束自动化生产中，应检查光学对准、清洁度，并进行产线末端光学检测。"
+      },
+      "ja": {
+        "country_name": "ドイツ",
+        "title": "Rosenberger GFC®：車載光ファイバーに拡大ビーム結合を適用",
+        "summary": "この車載コネクタは、嵌合界面の光学的な有効面積を広げる。Rosenberger は2026年10月1日に専用のプレスリリースを公開した。それ以前の共同 APXpress ホワイトペーパーにも、この製品群の記載がある。",
+        "maturity": "発表済みの製品システム。初回出荷日は未確認。",
+        "principle": "光学素子が接続界面の手前でビームを拡大し、受光側の光学素子がビームを再びファイバーに結合する。嵌合時にファイバー端面は接触しない。物理接触型の界面と比べ、同じ大きさの粒子が遮る有効面積の割合が小さくなる。",
+        "novelty": "Rosenberger は既存の拡大ビーム光学を、車載ワイヤーハーネスと量産組立向けの接続システムに適用した。同社はストレート型ケーブルプラグ、ストレート型ケーブルカプラー、アングル型基板コネクタを示している。製品資料によると、基板型には光電変換器が組み込まれている。",
+        "specifications": "Rosenberger は最長40 mで50 Gbit/s超の伝送と IEEE 802.3cz への適合を主張する。同規格が規定する車載 Ethernet PHY は2.5〜50 Gbit/sであり、両者は個別に評価する必要がある。同社は波長850 nmおよび980 nmの OM3、OM4 マルチモードファイバーを挙げ、Arizona Dust 試験と水試験に合格したと報告している。",
+        "advantages": "メーカーによると、有効面積の拡大により、粉塵や位置ずれの影響を受けにくくなる。非接触結合はファイバー端面を保護し、光ファイバー区間自体は電磁誘導ノイズの影響を受けない。",
+        "limitations": "引用したメーカー資料には、速度、距離、波長、接続点数を組み合わせた完全な試験マトリクスがない。汚染後と繰り返し嵌合後の公開挿入損失データも確認できなかった。適切なトランシーバーと光リンクバジェットが必要となる。",
+        "applications": "車載の中央コンピューターとゾーンコントローラー間のバックボーン、高解像度カメラとディスプレイ、冗長通信経路。",
+        "assessment": "物理接触型と比較するには、規定の粉塵暴露の前後、繰り返し嵌合後、横ずれと角度ずれの条件で挿入損失を測定する。ハーネス自動生産では、芯合わせ、光学面の清浄度、工程末端での光学検査を確認する。"
+      },
+      "ko": {
+        "country_name": "독일",
+        "title": "Rosenberger GFC®, 차량 광섬유 링크에 확장 빔 결합 적용",
+        "summary": "이 차량용 커넥터는 결합면에서 광학적으로 유효한 면적을 넓힌다. Rosenberger는 2026년 10월 1일 별도의 보도자료를 발표했다. 그보다 앞선 공동 APXpress 백서에도 이 제품군이 언급된다.",
+        "maturity": "발표된 제품 시스템. 최초 출하일은 확인되지 않았다.",
+        "principle": "광학 소자가 접속면을 통과하기 전에 광빔을 확장하고, 수신 측 광학계가 다시 광섬유에 결합한다. 결합 시 광섬유 단면끼리 닿지 않는다. 물리 접촉형 접속면보다 같은 크기의 입자가 가리는 유효 면적 비율이 작다.",
+        "novelty": "Rosenberger는 기존 확장 빔 광학을 차량용 와이어 하니스와 양산 조립에 맞춘 커넥터 시스템에 적용했다. 직선형 케이블 플러그, 직선형 케이블 커플러와 앵글형 PCB 커넥터를 공개했다. 제품 자료에 따르면 PCB 버전은 전기광학 변환기를 내장한다.",
+        "specifications": "Rosenberger는 최대 40 m에서 50 Gbit/s 초과 전송과 IEEE 802.3cz 적합성을 주장한다. 표준이 정하는 차량용 이더넷 PHY는 2.5~50 Gbit/s이므로 두 주장은 별도로 평가해야 한다. 제조사는 850 및 980 nm용 OM3·OM4 다중모드 광섬유를 제시하고 Arizona 분진 시험과 물 시험을 통과했다고 밝혔다.",
+        "advantages": "제조사는 넓어진 유효 면적이 분진과 정렬 오차에 대한 민감도를 낮춘다고 설명한다. 비접촉 결합은 광섬유 단면을 보호한다. 광섬유 링크 자체는 전자기 유도 잡음의 영향을 받지 않는다.",
+        "limitations": "인용한 제조사 자료에는 전송률, 거리, 파장과 접속점 수를 모두 조합한 시험표가 없다. 오염과 반복 결합 후의 공개 삽입 손실 데이터도 확인하지 못했다. 적절한 광 송수신기와 링크 버짓은 여전히 필요하다.",
+        "applications": "차량 중앙 컴퓨팅 장치와 존 컨트롤러 사이의 백본, 고해상도 카메라와 디스플레이, 차량 내 이중화 데이터 경로.",
+        "assessment": "물리 접촉 방식과 비교할 때는 정해진 분진 노출 전후, 반복 결합 후, 그리고 가로 및 각도 오정렬 조건에서 삽입 손실을 측정한다. 하니스 자동 생산에서는 중심 정렬, 광학면의 청정도와 생산라인 종단 광학 검사를 확인한다."
+      },
+      "fr": {
+        "country_name": "Allemagne",
+        "title": "Rosenberger GFC® applique le couplage à faisceau élargi aux liaisons optiques automobiles",
+        "summary": "Ce connecteur automobile augmente la surface optique utile au plan d’accouplement. Rosenberger a publié un communiqué dédié le 1er octobre 2026. Le livre blanc collaboratif APXpress mentionnait déjà cette gamme.",
+        "maturity": "Système annoncé. La date de première livraison reste à confirmer.",
+        "principle": "Une optique élargit le faisceau avant la traversée de l’interface. L’optique réceptrice le recouple dans la fibre. Les faces d’extrémité des fibres ne se touchent pas. Une particule masque donc une fraction plus faible de la surface utile que dans une interface à contact physique.",
+        "novelty": "Rosenberger adapte un principe optique éprouvé à un système de connexion conçu pour les faisceaux de câbles automobiles et l’assemblage en série. Il présente une fiche droite, un coupleur droit pour câble et un connecteur coudé pour circuit imprimé. Sa fiche indique que la variante sur carte intègre un convertisseur électro-optique.",
+        "specifications": "Rosenberger annonce plus de 50 Gbit/s sur une distance allant jusqu’à 40 m et revendique la conformité à IEEE 802.3cz. Cette norme définit des PHY Ethernet automobiles allant de 2,5 à 50 Gbit/s. Ces deux affirmations s’évaluent séparément. Le fabricant indique des fibres multimodes OM3 et OM4 à 850 et 980 nm et rapporte avoir réussi les essais à la poussière d’Arizona et à l’eau.",
+        "advantages": "Selon Rosenberger, la surface utile accrue réduit la sensibilité à la poussière et au désalignement. Le couplage sans contact protège les faces des fibres. La liaison dans la fibre est insensible au couplage électromagnétique parasite.",
+        "limitations": "Les documents du fabricant ne publient pas une matrice complète combinant débit, distance, longueur d’onde et nombre de connexions. Les données publiques de perte d’insertion après contamination et cycles de connexion n’ont pas été trouvées. L’interface nécessite des émetteurs-récepteurs compatibles et un bilan de liaison.",
+        "applications": "Liaisons dorsales entre calculateurs centraux et contrôleurs de zone, caméras et écrans haute résolution, ainsi que liaisons redondantes à bord des véhicules.",
+        "assessment": "Pour comparer avec le contact physique, mesurer la perte d’insertion avant et après une exposition maîtrisée à la poussière, après des accouplements répétés et sous désalignement latéral et angulaire. En fabrication automatisée de faisceaux, vérifier le centrage, la propreté des optiques et le contrôle optique en fin de ligne."
+      },
+      "it": {
+        "country_name": "Germania",
+        "title": "Rosenberger GFC® porta l’accoppiamento a fascio espanso nei collegamenti ottici automobilistici",
+        "summary": "Il connettore automobilistico aumenta l’area ottica efficace all’interfaccia di accoppiamento. Rosenberger ha pubblicato un comunicato dedicato il 1º ottobre 2026. Il precedente white paper congiunto APXpress menzionava già questa famiglia di prodotti.",
+        "maturity": "Sistema annunciato. Data della prima consegna non confermata.",
+        "principle": "L’ottica espande il fascio prima di attraversare l’interfaccia. L’ottica ricevente lo accoppia di nuovo nella fibra. Le estremità delle fibre non si toccano all’inserimento. A parità di diametro, un granello oscura quindi una frazione minore dell’area efficace rispetto a un’interfaccia a contatto fisico.",
+        "novelty": "Rosenberger adatta il noto principio del fascio espanso a un sistema per cablaggi automobilistici e assemblaggio in serie. Presenta una spina rettilinea e un giunto rettilineo per cavo, oltre a un connettore angolato per PCB. La scheda del prodotto indica che il modello per PCB integra un convertitore elettro-ottico.",
+        "specifications": "Rosenberger dichiara oltre 50 Gbit/s su distanze fino a 40 m e rivendica la conformità a IEEE 802.3cz. Lo standard specifica PHY Ethernet automotive da 2,5 a 50 Gbit/s: i due dati vanno valutati separatamente. Il produttore indica fibre multimodali OM3 e OM4 a 850 e 980 nm e riferisce il superamento delle prove con polvere dell’Arizona e acqua.",
+        "advantages": "Il produttore attribuisce alla maggiore area efficace una ridotta sensibilità alla polvere e al disallineamento. L’accoppiamento senza contatto protegge le estremità delle fibre. Il collegamento in fibra non è soggetto a interferenze elettromagnetiche accoppiate lungo la fibra.",
+        "limitations": "Le fonti del produttore non pubblicano una matrice completa di velocità, distanza, lunghezza d’onda e numero di connessioni. Non sono stati individuati dati pubblici sulle perdite di inserzione dopo contaminazione e cicli di connessione. Servono ricetrasmettitori adeguati e un bilancio ottico del collegamento.",
+        "applications": "Collegamenti dorsali tra unità di calcolo centrali e controllori di zona, telecamere e schermi ad alta risoluzione e percorsi dati ridondanti nel veicolo.",
+        "assessment": "Per il confronto con un connettore a contatto fisico, misurare la perdita di inserzione prima e dopo l’esposizione controllata a polvere, dopo inserzioni ripetute e in presenza di disallineamento laterale e angolare. Per automatizzare la fabbricazione del cablaggio, verificare centraggio, pulizia delle ottiche e controllo ottico a fine linea."
+      },
+      "es": {
+        "country_name": "Alemania",
+        "title": "Rosenberger GFC® lleva el acoplamiento por haz expandido a la fibra óptica en vehículos",
+        "summary": "El conector de automoción amplía la superficie óptica efectiva en la interfaz de acoplamiento. Rosenberger publicó un comunicado específico el 1 de octubre de 2026. El documento técnico conjunto APXpress, anterior al comunicado, ya menciona esta familia.",
+        "maturity": "Sistema anunciado. La fecha del primer envío no se ha confirmado.",
+        "principle": "La óptica amplía el haz antes de que atraviese la interfaz. La óptica receptora vuelve a acoplar la luz a la fibra. Los extremos de las fibras no se tocan al conectar. Una partícula del mismo tamaño tapa una proporción menor de la superficie efectiva que en una interfaz de contacto físico.",
+        "novelty": "Rosenberger aplica un principio óptico conocido a un sistema de conexión concebido para mazos de cables de vehículos y montaje en serie. Presenta una clavija recta para cable, un acoplador recto para cable y un conector acodado para PCB. El folleto identifica un convertidor electroóptico integrado en la versión para PCB.",
+        "specifications": "Rosenberger declara más de 50 Gbit/s a distancias de hasta 40 m y afirma cumplir IEEE 802.3cz. La norma especifica PHY de Ethernet para automoción de 2,5 a 50 Gbit/s. Son dos afirmaciones que deben evaluarse por separado. El fabricante indica fibras multimodo OM3 y OM4 a 850 y 980 nm e informa de que superó las pruebas con polvo de Arizona y agua.",
+        "advantages": "Según el fabricante, la mayor superficie efectiva reduce la sensibilidad al polvo y a la desalineación. El acoplamiento sin contacto protege los extremos de las fibras. El enlace por fibra en sí es inmune a las interferencias electromagnéticas acopladas.",
+        "limitations": "Las fuentes del fabricante no presentan una matriz completa de ensayos de velocidad, distancia, longitud de onda y número de uniones. No se hallaron datos públicos de pérdidas de inserción tras contaminación y ciclos de acoplamiento. Se necesitan transceptores compatibles y un presupuesto óptico de enlace.",
+        "applications": "Enlaces troncales entre unidades de cómputo centrales y controladores zonales, cámaras y pantallas de alta resolución y rutas de datos redundantes en vehículos.",
+        "assessment": "Para comparar con contacto físico, medir la pérdida de inserción antes y después de una exposición controlada al polvo, después de varios ciclos de acoplamiento y bajo desalineación lateral y angular. En la fabricación automatizada de mazos, verificar centrado, limpieza óptica y prueba óptica al final de línea."
+      },
+      "ru": {
+        "country_name": "Германия",
+        "title": "Rosenberger GFC® применяет оптическое соединение с расширенным лучом в автомобилях",
+        "summary": "Автомобильный разъём увеличивает эффективную оптическую площадь в плоскости сопряжения. Rosenberger выпустила отдельный пресс-релиз 1 октября 2026 года. Семейство уже упоминалось в более раннем совместном техническом документе APXpress.",
+        "maturity": "Система анонсирована. Дата первой поставки не подтверждена.",
+        "principle": "Оптика расширяет световой пучок перед прохождением плоскости соединения. Приёмная оптика вновь вводит его в волокно. Торцы волокон при сопряжении не соприкасаются. Частица одного и того же размера перекрывает меньшую долю эффективной площади, чем в разъёме с физическим контактом волокон.",
+        "novelty": "Rosenberger применила известный принцип расширенного луча в разъёмной системе для автомобильных жгутов и серийной сборки. Представлены прямой кабельный штекер, прямая кабельная муфта и угловой разъём для печатной платы. Согласно листовке производителя, вариант для печатной платы оснащён встроенным электрооптическим преобразователем.",
+        "specifications": "Rosenberger заявляет скорость свыше 50 Gbit/s на расстоянии до 40 m и соответствие IEEE 802.3cz. Стандарт определяет автомобильные физические уровни Ethernet PHY от 2,5 до 50 Gbit/s, поэтому заявления следует оценивать отдельно. Производитель указывает многомодовые волокна OM3 и OM4 на 850 и 980 nm и сообщает об успешных испытаниях с пылью Arizona Dust и водой.",
+        "advantages": "По данным производителя, увеличение эффективной площади снижает чувствительность к пыли и нарушению центровки. Бесконтактное сопряжение защищает торцы волокон. В самом волоконном тракте электромагнитные наводки не возникают.",
+        "limitations": "В процитированных источниках нет полной матрицы испытаний по скорости, расстоянию, длине волны и количеству соединений. Открытых данных о вносимых потерях после загрязнения и циклов соединения не найдено. Для интерфейса необходимы подходящие оптические трансиверы и расчёт энергетического бюджета линии.",
+        "applications": "Магистрали между центральными вычислителями и зональными контроллерами, камеры и дисплеи высокого разрешения, резервные бортовые каналы передачи данных.",
+        "assessment": "Для сравнения с разъёмом с физическим контактом измерять вносимые потери до и после контролируемого воздействия пыли, после повторных соединений, при поперечном и угловом смещении. Для автоматизированной сборки жгутов проверять центровку, чистоту оптики и оптические параметры на выходе линии."
+      },
+      "pt": {
+        "country_name": "Alemanha",
+        "title": "Rosenberger GFC® leva o acoplamento por feixe expandido à fibra óptica automotiva",
+        "summary": "O conector automotivo aumenta a área óptica efetiva no plano de acoplamento. A Rosenberger publicou um comunicado específico em 1º de outubro de 2026. O documento técnico conjunto APXpress, anterior ao comunicado, já mencionava esta família.",
+        "maturity": "Sistema anunciado. A data da primeira entrega não foi confirmada.",
+        "principle": "A óptica expande o feixe antes da passagem pela interface. A óptica receptora acopla a luz novamente à fibra. As faces das fibras não entram em contato na conexão. Uma partícula de mesmo tamanho encobre, portanto, uma fração menor da área efetiva do que em uma interface de contato físico.",
+        "novelty": "A Rosenberger adapta um princípio óptico conhecido a um sistema para chicotes veiculares e montagem em série. Apresenta um plugue reto, um acoplador reto para cabo e um conector angular para PCB. O folheto indica um conversor eletro-óptico integrado na versão para PCB.",
+        "specifications": "A Rosenberger declara mais de 50 Gbit/s em distâncias de até 40 m e afirma conformidade com a IEEE 802.3cz. A norma especifica PHYs Ethernet automotivos de 2,5 a 50 Gbit/s. As duas afirmações devem ser avaliadas separadamente. O fabricante indica fibras multimodo OM3 e OM4 a 850 e 980 nm e relata aprovação nos ensaios com poeira do Arizona e água.",
+        "advantages": "Segundo o fabricante, a maior área efetiva reduz a sensibilidade a poeira e desalinhamento. O acoplamento sem contato protege as faces das fibras. O enlace pela fibra em si é imune ao acoplamento eletromagnético parasita.",
+        "limitations": "Os documentos citados não publicam uma matriz de ensaios completa com taxa, distância, comprimento de onda e número de conexões. Não foram localizados dados públicos de perda de inserção após contaminação e ciclos de acoplamento. São necessários transceptores compatíveis e um orçamento de potência óptica.",
+        "applications": "Enlaces de backbone entre unidades de computação central e controladores zonais, câmeras e telas de alta resolução e enlaces de dados redundantes no veículo.",
+        "assessment": "Para comparar com o contato físico, medir a perda de inserção antes e depois de exposição controlada à poeira, após acoplamentos repetidos e com desalinhamento lateral e angular. Na montagem automatizada de chicotes, verificar centralização, limpeza das ópticas e ensaio óptico no fim da linha."
+      },
+      "tr": {
+        "country_name": "Almanya",
+        "title": "Rosenberger GFC® araç içi fiber bağlantılara genişletilmiş ışın kuplajı getiriyor",
+        "summary": "Araç konnektörü, eşleşme yüzeyindeki optik etkin alanı büyütüyor. Rosenberger bu konuda 1 Ekim 2026’da bir basın açıklaması yayımladı. Daha önceki ortak APXpress teknik raporunda da ürün ailesi yer alıyordu.",
+        "maturity": "Tanıtılmış ürün sistemi. İlk sevkiyat tarihi doğrulanmadı.",
+        "principle": "Optik elemanlar, ışını bağlantı arayüzünden geçmeden önce genişletir. Alıcı optik, ışını yeniden fibere kuplar. Eşleşme sırasında fiber uç yüzeyleri birbirine temas etmez. Aynı boyuttaki parçacık bu nedenle, fiziksel temaslı arayüze göre etkin alanın daha küçük bir bölümünü kapatır.",
+        "novelty": "Rosenberger, bilinen genişletilmiş ışın ilkesini araç kablo demetleri ve seri montaja yönelik bir sisteme uyarlıyor. Düz kablo fişi, düz kablo kuplörü ve açılı PCB konnektörü gösteriliyor. Teknik broşür PCB sürümünde entegre elektro-optik dönüştürücü bulunduğunu belirtiyor.",
+        "specifications": "Rosenberger, 40 m’ye kadar mesafede 50 Gbit/s üzeri hız ve IEEE 802.3cz uyumluluğu beyan ediyor. Standart, 2,5–50 Gbit/s hızlarında otomotiv Ethernet PHY birimlerini tanımlıyor. İki beyan ayrı değerlendirilmelidir. Üretici 850 ve 980 nm’de OM3 ve OM4 çok modlu fiberleri belirtiyor ve Arizona tozu ile su testlerinin geçildiğini bildiriyor.",
+        "advantages": "Üretici, daha büyük etkin alanın toz ve hizalama hatalarına duyarlılığı azalttığını belirtiyor. Temassız kuplaj fiber uçlarını koruyor. Fiber bağlantının kendisi elektromanyetik girişim kuplajına duyarsızdır.",
+        "limitations": "Atıf yapılan üretici kaynaklarında hız, mesafe, dalga boyu ve bağlantı sayısını bir arada gösteren tam bir test matrisi bulunmuyor. Kirlenme ve takma-çıkarma çevrimleri sonrası ekleme kaybı için kamuya açık ölçüm verileri bulunamadı. Uygun optik alıcı-vericiler ve bağlantı bütçesi gereklidir.",
+        "applications": "Merkezî işlem birimleri ile bölge denetleyicileri arasındaki omurga bağlantıları, yüksek çözünürlüklü kameralar ve ekranlar, ayrıca araç içi yedekli veri hatları.",
+        "assessment": "Fiziksel temaslı tasarımla karşılaştırmak için belirli toz maruziyetinden önce ve sonra, tekrarlı eşleşmeden sonra, yanal ve açısal sapma durumlarında ekleme kaybı ölçülmeli. Otomatik kablo demeti üretiminde merkezleme, optik yüzey temizliği ve hat sonu optik test kontrol edilmeli."
+      },
+      "fa": {
+        "country_name": "آلمان",
+        "title": "Rosenberger GFC® کوپلینگ پرتو گسترده را به لینک فیبر نوری خودرو می‌آورد",
+        "summary": "این کانکتور خودرو مساحت مؤثر نوری را در سطح اتصال افزایش می‌دهد. Rosenberger در ۱ اکتبر ۲۰۲۶ اطلاعیه‌ای مستقل درباره این محصول منتشر کرد. گزارش فنی مشترک و قدیمی‌تر APXpress پیش‌تر از این خانواده نام برده بود.",
+        "maturity": "سامانه محصول معرفی شده است. تاریخ نخستین ارسال تأیید نشده است.",
+        "principle": "اجزای نوری پیش از عبور نور از سطح اتصال، پرتو را گسترده می‌کنند. بخش نوری گیرنده آن را دوباره به داخل فیبر کوپل می‌کند. در زمان اتصال، سطح انتهایی دو فیبر به هم نمی‌رسد. بنابراین ذره‌ای با اندازه یکسان، در مقایسه با اتصال بدون گسترش پرتو و با تماس فیزیکی، بخش کوچک‌تری از مساحت مؤثر را می‌پوشاند.",
+        "novelty": "Rosenberger اصل شناخته‌شده پرتو گسترده را در سامانه‌ای مخصوص دسته‌سیم خودرو و مونتاژ انبوه به کار برده است. سازنده فیش مستقیم کابل، رابط مستقیم کابل و کانکتور زاویه‌دار PCB را نشان می‌دهد. بروشور آن از مبدل الکترو‌اپتیکی یکپارچه در نسخه PCB نام می‌برد.",
+        "specifications": "Rosenberger نرخ بیش از ۵۰ گیگابیت‌برثانیه در فاصله تا ۴۰ متر و انطباق با IEEE 802.3cz را اعلام می‌کند. این استاندارد لایه فیزیکی Ethernet خودرو با نرخ ۲٫۵ تا ۵۰ گیگابیت‌برثانیه را تعریف می‌کند. این دو گزاره باید به‌طور مستقل ارزیابی شوند. سازنده فیبرهای چندحالته OM3 و OM4 در طول‌موج‌های ۸۵۰ و ۹۸۰ نانومتر را ذکر کرده و از قبولی در آزمون‌های گردوغبار Arizona Dust و آب خبر داده است.",
+        "advantages": "سازنده کاهش حساسیت به گردوغبار و ناهم‌راستایی را به افزایش مساحت مؤثر نسبت می‌دهد. کوپلینگ بدون تماس از سطوح انتهایی فیبر محافظت می‌کند. خود لینک فیبر نوری از القای تداخل الکترومغناطیسی تأثیر نمی‌پذیرد.",
+        "limitations": "منابع ذکرشده سازنده ماتریس کامل آزمون برای نرخ انتقال، طول مسیر، طول‌موج و تعداد اتصال‌ها را ارائه نمی‌کنند. داده عمومی افت درج پس از آلودگی و چرخه‌های اتصال پیدا نشد. رابط به فرستنده‌گیرنده مناسب و بودجه توان نوری نیاز دارد.",
+        "applications": "مسیرهای اصلی داده میان رایانه مرکزی و کنترل‌گرهای ناحیه‌ای خودرو، دوربین‌ها و نمایشگرهای وضوح بالا و مسیرهای افزونه انتقال داده داخل خودرو.",
+        "assessment": "برای مقایسه با اتصال با تماس فیزیکی، افت درج را پیش و پس از مواجهه کنترل‌شده با گردوغبار، پس از چرخه‌های تکراری اتصال و با انحراف جانبی و زاویه‌ای اندازه بگیرید. در تولید خودکار دسته‌سیم، هم‌محوری، تمیزی اجزای نوری و آزمون نوری انتهای خط را کنترل کنید."
+      }
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "Rosenberger GFC 的三种线缆和 PCB 连接器变体",
+        "厂商示意图展示光学连接界面处的扩束"
+      ],
+      "ja": [
+        "Rosenberger GFC のケーブル用と基板用の三つのコネクタ形状",
+        "光学接続界面における拡大ビームを示したメーカーの図"
+      ],
+      "ko": [
+        "Rosenberger GFC의 케이블 및 PCB용 커넥터 세 종류",
+        "광학 접속면에서 빔이 확장되는 원리를 나타낸 제조사 그림"
+      ],
+      "fr": [
+        "Trois variantes Rosenberger GFC pour câbles et circuits imprimés",
+        "Schéma du fabricant montrant le faisceau élargi au plan d’accouplement optique"
+      ],
+      "it": [
+        "Tre varianti di connettori Rosenberger GFC per cavi e PCB",
+        "Schema del produttore del fascio espanso all’interfaccia ottica"
+      ],
+      "es": [
+        "Tres variantes de conectores Rosenberger GFC para cable y PCB",
+        "Esquema del fabricante del haz expandido en la interfaz óptica"
+      ],
+      "ru": [
+        "Три исполнения Rosenberger GFC для кабелей и печатных плат",
+        "Схема производителя с расширенным лучом в плоскости оптического соединения"
+      ],
+      "pt": [
+        "Três variantes de conectores Rosenberger GFC para cabo e PCB",
+        "Esquema do fabricante do feixe expandido na interface óptica"
+      ],
+      "tr": [
+        "Kablo ve PCB için üç Rosenberger GFC konnektör çeşidi",
+        "Optik eşleşme düzlemindeki genişletilmiş ışını gösteren üretici çizimi"
+      ],
+      "fa": [
+        "سه گونه کانکتور کابلی و بردی Rosenberger GFC",
+        "نقشه سازنده از پرتو گسترده در سطح اتصال نوری"
+      ]
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "制造商产品资料与型号",
+        "原始公告与新闻图片",
+        "2026-10-01 公告与图片许可",
+        "制造商技术手册",
+        "APXpress 白皮书中的早期 GFC 资料",
+        "IEEE 802.3cz-2023 标准目录",
+        "LinkedIn 公开线索（制造商主页）"
+      ],
+      "ja": [
+        "メーカーの製品情報とバリエーション",
+        "原文の発表と広報画像",
+        "2026-10-01付の発表と画像使用条件",
+        "メーカーの技術資料",
+        "APXpress技術白書の初期GFC資料",
+        "IEEE 802.3cz-2023 規格目録",
+        "LinkedInの公開資料（メーカーのページ）"
+      ],
+      "ko": [
+        "제조사 제품 정보와 모델",
+        "원문 발표와 보도 이미지",
+        "2026-10-01 발표와 이미지 사용 허가",
+        "제조사 기술 자료",
+        "APXpress 백서의 초기 GFC 자료",
+        "IEEE 802.3cz-2023 표준 목록",
+        "LinkedIn 공개 자료(제조사 페이지)"
+      ],
+      "fr": [
+        "Fiche du fabricant et variantes",
+        "Annonce originale et visuels de presse",
+        "Annonce du 1er octobre 2026 et autorisation des images",
+        "Brochure technique du fabricant",
+        "Première mention du GFC dans le livre blanc APXpress",
+        "IEEE 802.3cz-2023 au catalogue des normes",
+        "Piste publique LinkedIn (page du fabricant)"
+      ],
+      "it": [
+        "Scheda del produttore e varianti",
+        "Annuncio originale e immagini stampa",
+        "Annuncio del 1º ottobre 2026 e autorizzazione delle immagini",
+        "Brochure tecnica del produttore",
+        "Riferimento precedente al GFC nel white paper APXpress",
+        "IEEE 802.3cz-2023 nel catalogo delle norme",
+        "Segnalazione pubblica su LinkedIn (pagina del produttore)"
+      ],
+      "es": [
+        "Ficha del fabricante y variantes",
+        "Anuncio original e imágenes de prensa",
+        "Anuncio del 1 de octubre de 2026 y permiso para las imágenes",
+        "Folleto técnico del fabricante",
+        "Referencia anterior al GFC en el documento técnico APXpress",
+        "IEEE 802.3cz-2023 en el catálogo de normas",
+        "Referencia pública en LinkedIn (página del fabricante)"
+      ],
+      "ru": [
+        "Карточка производителя и варианты",
+        "Оригинальный анонс и фотографии для прессы",
+        "Анонс от 1 октября 2026 года и разрешение на изображения",
+        "Техническая брошюра производителя",
+        "Раннее упоминание GFC в документе APXpress",
+        "IEEE 802.3cz-2023 в каталоге стандартов",
+        "Открытая публикация в LinkedIn (страница производителя)"
+      ],
+      "pt": [
+        "Ficha do fabricante e variantes",
+        "Anúncio original e imagens de imprensa",
+        "Anúncio de 1 de outubro de 2026 e autorização das imagens",
+        "Folheto técnico do fabricante",
+        "Referência anterior ao GFC no documento técnico APXpress",
+        "IEEE 802.3cz-2023 no catálogo de normas",
+        "Referência pública no LinkedIn (página do fabricante)"
+      ],
+      "tr": [
+        "Üretici bilgileri ve ürün çeşitleri",
+        "Özgün duyuru ve basın görselleri",
+        "1 Ekim 2026 duyurusu ve görsel izni",
+        "Üreticinin teknik broşürü",
+        "APXpress teknik raporundaki erken GFC kaydı",
+        "Standartlar kataloğunda IEEE 802.3cz-2023",
+        "Kamuya açık LinkedIn kaydı (üretici sayfası)"
+      ],
+      "fa": [
+        "اطلاعات سازنده و گونه‌های محصول",
+        "اطلاعیهٔ اصلی و تصاویر خبری",
+        "اطلاعیهٔ ۱ اکتبر ۲۰۲۶ و مجوز تصاویر",
+        "بروشور فنی سازنده",
+        "اشارهٔ پیشین به GFC در سند فنی APXpress",
+        "استاندارد IEEE 802.3cz-2023 در فهرست استانداردها",
+        "سرنخ عمومی لینکدین (صفحهٔ سازنده)"
+      ]
+    }
+  }
+}

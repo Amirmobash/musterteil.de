@@ -16,6 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://musterteil.de"
 sys.path.insert(0, str(ROOT / "scripts"))
 from localized_editions import EDITIONS, RTL, edition_path
+from article_enhancements import load_article_editions
+from localized_directories import SECTIONS as DIRECTORY_SECTIONS
 from release_gate import LEGAL_ROUTES, legal_hash, legal_path
 
 
@@ -134,7 +136,6 @@ def internal_target(root, page, url):
 def verify(root, release):
     pages = {path: Page(path) for path in root.rglob("*.html")}
     assert pages and root / "index.html" in pages and root / "en" / "index.html" in pages
-    assert not (root / "he").exists(), "Removed public edition must not be generated"
     legal_pages = {route: pages[legal_path(root, route)] for route in LEGAL_ROUTES}
     protected = set().union(*(p.mail_links for p in legal_pages.values()))
     for page in legal_pages.values():
@@ -145,6 +146,8 @@ def verify(root, release):
                     protected.add(text)
     home_alternates = {lang: DOMAIN + edition_path(lang) for lang in EDITIONS}
     home_alternates["x-default"] = DOMAIN + "/"
+    catalogue = json.loads((ROOT / "content" / "articles.json").read_text(encoding="utf-8"))
+    localized = load_article_editions(ROOT, catalogue)["articles"]
     for entry in ("research/languages.json", "research/locale_editions.json", "content/articles.json", "publication.json"):
         text = (ROOT / entry).read_text(encoding="utf-8")
         assert not any(token.casefold() in text.casefold() for token in protected), entry
@@ -155,6 +158,24 @@ def verify(root, release):
         if DOMAIN + original in home_alternates.values():
             assert page.lang in EDITIONS and original == edition_path(page.lang), path
             assert page.alternates == home_alternates, path
+            if page.lang in RTL:
+                assert page.direction == "rtl", path
+        elif re.fullmatch(r"/(?:[^/]+/)?articles/[^/]+/", original):
+            slug = original.rstrip("/").split("/")[-1]
+            segment = "articles/" + slug
+            assert page.lang in EDITIONS and original == edition_path(page.lang, segment), path
+            expected = {code: DOMAIN + edition_path(code, segment) for code in EDITIONS if root / edition_path(code, segment).strip("/") / "index.html" in pages}
+            expected["x-default"] = DOMAIN + edition_path("de", segment)
+            assert page.alternates == expected, path
+            if page.lang in RTL:
+                assert page.direction == "rtl", path
+        elif original.removeprefix(edition_path(page.lang)).strip("/").split("/")[0] in DIRECTORY_SECTIONS:
+            segment = original.removeprefix(edition_path(page.lang)).strip("/")
+            assert page.lang in EDITIONS and original == edition_path(page.lang, segment), path
+            expected = {code: DOMAIN + edition_path(code, segment) for code in EDITIONS}
+            expected["x-default"] = expected["de"]
+            assert page.alternates == expected, path
+            assert all(root / edition_path(code, segment).strip("/") / "index.html" in pages for code in EDITIONS), path
             if page.lang in RTL:
                 assert page.direction == "rtl", path
         else:
@@ -181,11 +202,20 @@ def verify(root, release):
             assert target.is_relative_to(root) and exists, (path, url)
             if fragment and target in pages:
                 assert fragment in pages[target].anchors, (path, url)
-    catalogue = json.loads((ROOT / "content" / "articles.json").read_text(encoding="utf-8"))
     substantive = catalogue if not release else [entry for entry in catalogue if (root / "articles" / entry["slug"] / "index.html").exists()]
     assert substantive, "The magazine needs verified catalogue articles."
     for entry in substantive:
-        paths = [root / prefix / "articles" / entry["slug"] / "index.html" for prefix in ("", "en")]
+        slug = entry["slug"]
+        codes = ("de", "en", *localized.get(slug, {}).get("versions", {}))
+        paths = [root / edition_path(code, "articles/" + slug).strip("/") / "index.html" for code in codes]
+        for path in paths:
+            assert path in pages, path
+            assert "source-highlight" in pages[path].html and "article-languages" in pages[path].html, path
+            panel = re.search(r'<aside class="source-highlight">(.*?)</aside>', pages[path].html, flags=re.S)
+            primary = {source["url"] for source in entry["sources"]
+                       if source["kind"] not in {"linkedin", "secondary", "image", "drawing", "video"}}
+            assert panel and any(url in unescape(panel[1]) for url in primary), path
+            assert pages[path].html.index('class="source-highlight"') < pages[path].html.index('itemprop="articleBody"'), path
         for path in paths:
             article = pages[path]
             assert {source["url"] for source in entry["sources"]}.issubset(article.sources), path
@@ -216,7 +246,7 @@ def main():
     parser.add_argument("--release", action="store_true")
     args = parser.parse_args()
     pages, articles = verify(args.root.resolve(), args.release)
-    print(f"Validated {pages} pages, 12 language editions and {articles} bilingual article pairs, including legal isolation and crawl rules.")
+    print(f"Validated {pages} pages, {len(EDITIONS)} language editions and {articles} catalogue articles, including legal isolation and crawl rules.")
 
 
 if __name__ == "__main__":

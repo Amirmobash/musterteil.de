@@ -25,12 +25,17 @@ def published_pages(sitemap):
 
 
 def stage(check_only=False):
+    subprocess.run([sys.executable, "-B", "scripts/audit_publication.py", "--enforce"], cwd=ROOT, check=True)
     subprocess.run([sys.executable, "-B", "scripts/build_magazine.py", "--release"], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "-B", "scripts/audit_publication.py", "--enforce", "--rendered", "dist"],
+                   cwd=ROOT, check=True)
     subprocess.run([sys.executable, "-B", "tests/check_site.py", "dist", "--release"], cwd=ROOT, check=True)
     current = set(published_pages(ROOT / "sitemap.xml"))
     next_edition = set(published_pages(BUILD / "sitemap.xml"))
     artifacts = {path.relative_to(BUILD) for path in BUILD.rglob("*") if path.is_file()}
     if check_only:
+        if current != next_edition:
+            raise ValueError("Static snapshot routes are out of sync.")
         for name in artifacts:
             target = ROOT / name
             expected = BUILD / name

@@ -1,62 +1,105 @@
-"""Check mandatory publication media and translation backlog; no writes."""
+"""Enforce the illustrated, fully localized V12 catalogue."""
+
 import argparse
+import hashlib
 import json
+from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
-from release_gate import article_hash
+
+from article_enhancements import load_article_editions
+from localized_editions import EDITIONS, edition_path
+
 
 ROOT = Path(__file__).resolve().parents[1]
-LANGS = ("de", "en", "zh-Hans", "ja", "ko", "fr", "it", "es", "ru", "pt", "tr", "fa")
-FIELDS = ("title", "summary", "principle", "novelty", "specifications", "advantages", "limitations", "applications", "assessment", "maturity")
+DISCOVERY_ONLY = frozenset({"linkedin", "secondary", "image", "drawing", "video"})
+
 
 def text(value):
     return isinstance(value, str) and bool(value.strip())
 
+
 def https(value):
     if not text(value):
         return False
-    parsed = urlsplit(value)
-    return parsed.scheme == "https" and bool(parsed.hostname) and parsed.username is None
+    target = urlsplit(value)
+    return target.scheme == "https" and bool(target.hostname) and target.username is None
 
-def media_ok(root, item):
-    image = item.get("image")
+
+def image_ok(root, image, records):
     if not isinstance(image, dict):
         return False
-    path = image.get("path", "")
-    if not isinstance(path, str) or not path.startswith("assets/media/"):
+    path = image.get("path")
+    if not text(path) or not path.startswith("assets/media/"):
         return False
     local = (root / path).resolve()
-    return (local.is_relative_to((root / "assets/media").resolve()) and local.is_file()
-            and local.stat().st_size > 0
-            and all(text(image.get(k)) for k in ("credit", "rights", "de", "en"))
-            and https(image.get("source_url")) and https(image.get("rights_url")))
+    if (not local.is_relative_to((root / "assets/media").resolve()) or not local.is_file()
+            or local.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".gif"}):
+        return False
+    evidence = records.get(path, {})
+    if (not all(text(image.get(key)) for key in ("credit", "rights", "de", "en"))
+            or not all(https(image.get(key)) for key in ("source_url", "rights_url"))
+            or not https(evidence.get("permission_evidence_url"))):
+        return False
+    payload = local.read_bytes()
+    recognizable = (payload.startswith((b"\x89PNG\r\n\x1a\n", b"\xff\xd8\xff", b"GIF8"))
+                    or (payload.startswith(b"RIFF") and payload[8:12] == b"WEBP"))
+    return recognizable and hashlib.sha256(payload).hexdigest() == evidence.get("sha256")
 
-def locale_data(root):
-    path = root / "content/article_locales.json"
-    return json.loads(path.read_text(encoding="utf-8")).get("articles", {}) if path.is_file() else {}
 
-def missing_languages(item, locales):
-    entry = locales.get(item["slug"], {})
-    versions = entry.get("versions", {}) if entry.get("source_sha256") == article_hash(item) else {}
-    return [lang for lang in LANGS if not all(text((item.get(lang) or versions.get(lang) or {}).get(k)) for k in FIELDS)]
+def publication_report(root, rows, rendered=None):
+    data = load_article_editions(root, rows)
+    rights_file = root / "content/image_rights.json"
+    rights = json.loads(rights_file.read_text(encoding="utf-8")) if rights_file.is_file() else {}
+    public = [item for item in rows if item.get("published_at")]
+    counts = Counter()
+    gaps = []
+    for item in public:
+        slug = item["slug"]
+        image = image_ok(root, item.get("image"), rights)
+        figures = all(image_ok(root, figure, rights) for figure in item.get("figures", []))
+        versions = data["articles"].get(slug, {}).get("versions", {})
+        missing = []
+        for language in EDITIONS:
+            prose = item.get(language, {}) if language in {"de", "en"} else versions.get(language, {})
+            complete = all(text(prose.get(field)) for field in data["keys"])
+            if rendered is not None:
+                path = edition_path(language, f"articles/{slug}").strip("/")
+                complete = complete and (rendered / path / "index.html").is_file()
+            if complete:
+                counts[language] += 1
+            else:
+                missing.append(language)
+        primary = any(https(source.get("url")) and source.get("kind") not in DISCOVERY_ONLY
+                      for source in item.get("sources", []))
+        if not (image and figures and primary and not missing):
+            gaps.append({"slug": slug, "primary_image_complete": image, "supplementary_images_complete": figures,
+                         "missing_full_languages": missing, "primary_source_present": primary})
+    return {"public_records": len(public), "noncompliant_records": len(gaps),
+            "missing_primary_image": sum(not gap["primary_image_complete"] for gap in gaps),
+            "missing_full_translations": sum(len(gap["missing_full_languages"]) for gap in gaps),
+            "full_articles_by_language": {code: counts[code] for code in EDITIONS}, "gaps": gaps}
+
+
+def enforce(report):
+    if not report["public_records"] or report["noncompliant_records"]:
+        raise ValueError("V12 publication blocked: the public catalogue must be nonempty and every record must pass source, image and translation checks.")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--enforce", action="store_true")
+    parser.add_argument("--enforce", action="store_true", help="Fail when any public article is incomplete.")
+    parser.add_argument("--rendered", type=Path, help="Also check the full article routes in this build directory.")
     args = parser.parse_args()
     rows = json.loads((ROOT / "content/articles.json").read_text(encoding="utf-8"))
-    locales = locale_data(ROOT)
-    public = [item for item in rows if item.get("published_at")]
-    gaps = []
-    for item in public:
-        image_ok = media_ok(ROOT, item)
-        missing = missing_languages(item, locales)
-        primary = any(https(s.get("url")) and s.get("kind") not in {"linkedin","secondary","image","drawing","video"} for s in item.get("sources", []))
-        if not image_ok or missing or not primary:
-            gaps.append({"slug": item["slug"], "primary_image_record_complete": image_ok, "missing_full_languages": missing, "primary_source_present": primary})
-    print(json.dumps({"public_records": len(public), "noncompliant_records": len(gaps), "missing_primary_image": sum(not x["primary_image_record_complete"] for x in gaps), "missing_full_translations": sum(len(x["missing_full_languages"]) for x in gaps), "gaps": gaps, "note": "Structural checks only: legal permission, relevance, source liveness, translation fidelity and actual rendered routes must also be verified."}, ensure_ascii=False, indent=2))
-    if args.enforce and (gaps or not public):
-        raise SystemExit("V12 publication blocked: resolve all image/source/translation gaps before deployment.")
+    try:
+        report = publication_report(ROOT, rows, args.rendered)
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        if args.enforce:
+            enforce(report)
+    except ValueError as exc:
+        parser.exit(1, f"{exc}\n")
+
 
 if __name__ == "__main__":
     main()

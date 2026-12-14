@@ -1,0 +1,221 @@
+{
+  "integral-ai-romado-tangled-wire-2024-10-14": {
+    "source_sha256": "15167c8523302a88cd4f983e613c1729c50351806c4343e1f8e84c05841c2a83",
+    "versions": {
+      "zh-Hans": {
+        "title": "Integral AI 试验双机器人处理缠绕线材",
+        "summary": "团队于 2024 年 10 月在 ROMADO 研讨会上展示该方法，预印本于 2026 年 12 月 10 日 15:12:47 UTC 提交。",
+        "principle": "用合成 RGB-D 图像训练的模型在线堆中寻找合适的抓取点。第一台机器人提起线材并把线端带到夹具。交接时，第二台机器人帮助调整连接器姿态。流程包括插接两端并把线材挂到挂钩上。",
+        "novelty": "实验系统将取线、对准、插接和挂线纳入同一个端到端试验。",
+        "specifications": "每次放置 6 根线材，共做 10 次端到端试验。系统在 8 次试验中选中优选线材，10 次均提起一根线材，7 次完成全流程。作者报告完整流程用时 2 分 11 秒。",
+        "advantages": "两种夹爪指形使机器人可以分别处理线材和连接器。",
+        "limitations": "小规模试验中，两次机器人交接和一次挂线失败。当时这些步骤尚无故障检测与重试机制。作者特别指出线材堆放紧密时难以处理。",
+        "applications": "线束试验工位的线材分拣与搬运。",
+        "assessment": "单看取线率会高估整套装配的成功率。试验时应分别测量取线、交接、插接和挂线的成功率、耗时和恢复时间，并用明确的线材堆放密度和连接器几何范围比较结果。",
+        "maturity": "实验性研究系统。"
+      },
+      "ja": {
+        "title": "Integral AI、2台のロボットで絡んだ電線の取り扱いを試験",
+        "summary": "チームは2024年10月にROMADOワークショップで手法を発表した。プレプリントの登録は2026年12月10日15:12:47 UTC。",
+        "principle": "合成RGB-D画像で学習したモデルが電線の山から適切な把持点を探す。1台目が電線を持ち上げ、端部を治具へ運ぶ。受け渡しでは2台目がコネクタの姿勢調整を補助する。工程には両端の嵌合とフックへの掛け渡しが含まれる。",
+        "novelty": "実験システムは取り出し、位置合わせ、挿入、フック掛けを一つの一貫試験にまとめた。",
+        "specifications": "電線6本を置いた一貫試験を10回実施。優先候補の電線を8回選び、10回すべてで何らかの電線を持ち上げ、7回で組立全体を完了した。著者らが報告した全工程の所要時間は2分11秒。",
+        "advantages": "2種類のグリッパー指で電線とコネクタを個別に扱える。",
+        "limitations": "小規模試験ではロボット間の受け渡しが2回、フック掛けが1回失敗した。該当工程には失敗検出や自動再試行の仕組みがなかった。密集した電線は難しいと著者らは指摘する。",
+        "applications": "ワイヤーハーネスのパイロットセルでの電線の個別取り出しとハンドリング。",
+        "assessment": "取り出し率だけでは組立完了率を過大に見積もる。セル試験では、取り出し、受け渡し、嵌合、フック掛けごとに成功率、処理時間、復旧時間を測る。電線の密集度とコネクタ形状の範囲を定めて比較する。",
+        "maturity": "実験段階の研究システム。"
+      },
+      "ko": {
+        "title": "Integral AI, 로봇 두 대로 엉킨 전선 취급 실험",
+        "summary": "팀은 2024년 10월 ROMADO 워크숍에서 이 방법을 발표했다. 사전 공개 논문은 2026년 12월 10일 15:12:47 UTC에 등록됐다.",
+        "principle": "합성 RGB-D 영상으로 학습한 모델이 전선 더미에서 잡기 좋은 위치를 찾는다. 첫 로봇이 전선을 들어 올려 끝을 지그까지 옮긴다. 로봇 사이에 인계하는 동안 두 번째 로봇이 커넥터 자세를 맞추도록 돕는다. 양쪽 끝의 체결과 전선 걸기까지 수행한다.",
+        "novelty": "연구실 시스템은 집기, 정렬, 삽입, 걸기를 하나의 전체 공정 실험으로 연결한다.",
+        "specifications": "전선 6개를 놓고 10회 실험했다. 선호 전선을 8회 집었고 10회 모두에서 전선 하나를 들어 올렸다. 전체 조립은 7회 완료했다. 저자들이 보고한 전체 작업 시간은 2분 11초다.",
+        "advantages": "두 종류의 그리퍼 핑거로 전선과 커넥터를 각각 취급할 수 있다.",
+        "limitations": "소규모 시험에서는 로봇 간 인계 두 번과 걸기 한 번이 실패했다. 해당 단계의 실패 감지와 재시도 기능은 없었다. 저자들은 전선이 빽빽할 때 작업이 어렵다고 밝혔다.",
+        "applications": "와이어 하니스 파일럿 셀의 전선 낱개 분리와 취급.",
+        "assessment": "집기 성공률만 보면 조립 성공률을 과대평가한다. 셀 시험에서는 집기, 인계, 체결, 걸기 각각의 성공률과 처리 시간, 복구 시간을 측정한다. 전선 밀집도와 커넥터 형상 범위를 정해 결과를 비교한다.",
+        "maturity": "실험 연구 시스템."
+      },
+      "fr": {
+        "title": "Integral AI teste deux robots pour manipuler des fils emmêlés",
+        "summary": "L’équipe a présenté la méthode à l’atelier ROMADO en octobre 2024. Le préprint a été déposé le 10 décembre 2026 à 15:12:47 UTC.",
+        "principle": "Un modèle entraîné sur des images RGB-D synthétiques cherche un point de prise adapté dans le tas. Le premier robot soulève un fil et amène son extrémité vers un dispositif de maintien. Le second aide à orienter le connecteur pendant le transfert. La séquence inclut l’insertion des deux extrémités et la pose du fil sur un crochet.",
+        "novelty": "Le système de laboratoire réunit la prise, l’orientation, l’insertion et la suspension dans un essai de bout en bout.",
+        "specifications": "Sur 10 essais de bout en bout avec 6 fils, le système a pris le fil privilégié 8 fois et soulevé un fil à chaque essai. Il a achevé le montage 7 fois. Les auteurs indiquent 2 min 11 s pour la séquence complète.",
+        "advantages": "Deux types de doigts de préhension permettent de manipuler séparément le fil et son connecteur.",
+        "limitations": "Deux transferts entre robots et un accrochage ont échoué dans ce petit essai. La détection d’échec et la relance de ces étapes n’étaient pas mises en œuvre. Les auteurs signalent la difficulté des fils très serrés.",
+        "applications": "Séparation et manipulation de fils dans des cellules pilotes de fabrication de faisceaux.",
+        "assessment": "La réussite de la prise seule surestime celle du montage complet. Mesurer séparément la réussite, le temps de traitement et le temps de reprise à la prise, au transfert, à l’insertion et à l’accrochage. Définir les plages de densité des fils et de géométrie des connecteurs pour comparer les résultats.",
+        "maturity": "Système de recherche expérimental."
+      },
+      "it": {
+        "title": "Integral AI prova due robot per manipolare fili aggrovigliati",
+        "summary": "Il gruppo ha presentato il metodo al workshop ROMADO nell’ottobre 2024. Il preprint è stato depositato il 10 dicembre 2026 alle 15:12:47 UTC.",
+        "principle": "Un modello addestrato su immagini RGB-D sintetiche cerca un punto di presa adatto nel cumulo. Il primo robot solleva un filo e ne porta l’estremità a un dispositivo di fissaggio. Durante il passaggio, il secondo robot aiuta a orientare il connettore. La sequenza include l’innesto di entrambe le estremità e il posizionamento del filo su un gancio.",
+        "novelty": "Il sistema di laboratorio integra prelievo, orientamento, inserimento e aggancio in una prova dell’intera sequenza.",
+        "specifications": "In 10 prove complete con 6 fili presenti, il sistema ha scelto il filo preferito 8 volte e ha sollevato un filo in tutti i tentativi. Il montaggio completo è riuscito 7 volte. Gli autori riportano 2 min 11 s per l’intera sequenza.",
+        "advantages": "Due tipi di dita di presa permettono ai robot di manipolare separatamente il filo e il connettore.",
+        "limitations": "Nel piccolo campione sono falliti due passaggi tra robot e un aggancio. Per quei passaggi la cella non disponeva di rilevamento degli errori e di ripetizione automatica. Gli autori segnalano che i fili molto ravvicinati sono difficili da gestire.",
+        "applications": "Separazione e movimentazione di singoli fili nelle celle pilota per cablaggi.",
+        "assessment": "La sola percentuale di prelievo sovrastima il rendimento dell’assemblaggio. In una prova di cella, misurare separatamente il tasso di successo, il tempo operativo e il tempo di ripresa per prelievo, passaggio, innesto e aggancio. Definire gli intervalli di densità dei fili e geometria dei connettori per comparare i risultati.",
+        "maturity": "Sistema sperimentale di ricerca."
+      },
+      "es": {
+        "title": "Integral AI prueba dos robots para manipular cables enredados",
+        "summary": "El equipo presentó el método en el taller ROMADO de octubre de 2024. La prepublicación se depositó el 10 de diciembre de 2026 a las 15:12:47 UTC.",
+        "principle": "Un modelo entrenado con imágenes RGB-D sintéticas busca un punto de agarre útil en la pila. El primer robot levanta un cable y lleva un extremo a un útil de sujeción. El segundo ayuda a orientar el conector durante el traspaso. La secuencia incluye conectar ambos extremos y colocar el cable en un gancho.",
+        "novelty": "El sistema de laboratorio integra la recogida, orientación, inserción y colocación en el gancho en un solo ensayo de principio a fin.",
+        "specifications": "En 10 ensayos completos con 6 cables presentes, el sistema escogió el cable preferido 8 veces y levantó un cable en todos los ensayos. Terminó el montaje 7 veces. Los autores indican 2 min 11 s para toda la secuencia.",
+        "advantages": "Dos tipos de dedos de agarre permiten manipular por separado el cable y el conector.",
+        "limitations": "En el pequeño ensayo fallaron dos traspasos entre robots y una colocación en el gancho. La célula carecía de detección de fallos y reintento para esos pasos. Los autores señalan la dificultad de manipular cables muy juntos.",
+        "applications": "Separación y manipulación de cables individuales en células piloto de montaje de mazos.",
+        "assessment": "La tasa de recogida por sí sola sobrestima el rendimiento del montaje. En un ensayo de célula, medir por separado la tasa de éxito, el tiempo de proceso y la recuperación para recogida, traspaso, conexión y colocación en el gancho. Fijar intervalos de densidad de cables y geometría de conectores para comparar los resultados.",
+        "maturity": "Sistema de investigación experimental."
+      },
+      "ru": {
+        "title": "Integral AI испытала двух роботов для работы со спутанными проводами",
+        "summary": "Команда представила метод на семинаре ROMADO в октябре 2024 года. Препринт был размещён 10 декабря 2026 года в 15:12:47 UTC.",
+        "principle": "Модель, обученная на синтетических RGB-D-изображениях, ищет подходящую точку захвата в куче проводов. Первый робот поднимает провод и подводит конец к фиксатору. При передаче второй робот помогает правильно сориентировать разъём. Цикл включает подключение обоих концов и укладку провода на крючок.",
+        "novelty": "Лабораторный стенд объединяет захват, ориентацию, подключение и подвешивание в одном сквозном испытании.",
+        "specifications": "Провели 10 сквозных испытаний с 6 проводами. Система выбрала предпочтительный провод 8 раз и поднимала какой-либо провод во всех 10 испытаниях. Полную сборку завершила 7 раз. Авторы указывают 2 мин 11 с для всей последовательности.",
+        "advantages": "Два типа пальцев захвата позволяют отдельно работать с проводом и разъёмом.",
+        "limitations": "В небольшой серии испытаний произошли два сбоя при передаче между роботами и один при подвешивании. Не было обнаружения этих сбоев и повторных попыток. Авторы отмечают сложность работы при плотной укладке проводов.",
+        "applications": "Разделение и подача отдельных проводов в пилотных ячейках сборки жгутов.",
+        "assessment": "Успех захвата сам по себе завышает выход полной сборки. Измерять успешность, длительность и время восстановления отдельно при извлечении, передаче, подключении и подвешивании. Установить диапазоны плотности проводов и геометрии разъёмов для сопоставления результатов.",
+        "maturity": "Экспериментальная исследовательская система."
+      },
+      "pt": {
+        "title": "Integral AI testa dois robôs para manipular fios emaranhados",
+        "summary": "A equipa apresentou o método no workshop ROMADO em outubro de 2024. O preprint foi depositado em 10 de dezembro de 2026 às 15:12:47 UTC.",
+        "principle": "Um modelo treinado com imagens RGB-D sintéticas procura um ponto de preensão no monte de fios. O primeiro robô levanta um fio e leva a extremidade a um dispositivo de fixação. O segundo ajuda a orientar o conector durante a transferência. A sequência inclui acoplar as duas extremidades e colocar o fio num gancho.",
+        "novelty": "O sistema de laboratório reúne recolha, orientação, inserção e suspensão num único ensaio de ponta a ponta.",
+        "specifications": "Em 10 ensaios de ponta a ponta com 6 fios presentes, o sistema selecionou o fio preferido 8 vezes e levantou um fio nos 10 ensaios. Completou a montagem 7 vezes. Os autores indicam 2 min 11 s para a sequência completa.",
+        "advantages": "Dois tipos de dedos de preensão permitem manipular separadamente o fio e o conector.",
+        "limitations": "No ensaio de pequena escala falharam duas transferências entre robôs e um passo de suspensão. A célula ainda não detetava falhas nem repetia esses passos. Os autores assinalam a dificuldade de manusear fios muito juntos.",
+        "applications": "Separação e manipulação de fios individuais em células-piloto de montagem de chicotes elétricos.",
+        "assessment": "A taxa de recolha por si só sobrestima o rendimento da montagem completa. Num ensaio de célula, medir em separado as taxas de sucesso, os tempos de operação e de recuperação na recolha, transferência, acoplamento e suspensão. Definir intervalos de densidade de fios e de geometria do conector para comparar os resultados.",
+        "maturity": "Sistema experimental de investigação."
+      },
+      "tr": {
+        "title": "Integral AI dolaşmış kabloları iki robotla işlemeyi deniyor",
+        "summary": "Ekip Ekim 2024’te ROMADO çalıştayında yöntemi sundu. Ön baskı 10 Aralık 2026’da saat 15:12:47 UTC’de arşive yüklendi.",
+        "principle": "Sentetik RGB-D görüntüleriyle eğitilen model, kablo yığınında uygun bir kavrama noktası arar. İlk robot kabloyu kaldırıp ucunu tutucu düzeneğe getirir. İkinci robot aktarım sırasında konnektörün yönünü ayarlamaya yardım eder. Sıra, iki ucu takma ve kabloyu kancaya asma adımlarını içerir.",
+        "novelty": "Laboratuvar sistemi alma, hizalama, takma ve asmayı tek bir uçtan uca deneyde birleştiriyor.",
+        "specifications": "Her seferinde 6 kablonun bulunduğu 10 uçtan uca denemede sistem tercih edilen kabloyu 8 kez seçti ve 10 denemenin hepsinde bir kabloyu kaldırdı. Montajın tamamı 7 kez başarılı oldu. Yazarlar bütün sıra için 2 dakika 11 saniye bildiriyor.",
+        "advantages": "İki farklı tutucu parmak türü, robotların kabloyu ve konnektörü ayrı ayrı işlemesini sağlıyor.",
+        "limitations": "Küçük deneyde robotlar arası iki aktarım ve bir kancaya asma başarısız oldu. Hücrede bu adımları denetleyip yeniden deneyen bir mekanizma yoktu. Yazarlar sıkışık kabloların zor olduğunu belirtiyor.",
+        "applications": "Kablo demeti pilot hücrelerinde kabloları tek tek ayırma ve taşıma.",
+        "assessment": "Yalnızca alma oranı, tamamlanan montaj verimini olduğundan yüksek gösterir. Hücre deneyinde alma, aktarım, takma ve asma için başarı oranını, işlem süresini ve toparlanma süresini ayrı ölçün. Karşılaştırma için kabloların yığılma yoğunluğu ve konnektör geometrisi aralıklarını tanımlayın.",
+        "maturity": "Deneysel araştırma sistemi."
+      },
+      "fa": {
+        "title": "Integral AI جابه‌جایی سیم‌های درهم‌تنیده با دو ربات را آزمایش کرد",
+        "summary": "تیم این روش را در اکتبر ۲۰۲۴ در کارگاه ROMADO ارائه کرد. پیش‌چاپ در ۱۰ دسامبر ۲۰۲۶ ساعت ۱۵:۱۲:۴۷ UTC به مخزن سپرده شد.",
+        "principle": "مدلی که با تصاویر مصنوعی RGB-D آموزش دیده، نقطهٔ مناسب گرفتن سیم را در توده پیدا می‌کند. ربات اول سیم را بلند می‌کند و سر آن را به فیکسچر نگهدارنده می‌رساند. ربات دوم هنگام تحویل به تنظیم جهت کانکتور کمک می‌کند. سپس دو سر سیم متصل می‌شوند و سیم روی قلاب آویخته می‌شود.",
+        "novelty": "سامانهٔ آزمایشگاهی برداشتن، تنظیم جهت، جاگذاری و آویختن سیم را در یک آزمون سرتاسری کنار هم می‌آورد.",
+        "specifications": "در ۱۰ آزمون سرتاسری با ۶ سیم، سامانه ۸ بار سیم ترجیحی را انتخاب کرد و در هر ۱۰ آزمون یک سیم را بلند کرد. فرایند کامل مونتاژ ۷ بار انجام شد. نویسندگان برای کل توالی ۲ دقیقه و ۱۱ ثانیه گزارش کردند.",
+        "advantages": "دو نوع انگشت گریپر به ربات‌ها امکان می‌دهد سیم و کانکتور را جداگانه بگیرند.",
+        "limitations": "در این آزمون کوچک دو انتقال بین ربات‌ها و یک مرحلهٔ آویختن ناموفق بود. سلول برای این مراحل تشخیص خطا و تلاش مجدد نداشت. نویسندگان کار با سیم‌های به‌شدت متراکم را دشوار گزارش کرده‌اند.",
+        "applications": "جداسازی تک‌سیم و جابه‌جایی سیم در سلول پایلوت تولید دسته‌سیم.",
+        "assessment": "نرخ برداشتن سیم به‌تنهایی بازده مونتاژ کامل را بیش‌برآورد می‌کند. در آزمایش سلول، نرخ موفقیت، زمان انجام و زمان بازیابی هر مرحلهٔ برداشتن، تحویل، جاگذاری و آویختن را جداگانه ثبت کنید. برای مقایسه، بازه‌های مشخص برای تراکم سیم‌ها و هندسهٔ کانکتور تعیین کنید.",
+        "maturity": "سامانهٔ پژوهشی آزمایشی."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "原始研讨会报告",
+        "2026 年 12 月 10 日提交的预印本",
+        "实验装置与原始图示",
+        "研讨会原始演示视频"
+      ],
+      "ja": [
+        "ワークショップの公式報告",
+        "2026年12月10日登録のプレプリント",
+        "実験装置と原図",
+        "ワークショップの発表動画"
+      ],
+      "ko": [
+        "워크숍 원본 보고서",
+        "2026년 12월 10일 등록된 사전 공개 논문",
+        "실험 장치 및 원본 그림",
+        "워크숍 발표 원본 영상"
+      ],
+      "fr": [
+        "Compte rendu original de l’atelier",
+        "Préprint déposé le 10 décembre 2026",
+        "Montage expérimental et figures originales",
+        "Vidéo originale de la présentation à l’atelier"
+      ],
+      "it": [
+        "Resoconto originale del workshop",
+        "Preprint depositato il 10 dicembre 2026",
+        "Apparato sperimentale e figure originali",
+        "Video originale della presentazione al workshop"
+      ],
+      "es": [
+        "Informe original del taller",
+        "Prepublicación depositada el 10 de diciembre de 2026",
+        "Montaje experimental y figuras originales",
+        "Vídeo original de la presentación en el taller"
+      ],
+      "ru": [
+        "Оригинальный отчёт о семинаре",
+        "Препринт размещён 10 декабря 2026 года",
+        "Экспериментальный стенд и оригинальные иллюстрации",
+        "Оригинальное видео выступления на семинаре"
+      ],
+      "pt": [
+        "Relato original do workshop",
+        "Preprint depositado a 10 de dezembro de 2026",
+        "Montagem experimental e figuras originais",
+        "Vídeo original da apresentação no workshop"
+      ],
+      "tr": [
+        "Çalıştayın özgün raporu",
+        "10 Aralık 2026’da yüklenen ön baskı",
+        "Deney düzeneği ve özgün şekiller",
+        "Çalıştay sunumunun özgün videosu"
+      ],
+      "fa": [
+        "گزارش اصلی کارگاه",
+        "پیش‌چاپ سپرده‌شده در ۱۰ دسامبر ۲۰۲۶",
+        "چیدمان آزمایش و شکل‌های اصلی",
+        "ویدیوی اصلی ارائهٔ کارگاه"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "两台机器人、线材托盘和连接器夹具构成的实验装置。"
+      ],
+      "ja": [
+        "2台のロボット、電線トレイ、コネクタ治具を備えた実験装置。"
+      ],
+      "ko": [
+        "로봇 두 대, 전선 트레이, 커넥터 지그가 있는 실험 장치."
+      ],
+      "fr": [
+        "Montage d’essai comprenant deux robots, un bac à fils et des dispositifs de fixation des connecteurs."
+      ],
+      "it": [
+        "Apparato sperimentale con due robot, un vassoio per i fili e attrezzature di posizionamento dei connettori."
+      ],
+      "es": [
+        "Montaje experimental con dos robots, una bandeja de cables y útiles para los conectores."
+      ],
+      "ru": [
+        "Экспериментальный стенд с двумя роботами, лотком для проводов и оснасткой для разъёмов."
+      ],
+      "pt": [
+        "Instalação experimental com dois robôs, tabuleiro de fios e dispositivos de fixação para conectores."
+      ],
+      "tr": [
+        "İki robot, kablo tepsisi ve konnektör fikstürleriyle deney düzeneği."
+      ],
+      "fa": [
+        "چیدمان آزمایشی شامل دو ربات، سینی سیم و فیکسچرهای کانکتور."
+      ]
+    }
+  }
+}
