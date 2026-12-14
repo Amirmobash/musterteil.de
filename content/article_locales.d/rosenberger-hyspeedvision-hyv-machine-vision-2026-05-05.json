@@ -1,0 +1,231 @@
+{
+  "rosenberger-hyspeedvision-hyv-machine-vision-2026-05-05": {
+    "source_sha256": "2d48d1e5fa83a86a9a6f27accea96f47cb3c3e066f2d335f016634a2aca18843",
+    "versions": {
+      "zh-Hans": {
+        "title": "Rosenberger HYV 通过 M12 接口传输相机数据和电力",
+        "summary": "新闻稿日期为 2026 年 5 月 5 日，厂商于 6 月 18 日发布了网页文章。2025 年 11 月已有关于该系列的公开资料。",
+        "principle": "4 个供电触点和 2 个高速信号触点共用一个用于点对点连接的屏蔽 M12 接口。",
+        "novelty": "Rosenberger 将适用于运动工况的工业线缆组件与机器视觉用配套 PCB 接口结合起来。",
+        "specifications": "厂商给出的 GMSL3 规格为最长 12 m、最高 12 Gbit/s，供电为 24 V 时最高 1.5 A，防护等级 IP67。资料列出的拖链弯曲与扭转寿命分别为 100 万次。弯曲半径为线缆外径的 15 倍，扭转条件为 1 m 长度上 ±180°。",
+        "advantages": "共用一根线缆可简化相机端和运动轴的走线。",
+        "limitations": "所述传输距离专用于 GMSL3。公开对比数据和首次交付日期尚未确认。",
+        "applications": "机器视觉、机器人相机和在线检测。",
+        "assessment": "在全链路带电时及弯曲和扭转循环前后，测量误码率和插入损耗。",
+        "maturity": "已公布的产品系统。首次交付日期未确认。"
+      },
+      "ja": {
+        "title": "Rosenberger HYVがM12でカメラデータと電力を伝送",
+        "summary": "プレスリリースは2026年5月5日付で、メーカーサイトには6月18日に記事が掲載された。2025年11月にはすでに製品群の公開資料があった。",
+        "principle": "4本の電源接点と2本の高速信号接点が、ポイントツーポイント接続用のシールド付きM12インターフェースを共有する。",
+        "novelty": "Rosenbergerは可動用途向けのケーブルアセンブリと、マシンビジョン用の対応基板インターフェースを組み合わせた。",
+        "specifications": "メーカーによると、GMSL3で最長12 m、最大12 Gbit/s。電源は24 Vで最大1.5 A、保護等級はIP67。資料では、ケーブルキャリアで外径の15倍の曲げ半径と、1 mで±180°のねじりに対し、それぞれ100万サイクルとしている。",
+        "advantages": "ケーブル1本でカメラヘッドや可動軸の配線を簡素化できる。",
+        "limitations": "伝送距離はGMSL3での値。公開された比較データと初回納入日は未確認。",
+        "applications": "マシンビジョン、ロボット搭載カメラ、インライン検査。",
+        "assessment": "リンク全体に給電した状態で、曲げとねじりの繰り返し試験の前後にビット誤り率と挿入損失を測定する。",
+        "maturity": "発表済みの製品システム。初回納入日は未確認。"
+      },
+      "ko": {
+        "title": "Rosenberger HYV, M12로 카메라 데이터와 전원 전달",
+        "summary": "보도자료의 날짜는 2026년 5월 5일이다. 제조사는 6월 18일 웹 기사를 게시했다. 제품군은 이미 2025년 11월 공개 자료에 등장했다.",
+        "principle": "전원 접점 4개와 고속 신호 접점 2개가 점대점 연결을 위한 차폐 M12 인터페이스를 공유한다.",
+        "novelty": "Rosenberger는 움직이는 환경에 맞춘 케이블 어셈블리와 머신 비전용 PCB 인터페이스를 짝지었다.",
+        "specifications": "제조사는 GMSL3에서 최대 12 m에 최대 12 Gbit/s, 24 V에서 최대 1.5 A, 보호 등급 IP67을 제시한다. 자료에 따르면 케이블 캐리어 굽힘 반경은 외경의 15배이며 비틀림 조건은 길이 1 m에서 ±180°다. 각 시험의 내구 수치는 100만 회다.",
+        "advantages": "케이블 한 개로 카메라 헤드와 이동축의 배선을 간소화할 수 있다.",
+        "limitations": "해당 전송 거리는 GMSL3에 적용된다. 공개 비교 자료와 최초 납품일은 확인되지 않았다.",
+        "applications": "머신 비전, 로봇 장착 카메라와 인라인 검사.",
+        "assessment": "전체 링크에 전원을 공급한 상태에서 굽힘 및 비틀림 반복 전후의 비트 오류율과 삽입 손실을 측정한다.",
+        "maturity": "발표된 제품 시스템. 최초 납품일은 확인되지 않았다."
+      },
+      "fr": {
+        "title": "Rosenberger HYV transmet les données caméra et l’alimentation sur M12",
+        "summary": "Le communiqué est daté du 5 mai 2026. Rosenberger a publié l’article en ligne le 18 juin. La gamme était déjà documentée publiquement en novembre 2025.",
+        "principle": "Quatre contacts de puissance et deux contacts de signal à haut débit partagent une interface M12 blindée pour une liaison point à point.",
+        "novelty": "Rosenberger associe un cordon conçu pour les applications dynamiques à une interface compatible pour circuit imprimé destinée à la vision industrielle.",
+        "specifications": "Rosenberger indique jusqu’à 12 Gbit/s sur une distance allant jusqu’à 12 m avec GMSL3, jusqu’à 1,5 A sous 24 V et un indice IP67. Le document technique annonce un million de cycles pour chacun des deux essais, en flexion sur chaîne porte-câbles au rayon de 15 fois le diamètre extérieur et en torsion à ±180° sur 1 m.",
+        "advantages": "Un câble commun peut simplifier le cheminement sur les têtes de caméra et les axes mobiles.",
+        "limitations": "La portée concerne GMSL3. Les mesures comparatives publiques et la date de première livraison restent à confirmer.",
+        "applications": "Vision industrielle, caméras embarquées sur robot et contrôle en ligne.",
+        "assessment": "Mesurer le taux d’erreur binaire et la perte d’insertion sur la liaison complète sous tension avant et après les cycles de flexion et de torsion.",
+        "maturity": "Système annoncé. Date de première livraison non confirmée."
+      },
+      "it": {
+        "title": "Rosenberger HYV trasmette dati della telecamera e alimentazione su M12",
+        "summary": "Il comunicato stampa è del 5 maggio 2026. L’articolo del produttore sul web è del 18 giugno. La famiglia era già documentata pubblicamente nel novembre 2025.",
+        "principle": "Quattro contatti di potenza e due contatti di segnale ad alta velocità condividono un’interfaccia M12 schermata per collegamenti punto-punto.",
+        "novelty": "Rosenberger abbina un cavo assemblato per applicazioni in movimento a un’interfaccia compatibile per PCB destinata alla visione industriale.",
+        "specifications": "Rosenberger dichiara fino a 12 Gbit/s su distanze fino a 12 m con GMSL3, alimentazione fino a 1,5 A a 24 V e protezione IP67. Il dépliant riporta un milione di cicli per ciascuna prova, con raggio di curvatura in catena portacavi pari a 15 volte il diametro esterno e torsione di ±180° su 1 m.",
+        "advantages": "Un unico cavo può semplificare l’instradamento sulla testa della telecamera e sugli assi in movimento.",
+        "limitations": "La distanza riguarda GMSL3. Dati comparativi pubblici e data della prima consegna non confermati.",
+        "applications": "Visione artificiale industriale, telecamere su robot e ispezione in linea.",
+        "assessment": "Misurare tasso di errore di bit e perdita di inserzione sull’intero link alimentato prima e dopo cicli di flessione e torsione.",
+        "maturity": "Sistema annunciato. Data della prima consegna non confermata."
+      },
+      "es": {
+        "title": "Rosenberger HYV transmite datos de cámara y alimentación por M12",
+        "summary": "El comunicado está fechado el 5 de mayo de 2026. El fabricante publicó el artículo web el 18 de junio. La familia ya estaba documentada públicamente en noviembre de 2025.",
+        "principle": "Cuatro contactos de alimentación y dos de señal de alta velocidad comparten una interfaz M12 apantallada para una conexión punto a punto.",
+        "novelty": "Rosenberger combina un conjunto de cable para aplicaciones dinámicas con su correspondiente interfaz de PCB para visión artificial.",
+        "specifications": "Rosenberger indica hasta 12 Gbit/s en distancias de hasta 12 m con GMSL3, alimentación de hasta 1,5 A a 24 V e IP67. El folleto indica un millón de ciclos en cada ensayo de flexión en cadena portacables con un radio de 15 veces el diámetro exterior y de torsión de ±180° sobre 1 m.",
+        "advantages": "Un solo cable puede simplificar el tendido en cabezales de cámara y ejes móviles.",
+        "limitations": "El alcance indicado corresponde a GMSL3. Los datos comparativos públicos y la fecha de primera entrega siguen sin confirmarse.",
+        "applications": "Visión artificial, cámaras montadas en robots e inspección en línea.",
+        "assessment": "Medir la tasa de errores de bit y la pérdida de inserción en todo el enlace alimentado antes y después de ciclos de flexión y torsión.",
+        "maturity": "Sistema anunciado. Fecha de primera entrega sin confirmar."
+      },
+      "ru": {
+        "title": "Rosenberger HYV передаёт данные камеры и питание через M12",
+        "summary": "Пресс-релиз датирован 5 мая 2026 года. Статья на сайте производителя вышла 18 июня. Семейство уже фигурировало в открытых материалах в ноябре 2025 года.",
+        "principle": "Четыре силовых и два высокоскоростных сигнальных контакта объединены в экранированном интерфейсе M12 для соединения «точка-точка».",
+        "novelty": "Rosenberger сочетает кабельную сборку для подвижных узлов с ответным интерфейсом для печатной платы системы машинного зрения.",
+        "specifications": "Rosenberger указывает до 12 Гбит/с на расстоянии до 12 м с GMSL3, питание до 1,5 А при 24 В и IP67. В брошюре указан ресурс в миллион циклов для каждого из двух испытаний: изгиб в кабельной цепи с радиусом 15 наружных диаметров и кручение на ±180° на длине 1 м.",
+        "advantages": "Один кабель может упростить прокладку на камерах и подвижных осях.",
+        "limitations": "Указанная дальность относится к GMSL3. Открытые сравнительные данные и дата первой поставки не подтверждены.",
+        "applications": "Машинное зрение, камеры на роботах и поточный контроль.",
+        "assessment": "На всей линии под питанием измерить коэффициент битовых ошибок и вносимые потери до и после циклов изгиба и кручения.",
+        "maturity": "Система анонсирована. Дата первой поставки не подтверждена."
+      },
+      "pt": {
+        "title": "Rosenberger HYV transmite dados de câmera e alimentação por M12",
+        "summary": "O comunicado é de 5 de maio de 2026. O fabricante publicou a matéria no site em 18 de junho. A família já estava documentada publicamente em novembro de 2025.",
+        "principle": "Quatro contatos de alimentação e dois de sinal de alta velocidade compartilham uma interface M12 blindada para enlace ponto a ponto.",
+        "novelty": "A Rosenberger combina um conjunto de cabos para aplicações dinâmicas com uma interface correspondente de PCB para visão de máquina.",
+        "specifications": "A Rosenberger informa até 12 Gbit/s a até 12 m com GMSL3, alimentação de até 1,5 A a 24 V e IP67. O folheto indica um milhão de ciclos em cada um dos ensaios, de flexão em esteira porta-cabos com raio de 15 vezes o diâmetro externo e de torção de ±180° ao longo de 1 m.",
+        "advantages": "Um único cabo pode simplificar o encaminhamento junto às cabeças de câmera e aos eixos móveis.",
+        "limitations": "O alcance informado se aplica ao GMSL3. Os dados comparativos públicos e a data da primeira entrega não foram confirmados.",
+        "applications": "Visão de máquina, câmeras montadas em robôs e inspeção em linha.",
+        "assessment": "Medir taxa de erro de bits e perda de inserção no enlace completo alimentado antes e depois dos ciclos de flexão e torção.",
+        "maturity": "Sistema anunciado. Data da primeira entrega não confirmada."
+      },
+      "tr": {
+        "title": "Rosenberger HYV kamera verisini ve gücü M12 üzerinden taşıyor",
+        "summary": "Basın açıklaması 5 Mayıs 2026 tarihli. Üreticinin web yazısı 18 Haziran’da yayımlandı. Aile Kasım 2025’te kamuya açık kaynaklarda yer almıştı.",
+        "principle": "Dört güç ve iki yüksek hızlı sinyal kontağı, noktadan noktaya bağlantı için ekranlı M12 arayüzünü paylaşır.",
+        "novelty": "Rosenberger, hareketli kullanıma uygun kablo grubunu makine görüşüne yönelik karşılık gelen PCB arayüzüyle eşleştiriyor.",
+        "specifications": "Rosenberger GMSL3 ile 12 m’ye kadar 12 Gbit/s, 24 V’ta 1,5 A’e kadar besleme ve IP67 belirtiyor. Teknik broşür kablo zincirinde dış çapın 15 katı bükülme yarıçapı ve 1 m boyunca ±180° burulma için ayrı ayrı bir milyon çevrim bildiriyor.",
+        "advantages": "Tek kablo kamera başlarında ve hareketli eksenlerde kablo güzergâhını basitleştirebilir.",
+        "limitations": "Belirtilen mesafe GMSL3’e özgüdür. Kamuya açık karşılaştırmalı veriler ve ilk teslimat tarihi doğrulanmadı.",
+        "applications": "Makine görüşü, robot üzerindeki kameralar ve hat içi muayene.",
+        "assessment": "Bükülme ve burulma çevrimlerinden önce ve sonra, besleme altındaki bağlantının tamamında bit hata oranını ve araya girme kaybını ölçün.",
+        "maturity": "Duyurulmuş ürün sistemi. İlk teslimat tarihi doğrulanmadı."
+      },
+      "fa": {
+        "title": "Rosenberger HYV داده دوربین و توان را از رابط M12 می‌گذراند",
+        "summary": "اطلاعیه سازنده تاریخ ۵ مه ۲۰۲۶ دارد. مطلب وب در ۱۸ ژوئن منتشر شد. این خانواده در نوامبر ۲۰۲۵ در منابع عمومی مستند شده بود.",
+        "principle": "چهار کنتاکت توان و دو کنتاکت سیگنال پرسرعت در رابط شیلددار M12 برای ارتباط نقطه‌به‌نقطه قرار دارند.",
+        "novelty": "Rosenberger یک کابل مونتاژشده برای کاربردهای متحرک را با رابط متناظر PCB برای بینایی ماشین جفت کرده است.",
+        "specifications": "سازنده با GMSL3 نرخ تا ۱۲ گیگابیت‌برثانیه در فاصله تا ۱۲ متر، تغذیه تا ۱٫۵ آمپر در ۲۴ ولت و IP67 را اعلام می‌کند. بروشور برای خمش در زنجیر انرژی با شعاع ۱۵ برابر قطر بیرونی و پیچش ±۱۸۰ درجه در طول ۱ متر، برای هر آزمون جداگانه یک میلیون چرخه ذکر می‌کند.",
+        "advantages": "تک‌کابلی شدن می‌تواند مسیرگذاری در سر دوربین و محورهای متحرک را ساده کند.",
+        "limitations": "مقدار برد مخصوص GMSL3 است. داده‌های مقایسه‌ای عمومی و تاریخ نخستین تحویل تأیید نشده‌اند.",
+        "applications": "بینایی ماشین، دوربین نصب‌شده روی ربات و بازرسی درون‌خطی.",
+        "assessment": "نرخ خطای بیت و افت درج را در کل لینک در حال تغذیه، پیش و پس از چرخه‌های خمش و پیچش اندازه بگیرید.",
+        "maturity": "سامانه محصول معرفی شده است. تاریخ نخستین تحویل تأیید نشده است."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "5 月 5 日新闻稿及图片",
+        "厂商关于接口的文章",
+        "原始产品资料",
+        "HYV 技术手册",
+        "2025 年 11 月关于该系列的较早报道"
+      ],
+      "ja": [
+        "5月5日付プレス発表と画像",
+        "メーカーのインターフェース解説",
+        "製品の公式情報",
+        "HYV技術資料",
+        "2025年11月の先行報道"
+      ],
+      "ko": [
+        "5월 5일 보도자료 및 이미지",
+        "제조사의 인터페이스 기술 기사",
+        "원본 제품 자료",
+        "HYV 기술 안내서",
+        "2025년 11월의 초기 보도"
+      ],
+      "fr": [
+        "Communiqué du 5 mai avec visuels",
+        "Article du fabricant sur l’interface",
+        "Fiche produit d’origine",
+        "Document technique HYV",
+        "Article antérieur sur la gamme de novembre 2025"
+      ],
+      "it": [
+        "Comunicato del 5 maggio con immagini",
+        "Articolo del produttore sull’interfaccia",
+        "Scheda originale del prodotto",
+        "Dépliant tecnico HYV",
+        "Copertura della famiglia nel novembre 2025"
+      ],
+      "es": [
+        "Comunicado del 5 de mayo con imágenes",
+        "Artículo del fabricante sobre la interfaz",
+        "Ficha original del producto",
+        "Folleto técnico de HYV",
+        "Información previa sobre la familia en noviembre de 2025"
+      ],
+      "ru": [
+        "Пресс-релиз от 5 мая с иллюстрациями",
+        "Статья производителя об интерфейсе",
+        "Официальные сведения об изделии",
+        "Техническая брошюра HYV",
+        "Более ранняя публикация о семействе в ноябре 2025 года"
+      ],
+      "pt": [
+        "Comunicado de 5 de maio com imagens",
+        "Artigo do fabricante sobre a interface",
+        "Ficha original do produto",
+        "Folheto técnico HYV",
+        "Cobertura anterior da família em novembro de 2025"
+      ],
+      "tr": [
+        "5 Mayıs tarihli basın açıklaması ve görseller",
+        "Arayüz hakkında üretici yazısı",
+        "Özgün ürün profili",
+        "HYV teknik broşürü",
+        "Aileye ilişkin Kasım 2025 tarihli önceki haber"
+      ],
+      "fa": [
+        "اطلاعیه ۵ مه با تصاویر",
+        "مطلب سازنده درباره رابط",
+        "معرفی اصلی محصول",
+        "بروشور فنی HYV",
+        "پوشش قبلی خانواده محصول در نوامبر ۲۰۲۵"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "用于机器视觉的 HySpeedVision 混合连接器"
+      ],
+      "ja": [
+        "マシンビジョン用HySpeedVisionハイブリッドコネクタ"
+      ],
+      "ko": [
+        "머신 비전용 HySpeedVision 하이브리드 커넥터"
+      ],
+      "fr": [
+        "Connecteurs hybrides HySpeedVision pour la vision industrielle"
+      ],
+      "it": [
+        "Connettori ibridi HySpeedVision per visione industriale"
+      ],
+      "es": [
+        "Conectores híbridos HySpeedVision para visión artificial"
+      ],
+      "ru": [
+        "Гибридные разъёмы HySpeedVision для машинного зрения"
+      ],
+      "pt": [
+        "Conectores híbridos HySpeedVision para visão de máquina"
+      ],
+      "tr": [
+        "Makine görüşü için HySpeedVision hibrit konnektörleri"
+      ],
+      "fa": [
+        "کانکتورهای هیبریدی HySpeedVision برای بینایی ماشین"
+      ]
+    }
+  }
+}

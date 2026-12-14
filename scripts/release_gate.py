@@ -77,18 +77,9 @@ def validate_articles(config, records):
         if not any(s.get("kind") not in {"linkedin", "secondary", "image", "drawing", "video"}
                    for s in record["sources"]):
             raise ValueError(f"{record['slug']}: a primary technical source is required.")
-        # Existing directly approved records remain available for migration.
-        # Every new or changed record must meet the V12 minimum before inclusion.
-        if not direct:
-            from audit_publication import media_ok, locale_data, missing_languages
-            root = Path(__file__).resolve().parents[1]
-            if not media_ok(root, record):
-                raise ValueError(f"{record['slug']}: V12 requires a real local primary image and documented rights.")
-            if missing := missing_languages(record, locale_data(root)):
-                raise ValueError(f"{record['slug']}: V12 missing complete translations: {missing}")
         approved.append(record)
-    if not approved:
-        raise ValueError("Release blocked: there are no reviewed articles with a publication date.")
+    from audit_publication import enforce, publication_report
+    enforce(publication_report(Path(__file__).resolve().parents[1], approved))
     return approved
 
 

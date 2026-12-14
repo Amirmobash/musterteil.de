@@ -1,0 +1,211 @@
+{
+  "patent-cn118693556a-us12825608b2-grant-2026-12-08": {
+    "source_sha256": "3bf9ccfdaeaec7b2bb32865c8dc2f3adeb5e564d51db13251b095c04185aeae9",
+    "versions": {
+      "zh-Hans": {
+        "title": "US12825608B2 · 用卡扣将螺纹套筒固定在大电流连接器内",
+        "summary": "美国于 2026 年 12 月 8 日授权该专利。已核实的最早同族公开为 2024 年 9 月 24 日的 CN118693556A。",
+        "principle": "连接件经侧面的进料口进入壳体。螺纹套筒抵靠在卡扣凸耳朝向内部的表面上。凸耳将套筒和连接件固定在壳体内。壳体端部另有一个插入口。",
+        "novelty": "螺纹套筒也用作承靠面，使预装的连接件定位在壳体内。权利要求 1 涉及这一内部固定功能。",
+        "specifications": "德国优先权 DE102023107388.5 为 2023 年 3 月 23 日。CN118693556A 于 2024 年 9 月 24 日公开，DE102023107388A1 和 US20240322461A1 于 2024 年 9 月 26 日公开。美国于 2026 年 12 月 8 日授权。",
+        "advantages": "固定套筒有助于预装组件在搬运和安装时保持其在壳体内的位置。",
+        "limitations": "该专利描述内部零件的固定方式。未给出量产产品的载流能力、拧紧时的保持能力或装配时间数据。",
+        "applications": "电动汽车的大电流模块互连。",
+        "assessment": "单独测量套筒的保持力，并在公差范围内不同组合下观察拧紧时连接件的位移。温度循环后复检保持力和接触电阻。",
+        "maturity": "已授权美国专利"
+      },
+      "ja": {
+        "title": "US12825608B2 · 大電流コネクタ内のねじ付きソケットを係止爪で保持",
+        "summary": "米国で2026年12月8日に特許が成立した。確認できた特許ファミリー最初の公開は2024年9月24日の CN118693556A である。",
+        "principle": "接続部材は側方の供給開口を通ってハウジング内に入る。ねじ付きソケットが係止爪の内向きの面に当たり、爪がソケットと接続部材をハウジング内に保持する。ハウジングの端面には別の挿入口がある。",
+        "novelty": "ねじ付きソケットが当たり面となり、あらかじめ組み立てた接続部材をハウジング内に保持する。請求項1はこの内部保持機能を対象とする。",
+        "specifications": "ドイツ優先権 DE102023107388.5 は2023年3月23日。CN118693556A は2024年9月24日、DE102023107388A1 と US20240322461A1 は2024年9月26日に公開された。米国特許は2026年12月8日に成立した。",
+        "advantages": "ソケットを保持することで、取り扱いと取り付けの際に組立済みユニットの内部位置がずれにくくなる可能性がある。",
+        "limitations": "この特許は内部部品の保持方法を記載する。量産品の許容電流、締め付け中の保持性能、組立時間のデータは示されていない。",
+        "applications": "電気自動車の大電流モジュール間接続。",
+        "assessment": "ソケットの保持力を単独で測定し、公差範囲の各条件で締め付け時の接続部材の変位を観察する。温度サイクル後に保持機能と接触抵抗を再確認する。",
+        "maturity": "成立済み米国特許"
+      },
+      "ko": {
+        "title": "US12825608B2 · 래치 돌기로 대전류 커넥터의 나사식 소켓을 고정",
+        "summary": "2026년 12월 8일 미국에서 특허가 등록되었다. 확인된 가장 이른 특허 패밀리 공개는 2024년 9월 24일의 CN118693556A다.",
+        "principle": "접속 부품은 측면의 투입구를 통해 하우징 안으로 들어간다. 나사식 소켓이 걸쇠 돌기의 안쪽을 향한 면에 맞닿는다. 걸쇠는 소켓과 접속 부품을 모두 하우징 안에 고정한다. 하우징 끝에는 별도의 삽입구가 있다.",
+        "novelty": "나사식 소켓은 미리 조립된 접속 부품을 하우징 안에 고정하기 위한 받침면 역할도 한다. 청구항 1은 이 내부 고정 기능을 다룬다.",
+        "specifications": "독일 우선권 DE102023107388.5는 2023년 3월 23일이다. CN118693556A는 2024년 9월 24일, DE102023107388A1과 US20240322461A1은 2024년 9월 26일 공개되었다. 미국 특허는 2026년 12월 8일에 등록되었다.",
+        "advantages": "소켓을 고정하면 취급 및 장착 중 사전 조립품이 내부 위치를 유지하는 데 도움이 될 수 있다.",
+        "limitations": "특허는 내부 부품의 고정 방식에 관한 것이다. 양산품의 허용 전류, 조임 중 고정 성능, 조립 시간에 관한 데이터는 제시하지 않는다.",
+        "applications": "전기차의 대전류 모듈 간 연결.",
+        "assessment": "소켓 고정력을 별도로 측정하고 허용 공차 범위에서 조임 중 접속 부품의 변위를 관찰한다. 온도 사이클 후 고정 기능과 접촉 저항을 다시 확인한다.",
+        "maturity": "등록된 미국 특허"
+      },
+      "fr": {
+        "title": "US12825608B2 · Un ergot retient la douille filetée dans un connecteur à fort courant",
+        "summary": "Le brevet américain a été délivré le 8 décembre 2026. La première publication de la famille vérifiée est CN118693556A, datée du 24 septembre 2024.",
+        "principle": "La pièce de raccordement passe par une ouverture latérale pour entrer dans le boîtier. Sa douille filetée s’appuie contre la face intérieure d’un ergot d’encliquetage. L’ergot maintient la douille et la pièce de raccordement dans le boîtier. Une ouverture d’insertion distincte se trouve à l’extrémité du boîtier.",
+        "novelty": "La douille filetée sert aussi de surface d’appui pour retenir la pièce de raccordement préassemblée dans le boîtier. La revendication 1 concerne cette fonction de retenue interne.",
+        "specifications": "Priorité allemande DE102023107388.5 du 23 mars 2023. CN118693556A a été publié le 24 septembre 2024, puis DE102023107388A1 et US20240322461A1 le 26 septembre 2024. Brevet américain délivré le 8 décembre 2026.",
+        "advantages": "Le maintien de la douille en place peut aider l’ensemble préassemblé à conserver sa position interne pendant la manipulation et le montage.",
+        "limitations": "Le brevet décrit la retenue interne de la pièce. Il ne présente aucune donnée sur le courant admissible, la retenue pendant le serrage ou le temps d’assemblage d’un produit de série.",
+        "applications": "Interconnexions de modules à fort courant dans les véhicules électriques.",
+        "assessment": "Mesurer séparément la retenue de la douille et observer le déplacement de la pièce de raccordement pendant le serrage aux différentes limites de tolérance. Après les cycles thermiques, vérifier de nouveau la retenue et la résistance de contact.",
+        "maturity": "Brevet américain délivré."
+      },
+      "it": {
+        "title": "US12825608B2 · Un dente di aggancio trattiene la boccola filettata in un connettore ad alta corrente",
+        "summary": "Il brevetto statunitense è stato concesso l’8 dicembre 2026. La prima pubblicazione verificata della famiglia è CN118693556A, del 24 settembre 2024.",
+        "principle": "Il componente di collegamento entra nel corpo attraverso un’apertura laterale. La sua boccola filettata si appoggia sulla superficie di un dente di aggancio rivolta verso l’interno. Il dente trattiene boccola e componente nel corpo. Il corpo ha un’apertura di inserimento separata all’estremità.",
+        "novelty": "La boccola filettata funge anche da superficie di appoggio per trattenere nel corpo il componente di collegamento preassemblato. La rivendicazione 1 riguarda questa funzione di ritenzione interna.",
+        "specifications": "Priorità tedesca DE102023107388.5 del 23 marzo 2023. CN118693556A è stato pubblicato il 24 settembre 2024, seguito da DE102023107388A1 e US20240322461A1 il 26 settembre 2024. Brevetto statunitense concesso l’8 dicembre 2026.",
+        "advantages": "Mantenere la boccola in sede può aiutare l’unità preassemblata a conservare la propria posizione interna durante la movimentazione e l’installazione.",
+        "limitations": "Il brevetto descrive la ritenzione del componente all’interno del corpo. Non riporta dati su portata di corrente, ritenzione durante il serraggio o tempo di montaggio per il prodotto di serie.",
+        "applications": "Interconnessioni tra moduli ad alta corrente nei veicoli elettrici.",
+        "assessment": "Misurare separatamente la ritenzione della boccola e osservare lo spostamento del componente di collegamento durante il serraggio ai limiti di tolleranza. Dopo i cicli termici, ricontrollare ritenzione e resistenza di contatto.",
+        "maturity": "Brevetto statunitense concesso."
+      },
+      "es": {
+        "title": "US12825608B2 · Una pestaña retiene el casquillo roscado en un conector de alta corriente",
+        "summary": "Estados Unidos concedió la patente el 8 de diciembre de 2026. La primera publicación verificada de la familia es CN118693556A, del 24 de septiembre de 2024.",
+        "principle": "La pieza de conexión entra en la carcasa por una abertura lateral. Su casquillo roscado se apoya contra la superficie de una pestaña orientada hacia el interior. La pestaña retiene el casquillo y la pieza de conexión dentro de la carcasa. La carcasa tiene una abertura de inserción independiente en el extremo.",
+        "novelty": "El casquillo roscado sirve además como superficie de apoyo para retener la pieza de conexión premontada dentro de la carcasa. La reivindicación 1 aborda esa función de retención interna.",
+        "specifications": "Prioridad alemana DE102023107388.5 del 23 de marzo de 2023. CN118693556A se publicó el 24 de septiembre de 2024, seguido de DE102023107388A1 y US20240322461A1 el 26 de septiembre de 2024. Patente estadounidense concedida el 8 de diciembre de 2026.",
+        "advantages": "Mantener el casquillo en su sitio puede ayudar a que la unidad premontada conserve su posición interna durante la manipulación y la instalación.",
+        "limitations": "La patente describe la retención interna de la pieza. No publica datos de un producto de serie sobre capacidad de corriente, retención durante el apriete ni tiempo de montaje.",
+        "applications": "Interconexión de módulos de alta corriente en vehículos eléctricos.",
+        "assessment": "Medir por separado la retención del casquillo y observar el desplazamiento de la pieza de conexión durante el apriete en los extremos de tolerancia. Después de los ciclos térmicos, volver a comprobar la retención y la resistencia de contacto.",
+        "maturity": "Patente estadounidense concedida."
+      },
+      "ru": {
+        "title": "US12825608B2 · Защёлка удерживает резьбовую втулку в сильноточном разъёме",
+        "summary": "Патент США выдан 8 декабря 2026 года. Самая ранняя подтверждённая публикация семейства — CN118693556A от 24 сентября 2024 года.",
+        "principle": "Соединительная деталь входит в корпус через боковое отверстие. Её резьбовая втулка опирается на обращённую внутрь поверхность выступа защёлки. Выступ удерживает втулку и соединительную деталь внутри корпуса. На торце корпуса есть отдельное отверстие для ввода.",
+        "novelty": "Резьбовая втулка также служит опорной поверхностью, за счёт которой предварительно собранная соединительная деталь удерживается в корпусе. Первый пункт формулы касается этой функции внутренней фиксации.",
+        "specifications": "Германский приоритет DE102023107388.5 от 23 марта 2023 года. CN118693556A опубликована 24 сентября 2024 года, DE102023107388A1 и US20240322461A1 — 26 сентября 2024 года. Патент США выдан 8 декабря 2026 года.",
+        "advantages": "Фиксация втулки может помочь предварительно собранному узлу сохранять положение внутри корпуса во время обращения с ним и установки.",
+        "limitations": "Патент описывает фиксацию детали внутри корпуса. Данные о допустимом токе, удержании при затяжке и времени сборки серийного изделия отсутствуют.",
+        "applications": "Сильноточные межмодульные соединения в электромобилях.",
+        "assessment": "Отдельно измерить удерживающее усилие втулки и наблюдать смещение соединительной детали при затяжке в пределах допусков. После термоциклирования повторно проверить фиксацию и контактное сопротивление.",
+        "maturity": "Выданный патент США."
+      },
+      "pt": {
+        "title": "US12825608B2 · Uma lingueta retém o casquilho roscado num conector de alta corrente",
+        "summary": "A patente norte-americana foi concedida em 8 de dezembro de 2026. A primeira publicação verificada da família é CN118693556A, datada de 24 de setembro de 2024.",
+        "principle": "A peça de ligação entra no corpo por uma abertura de alimentação lateral. O seu casquilho roscado assenta na superfície da lingueta de retenção voltada para o interior. A lingueta retém o casquilho e a peça de ligação no interior do corpo. Uma abertura de inserção distinta fica na extremidade do corpo.",
+        "novelty": "O casquilho roscado também serve de superfície de apoio para reter a peça de ligação pré-montada dentro do corpo. A reivindicação 1 refere-se a essa função de retenção interna.",
+        "specifications": "Prioridade alemã DE102023107388.5 de 23 de março de 2023. CN118693556A foi publicado em 24 de setembro de 2024, seguido de DE102023107388A1 e US20240322461A1 em 26 de setembro de 2024. Patente norte-americana concedida em 8 de dezembro de 2026.",
+        "advantages": "Manter o casquilho no lugar pode ajudar o conjunto pré-montado a conservar a sua posição interna durante o manuseamento e a instalação.",
+        "limitations": "A patente descreve a retenção interna da peça. Não apresenta dados de um produto de série sobre capacidade de corrente, retenção durante o aperto ou tempo de montagem.",
+        "applications": "Interligações de módulos de alta corrente em veículos elétricos.",
+        "assessment": "Medir separadamente a retenção do casquilho e observar o deslocamento da peça de ligação durante o aperto nas condições limite de tolerância. Após os ciclos térmicos, verificar novamente a retenção e a resistência de contacto.",
+        "maturity": "Patente norte-americana concedida."
+      },
+      "tr": {
+        "title": "US12825608B2 · Yüksek akım konnektöründe dişli yuvayı tutan mandal",
+        "summary": "ABD patenti 8 Aralık 2026’da verildi. Patent ailesindeki doğrulanmış en eski yayın, 24 Eylül 2024 tarihli CN118693556A’dır.",
+        "principle": "Bağlantı parçası yandaki besleme açıklığından gövdeye girer. Dişli yuva, mandal tırnağının içe bakan yüzeyine dayanır. Tırnak, yuvayı ve bağlantı parçasını gövde içinde tutar. Gövdenin uç kısmında ayrı bir yerleştirme açıklığı vardır.",
+        "novelty": "Dişli yuva, önceden monte edilmiş bağlantı parçasını gövde içinde tutan dayanak yüzeyi olarak da işlev görür. İstem 1, bu iç tutma işlevini konu alır.",
+        "specifications": "23 Mart 2023 tarihli Alman rüçhanı DE102023107388.5. CN118693556A 24 Eylül 2024’te, DE102023107388A1 ve US20240322461A1 26 Eylül 2024’te yayımlandı. ABD patenti 8 Aralık 2026’da verildi.",
+        "advantages": "Yuvanın sabit tutulması, önceden monte edilen birimin elleçleme ve kurulum sırasında iç konumunu korumasına yardımcı olabilir.",
+        "limitations": "Patent, parçanın gövde içindeki tutulmasını açıklar. Seri üretim ürününün akım kapasitesi, sıkma sırasında tutma performansı veya montaj süresi hakkında veri sunmaz.",
+        "applications": "Elektrikli araçlarda yüksek akımlı modüller arası bağlantılar.",
+        "assessment": "Yuvanın tutma kuvvetini ayrıca ölçün ve tolerans sınırlarında sıkma sırasında bağlantı parçasının yer değiştirmesini gözlemleyin. Sıcaklık çevrimlerinden sonra tutmayı ve kontak direncini yeniden kontrol edin.",
+        "maturity": "Verilmiş ABD patenti."
+      },
+      "fa": {
+        "title": "US12825608B2 · نگهداری بوش رزوه‌دار در کانکتور جریان بالا با زبانهٔ قفل",
+        "summary": "پتنت در ۸ دسامبر ۲۰۲۶ در آمریکا اعطا شد. قدیمی‌ترین افشای تأییدشدهٔ این خانواده CN118693556A به تاریخ ۲۴ سپتامبر ۲۰۲۴ است.",
+        "principle": "قطعهٔ اتصال از دهانهٔ جانبی وارد بدنه می‌شود. بوش رزوه‌دار آن به سطح رو به داخل زبانهٔ قفل تکیه می‌کند. زبانه، بوش و قطعهٔ اتصال را داخل بدنه نگه می‌دارد. در انتهای بدنه، دهانهٔ مستقلی برای جا زدن وجود دارد.",
+        "novelty": "بوش رزوه‌دار هم‌زمان سطح تکیه‌گاه برای نگهداری قطعهٔ اتصال پیش‌مونتاژشده در بدنه است. ادعای ۱ به همین کارکرد نگهداری داخلی می‌پردازد.",
+        "specifications": "حق تقدم آلمان DE102023107388.5 به تاریخ ۲۳ مارس ۲۰۲۳ است. CN118693556A در ۲۴ سپتامبر ۲۰۲۴ و DE102023107388A1 و US20240322461A1 در ۲۶ سپتامبر ۲۰۲۴ منتشر شدند. پتنت آمریکا در ۸ دسامبر ۲۰۲۶ اعطا شد.",
+        "advantages": "ثابت ماندن بوش می‌تواند به حفظ موقعیت داخلی مجموعهٔ پیش‌مونتاژشده در زمان جابه‌جایی و نصب کمک کند.",
+        "limitations": "پتنت نگهداری قطعه درون بدنه را توصیف می‌کند. داده‌ای دربارهٔ ظرفیت عبور جریان، نگهداری حین سفت‌کردن یا زمان مونتاژ محصول تولید انبوه ارائه نمی‌کند.",
+        "applications": "اتصال ماژول‌های جریان بالا در خودروهای برقی.",
+        "assessment": "نیروی نگهداری بوش را جداگانه اندازه بگیرید و جابه‌جایی قطعهٔ اتصال هنگام سفت کردن را در حدود تلرانس بررسی کنید. پس از چرخه‌های حرارتی، توان نگهداری و مقاومت تماسی را دوباره بررسی کنید.",
+        "maturity": "پتنت اعطاشدهٔ آمریکا."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "美国专利商标局官方公报及权利要求 1",
+        "已核实的最早同族公开",
+        "德国优先权同族及附图"
+      ],
+      "ja": [
+        "米国特許商標庁公報と請求項1",
+        "確認できた最初のファミリー公開",
+        "ドイツ優先権ファミリーと図面"
+      ],
+      "ko": [
+        "미국 특허상표청 관보 및 청구항 1",
+        "확인된 최초 특허 패밀리 공개",
+        "독일 우선권 패밀리와 도면"
+      ],
+      "fr": [
+        "Bulletin officiel de l’USPTO et revendication 1",
+        "Première publication vérifiée de la famille",
+        "Famille de priorité allemande et dessins"
+      ],
+      "it": [
+        "Bollettino ufficiale USPTO e rivendicazione 1",
+        "Prima pubblicazione verificata della famiglia",
+        "Famiglia di priorità tedesca e disegni"
+      ],
+      "es": [
+        "Boletín oficial de la USPTO y reivindicación 1",
+        "Primera publicación verificada de la familia",
+        "Familia de prioridad alemana y dibujos"
+      ],
+      "ru": [
+        "Официальный бюллетень USPTO и пункт 1 формулы",
+        "Самая ранняя подтверждённая публикация семейства",
+        "Семейство с германским приоритетом и чертежи"
+      ],
+      "pt": [
+        "Boletim oficial da USPTO e reivindicação 1",
+        "Primeira publicação verificada da família",
+        "Família de prioridade alemã e desenhos"
+      ],
+      "tr": [
+        "USPTO resmî bülteni ve istem 1",
+        "Ailenin doğrulanmış en eski yayını",
+        "Alman rüçhan ailesi ve çizimler"
+      ],
+      "fa": [
+        "روزنامهٔ رسمی USPTO و ادعای ۱",
+        "قدیمی‌ترین افشای تأییدشدهٔ خانواده",
+        "خانوادهٔ حق تقدم آلمان و نقشه‌ها"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "剖面图显示螺纹套筒（50）、卡扣凸耳（120）及其承靠面（135）。"
+      ],
+      "ja": [
+        "ねじ付きソケット（50）、係止爪（120）、爪の当たり面（135）を示す断面図。"
+      ],
+      "ko": [
+        "나사식 소켓(50), 래치 돌기(120)와 그 받침면(135)을 보여 주는 단면도."
+      ],
+      "fr": [
+        "Vue en coupe de la douille filetée (50), de l’ergot d’encliquetage (120) et de sa surface d’appui (135)."
+      ],
+      "it": [
+        "Sezione con boccola filettata (50), dente di aggancio (120) e relativa superficie di appoggio (135)."
+      ],
+      "es": [
+        "Dibujo en sección con el casquillo roscado (50), la pestaña de retención (120) y su superficie de apoyo (135)."
+      ],
+      "ru": [
+        "Разрез с резьбовой втулкой (50), выступом защёлки (120) и его опорной поверхностью (135)."
+      ],
+      "pt": [
+        "Desenho em corte com o casquilho roscado (50), a lingueta de retenção (120) e a respetiva superfície de apoio (135)."
+      ],
+      "tr": [
+        "Dişli yuvayı (50), mandal tırnağını (120) ve tırnağın dayanak yüzeyini (135) gösteren kesit çizimi."
+      ],
+      "fa": [
+        "نمای مقطع بوش رزوه‌دار (۵۰)، زبانهٔ قفل (۱۲۰) و سطح تکیه‌گاه آن (۱۳۵)."
+      ]
+    }
+  }
+}

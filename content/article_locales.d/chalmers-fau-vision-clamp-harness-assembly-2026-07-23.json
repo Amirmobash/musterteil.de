@@ -1,0 +1,211 @@
+{
+  "chalmers-fau-vision-clamp-harness-assembly-2026-07-23": {
+    "source_sha256": "7192652de51a9034379b4076da5618f51336733fdb5b94e52ac691b7e5319c85",
+    "versions": {
+      "zh-Hans": {
+        "title": "机器人辅助减轻手部不适，但延长线束卡扣安装时间",
+        "summary": "查尔姆斯理工大学和埃尔朗根-纽伦堡大学在实验室和汽车车身上比较了人工安装和机器人辅助安装线束卡扣。",
+        "principle": "操作员用手将线束卡扣移到安装柱附近。UR3 上的 RGB-D 相机识别手部和卡扣上的 ArUco 标记。软件据此确定搜索区域并估计卡扣位姿。当操作员按要求将卡扣就位后，机器人完成用力按压的步骤。",
+        "novelty": "该研究将人工操作和定位与视觉触发的机器人压装结合起来，并在实验室和车身上检验了同样的任务分工。",
+        "specifications": "20 人在两个阶段的两种条件下各完成 5 次操作，共 400 次试验。在车身上，自评手部不适的均值由 5.10 降至 3.45，平均操作时间由 4.617 秒升至 14.637 秒。对应的 p 值为 0.019 和小于 0.001。",
+        "advantages": "参与者报告称，机器人辅助减轻了局部手部不适和体力负担。试验中两种方式的安装成功率差异无统计显著性。",
+        "limitations": "研究采用便利抽样，手部不适由参与者自评。两种方式的总体感知工作负荷没有统计显著差异。原型的节拍和工作范围限制了向量产线直接移植。",
+        "applications": "汽车总装中的线束卡扣安装。",
+        "assessment": "选取多个卡扣安装位置，将节拍拆分为人工操作、视觉处理和机器人运动时间。记录卡扣是否完全就位及失败次数，分别采集手部不适自评和实测压入力。",
+        "maturity": "实验研究，于 2026 年 7 月 23 日在线发表。"
+      },
+      "ja": {
+        "title": "ロボット支援でハーネスクリップ装着時の手の不快感が低下し、作業時間が増加",
+        "summary": "チャルマース工科大学とエアランゲン・ニュルンベルク大学は、実験室と車体で、ワイヤーハーネスのクリップを手作業のみで装着する場合とロボット支援で装着する場合を比較した。",
+        "principle": "作業者がクリップを手でスタッドに合わせる。UR3 に取り付けた RGB-D カメラで手とクリップ上の ArUco マーカーを検出し、探索領域とクリップの位置・姿勢を求める。作業者が所定の状態でクリップを提示すると、ロボットが力を要する押し込み工程を担う。",
+        "novelty": "手作業での取り回し・位置決めと、画像認識を起点とするロボットの押し込みを一つの工程に組み合わせた。研究チームは、同じ役割分担を実験室と車体で検証した。",
+        "specifications": "20 人が 2 段階・2 条件で各 5 回、合計 400 回の試験を行った。車体での自己申告による手の不快感の平均値は 5.10 から 3.45 に低下し、平均作業時間は 4.617 秒から 14.637 秒に延びた。p 値はそれぞれ 0.019 と 0.001 未満だった。",
+        "advantages": "ロボット支援では、参加者が報告した局所的な手の不快感と身体的負担が減った。装着成功率には統計的に有意な差が認められなかった。",
+        "limitations": "参加者は便宜的に募集され、手の不快感は自己申告で評価された。主観的な総合負荷には有意差が認められなかった。試作機のサイクル時間と可動範囲が量産ラインへの直接適用を制約する。",
+        "applications": "自動車の最終組立工程におけるワイヤーハーネス用クリップの装着。",
+        "assessment": "複数の装着位置でサイクル時間を手作業、画像処理、ロボット動作に分けて計測する。完全装着と失敗を記録し、自己申告の手の不快感とセンサーで測定した押し込み力を別々に評価する。",
+        "maturity": "実験研究。2026 年 7 月 23 日にオンライン公開。"
+      },
+      "ko": {
+        "title": "로봇 보조는 하니스 클립 장착 시 손의 불편감을 줄이고 작업 시간을 늘린다",
+        "summary": "찰머스 공과대학교와 에를랑겐-뉘른베르크 대학교는 실험실 및 차량 차체에서 수작업과 로봇 보조를 이용한 와이어 하니스 클립 장착을 비교했다.",
+        "principle": "작업자가 하니스 클립을 스터드 위치에 맞춘다. UR3의 RGB-D 카메라가 작업자의 손과 클립의 ArUco 마커를 감지한다. 소프트웨어는 이 정보로 탐색 영역을 정하고 클립의 위치와 자세를 추정한다. 작업자가 클립을 지정된 상태로 제시하면 로봇이 힘이 필요한 압입 단계를 수행한다.",
+        "novelty": "사람의 취급 및 위치 맞춤과 비전이 작동을 개시하는 로봇 압입을 하나의 공정으로 묶었다. 연구진은 실험실과 차체에서 같은 역할 분담을 평가했다.",
+        "specifications": "참가자 20명이 2개 단계와 2개 조건에서 각각 5회씩, 총 400회 시험했다. 차체에서 참가자가 보고한 손 불편감의 평균은 5.10에서 3.45로 낮아졌고 평균 작업 시간은 4.617초에서 14.637초로 늘었다. 각각의 p값은 0.019와 0.001 미만이었다.",
+        "advantages": "참가자들은 로봇 보조 시 국소적인 손 불편감과 신체적 부담이 줄었다고 응답했다. 시험에서 장착 성공률 차이는 통계적으로 유의하지 않았다.",
+        "limitations": "편의표본을 사용했고 손 불편감은 참가자가 직접 평가했다. 인지된 전체 작업 부하의 차이는 통계적으로 유의하지 않았다. 시제품의 사이클 시간과 도달 범위는 양산 라인에 바로 적용하는 데 제약이 된다.",
+        "applications": "자동차 최종 조립 공정의 하니스 클립 장착.",
+        "assessment": "여러 장착 위치에서 사이클 시간을 수작업, 영상 처리, 로봇 동작으로 나눠 측정한다. 완전 체결과 실패를 기록하고 자가 보고한 손 불편감과 계측기로 측정한 압입력을 별도로 평가한다.",
+        "maturity": "실험 연구. 2026년 7월 23일 온라인 공개."
+      },
+      "fr": {
+        "title": "L’assistance robotique réduit la gêne à la main et allonge la pose d’un clip de faisceau",
+        "summary": "L’université technologique de Chalmers et l’université d’Erlangen-Nuremberg ont comparé la pose manuelle et la pose assistée d’un clip de faisceau, en laboratoire et sur une carrosserie.",
+        "principle": "L’opérateur guide le clip à la main jusqu’au goujon. Une caméra RGB-D montée sur l’UR3 détecte la main et un marqueur ArUco sur le clip. Le logiciel délimite la zone de recherche et estime la position et l’orientation du clip. Une fois le clip présenté correctement, le robot effectue l’étape d’emmanchement qui demande un effort.",
+        "novelty": "L’étude associe la manipulation et le positionnement manuels à un emmanchement robotisé déclenché par vision. Les chercheurs ont testé cette répartition des tâches en laboratoire et sur une carrosserie.",
+        "specifications": "Vingt participants ont exécuté cinq répétitions dans chacune des deux conditions et des deux phases, soit 400 essais. Sur la carrosserie, la gêne moyenne déclarée à la main est passée de 5,10 à 3,45. Le temps moyen est passé de 4,617 à 14,637 s. Les valeurs de p correspondantes sont de 0,019 et inférieure à 0,001.",
+        "advantages": "Avec l’assistance robotique, les participants ont déclaré moins de gêne à la main et une demande physique moindre. La différence de taux de réussite n’était pas statistiquement significative.",
+        "limitations": "L’échantillon est un échantillon de convenance et la gêne a été déclarée par les participants. La charge globale perçue n’a pas varié de façon significative. La cadence et la portée du prototype limitent le transfert direct en production.",
+        "applications": "Pose de clips de faisceaux en assemblage final automobile.",
+        "assessment": "Sur plusieurs emplacements, ventiler le temps de cycle entre manipulation humaine, traitement de l’image et mouvement du robot. Consigner les emmanchements complets et les échecs. Relever séparément la gêne déclarée et l’effort d’emmanchement mesuré.",
+        "maturity": "Étude expérimentale publiée en ligne le 23 juillet 2026."
+      },
+      "it": {
+        "title": "L’assistenza robotica riduce il disagio alla mano e allunga il montaggio della clip per cablaggi",
+        "summary": "La Chalmers University of Technology e l’Università di Erlangen-Norimberga hanno confrontato il montaggio manuale e assistito di una clip per cablaggi, in laboratorio e su una scocca.",
+        "principle": "L’operatore guida la clip a mano verso il perno. Una telecamera RGB-D sul robot UR3 riconosce la mano e un marcatore ArUco sulla clip. Il software delimita la zona di ricerca e stima la posizione e l’orientamento della clip. Una volta che l’operatore l’ha presentata correttamente, il robot esegue la fase di pressatura che richiede forza.",
+        "novelty": "Lo studio unisce la manipolazione e il posizionamento manuali a una pressatura robotica avviata dal sistema di visione. La stessa ripartizione è stata verificata in laboratorio e su una scocca.",
+        "specifications": "Venti partecipanti hanno eseguito cinque ripetizioni in ciascuna delle due fasi e delle due condizioni, per 400 prove. Sulla scocca il disagio medio dichiarato alla mano è sceso da 5,10 a 3,45 e il tempo medio è salito da 4,617 a 14,637 s. I valori p erano rispettivamente 0,019 e inferiori a 0,001.",
+        "advantages": "Con l’assistenza robotica i partecipanti hanno riferito minore disagio localizzato alla mano e minore impegno fisico. Il tasso di successo non è cambiato in modo statisticamente significativo.",
+        "limitations": "Il campione era di convenienza e il disagio era riferito dai partecipanti. Non è emersa una differenza statisticamente significativa nel carico complessivo percepito. Tempi di ciclo e portata del prototipo limitano l’applicazione diretta in produzione.",
+        "applications": "Montaggio di clip per cablaggi nelle linee finali di assemblaggio degli autoveicoli.",
+        "assessment": "Per più punti di montaggio, suddividere il tempo di ciclo tra manipolazione manuale, elaborazione delle immagini e movimento del robot. Registrare gli innesti completi e i tentativi falliti. Rilevare separatamente il disagio dichiarato e la forza di inserimento misurata.",
+        "maturity": "Studio sperimentale pubblicato online il 23 luglio 2026."
+      },
+      "es": {
+        "title": "La ayuda robótica reduce la molestia en la mano y alarga la colocación de la grapa del mazo de cables",
+        "summary": "La Universidad Tecnológica de Chalmers y la Universidad de Erlangen-Núremberg compararon el montaje manual y asistido de una grapa del mazo de cables, en laboratorio y sobre una carrocería.",
+        "principle": "El operario guía a mano la grapa hasta el perno. Una cámara RGB-D situada en el UR3 detecta la mano y un marcador ArUco de la grapa. El software delimita la zona de búsqueda y estima la posición y orientación de la pieza. Cuando el operario la presenta en la posición prevista, el robot realiza el paso que requiere fuerza de presión.",
+        "novelty": "El estudio combina la manipulación y el posicionamiento manuales con una inserción robótica activada por visión. El equipo evaluó la misma división de tareas en laboratorio y sobre una carrocería.",
+        "specifications": "Veinte participantes realizaron cinco repeticiones en cada una de dos fases y dos condiciones, para un total de 400 ensayos. En la carrocería, la molestia media declarada en la mano bajó de 5,10 a 3,45 y el tiempo medio subió de 4,617 a 14,637 s. Los valores p respectivos fueron 0,019 e inferior a 0,001.",
+        "advantages": "Con la ayuda robótica se notificaron menos molestias localizadas en la mano y menor exigencia física. La diferencia en la tasa de inserciones correctas careció de significación estadística.",
+        "limitations": "El estudio utilizó una muestra de conveniencia y recogió molestias declaradas por los participantes. La carga global percibida no mostró una diferencia significativa. El tiempo de ciclo y el alcance del prototipo limitan su incorporación directa a una línea de producción.",
+        "applications": "Colocación de grapas de mazos de cables en el montaje final de automóviles.",
+        "assessment": "En varios puntos de montaje, desglosar el ciclo entre manipulación manual, procesamiento de imágenes y movimiento del robot. Registrar los encajes completos y los fallos. Medir por separado la molestia declarada y la fuerza de inserción mediante instrumentación.",
+        "maturity": "Estudio experimental publicado en línea el 23 de julio de 2026."
+      },
+      "ru": {
+        "title": "Помощь робота уменьшает дискомфорт в кисти и увеличивает время установки клипсы жгута",
+        "summary": "Технический университет Чалмерса и Университет Эрлангена — Нюрнберга сравнили ручную установку клипсы жгута и установку с помощью робота в лаборатории и на автомобильном кузове.",
+        "principle": "Оператор вручную подводит клипсу жгута к штифту. Камера RGB-D на роботе UR3 распознаёт руку и маркер ArUco на клипсе. Программа определяет область поиска и оценивает положение и ориентацию клипсы. Когда оператор подаёт клипсу в заданном положении, робот выполняет операцию вдавливания.",
+        "novelty": "Исследователи объединили ручную подачу и позиционирование с роботизированным вдавливанием по сигналу системы технического зрения. Такое распределение операций испытали в лаборатории и на кузове.",
+        "specifications": "Двадцать участников выполнили по пять повторов в каждом из двух этапов и двух режимов, всего 400 проб. При работе на кузове средняя самооценка дискомфорта в кисти снизилась с 5,10 до 3,45, а среднее время операции выросло с 4,617 до 14,637 с. Значения p составили 0,019 и менее 0,001 соответственно.",
+        "advantages": "При помощи робота участники отмечали меньший локальный дискомфорт в кисти и меньшую физическую нагрузку. Различие в доле успешных установок оказалось статистически незначимым.",
+        "limitations": "Участников набрали по принципу доступности, а дискомфорт они оценивали сами. Статистически значимого изменения общей субъективной нагрузки не выявили. Время цикла и зона досягаемости прототипа ограничивают его прямое внедрение на серийной линии.",
+        "applications": "Установка клипс жгутов проводов на финальной сборке автомобилей.",
+        "assessment": "В разных местах монтажа раздельно учитывать время ручных операций, обработки изображений и перемещений робота. Регистрировать полную посадку клипс и отказы. Самооценку дискомфорта и измеренное усилие запрессовки учитывать отдельно.",
+        "maturity": "Экспериментальное исследование, опубликованное онлайн 23 июля 2026 года."
+      },
+      "pt": {
+        "title": "O apoio robótico reduz o desconforto na mão e aumenta o tempo de montagem do clipe da cablagem",
+        "summary": "A Universidade Tecnológica de Chalmers e a Universidade de Erlangen-Nuremberga compararam a instalação manual e assistida de um clipe de cablagem em laboratório e numa carroçaria.",
+        "principle": "O operador guia o clipe da cablagem à mão até ao perno. Uma câmara RGB-D no UR3 deteta a mão e um marcador ArUco no clipe. O software delimita a zona de pesquisa e estima a posição e orientação do clipe. Quando o operador posiciona o clipe como previsto, o robô executa a fase que exige força de pressão.",
+        "novelty": "O estudo combina a manipulação e o posicionamento manuais com uma operação de encaixe robótica acionada por visão. Os investigadores testaram a mesma divisão de tarefas em laboratório e numa carroçaria.",
+        "specifications": "Vinte participantes realizaram cinco repetições em cada uma das duas fases e das duas condições, num total de 400 ensaios. Na carroçaria, o desconforto médio na mão referido pelos participantes desceu de 5,10 para 3,45. O tempo médio subiu de 4,617 para 14,637 s. Os valores de p foram 0,019 e inferior a 0,001, respetivamente.",
+        "advantages": "Com apoio robótico os participantes referiram menor desconforto localizado na mão e menor exigência física. A diferença nas taxas de inserção bem-sucedida não foi estatisticamente significativa.",
+        "limitations": "O estudo usou uma amostra de conveniência e os participantes avaliaram o seu desconforto. A carga global percebida não mudou significativamente. O tempo de ciclo e o alcance do protótipo limitam a transferência direta para uma linha de produção.",
+        "applications": "Montagem de clipes de cablagem na montagem final automóvel.",
+        "assessment": "Em vários pontos de montagem, decompor o tempo de ciclo em manipulação manual, processamento de imagem e movimento do robô. Registar o encaixe completo e as falhas. Avaliar separadamente o desconforto referido e a força de inserção medida.",
+        "maturity": "Estudo experimental publicado em linha em 23 de julho de 2026."
+      },
+      "tr": {
+        "title": "Robot desteği kablo demeti klipsi takılırken el rahatsızlığını azaltıyor, montaj süresini uzatıyor",
+        "summary": "Chalmers Teknoloji Üniversitesi ve Erlangen-Nürnberg Üniversitesi, kablo demeti klipsinin elle ve robot desteğiyle takılmasını laboratuvarda ve araç gövdesinde karşılaştırdı.",
+        "principle": "Operatör klipsi elle saplamaya hizalar. UR3 üzerindeki RGB-D kamera eli ve klipsteki ArUco işaretini algılar. Yazılım bu bilgilerle arama bölgesini belirler ve klipsin konumunu ve yönelimini hesaplar. Operatör klipsi öngörülen biçimde sunduğunda robot kuvvet gerektiren bastırma adımını yapar.",
+        "novelty": "Çalışma, elle yapılan taşıma ve konumlandırmayı görüntüyle tetiklenen robotlu bastırma adımıyla birleştiriyor. Araştırmacılar aynı iş bölümünü laboratuvarda ve araç gövdesinde denedi.",
+        "specifications": "Yirmi katılımcı iki aşamanın iki koşulunda beşer tekrar yaptı. Toplam 400 deneme gerçekleştirildi. Araç gövdesinde bildirilen ortalama el rahatsızlığı 5,10’dan 3,45’e düştü, ortalama işlem süresi 4,617’den 14,637 saniyeye çıktı. P değerleri sırasıyla 0,019 ve 0,001’in altındaydı.",
+        "advantages": "Katılımcılar robot desteğiyle elde daha az bölgesel rahatsızlık ve daha düşük fiziksel zorlanma bildirdi. Takma başarı oranları arasında istatistiksel olarak anlamlı fark görülmedi.",
+        "limitations": "Çalışmada kolayda örnekleme kullanıldı ve el rahatsızlığını katılımcılar bildirdi. Algılanan genel iş yükündeki fark istatistiksel olarak anlamlı değildi. Prototipin çevrim süresi ve erişim alanı, seri üretim hattına doğrudan aktarımı sınırlıyor.",
+        "applications": "Otomotiv son montajında kablo demeti klipslerinin takılması.",
+        "assessment": "Birden fazla klips konumunda çevrim süresini elle taşıma, görüntü işleme ve robot hareketi olarak ayırın. Tam oturma ve başarısız denemeleri kaydedin. Bildirilen el rahatsızlığını ve ölçüm cihazıyla belirlenen takma kuvvetini ayrı değerlendirin.",
+        "maturity": "Deneysel çalışma. 23 Temmuz 2026’da çevrim içi yayımlandı."
+      },
+      "fa": {
+        "title": "کمک ربات در نصب گیرهٔ دسته‌سیم ناراحتی دست را کاهش می‌دهد و زمان نصب را بالا می‌برد",
+        "summary": "دانشگاه صنعتی چالمرز و دانشگاه ارلانگن–نورنبرگ نصب دستی و نصب با کمک ربات را برای گیرهٔ دسته‌سیم در آزمایشگاه و روی بدنهٔ خودرو مقایسه کردند.",
+        "principle": "اپراتور گیرهٔ دسته‌سیم را با دست به سمت پین نصب هدایت می‌کند. دوربین RGB-D روی UR3 دست و نشانگر ArUco روی گیره را تشخیص می‌دهد. نرم‌افزار محدودهٔ جست‌وجو و موقعیت و جهت گیره را برآورد می‌کند. وقتی اپراتور گیره را به‌شکل پیش‌بینی‌شده قرار دهد، ربات مرحلهٔ پرفشار جا زدن را انجام می‌دهد.",
+        "novelty": "در این پژوهش، جابه‌جایی و موقعیت‌دهی دستی با مرحلهٔ فشردن به کمک ربات و با فرمان سامانهٔ بینایی ترکیب شد. پژوهشگران همین تقسیم کار را در آزمایشگاه و روی بدنهٔ خودرو آزمودند.",
+        "specifications": "۲۰ نفر در هر یک از دو مرحله و دو شرایط کاری پنج بار کار را تکرار کردند. در مجموع ۴۰۰ آزمون انجام شد. روی بدنهٔ خودرو، میانگین ناراحتی خوداظهاری دست از ۵٫۱۰ به ۳٫۴۵ کاهش یافت و میانگین زمان از ۴٫۶۱۷ به ۱۴٫۶۳۷ ثانیه رسید. مقادیر p به‌ترتیب ۰٫۰۱۹ و کمتر از ۰٫۰۰۱ بودند.",
+        "advantages": "شرکت‌کنندگان با کمک ربات ناراحتی موضعی کمتر در دست و فشار جسمی کمتری گزارش کردند. تفاوت نرخ موفقیت نصب از نظر آماری معنادار نبود.",
+        "limitations": "نمونه‌گیری در دسترس بود و ناراحتی دست را شرکت‌کنندگان گزارش کردند. تفاوت بار کاری کلیِ ادراک‌شده از نظر آماری معنادار نبود. زمان چرخه و برد نمونهٔ آزمایشی، انتقال مستقیم آن به خط تولید را محدود می‌کنند.",
+        "applications": "نصب گیره‌های دسته‌سیم در مونتاژ نهایی خودرو.",
+        "assessment": "در چند موقعیت نصب، زمان چرخه را به جابه‌جایی دستی، پردازش تصویر و حرکت ربات تفکیک کنید. موارد جا افتادن کامل یا خطا را ثبت کنید. ناراحتی خوداظهاری دست و نیروی جا زدن اندازه‌گیری‌شده را جدا بسنجید.",
+        "maturity": "پژوهش آزمایشی، منتشرشده به‌صورت آنلاین در ۲۳ ژوئیهٔ ۲۰۲۶."
+      }
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "线束卡扣安装过程中人机协作的 UML 时序图。"
+      ],
+      "ja": [
+        "クリップ装着工程における人とロボットの協働を示す UML シーケンス図。"
+      ],
+      "ko": [
+        "클립 장착 과정에서 작업자와 로봇의 협업을 나타낸 UML 시퀀스 다이어그램."
+      ],
+      "fr": [
+        "Diagramme de séquence UML de la collaboration entre l’opérateur et le robot pendant la pose du clip."
+      ],
+      "it": [
+        "Diagramma di sequenza UML della collaborazione tra operatore e robot durante il montaggio della clip."
+      ],
+      "es": [
+        "Diagrama de secuencia UML de la colaboración entre el operario y el robot durante la colocación de la grapa."
+      ],
+      "ru": [
+        "Диаграмма последовательности UML взаимодействия оператора и робота при установке клипсы."
+      ],
+      "pt": [
+        "Diagrama de sequência UML da colaboração entre o operador e o robô durante a montagem do clipe."
+      ],
+      "tr": [
+        "Klips montajında operatör ile robotun iş birliğini gösteren UML sıra diyagramı."
+      ],
+      "fa": [
+        "نمودار توالی UML همکاری اپراتور و ربات هنگام نصب گیره."
+      ]
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "查尔姆斯研究记录与 DOI",
+        "原始论文及试验图",
+        "作者公开的代码仓库"
+      ],
+      "ja": [
+        "チャルマースの研究記録と DOI",
+        "原著論文と実験図",
+        "著者の公開コードリポジトリ"
+      ],
+      "ko": [
+        "찰머스 연구 기록 및 DOI",
+        "원본 논문과 실험 그림",
+        "저자가 공개한 코드 저장소"
+      ],
+      "fr": [
+        "Notice de recherche Chalmers et DOI",
+        "Article original et figures expérimentales",
+        "Dépôt de code public des auteurs"
+      ],
+      "it": [
+        "Scheda della ricerca Chalmers e DOI",
+        "Articolo originale e figure degli esperimenti",
+        "Repository pubblico degli autori"
+      ],
+      "es": [
+        "Registro de investigación de Chalmers y DOI",
+        "Estudio original y figuras experimentales",
+        "Repositorio público de código de los autores"
+      ],
+      "ru": [
+        "Карточка исследования Чалмерса и DOI",
+        "Оригинал статьи и схемы эксперимента",
+        "Открытый для просмотра репозиторий авторов"
+      ],
+      "pt": [
+        "Registo de investigação de Chalmers e DOI",
+        "Artigo original e figuras dos ensaios",
+        "Repositório público de código dos autores"
+      ],
+      "tr": [
+        "Chalmers araştırma kaydı ve DOI",
+        "Orijinal makale ve deney görselleri",
+        "Yazarların herkese açık kod deposu"
+      ],
+      "fa": [
+        "رکورد پژوهشی چالمرز و DOI",
+        "مقالهٔ اصلی و تصاویر آزمایش",
+        "مخزن عمومی کد نویسندگان"
+      ]
+    }
+  }
+}

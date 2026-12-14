@@ -1,0 +1,211 @@
+{
+  "patent-wo2022014520a1-us12822367b2-grant-2026-12-08": {
+    "source_sha256": "8c6489a39c21528750019aaf86815d990eeb815d1999e29d5d4dbe6e2bad2df1",
+    "versions": {
+      "zh-Hans": {
+        "title": "US12822367B2 · 适用于狭窄插合空间的线束夹爪",
+        "summary": "美国于 2026 年 12 月 8 日授权该专利。已核实的最早同族公开为 2022 年 1 月 20 日的 WO2022014520A1。",
+        "principle": "取料时，压紧机构从上方将连接器壳体压在工作台面上。后夹爪夹持线束。前夹爪随后前移，直至两个推压面从后方抵住壳体，然后夹紧线束。",
+        "novelty": "该夹爪在两处夹持线束。前夹指从后方支撑壳体，因此壳体两侧无需夹爪。",
+        "specifications": "日本优先权 JP2020-122742 为 2020 年 7 月 17 日。WO2022014520A1 于 2022 年 1 月 20 日公开，US20230330867A1 于 2023 年 10 月 19 日公开。美国于 2026 年 12 月 8 日授权。",
+        "advantages": "夹持线束并从后方支撑壳体，可以在壳体两侧留出空间，适合插口周边空间受限的工位。",
+        "limitations": "尚无针对不同连接器形状和线束刚度的可比量产数据。专利描述的视觉辅助角度校正是另一种附加实现方式。",
+        "applications": "狭窄外壳或高密度面板内的机器人连接器插入作业。",
+        "assessment": "用不同刚度的线束和不同尺寸的壳体开展取料试验。与从两侧夹持壳体的夹爪比较取料后的位姿误差、所需侧向间隙、插入力曲线和抓取失败次数。",
+        "maturity": "已授权美国专利"
+      },
+      "ja": {
+        "title": "US12822367B2 · 狭い嵌合空間に対応するハーネスグリッパー",
+        "summary": "米国で2026年12月8日に特許が成立した。確認できた特許ファミリー最初の公開は2022年1月20日の WO2022014520A1 である。",
+        "principle": "ピックアップ時、押さえ機構がコネクタハウジングを上から作業面に押し付ける。後側チャックがハーネスを把持する。次に前側チャックが前進し、2つの押圧面が後方からハウジングに当たった位置でハーネスを挟む。",
+        "novelty": "グリッパーはハーネスを2か所で把持する。前側のフィンガーがハウジングを背後から支えるため、ハウジングの側面に把持爪を配置せずに済む。",
+        "specifications": "日本優先権 JP2020-122742 は2020年7月17日。WO2022014520A1 は2022年1月20日、US20230330867A1 は2023年10月19日に公開された。米国特許は2026年12月8日に成立した。",
+        "advantages": "ハーネスを把持してハウジングを後方から支えると、ハウジングの両側に空間を確保できる。相手側コネクタへのアクセスが限られる場合に有用である。",
+        "limitations": "異なるコネクタ形状やハーネス剛性を比較できる量産データは公開されていない。特許に記載された画像による角度補正は追加の実施形態である。",
+        "applications": "狭い筐体や高密度パネルでのロボットによるコネクタ挿入。",
+        "assessment": "ハーネスの剛性とハウジングの寸法を変えてピックアップを試験する。把持後の位置・姿勢誤差、必要な横方向クリアランス、挿入力プロファイル、把持失敗を側面把持式と比較する。",
+        "maturity": "成立済み米国特許"
+      },
+      "ko": {
+        "title": "US12822367B2 · 좁은 체결 공간을 위한 하네스 그리퍼",
+        "summary": "2026년 12월 8일 미국에서 특허가 등록되었다. 확인된 가장 이른 특허 패밀리 공개는 2022년 1월 20일의 WO2022014520A1이다.",
+        "principle": "픽업할 때 누름 장치가 커넥터 하우징을 위에서 작업면에 누른다. 후방 척이 하네스를 잡는다. 이어 전방 척이 전진해 두 가압면이 하우징 뒤쪽에 닿은 상태에서 하네스를 물어 고정한다.",
+        "novelty": "그리퍼는 하네스를 두 지점에서 잡는다. 전방 핑거가 하우징을 뒤에서 받치므로 하우징 양옆에 집게가 필요하지 않다.",
+        "specifications": "일본 우선권 JP2020-122742는 2020년 7월 17일이다. WO2022014520A1은 2022년 1월 20일, US20230330867A1은 2023년 10월 19일 공개되었다. 미국 특허는 2026년 12월 8일 등록되었다.",
+        "advantages": "하네스를 잡고 하우징을 뒤에서 지지하면 양쪽 측면이 비어 있을 수 있다. 상대 커넥터에 접근할 공간이 제한될 때 유용하다.",
+        "limitations": "커넥터 형상과 하네스 강성이 서로 다른 조건을 비교할 양산 데이터는 없다. 특허의 비전 보조 각도 보정은 추가 구현 방식이다.",
+        "applications": "좁은 인클로저나 고밀도 패널에서 로봇으로 커넥터를 삽입하는 작업.",
+        "assessment": "하네스 강성과 하우징 크기를 바꾸어 픽업을 시험한다. 하우징을 양옆에서 잡는 그리퍼와 픽업 후 위치·자세 오차, 필요한 측면 여유, 삽입력 프로파일, 파지 실패를 비교한다.",
+        "maturity": "등록된 미국 특허"
+      },
+      "fr": {
+        "title": "US12822367B2 · Un préhenseur de faisceau pour les espaces d’accouplement exigus",
+        "summary": "Le brevet américain a été délivré le 8 décembre 2026. La première publication vérifiée de la famille est WO2022014520A1, le 20 janvier 2022.",
+        "principle": "À la prise, un dispositif de maintien appuie le boîtier du connecteur par le haut contre le plan de travail. La pince arrière saisit le faisceau. La pince avant avance ensuite jusqu’à ce que deux faces d’appui touchent l’arrière du boîtier, puis se referme sur le faisceau.",
+        "novelty": "Le préhenseur maintient le faisceau en deux points. Les doigts avant soutiennent le boîtier par l’arrière, ce qui évite d’avoir besoin de mors sur les côtés du boîtier.",
+        "specifications": "Priorité japonaise JP2020-122742 du 17 juillet 2020. WO2022014520A1 a été publié le 20 janvier 2022 et US20230330867A1 le 19 octobre 2023. Brevet américain délivré le 8 décembre 2026.",
+        "advantages": "La prise sur le faisceau et l’appui arrière peuvent dégager les deux côtés du boîtier. Ce dégagement compte quand l’accès au connecteur correspondant est restreint.",
+        "limitations": "Il manque des données de production comparables pour différentes formes de connecteur et rigidités de faisceau. La correction angulaire assistée par vision décrite dans le brevet constitue une mise en œuvre supplémentaire.",
+        "applications": "Insertion robotisée de connecteurs dans des boîtiers étroits et des panneaux à forte densité.",
+        "assessment": "Tester la prise pour plusieurs rigidités de faisceau et tailles de boîtier. Comparer les erreurs de position et d’orientation après la prise, le dégagement latéral, les profils d’effort d’insertion et les échecs de prise avec un préhenseur latéral.",
+        "maturity": "Brevet américain délivré."
+      },
+      "it": {
+        "title": "US12822367B2 · Un organo di presa del cablaggio per spazi di accoppiamento ristretti",
+        "summary": "Il brevetto statunitense è stato concesso l’8 dicembre 2026. La prima pubblicazione verificata della famiglia è WO2022014520A1, del 20 gennaio 2022.",
+        "principle": "Durante la presa, un pressore spinge dall’alto il corpo del connettore contro il piano di lavoro. La pinza posteriore trattiene il cablaggio. Quella anteriore avanza finché due superfici di spinta si appoggiano al corpo da dietro, quindi si chiude sul cablaggio.",
+        "novelty": "L’organo di presa trattiene il cablaggio in due punti. Le dita anteriori sostengono il corpo da dietro, perciò la presa non richiede ganasce sui lati del corpo.",
+        "specifications": "Priorità giapponese JP2020-122742 del 17 luglio 2020. WO2022014520A1 è stato pubblicato il 20 gennaio 2022 e US20230330867A1 il 19 ottobre 2023. Brevetto statunitense concesso l’8 dicembre 2026.",
+        "advantages": "Afferrare il cablaggio e sostenere il corpo da dietro può lasciare liberi entrambi i lati. Ciò è utile quando l’accesso alla presa di accoppiamento è limitato.",
+        "limitations": "Non sono disponibili dati di produzione confrontabili per diverse forme di connettore e rigidità del cablaggio. La correzione angolare assistita da visione descritta nel brevetto è un’implementazione aggiuntiva.",
+        "applications": "Inserimento robotizzato di connettori in corpi stretti e pannelli ad alta densità.",
+        "assessment": "Provare la presa con rigidità del cablaggio e dimensioni del corpo diverse. Confrontare l’errore di posizione e orientamento dopo la presa, l’ingombro laterale, i profili della forza d’inserzione e le mancate prese con una pinza che stringe il corpo di lato.",
+        "maturity": "Brevetto statunitense concesso."
+      },
+      "es": {
+        "title": "US12822367B2 · Una pinza para mazos en espacios de acoplamiento estrechos",
+        "summary": "Estados Unidos concedió la patente el 8 de diciembre de 2026. La primera publicación verificada de la familia es WO2022014520A1, del 20 de enero de 2022.",
+        "principle": "Durante la recogida, un pisador presiona desde arriba la carcasa del conector contra la superficie de trabajo. La pinza trasera sujeta el mazo. La delantera avanza hasta que dos caras de empuje tocan la carcasa por detrás y se cierra sobre el mazo.",
+        "novelty": "La pinza sujeta el mazo en dos puntos. Los dedos delanteros sostienen la carcasa desde atrás, por lo que la sujeción no requiere mordazas en sus laterales.",
+        "specifications": "Prioridad japonesa JP2020-122742 del 17 de julio de 2020. WO2022014520A1 se publicó el 20 de enero de 2022 y US20230330867A1 el 19 de octubre de 2023. Patente estadounidense concedida el 8 de diciembre de 2026.",
+        "advantages": "Sujetar el mazo y apoyar la carcasa por detrás puede dejar libres ambos lados, algo útil cuando el acceso a la toma complementaria es limitado.",
+        "limitations": "No hay datos comparables de producción para distintas formas de conector y rigideces del mazo. La corrección angular asistida por visión que describe la patente es una implementación adicional.",
+        "applications": "Inserción robotizada de conectores en carcasas estrechas y paneles densos.",
+        "assessment": "Probar la recogida con distintas rigideces del mazo y tamaños de carcasa. Comparar el error de posición y orientación tras la recogida, la holgura lateral, los perfiles de fuerza de inserción y los fallos de agarre con una pinza que sujete la carcasa por los lados.",
+        "maturity": "Patente estadounidense concedida."
+      },
+      "ru": {
+        "title": "US12822367B2 · Захват жгута для сочленения разъёмов в тесном пространстве",
+        "summary": "Патент США выдан 8 декабря 2026 года. Самая ранняя подтверждённая публикация семейства — WO2022014520A1 от 20 января 2022 года.",
+        "principle": "При захвате прижим сверху прижимает корпус разъёма к рабочей поверхности. Задний зажим удерживает жгут. Затем передний зажим выдвигается, пока две упорные поверхности не коснутся корпуса сзади, и смыкается вокруг жгута.",
+        "novelty": "Захват удерживает жгут в двух местах. Передние пальцы поддерживают корпус сзади, поэтому зажимные губки по бокам корпуса не требуются.",
+        "specifications": "Японский приоритет JP2020-122742 от 17 июля 2020 года. WO2022014520A1 опубликована 20 января 2022 года, US20230330867A1 — 19 октября 2023 года. Патент США выдан 8 декабря 2026 года.",
+        "advantages": "Захват жгута и поддержка корпуса сзади могут оставить обе стороны корпуса свободными. Это полезно, когда доступ к ответной части разъёма ограничен.",
+        "limitations": "Сопоставимых серийных данных для разъёмов разной формы и жгутов разной жёсткости нет. Описанная в патенте коррекция угла с помощью машинного зрения является дополнительным вариантом реализации.",
+        "applications": "Роботизированная вставка разъёмов в тесных корпусах и плотно скомпонованных панелях.",
+        "assessment": "Испытать захват с жгутами разной жёсткости и корпусами разных размеров. Ошибку положения и ориентации после захвата, требуемый боковой зазор, профили усилия вставки и неудачные захваты сравнить с инструментом, который удерживает корпус с боков.",
+        "maturity": "Выданный патент США."
+      },
+      "pt": {
+        "title": "US12822367B2 · Uma garra para cablagens em espaços de acoplamento estreitos",
+        "summary": "A patente norte-americana foi concedida em 8 de dezembro de 2026. A primeira publicação verificada da família é WO2022014520A1, de 20 de janeiro de 2022.",
+        "principle": "Durante a recolha, um prensador aperta por cima o corpo do conector contra a superfície de trabalho. A pinça traseira segura a cablagem. A pinça dianteira avança até duas faces de pressão tocarem o corpo por trás e fecha-se sobre a cablagem.",
+        "novelty": "A garra segura a cablagem em dois pontos. Os dedos dianteiros apoiam o corpo por trás, pelo que a presa dispensa mordentes nas faces laterais do corpo.",
+        "specifications": "Prioridade japonesa JP2020-122742 de 17 de julho de 2020. WO2022014520A1 foi publicado em 20 de janeiro de 2022 e US20230330867A1 em 19 de outubro de 2023. Patente norte-americana concedida em 8 de dezembro de 2026.",
+        "advantages": "Agarrar a cablagem e apoiar o corpo por trás pode deixar livres os seus dois lados. Isso é útil quando o acesso à tomada de acoplamento é limitado.",
+        "limitations": "Não estão disponíveis dados de produção comparáveis para diferentes formas de conector e rigidezes da cablagem. A correção angular assistida por visão, descrita na patente, é uma implementação adicional.",
+        "applications": "Inserção robotizada de conectores em caixas estreitas e painéis de alta densidade.",
+        "assessment": "Ensaiar a recolha com diferentes rigidezes de cablagem e tamanhos de corpo. Comparar o erro de posição e orientação após a recolha, a folga lateral, os perfis de força de inserção e as falhas de preensão com uma garra que segure o corpo pelos lados.",
+        "maturity": "Patente norte-americana concedida."
+      },
+      "tr": {
+        "title": "US12822367B2 · Dar eşleşme alanları için kablo demeti tutucusu",
+        "summary": "ABD patenti 8 Aralık 2026’da verildi. Patent ailesindeki doğrulanmış en eski yayın, 20 Ocak 2022 tarihli WO2022014520A1’dir.",
+        "principle": "Alma sırasında bir baskı elemanı, konnektör gövdesini yukarıdan çalışma yüzeyine bastırır. Arka çene kablo demetini tutar. Ön çene daha sonra iki baskı yüzeyi gövdeye arkadan değene kadar ilerler ve kablo demeti üzerinde kapanır.",
+        "novelty": "Tutucu kablo demetini iki noktada kavrar. Ön parmaklar gövdeyi arkadan desteklediği için gövdenin yanlarında çeneye gerek kalmaz.",
+        "specifications": "17 Temmuz 2020 tarihli Japon rüçhanı JP2020-122742. WO2022014520A1 20 Ocak 2022’de, US20230330867A1 19 Ekim 2023’te yayımlandı. ABD patenti 8 Aralık 2026’da verildi.",
+        "advantages": "Kablo demetini kavramak ve gövdeyi arkadan desteklemek, gövdenin iki yanını boş bırakabilir. Karşı konnektöre erişim kısıtlıysa bu önemlidir.",
+        "limitations": "Farklı konnektör biçimleri ve kablo demeti rijitlikleri için karşılaştırılabilir seri üretim verisi yoktur. Patentte tarif edilen görüntü destekli açı düzeltme ek bir uygulamadır.",
+        "applications": "Dar muhafazalarda ve yoğun panellerde robotla konnektör yerleştirme.",
+        "assessment": "Farklı demet rijitlikleri ve gövde boyutlarıyla alma işlemini deneyin. Alma sonrası konum ve yönelim hatasını, gereken yan boşluğu, takma kuvveti profillerini ve başarısız kavramaları gövdenin yanlarından tutan bir düzenekle karşılaştırın.",
+        "maturity": "Verilmiş ABD patenti."
+      },
+      "fa": {
+        "title": "US12822367B2 · گریپر دسته‌سیم برای فضاهای باریک جفت‌شدن",
+        "summary": "پتنت در ۸ دسامبر ۲۰۲۶ در آمریکا اعطا شد. قدیمی‌ترین انتشار تأییدشدهٔ خانواده WO2022014520A1 به تاریخ ۲۰ ژانویهٔ ۲۰۲۲ است.",
+        "principle": "هنگام برداشتن قطعه، نگهدارنده بدنهٔ کانکتور را از بالا به سطح کار فشار می‌دهد. گیرهٔ عقب دسته‌سیم را می‌گیرد. سپس گیرهٔ جلو پیش می‌رود تا دو سطح فشار از پشت با بدنه تماس پیدا کنند و بعد دور دسته‌سیم بسته می‌شود.",
+        "novelty": "گریپر دسته‌سیم را در دو نقطه می‌گیرد. انگشت‌های جلو بدنه را از پشت پشتیبانی می‌کنند، بنابراین نیازی به فک در دو طرف بدنه نیست.",
+        "specifications": "حق تقدم ژاپن JP2020-122742 به تاریخ ۱۷ ژوئیهٔ ۲۰۲۰ است. WO2022014520A1 در ۲۰ ژانویهٔ ۲۰۲۲ و US20230330867A1 در ۱۹ اکتبر ۲۰۲۳ منتشر شدند. پتنت آمریکا در ۸ دسامبر ۲۰۲۶ اعطا شد.",
+        "advantages": "گرفتن دسته‌سیم و نگه داشتن بدنه از پشت می‌تواند هر دو طرف بدنه را آزاد بگذارد. این ویژگی هنگام دسترسی محدود به کانکتور مقابل کاربرد دارد.",
+        "limitations": "برای شکل‌های مختلف کانکتور و سختی‌های متفاوت دسته‌سیم، دادهٔ قابل مقایسهٔ تولیدی در دسترس نیست. اصلاح زاویه با کمک بینایی ماشین که در پتنت توصیف شده، یک پیاده‌سازی اضافی است.",
+        "applications": "جا زدن رباتیک کانکتور در محفظه‌های باریک و پنل‌های پرتراکم.",
+        "assessment": "برداشتن قطعه را با سختی‌های گوناگون دسته‌سیم و اندازه‌های مختلف بدنه آزمایش کنید. خطای موقعیت و جهت پس از برداشتن، فاصلهٔ آزاد جانبی، پروفیل نیروی جا زدن و دفعات نگرفتن را با گریپری مقایسه کنید که بدنه را از دو طرف می‌گیرد.",
+        "maturity": "پتنت اعطاشدهٔ آمریکا."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "重新找到的美国专利商标局官方公报及权利要求 1",
+        "早期同族公开及附图",
+        "美国申请附图及夹爪动作顺序"
+      ],
+      "ja": [
+        "再確認した米国特許商標庁公報と請求項1",
+        "特許ファミリーの早期公開と図面",
+        "米国出願図面と把持シーケンス"
+      ],
+      "ko": [
+        "다시 확인한 미국 특허상표청 관보 및 청구항 1",
+        "특허 패밀리 초기 공개 및 도면",
+        "미국 출원 도면 및 파지 순서"
+      ],
+      "fr": [
+        "Entrée retrouvée au Bulletin officiel de l’USPTO et revendication 1",
+        "Première publication de la famille et dessins",
+        "Dessins de la demande américaine et séquence de prise"
+      ],
+      "it": [
+        "Voce recuperata dal Bollettino ufficiale USPTO e rivendicazione 1",
+        "Prima pubblicazione della famiglia e disegni",
+        "Disegni della domanda statunitense e sequenza di presa"
+      ],
+      "es": [
+        "Entrada recuperada del Boletín oficial de la USPTO y reivindicación 1",
+        "Publicación temprana de la familia y dibujos",
+        "Dibujos de la solicitud estadounidense y secuencia de agarre"
+      ],
+      "ru": [
+        "Найденная запись в официальном бюллетене USPTO и пункт 1 формулы",
+        "Ранняя публикация семейства и чертежи",
+        "Чертежи заявки США и последовательность захвата"
+      ],
+      "pt": [
+        "Entrada recuperada do Boletim oficial da USPTO e reivindicação 1",
+        "Publicação inicial da família e desenhos",
+        "Desenhos do pedido norte-americano e sequência de preensão"
+      ],
+      "tr": [
+        "Yeniden bulunan USPTO resmî bülten kaydı ve istem 1",
+        "Patent ailesinin erken yayını ve çizimler",
+        "ABD başvuru çizimleri ve kavrama sırası"
+      ],
+      "fa": [
+        "مدخل بازیابی‌شدهٔ روزنامهٔ رسمی USPTO و ادعای ۱",
+        "انتشار اولیهٔ خانوادهٔ پتنت و نقشه‌ها",
+        "نقشه‌های اظهارنامهٔ آمریکا و توالی گرفتن"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "夹持顺序图显示后部线束夹及向连接器壳体前移的两个推压面。"
+      ],
+      "ja": [
+        "後側のハーネスクランプとコネクタハウジングに向けて前進する押圧面を示す把持シーケンス。"
+      ],
+      "ko": [
+        "후방 하네스 클램프와 커넥터 하우징 쪽으로 전진하는 가압면을 보여 주는 파지 순서."
+      ],
+      "fr": [
+        "Séquence de prise montrant la pince arrière du faisceau et les faces d’appui qui avancent vers le boîtier du connecteur."
+      ],
+      "it": [
+        "Sequenza di presa con la pinza posteriore del cablaggio e le superfici di spinta in avanzamento verso il corpo del connettore."
+      ],
+      "es": [
+        "Secuencia de agarre con la pinza trasera del mazo y las caras de empuje que avanzan hacia la carcasa del conector."
+      ],
+      "ru": [
+        "Последовательность захвата с задним зажимом жгута и упорными поверхностями, выдвигающимися к корпусу разъёма."
+      ],
+      "pt": [
+        "Sequência de preensão com a pinça traseira da cablagem e as faces de pressão a avançar para o corpo do conector."
+      ],
+      "tr": [
+        "Arka kablo demeti çenesini ve konnektör gövdesine doğru ilerleyen baskı yüzeylerini gösteren kavrama sırası."
+      ],
+      "fa": [
+        "توالی گرفتن با گیرهٔ عقب دسته‌سیم و سطح‌های فشاری که به سمت بدنهٔ کانکتور پیش می‌روند."
+      ]
+    }
+  }
+}

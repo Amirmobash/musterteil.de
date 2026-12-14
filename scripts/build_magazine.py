@@ -15,9 +15,12 @@ from unicodedata import normalize
 from urllib.parse import urlsplit
 from xml.etree import ElementTree as ET
 
-from localized_editions import edition_alternates, edition_navigation, generate_localized_editions
+from localized_editions import edition_alternates, edition_navigation, edition_path, generate_localized_editions
+from localized_directories import (SECTIONS as DIRECTORY_SECTIONS, directory_alternates,
+                                   directory_language_navigation, generate_localized_directories,
+                                   ORGANIZATION_ALIASES, organization_name, read_directory_locales)
 from release_gate import LEGAL_ROUTES, legal_path
-from article_enhancements import enhance_articles
+from article_enhancements import enhance_articles, load_article_editions
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -286,6 +289,10 @@ class Magazine:
 <link rel="alternate" hreflang="de" href="{DOMAIN}{de}">
 <link rel="alternate" hreflang="en" href="{DOMAIN}{en}">
 <link rel="alternate" hreflang="x-default" href="{DOMAIN}{de}">"""
+        language_nav = edition_navigation(lang) if not route else ""
+        if route.split("/", 1)[0] in DIRECTORY_SECTIONS:
+            alternates = directory_alternates(route)
+            language_nav = directory_language_navigation(lang, route, tr(("Sprachausgaben", "Language editions"), lang))
         output = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -315,7 +322,7 @@ class Magazine:
 <a class="brand" href="{path_for(lang)}">musterteil<span>.de</span></a>
 <a class="lang" href="{language_link}" lang="{language_name.lower()}" hreflang="{language_name.lower()}">{language_name}</a>
 </div><div class="navline"><nav class="wrap" aria-label="{tr(("Hauptnavigation", "Main navigation"), lang)}">{nav}</nav></div></header>
-<main id="main" class="wrap">{notice}{edition_navigation(lang) if not route else ""}{body}</main>
+<main id="main" class="wrap">{notice}{language_nav}{body}</main>
 <footer><div class="wrap foot"><strong>musterteil.de</strong><nav aria-label="{tr(("Redaktion und Rechtliches", "Editorial and legal"), lang)}">
 {footer}<a href="{feed}">RSS</a></nav></div></footer>
 </body></html>
@@ -444,7 +451,7 @@ class Magazine:
     def directories(self, lang):
         organizations, countries, by_topic, by_type, years = (defaultdict(list) for _ in range(5))
         for item in self.articles:
-            organizations[item["organization"]].append(item)
+            organizations[organization_name(item["organization"])].append(item)
             countries[item["country"]].append(item)
             by_topic[item["category"]].append(item)
             by_type[item["type"]].append(item)
@@ -474,6 +481,11 @@ class Magazine:
             for value, (text, destination, _) in zip(keys, directory, strict=True):
                 body = self.manufacturer_profile(lang, text, groups[value]) if route == "manufacturers" else f"<h1>{esc(text)}</h1>" + self.grid(groups[value], lang)
                 self.page(lang, destination, text, text, body)
+        for alias, official in ORGANIZATION_ALIASES.items():
+            if official in organizations:
+                target = path_for(lang, f"manufacturers/{slugify(official)}")
+                body = f'<h1>{esc(alias)}</h1><p><a href="{target}"><bdi>{esc(official)}</bdi></a></p>'
+                self.page(lang, f"manufacturers/{slugify(alias)}", alias, alias, body)
 
     def daily(self, lang):
         field = "published_at" if self.release else "discovered_at"
@@ -607,13 +619,25 @@ class Magazine:
             self.directories(lang)
             self.info(lang)
             for item in self.articles:
-                self.write_article(item, lang)
+                if not item.get("sources"):
+                    self.write_article(item, lang)
             self.feed(lang)
-        self.routes.update(generate_localized_editions(ROOT, self.path, self.articles, release=bool(self.release)))
-        self.routes.update(enhance_articles(ROOT, self.path, self.articles, bool(self.release)))
+        localized = load_article_editions(ROOT, self.articles)
+        directory_locales = read_directory_locales(ROOT)
+        self.routes.update(enhance_articles(ROOT, self.path, self.articles, bool(self.release), localized,
+                                            directory_locales))
+        self.routes.update(generate_localized_directories(ROOT, self.path, self.articles,
+                                                          release=bool(self.release), taxonomy=TAXONOMY,
+                                                          organization_slug=slugify, directories=directory_locales,
+                                                          translated=localized["articles"]))
+        self.routes.update(generate_localized_editions(ROOT, self.path, self.articles, localized["articles"],
+                                                       directory_locales,
+                                                       release=bool(self.release)))
         sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
-        published = {path_for(lang, f'articles/{item["slug"]}'): item["published_at"]
-                     for lang in ("de", "en") for item in self.articles} if self.release else {}
+        published = {edition_path(lang, f'articles/{item["slug"]}'): item["published_at"]
+                     for item in self.articles
+                     for lang in ("de", "en", *localized["articles"].get(item["slug"], {}).get("versions", {}))
+                     } if self.release else {}
         for route in sorted(self.routes - LEGAL_ROUTES):
             location = ET.SubElement(sitemap, "url")
             ET.SubElement(location, "loc").text = DOMAIN + route
@@ -667,7 +691,7 @@ def main():
                 previous.rename(destination)
             raise
     mode = "release" if release else "draft"
-    print(f"Built {pages} bilingual {mode} routes and {len(articles)} articles in {destination}")
+    print(f"Built {pages} multilingual {mode} routes and {len(articles)} articles in {destination}")
 
 
 if __name__ == "__main__":

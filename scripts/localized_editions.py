@@ -68,12 +68,15 @@ def article_segment(slug):
     return f"articles/{slug}"
 
 
-def catalogue_card(article, release):
+def catalogue_card(article, code, translated, release):
     segment = article_segment(article["slug"])
     date = article.get("published_at") if release else None
     date_html = f' · <time datetime="{escape(date)}" dir="ltr">{escape(date)}</time>' if date else ""
+    language = code if translated else "en"
+    title = (translated or article["en"])["title"]
+    marker = '' if translated else ' <small lang="en" dir="ltr">(EN)</small>'
     return f"""<article class="card" data-catalogue-card>
-<h3 lang="en" dir="ltr"><a href="{edition_path('en', segment)}" hreflang="en">{escape(article['en']['title'])}</a></h3>
+<h3 lang="{language}" dir="{'rtl' if language in RTL else 'ltr'}"><a href="{edition_path(language, segment)}" hreflang="{language}">{escape(title)}</a>{marker}</h3>
 <p class="muted"><bdi>{escape(article['organization'])}</bdi>{date_html}</p>
 <p>{full_edition_links(segment)}</p>
 </article>"""
@@ -104,14 +107,15 @@ def legal_footer(locale):
 </nav></div></footer>"""
 
 
-def render_locale(code, locale, catalogue, destination, release):
+def render_locale(code, locale, catalogue, navigation, destination, release):
     robots = "index,follow" if release else "noindex,nofollow"
     direction = "rtl" if code in RTL else "ltr"
     canonical = DOMAIN + edition_path(code)
     title = escape(locale["title"])
     description = escape(locale["description"])
     notice = "" if release else f'<aside class="notice">{escape(locale["preview"])}</aside>'
-    archives = "\n".join(archive_card(archive, destination) for archive in locale["archives"])
+    archives = "\n".join(archive_card(archive, destination) for archive in locale["archives"]) if not release else ""
+    archive_html = f'<section><h2>{escape(locale["archive"])}</h2><div class="grid">{archives}</div></section>' if archives else ""
     return f"""<!doctype html>
 <html lang="{code}" dir="{direction}">
 <head>
@@ -128,19 +132,19 @@ def render_locale(code, locale, catalogue, destination, release):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{canonical}">
-<link rel="stylesheet" href="/assets/magazine.css">
+<link rel="stylesheet" href="/assets/edition.css">
 </head>
 <body>
 <a class="skip" href="#main">{escape(locale['skip'])}</a>
-<header><div class="top wrap"><a class="brand" href="{edition_path(code)}" dir="ltr">musterteil<span>.de</span></a></div></header>
+<header class="masthead"><div class="top wrap"><a class="brand" href="{edition_path(code)}" dir="ltr">musterteil<span>.de</span></a></div>
+<div class="navline">{navigation}</div></header>
 <main id="main" class="wrap">
 {notice}
 {edition_navigation(code, locale['navigation'])}
 <section class="hero"><h1>{title}</h1><p>{description}</p><p>{escape(locale['credit'])} <bdi>{CURATOR}</bdi></p></section>
-<p>{escape(locale['scope'])}</p>
-<p><strong>{escape(locale['latest'])}</strong> · {full_edition_links('daily')}</p>
+<p><a href="{edition_path(code, 'daily')}">{escape(locale['latest'])}</a></p>
 <section><h2>{escape(locale['catalogue'])}</h2><div class="grid">{catalogue}</div></section>
-<section><h2>{escape(locale['archive'])}</h2><div class="grid">{archives}</div></section>
+{archive_html}
 </main>
 {legal_footer(locale)}
 </body>
@@ -148,8 +152,8 @@ def render_locale(code, locale, catalogue, destination, release):
 """
 
 
-def generate_localized_editions(root, destination, articles, *, release):
-    """Write the 10 summary editions and return the generated homepage routes."""
+def generate_localized_editions(root, destination, articles, translations, directories, *, release):
+    """Write the 11 summary editions and return the generated homepage routes."""
     data = root / "research" / "locale_editions.json"
     locales = json.loads(data.read_text(encoding="utf-8"))
     expected = set(EDITIONS) - set(FULL_EDITIONS)
@@ -160,9 +164,15 @@ def generate_localized_editions(root, destination, articles, *, release):
     if stylesheet.resolve() != built_stylesheet.resolve():
         built_stylesheet.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(stylesheet, built_stylesheet)
-    catalogue = "\n".join(catalogue_card(article, release) for article in articles)
     for code, locale in locales.items():
+        catalogue = "\n".join(catalogue_card(article, code,
+                                              translations.get(article["slug"], {}).get("versions", {}).get(code),
+                                              release) for article in articles)
         page = destination / code / "index.html"
+        labels = directories[code]["ui"]
+        navigation = "".join(f'<a href="{edition_path(code, section)}">{escape(labels[section])}</a>'
+                             for section in ("daily", "topics", "manufacturers", "countries", "archive"))
+        navigation = f'<nav class="wrap" aria-label="{escape(labels["main_nav"])}">{navigation}</nav>'
         page.parent.mkdir(parents=True, exist_ok=True)
-        page.write_text(render_locale(code, locale, catalogue, destination, release), encoding="utf-8")
+        page.write_text(render_locale(code, locale, catalogue, navigation, destination, release), encoding="utf-8")
     return {edition_path(code) for code in locales}
