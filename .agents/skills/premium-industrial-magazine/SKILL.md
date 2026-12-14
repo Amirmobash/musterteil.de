@@ -29,3 +29,6 @@ Run stage_site.py and check_site.py, browser tests at desktop/tablet/mobile, no 
 
 ## Public language policy
 Publish only de, en, zh-Hans, ja, ko, fr, it, es, ru, pt, tr, fa (12 website editions). No public Hebrew pages, language selectors or SEO entries. Retain all worldwide source research, including Hebrew-language sources. This overrides earlier public translation targets; Persian remains RTL.
+
+## V12 mandatory publication override
+Read V12 in AGENTS.md. Routine commit, push, merge and deploy are authorized without repeated permission within policy. All new articles require a cleared real local primary image and twelve full translations. Hold incomplete items; resolve existing gaps or withdraw from the next compliant snapshot. Run scripts/audit_publication.py --enforce before autonomous deployment in addition to all existing checks. Never fake approval or publish a broken snapshot.
