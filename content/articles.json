@@ -619,5 +619,176 @@
       "de": "Greifsequenz mit hinterer Kabelbaumklemme und vorfahrenden Druckflächen am Steckergehäuse.",
       "en": "Gripping sequence showing the rear harness clamp and the advancing pressure faces at the connector housing."
     }
+  },
+  {
+    "slug": "wuerth-ics-powerbusbar-pf-2026-05-13",
+    "featured": false,
+    "organization": "Würth Elektronik ICS",
+    "country": "DE",
+    "category": "contacts",
+    "type": "product",
+    "model": "PowerBusbar PF",
+    "freshness": "historical",
+    "source_date": "2026-05-13",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-15",
+    "published_at": "2026-12-16",
+    "de": {
+      "title": "PowerBusbar PF bringt Hochstrompfade senkrecht auf die Leiterplatte",
+      "summary": "Die einpressbare Stromschiene von Würth Elektronik ICS ergänzt den Kupferquerschnitt dort, wo hohe Ströme fließen. Der Hersteller nannte sie am 13. Mai 2026 in seiner Vorschau zur PCIM Europe und legte im Herbst detaillierte Messangaben nach.",
+      "principle": "Verzinnte Kupferlegierung sitzt als senkrechte Schiene über der Leiterplatte. Eingepresste Stifte verbinden sie ohne Löten mit metallisierten Bohrungen. Die Schiene kann eine Leiterbahn verstärken oder als Brücke über andere Schaltungsteile führen.",
+      "novelty": "Die senkrechte Anordnung nutzt die Bauhöhe für zusätzlichen Leiterquerschnitt und eine wärmeabgebende Oberfläche. Je nach Layout lassen sich mehrere Längen kombinieren. Die Lösung ergänzt die etablierte Einpresstechnik um einen modularen Strompfad.",
+      "specifications": "Die vier Längen betragen 19, 29, 39 und 59 mm. Das Profil ist 18,4 mm hoch und 1,2 mm dick. Über der Leiterplatte stehen 13,6 mm. Für FR4 ab 1,5 mm Dicke nennt das Datenblatt 60–250 N je Stift und 100–250 mm/min Einpressgeschwindigkeit.",
+      "advantages": "Bei 185 A und 40 °C Umgebungstemperatur meldet der Hersteller eine Temperaturminderung um bis zu 53,5 K. Die Schiene kann deshalb bei lokalen Engpässen den Bedarf an flächig dickeren Kupferlagen verringern.",
+      "limitations": "Die Messung ergibt keine allgemeine Dauerstromfreigabe. Leiterbild, Bohrungsmetallisierung, Schienenanordnung und Wärmeabfuhr bestimmen das Ergebnis im jeweiligen System. Beim senkrechten Einpressen muss die Leiterplatte abgestützt sein.",
+      "applications": "Anwendungsfälle sind Stromverteilungen in Umrichtern, Energiespeichern und Industrieelektronik, etwa zwischen dem Anschluss eines Kabelsatzes und einem Leistungsmodul.",
+      "assessment": "Für die Prozessfreigabe einen Vergleichsaufbau ohne Schiene und eine Variante mit gleicher Last und Kühlung vermessen. Kraft-Weg-Verlauf, Bohrungsquerschliffe, Übergangswiderstand und die Temperatur am Kabeleingang prüfen. Platz über der Leiterplatte sowie Abstände zu Nachbarteilen schon im Layout reservieren.",
+      "maturity": "Dokumentierte Produktfamilie mit Datenblatt und Herstellermessung."
+    },
+    "en": {
+      "title": "PowerBusbar PF puts high-current paths upright on the PCB",
+      "summary": "Würth Elektronik ICS’s press-fit busbar adds copper cross-section where current is concentrated. The manufacturer named it in its May 13, 2026 PCIM Europe preview and released more detailed measurements in the autumn.",
+      "principle": "The tin-plated copper-alloy bar stands upright above the board. Pins pressed into plated holes connect it to the PCB without solder. The bar can reinforce a trace or bridge other parts of the circuit.",
+      "novelty": "The vertical layout uses space above the board for additional conductor cross-section and a surface that sheds heat. Designers can combine different lengths as the layout permits. The modular current path builds on established press-fit technology.",
+      "specifications": "The four lengths are 19, 29, 39 and 59 mm. The profile is 18.4 mm tall and 1.2 mm thick, with 13.6 mm above the board. For FR4 from 1.5 mm thick, the datasheet specifies 60–250 N per pin and a press-in speed of 100–250 mm/min.",
+      "advantages": "The manufacturer reports a temperature decrease of up to 53.5 K at 185 A and an ambient temperature of 40 °C. Local reinforcement may therefore reduce the need for thicker copper across the whole board.",
+      "limitations": "The measurement does not establish a general continuous-current rating. PCB layout, hole plating, bar arrangement and heat removal determine the result in each assembly. Support the PCB while pressing the pins in vertically.",
+      "applications": "Applications include power distribution in inverters, energy-storage systems and industrial electronics, for example between a harness termination and a power module.",
+      "assessment": "For process qualification, compare a baseline board and a busbar-equipped board under the same load and cooling. Check the force–displacement curve, plated-hole cross-sections, contact resistance and temperature at the cable inlet. Reserve overhead space and clearance to adjacent parts during layout.",
+      "maturity": "Documented product family with a datasheet and a manufacturer measurement."
+    },
+    "image": {
+      "path": "assets/media/wuerth-powerbusbar-pf.jpg",
+      "source_url": "https://kk.htcm.de/site/assets/files/18961/ics1pi096_powerbusbar_pf.jpg",
+      "rights_url": "https://www.we-online.com/en/news-center/press",
+      "rights": "Original unmodified press photograph supplied for journalistic reporting through the linked Würth Elektronik ICS press kit ICS1PI096_en.",
+      "credit": "Würth Elektronik ICS",
+      "de": "Originales Pressebild der PowerBusbar PF von Würth Elektronik ICS.",
+      "en": "Original PowerBusbar PF press photograph from Würth Elektronik ICS."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.we-online.com/en/news-center/press/press-releases?d=ankuendigung-pcim",
+        "de": "Erste belegte Ankündigung zur PCIM Europe",
+        "en": "Earliest verified PCIM Europe announcement"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://www.powerelement.com/media_content/pdf1/we-ics-data-sheet-powerbusbar-pf-en.pdf",
+        "de": "Technisches Datenblatt mit Einpresswerten",
+        "en": "Technical datasheet with press-fit parameters"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.we-online.com/en/news-center/press/press-releases?d=vertical-busbars-high-current-standard-pcbs",
+        "de": "Detaillierte Herstellermeldung mit Temperaturmessung",
+        "en": "Detailed manufacturer announcement with thermal measurement"
+      },
+      {
+        "kind": "image",
+        "url": "https://kk.htcm.de/press-releases/wuerth-ics/ics1pi096_en/detail/",
+        "de": "Originales Pressebild und Bildquelle",
+        "en": "Original press photograph and image credit"
+      }
+    ],
+    "review": {
+      "policy_version": "V7",
+      "content_sha256": "cab111b278e35ffcfd78bf04d879fc2a15ddb2c0e6c5012fec8a37efd78d1807",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "evidence_id": "2026-12-16/v12/wuerth-ics-powerbusbar-pf-2026-05-13"
+    }
+  },
+  {
+    "slug": "japan-material-jmw-jm-sam-armored-aoc-2026-12-10",
+    "organization": "Japan Material Co., Ltd.",
+    "country": "JP",
+    "category": "cable",
+    "type": "product",
+    "model": "JMW JM-SAM0010 / JM-SAM0015 / JM-SAM0020 / JM-SAM0030",
+    "freshness": "within-7d",
+    "source_date": "2026-12-10",
+    "event_date": null,
+    "product_introduction_date": "2026-12-10",
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-15",
+    "published_at": "2026-12-16",
+    "de": {
+      "title": "Japan Material baut das optische HDMI-Kabel JM-SAM mit 3,8 mm Manteldurchmesser",
+      "summary": "Japan Material kündigte am 10. Dezember 2026 die Serie JM-SAM in Längen von 10 bis 30 m an. Das neue ummantelte Hybridkabel vereint Glasfasern und Kupferleiter in einer armierten Baugruppe mit 3,8 mm Nenndurchmesser für Geräte-Racks und enge Leitungswege.",
+      "principle": "Elektronik an den gerichteten Kabelenden wandelt das Hochgeschwindigkeitssignal zwischen elektrischer und optischer Form. Der Hersteller nennt OM3-Quarzglasfasern, Kupferleiter, eine spiralige Edelstahlarmierung und einen TPU-Mantel. Die Elektronik wird von den angeschlossenen HDMI-Geräten gespeist.",
+      "novelty": "Japan Material bietet die armierte Standardserie JM-AM bereits in Längen bis 100 m an. Die dokumentierte Neuerung ist eine schlankere Baugruppe für Strecken bis 30 m. Der JMW-Vergleichskatalog führt 3,8 mm Nenndurchmesser für JM-SAM und 5,8 mm für JM-AM auf.",
+      "specifications": "Die vier Modelle enden auf 0010, 0015, 0020 und 0030 und sind 10, 15, 20 und 30 m lang. Japan Material nennt bis zu 48 Gbit/s, 7680 × 4320 bei 60 Hz mit YUV 4:2:0, maximal 19 mm Steckerbreite und 400 N zulässige Zugkraft für das Kabel. Der kleinste spezifizierte Biegeradius beträgt 38 mm bei fester Verlegung und 10 mm bei kurzzeitigem Biegen.",
+      "advantages": "Der kleinere Durchmesser lässt in einem dicht belegten Kabelkanal mehr Raum. Die spiralige Armierung schützt den Glasfaser-Kupfer-Kern. In der vom Hersteller unterstützten Konfiguration versorgen die angeschlossenen Geräte die Kabelenden ohne separates Netzteil.",
+      "limitations": "Japan Material garantiert den Betrieb für die Direktverbindung zwischen einem Quellgerät und einem Bildschirm. Umschalter, Verteiler und Extender sind von dieser allgemeinen Zusage ausgenommen. Die Herstellerunterlagen enthalten keine unabhängigen Ergebnisse zu Biegezyklen oder Querdruck. Die Zugkraftangabe gilt für das Kabel.",
+      "applications": "Der Hersteller adressiert professionelle Medientechnik, etwa Rack-Verkabelung, digitale Anzeigen, Veranstaltungstechnik und Besprechungsräume.",
+      "assessment": "Bei der Abnahme die 19 mm breite Steckverbindung gegen die tatsächliche Durchführung prüfen und nach dem Befestigen 38 mm Biegeradius einhalten. Quell- und Bildschirmseite vor der Verlegung markieren. Den benötigten Bildmodus und das Aus- und Einschalten mit den vorgesehenen Geräten prüfen, bevor der Kabelweg verschlossen wird. Die Armierung liefert keine dokumentierte Dauerbiegefreigabe.",
+      "maturity": "Verkaufsstart am 10. Dezember 2026 angekündigt. Erstlieferung unbestätigt."
+    },
+    "en": {
+      "title": "Japan Material’s JM-SAM uses a 3.8 mm jacket for armored optical HDMI",
+      "summary": "Japan Material announced the 10–30 m JM-SAM series on 10 December 2026. Its new slim cable puts an armored fiber-and-copper assembly inside a nominal 3.8 mm jacket for equipment racks and other confined routes.",
+      "principle": "Electronics at the directional cable ends convert the high-speed signal between electrical and optical form. The manufacturer specifies OM3 silica fiber and copper conductors inside a helical stainless-steel armor with a TPU jacket. The active electronics take power from the connected HDMI equipment.",
+      "novelty": "Japan Material already sells its standard JM-AM armored family in lengths up to 100 m. The documented change is a slimmer assembly for routes up to 30 m. The JMW comparison catalogue lists nominal outside diameters of 3.8 mm for JM-SAM and 5.8 mm for JM-AM.",
+      "specifications": "The four models end in 0010, 0015, 0020 and 0030, corresponding to 10, 15, 20 and 30 m. Japan Material specifies up to 48 Gbit/s, 7680 × 4320 at 60 Hz with YUV 4:2:0, a 19 mm maximum connector width and a 400 N cable tension rating. The specified minimum bend radius is 38 mm for permanent installation and 10 mm for a momentary bend.",
+      "advantages": "The smaller diameter leaves more room in a packed duct, while the helical armor protects the fiber-and-copper core. Using power from the connected equipment removes a separate supply at the cable ends in the manufacturer’s supported configuration.",
+      "limitations": "Japan Material guarantees operation for a direct connection between one source and one display. Switchers, splitters and extenders fall outside that general guarantee. The manufacturer’s published data give no independent cyclic-bend or crush results. The cable’s tensile rating does not apply to the plug.",
+      "applications": "The manufacturer targets professional AV, including rack wiring, digital signage, event systems and meeting rooms.",
+      "assessment": "For installation acceptance, check the 19 mm plug against the actual opening and preserve the 38 mm permanent bend radius after fastening. Mark the source and display ends before routing. Run the required output mode and power-cycle the actual endpoints before closing an inaccessible route. The cable’s metal armor does not establish a repeated-flex rating.",
+      "maturity": "Release announced on 10 December 2026. First shipment date unverified."
+    },
+    "image": {
+      "path": "assets/media/jmw-jm-sam-original.png",
+      "rights": "Japan Material submitted this image with its public PR TIMES release. PR TIMES Basic Terms Article 3(8) and (12), Reporting Terms Article 3(1), and Company Terms Article 7(1) and (3) permit free use of exact posted materials for reporting by qualified press users, including unregistered reporters. Noncommercial editorial use with original attribution.",
+      "rights_url": "https://prtimes.jp/main/html/kiyaku",
+      "credit": "Japan Material Co., Ltd. / PR TIMES",
+      "source_url": "https://prcdn.freetls.fastly.net/release_image/83040/69/83040-69-f9ae1c82032d35e2f35a0fb731794717-435x352.png",
+      "de": "JM-SAM-Stecker mit den Kennzeichnungen Source und Display",
+      "en": "JM-SAM cable ends marked Source and Display"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://prtimes.jp/main/html/rd/p/000000069.000083040.html/",
+        "de": "Pressemitteilung von Japan Material",
+        "en": "Japan Material press release"
+      },
+      {
+        "kind": "product",
+        "url": "https://jmgs.jp/products/jmw_jm-sam0010.html",
+        "de": "Produktdaten von Japan Material",
+        "en": "Japan Material product specifications"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://jmgs.jp/download/catalogue/pdf/jmw.pdf#page=9",
+        "de": "JMW-Vergleichskatalog für Kabel",
+        "en": "JMW cable comparison catalogue"
+      }
+    ],
+    "review": {
+      "policy_version": "V7",
+      "content_sha256": "0d4e6adcc095c4c9de8fdd27716191c2464f308224cd3b30f945b2a02ade2f5a",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "evidence_id": "2026-12-16/v12/japan-material-jmw-jm-sam-armored-aoc-2026-12-10"
+    }
   }
 ]

@@ -30,5 +30,13 @@
   "assets/media/fanuc-de112021003858t5-fig7-8.png": {
     "sha256": "68b56cf6a94060514253a47fc9869bc0233f244ddbf55f4976fa91bce2e58719",
     "permission_evidence_url": "https://www.dpma.de/en/protect/patents/questions-around-patents"
+  },
+  "assets/media/wuerth-powerbusbar-pf.jpg": {
+    "sha256": "44b22c84505f44fcc073581278de33e5519041307c3d9bc244e8174b49b6754c",
+    "permission_evidence_url": "https://www.we-online.com/en/news-center/press"
+  },
+  "assets/media/jmw-jm-sam-original.png": {
+    "sha256": "0fc34604533b65818851b9bc6e8f98fe8f7809fd0a82c4de3be353b436ef35da",
+    "permission_evidence_url": "https://prtimes.jp/main/html/kiyaku"
   }
 }

@@ -1,0 +1,221 @@
+{
+  "wuerth-ics-powerbusbar-pf-2026-05-13": {
+    "source_sha256": "cab111b278e35ffcfd78bf04d879fc2a15ddb2c0e6c5012fec8a37efd78d1807",
+    "versions": {
+      "zh-Hans": {
+        "title": "PowerBusbar PF 在电路板上建立垂直的大电流通路",
+        "summary": "伍尔特电子 ICS 的压入式母排在电流集中的位置增加导体铜截面。厂商于 2026 年 5 月 13 日在 PCIM Europe 预告中提到这款产品，并于同年秋季公布更详细的测量数据。",
+        "principle": "镀锡铜合金母排垂直于电路板。引脚压入金属化通孔，无需焊接即可连接电路板。母排可加强走线，也可以跨越其他电路区域。",
+        "novelty": "垂直布置利用板上空间增加导体截面并提供散热表面。设计者可根据布局组合不同长度。这种模块化电流路径沿用成熟的压入式连接技术。",
+        "specifications": "共有 19、29、39 和 59 mm 四种长度。母排总高 18.4 mm，厚 1.2 mm，板面以上高 13.6 mm。对厚度不小于 1.5 mm 的 FR4，数据表规定每个引脚的压入力为 60–250 N，压入速度为 100–250 mm/min。",
+        "advantages": "厂商报告称，在 185 A、环境温度为 40 °C 时，温度最多降低 53.5 K。局部导体加强有望减少整块板采用较厚铜层的需求。",
+        "limitations": "该结果无法作为通用连续电流额定值。实际结果取决于电路板布局、孔壁镀层、母排排列和散热条件。垂直压入引脚时应支撑电路板。",
+        "applications": "可用于逆变器、储能系统和工业电子设备的电力分配，例如线束端接和功率模块之间的通路。",
+        "assessment": "工艺验证应采用同等负载和冷却条件比较基准板与加装母排的板。检查力—位移曲线、金属化孔截面、接触电阻和电缆入口温度。布局阶段预留板上高度和与相邻部件的间隙。",
+        "maturity": "厂商已发布产品系列数据表及测量结果。"
+      },
+      "ja": {
+        "title": "PowerBusbar PF、基板上に立てて大電流経路を確保",
+        "summary": "ヴュルト・エレクトロニクス ICS の圧入式バスバーは、電流が集中する部分の銅導体断面積を増やす。メーカーは2026年5月13日の PCIM Europe 予告で紹介し、同年秋に詳しい測定結果を公表した。",
+        "principle": "すずめっき付き銅合金のバーを基板に対して垂直に立てる。端子ピンをめっきスルーホールに圧入して、はんだ付けせずに基板と接続する。配線パターンを補強したり、他の回路部分をまたぐブリッジにしたりできる。",
+        "novelty": "基板上の高さ方向を使って、導体断面積と放熱面を確保する。レイアウトに応じて長さの異なるバーを組み合わせられる。既存の圧入技術でモジュール式の電流経路を構成できる。",
+        "specifications": "長さは19、29、39、59 mmの4種類。全高18.4 mm、厚さ1.2 mm、基板上の高さは13.6 mm。厚さ1.5 mm以上の FR4 を対象に、データシートはピン1本あたり60–250 N、圧入速度100–250 mm/minを示す。",
+        "advantages": "メーカーは周囲温度40 °C、電流185 Aで最大53.5 Kの温度低下を報告した。局所的な補強により、基板全体に厚い銅層を使用する必要を減らせる可能性がある。",
+        "limitations": "この測定値を一般的な連続電流定格に適用することはできない。結果は基板レイアウト、穴のめっき、バーの配置、放熱に依存する。垂直に圧入する際は基板を支持する。",
+        "applications": "インバーター、蓄電システム、産業用電子機器の電力分配に適用できる。たとえばハーネスの終端と電力モジュールの間に使う。",
+        "assessment": "工程承認では基準基板とバー付き基板を同じ負荷・冷却で比較する。荷重変位曲線、めっき穴の断面、接触抵抗、ケーブル入口の温度を確認する。設計時に基板上の高さと周辺部品との間隔を確保する。",
+        "maturity": "メーカーのデータシートと測定値を公表済みの製品シリーズ。"
+      },
+      "ko": {
+        "title": "PowerBusbar PF, 기판에 세워 대전류 경로 확보",
+        "summary": "뷔르트 일렉트로닉 ICS의 압입형 버스바는 전류가 집중되는 지점의 구리 단면적을 늘린다. 제조사는 2026년 5월 13일 PCIM Europe 예고에서 제품을 소개하고 그해 가을 상세 측정값을 공개했다.",
+        "principle": "주석 도금 구리 합금 바를 기판에 수직으로 세운다. 핀을 도금 관통홀에 압입해 납땜 없이 접속한다. 기존 패턴을 보강하거나 다른 회로 부분을 건너는 브리지로 사용할 수 있다.",
+        "novelty": "수직 구조는 기판 위 높이를 활용해 도체 단면적과 방열 면적을 확보한다. 배치에 맞게 여러 길이를 조합할 수 있다. 기존 압입 기술을 모듈식 전류 경로에 적용한 방식이다.",
+        "specifications": "길이는 19, 29, 39, 59 mm이며 전체 높이 18.4 mm, 두께 1.2 mm, 기판 위 높이 13.6 mm다. 데이터시트는 1.5 mm 이상 FR4에 대해 핀당 60–250 N과 압입 속도 100–250 mm/min을 제시한다.",
+        "advantages": "제조사는 185 A, 주변 온도 40 °C에서 온도가 최대 53.5 K 낮아졌다고 보고했다. 국부 보강을 통해 기판 전체의 구리층을 두껍게 해야 할 필요를 줄일 수 있다.",
+        "limitations": "이 측정값을 일반 연속전류 정격으로 적용할 수 없다. 기판 배치, 홀 도금, 버스바 배치와 열 배출 조건에 따라 결과가 달라진다. 수직 압입 시 기판을 지지해야 한다.",
+        "applications": "인버터, 에너지 저장 시스템, 산업용 전자장치의 전력 분배에 사용할 수 있다. 예를 들어 하네스 종단과 전력 모듈 사이에 적용된다.",
+        "assessment": "공정 승인 시 같은 부하와 냉각 조건에서 기본 기판과 버스바 장착 기판을 비교한다. 힘–변위 곡선, 도금 홀 단면, 접촉 저항, 케이블 인입부 온도를 확인한다. 설계 단계에서 기판 위 공간과 인접 부품 간격을 확보한다.",
+        "maturity": "데이터시트와 제조사 측정 결과가 공개된 제품군."
+      },
+      "fr": {
+        "title": "PowerBusbar PF installe les chemins de fort courant à la verticale du circuit imprimé",
+        "summary": "La barre à insertion en force de Würth Elektronik ICS augmente la section de cuivre là où le courant se concentre. Le fabricant l’a mentionnée dans son annonce PCIM Europe du 13 mai 2026, puis a publié des mesures plus détaillées à l’automne.",
+        "principle": "La barre en alliage de cuivre étamé se dresse au-dessus de la carte. Ses broches sont insérées en force dans les trous métallisés, sans brasage. Elle renforce une piste ou enjambe d’autres parties du circuit.",
+        "novelty": "L’implantation verticale exploite la hauteur disponible pour accroître la section conductrice et la surface d’échange thermique. Plusieurs longueurs peuvent être combinées selon le routage. Le chemin de courant modulaire repose sur la technique d’insertion en force existante.",
+        "specifications": "Quatre longueurs sont proposées, 19, 29, 39 et 59 mm. Le profil mesure 18,4 mm de hauteur et 1,2 mm d’épaisseur et dépasse de 13,6 mm au-dessus de la carte. Sur du FR4 d’au moins 1,5 mm, la fiche prescrit 60–250 N par broche et 100–250 mm/min.",
+        "advantages": "À 185 A et pour une température ambiante de 40 °C, le fabricant indique une réduction de température pouvant atteindre 53,5 K. Le renfort local peut réduire le besoin de cuivre épais sur toute la carte.",
+        "limitations": "L’essai ne fixe pas de valeur universelle de courant admissible en service continu. Le routage, la métallisation des trous, la disposition des barres et l’évacuation thermique déterminent le résultat. La carte doit être soutenue pendant l’insertion verticale.",
+        "applications": "Cette construction s’applique à la distribution de puissance des onduleurs, du stockage d’énergie et de l’électronique industrielle, par exemple entre la terminaison d’un faisceau et un module de puissance.",
+        "assessment": "Pour qualifier le procédé, comparer une carte de référence et une carte équipée sous la même charge et avec le même refroidissement. Contrôler la courbe force–déplacement, les coupes des trous métallisés, la résistance de contact et la température à l’arrivée du câble. Réserver la hauteur et le dégagement dès l’implantation.",
+        "maturity": "Gamme documentée par une fiche technique et une mesure du fabricant."
+      },
+      "it": {
+        "title": "PowerBusbar PF porta i percorsi ad alta corrente in verticale sul circuito stampato",
+        "summary": "La barra a inserzione forzata di Würth Elektronik ICS aumenta la sezione di rame dove si concentra la corrente. Il produttore l’ha menzionata nell’anteprima di PCIM Europe del 13 maggio 2026 e ha pubblicato misure più dettagliate in autunno.",
+        "principle": "La barra verticale in lega di rame stagnata si collega al circuito senza saldatura tramite pin pressati nei fori metallizzati. Può rinforzare una pista o scavalcare altre zone del circuito.",
+        "novelty": "La disposizione verticale sfrutta lo spazio sopra la scheda per aumentare la sezione conduttrice e la superficie di dissipazione. Il layout può combinare lunghezze differenti. Il percorso modulare usa la tecnica di inserzione forzata già affermata.",
+        "specifications": "Le lunghezze sono 19, 29, 39 e 59 mm. Il profilo è alto 18,4 mm e spesso 1,2 mm, con 13,6 mm sopra la scheda. Su FR4 spesso almeno 1,5 mm, la scheda indica 60–250 N per pin e una velocità di 100–250 mm/min.",
+        "advantages": "A 185 A e 40 °C ambiente il produttore segnala una riduzione di temperatura fino a 53,5 K. Il rinforzo locale può ridurre la necessità di strati di rame più spessi su tutta la scheda.",
+        "limitations": "La misura non fornisce un valore generale di corrente ammissibile in servizio continuo. Il risultato dipende dal layout, dalla metallizzazione dei fori, dalla posizione delle barre e dallo smaltimento termico. La scheda richiede un supporto durante l’inserzione verticale.",
+        "applications": "Possibili impieghi nella distribuzione di potenza di inverter, sistemi di accumulo ed elettronica industriale, per esempio tra la terminazione di un cablaggio e un modulo di potenza.",
+        "assessment": "Per qualificare il processo, confrontare una scheda di riferimento con quella dotata di barra, a parità di carico e raffreddamento. Controllare curva forza–spostamento, sezioni dei fori, resistenza di contatto e temperatura all’ingresso del cavo. Prevedere altezza libera e distanze dai componenti vicini.",
+        "maturity": "Famiglia documentata con scheda tecnica e misura del produttore."
+      },
+      "es": {
+        "title": "PowerBusbar PF dispone en vertical las rutas de alta corriente de la placa",
+        "summary": "La barra de inserción a presión de Würth Elektronik ICS aporta sección de cobre donde se concentra la corriente. El fabricante la citó en su avance de PCIM Europe del 13 de mayo de 2026 y difundió mediciones más detalladas en otoño.",
+        "principle": "La barra de aleación de cobre estañada sobresale perpendicularmente de la placa. Los pines se insertan a presión en orificios metalizados y hacen contacto sin soldadura. La barra refuerza una pista o sirve de puente sobre otras zonas del circuito.",
+        "novelty": "La orientación vertical aprovecha la altura disponible para aportar sección conductora y superficie de disipación. Se pueden combinar distintas longitudes según el trazado. El camino de corriente modular utiliza la técnica de inserción a presión ya establecida.",
+        "specifications": "Las longitudes son 19, 29, 39 y 59 mm. El perfil mide 18,4 mm de alto y 1,2 mm de espesor, con 13,6 mm por encima de la placa. Para FR4 de al menos 1,5 mm, la ficha indica 60–250 N por pin y una velocidad de 100–250 mm/min.",
+        "advantages": "El fabricante declara una reducción de temperatura de hasta 53,5 K a 185 A y 40 °C de temperatura ambiente. El refuerzo localizado puede reducir la necesidad de aumentar el espesor de cobre en toda la placa.",
+        "limitations": "La medición no establece un valor general de corriente admisible en régimen continuo. El resultado depende del trazado, la metalización de los agujeros, la disposición de las barras y la evacuación de calor. La placa debe quedar apoyada durante la inserción vertical.",
+        "applications": "Aplicable al reparto de potencia en inversores, almacenamiento de energía y electrónica industrial, por ejemplo entre el terminal de un mazo de cables y un módulo de potencia.",
+        "assessment": "Para cualificar el proceso, comparar una placa de referencia con otra equipada bajo la misma carga y refrigeración. Comprobar la curva fuerza–desplazamiento, los cortes de los taladros metalizados, la resistencia de contacto y la temperatura en la entrada del cable. Reservar altura y separación durante el diseño.",
+        "maturity": "Familia documentada con ficha técnica y medición del fabricante."
+      },
+      "ru": {
+        "title": "PowerBusbar PF образует вертикальные токовые пути на печатной плате",
+        "summary": "Запрессовываемая шина Würth Elektronik ICS увеличивает сечение медного проводника в местах высокой токовой нагрузки. Изготовитель упомянул её 13 мая 2026 года в анонсе PCIM Europe, а осенью опубликовал более подробные измерения.",
+        "principle": "Шина из лужёного медного сплава установлена перпендикулярно плате. Штыри запрессовывают в металлизированные отверстия без пайки. Шина усиливает дорожку или перекидывает токовый путь через другие участки схемы.",
+        "novelty": "Вертикальная компоновка использует свободную высоту для увеличения сечения проводника и площади теплоотдачи. В зависимости от разводки можно комбинировать разные длины. Модульный токовый путь опирается на освоенную технологию запрессовки.",
+        "specifications": "Длины составляют 19, 29, 39 и 59 мм. Высота профиля 18,4 мм, толщина 1,2 мм, высота над платой 13,6 мм. Для FR4 толщиной от 1,5 мм в документации указаны 60–250 Н на штырь и скорость запрессовки 100–250 мм/мин.",
+        "advantages": "По данным изготовителя, при 185 А и температуре окружающей среды 40 °C температура снизилась максимум на 53,5 K. Местное усиление может уменьшить необходимость в толстом медном слое на всей плате.",
+        "limitations": "Такое измерение не задаёт универсальный допустимый длительный ток. Результат зависит от разводки платы, металлизации отверстий, расположения шин и отвода тепла. При вертикальной запрессовке плату нужно поддерживать.",
+        "applications": "Применение возможно в цепях распределения мощности инверторов, накопителей энергии и промышленной электроники, например между оконцеванием жгута и силовым модулем.",
+        "assessment": "При аттестации процесса сравнить базовую плату и плату с шиной при одинаковых нагрузке и охлаждении. Проверить диаграмму усилия и перемещения, шлифы металлизированных отверстий, контактное сопротивление и температуру у ввода кабеля. Предусмотреть высоту и зазоры на этапе разводки.",
+        "maturity": "Серия изделий с технической документацией и измерениями изготовителя."
+      },
+      "pt": {
+        "title": "PowerBusbar PF instala percursos de alta corrente na vertical da placa",
+        "summary": "O barramento de encaixe sob pressão da Würth Elektronik ICS acrescenta seção de cobre onde a corrente se concentra. O fabricante citou o produto na prévia da PCIM Europe de 13 de maio de 2026 e divulgou medições mais detalhadas no outono europeu.",
+        "principle": "A barra de liga de cobre estanhada fica na vertical acima da placa. Pinos inseridos sob pressão em furos metalizados fazem a ligação sem solda. A barra pode reforçar uma trilha ou servir de ponte sobre outras partes do circuito.",
+        "novelty": "A disposição vertical utiliza a altura disponível para ampliar a seção do condutor e a superfície de dissipação. É possível combinar comprimentos de acordo com o leiaute. O caminho modular de corrente aplica uma técnica de inserção sob pressão já estabelecida.",
+        "specifications": "Os comprimentos são 19, 29, 39 e 59 mm. O perfil mede 18,4 mm de altura e 1,2 mm de espessura e se eleva 13,6 mm acima da placa. Para FR4 com pelo menos 1,5 mm, a ficha especifica 60–250 N por pino e velocidade de 100–250 mm/min.",
+        "advantages": "A 185 A e temperatura ambiente de 40 °C, o fabricante informa redução de temperatura de até 53,5 K. O reforço local pode reduzir a necessidade de cobre mais espesso na placa inteira.",
+        "limitations": "A medição não define uma corrente admissível em regime contínuo para todas as montagens. O resultado depende do leiaute, da metalização dos furos, da disposição das barras e da remoção de calor. A placa precisa de apoio durante a inserção vertical.",
+        "applications": "Interessa à distribuição de energia em inversores, sistemas de armazenamento de energia e eletrônica industrial, por exemplo entre a terminação de um chicote e um módulo de potência.",
+        "assessment": "Na qualificação do processo, comparar uma placa de referência e outra com o barramento sob a mesma carga e refrigeração. Verificar a curva força–deslocamento, os cortes dos furos metalizados, a resistência de contato e a temperatura na entrada do cabo. Reservar altura e folgas já no leiaute.",
+        "maturity": "Família documentada por ficha técnica e medição do fabricante."
+      },
+      "tr": {
+        "title": "PowerBusbar PF yüksek akım yollarını devre kartı üzerinde dikey konumlandırıyor",
+        "summary": "Würth Elektronik ICS’nin pres geçmeli barası, akımın yoğunlaştığı yerlerde bakır kesitini artırıyor. Üretici ürünü 13 Mayıs 2026 tarihli PCIM Europe ön duyurusunda tanıttı ve sonbaharda ayrıntılı ölçümler yayımladı.",
+        "principle": "Kalay kaplı bakır alaşımı bara kartın üzerinde dik duruyor. Metal kaplı deliklere preslenen pimler lehimsiz bağlantı sağlıyor. Bara ya bir bakır izi güçlendiriyor ya da başka devre bölgelerinin üzerinden köprü kuruyor.",
+        "novelty": "Dikey yerleşim, kart üzerindeki yüksekliği kullanarak iletken kesitini ve ısı yayma alanını artırıyor. Yerleşime göre farklı uzunluklar bir arada kullanılabiliyor. Modüler akım yolu, yerleşik pres geçme tekniğine dayanıyor.",
+        "specifications": "Uzunluklar 19, 29, 39 ve 59 mm. Profil yüksekliği 18,4 mm, kalınlığı 1,2 mm ve kart üzerinde kalan yükseklik 13,6 mm. Veri sayfası en az 1,5 mm FR4 için pim başına 60–250 N ve 100–250 mm/dak presleme hızı veriyor.",
+        "advantages": "Üretici, 185 A akım ve 40 °C ortam sıcaklığında 53,5 K’ye kadar sıcaklık düşüşü bildiriyor. Yerel takviye, kartın tamamında daha kalın bakır katmanı ihtiyacını azaltabilir.",
+        "limitations": "Bu ölçüm genel bir sürekli akım sınırı belirlemiyor. Sonuç kart yerleşimine, delik metal kaplamasına, baraların düzenine ve ısının uzaklaştırılmasına bağlı. Pimler dikey bastırılırken devre kartı alttan desteklenmeli.",
+        "applications": "İnvertörlerde, enerji depolama sistemlerinde ve endüstriyel elektronikte, örneğin kablo demeti ucu ile güç modülü arasındaki güç dağıtımında kullanılabilir.",
+        "assessment": "Süreç yeterliliğinde referans kart ile baralı kartı aynı yük ve soğutma koşullarında karşılaştırın. Kuvvet–yer değiştirme eğrisini, kaplı deliklerin kesitlerini, temas direncini ve kablo giriş sıcaklığını inceleyin. Kart üstü yüksekliği ve komşu parça açıklıklarını yerleşim sırasında ayırın.",
+        "maturity": "Veri sayfası ve üretici ölçümü yayımlanmış ürün ailesi."
+      },
+      "fa": {
+        "title": "شینهٔ PowerBusbar PF مسیر جریان بالا را عمودی روی برد قرار می‌دهد",
+        "summary": "شینهٔ پرسی Würth Elektronik ICS سطح مقطع مس را در نقاط با جریان متمرکز افزایش می‌دهد. سازنده ۱۳ مه ۲۰۲۶ در پیش‌خبر نمایشگاه PCIM Europe به محصول اشاره کرد و در پاییز اندازه‌گیری‌های دقیق‌تری منتشر کرد.",
+        "principle": "شینهٔ آلیاژ مس با پوشش قلع عمود بر برد قرار می‌گیرد. پایه‌ها در سوراخ‌های متالیزه پرس می‌شوند و اتصال بدون لحیم شکل می‌گیرد. شینه می‌تواند مسیر مسی برد را تقویت کند یا از روی بخش دیگری از مدار پل بزند.",
+        "novelty": "آرایش عمودی از فضای بالای برد برای افزایش سطح مقطع رسانا و سطح دفع گرما استفاده می‌کند. متناسب با جانمایی می‌توان چند طول را ترکیب کرد. مسیر مدولار جریان بر فناوری جا زدن پرسی متکی است.",
+        "specifications": "چهار طول ۱۹، ۲۹، ۳۹ و ۵۹ میلی‌متر است. ارتفاع کل ۱۸٫۴ و ضخامت ۱٫۲ میلی‌متر است و ۱۳٫۶ میلی‌متر بالای برد می‌ماند. برگهٔ فنی برای FR4 با ضخامت دست‌کم ۱٫۵ میلی‌متر، نیروی ۶۰ تا ۲۵۰ نیوتن به ازای هر پایه و سرعت ۱۰۰ تا ۲۵۰ میلی‌متر بر دقیقه را تعیین می‌کند.",
+        "advantages": "سازنده در جریان ۱۸۵ آمپر و دمای محیط ۴۰ درجهٔ سلسیوس، افت دما تا ۵۳٫۵ کلوین را گزارش کرد. تقویت موضعی می‌تواند نیاز به مس ضخیم‌تر در کل برد را کاهش دهد.",
+        "limitations": "این اندازه‌گیری ظرفیت عمومی جریان پیوسته را تعیین نمی‌کند. جانمایی برد، متالیزه‌کردن سوراخ‌ها، چیدمان شینه‌ها و دفع گرما نتیجه را تعیین می‌کنند. هنگام پرس عمودی پایه‌ها باید برد زیرسازی شود.",
+        "applications": "کاربرد در توزیع توان اینورترها، سامانه‌های ذخیرهٔ انرژی و الکترونیک صنعتی، برای نمونه میان محل اتصال دسته‌سیم و ماژول قدرت.",
+        "assessment": "برای تأیید فرایند، برد مرجع و برد مجهز به شینه را با بار و خنک‌کاری یکسان مقایسه کنید. منحنی نیرو و جابه‌جایی، مقطع سوراخ‌های متالیزه، مقاومت تماس و دمای ورودی کابل را بررسی کنید. فضای بالای برد و فاصله تا قطعات مجاور را در جانمایی در نظر بگیرید.",
+        "maturity": "خانوادهٔ محصول دارای برگهٔ فنی و اندازه‌گیری منتشرشده از سوی سازنده."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "最早核实的 PCIM Europe 预告",
+        "含压入参数的技术数据表",
+        "含热测量结果的厂商详细公告",
+        "原始新闻图片及图片来源"
+      ],
+      "ja": [
+        "PCIM Europe の最初に確認できる予告",
+        "圧入条件を記載したデータシート",
+        "熱測定を掲載したメーカーの詳報",
+        "報道写真の原本と出典"
+      ],
+      "ko": [
+        "PCIM Europe 최초 확인 발표",
+        "압입 조건이 포함된 기술 데이터시트",
+        "온도 측정값이 담긴 제조사 상세 발표",
+        "원본 보도 사진과 출처"
+      ],
+      "fr": [
+        "Première annonce PCIM Europe vérifiée",
+        "Fiche technique avec paramètres d’insertion",
+        "Communiqué détaillé avec mesure thermique",
+        "Photo de presse originale et crédit"
+      ],
+      "it": [
+        "Prima anteprima PCIM Europe verificata",
+        "Scheda tecnica con parametri di inserzione",
+        "Comunicato del produttore con misura termica",
+        "Foto stampa originale e credito"
+      ],
+      "es": [
+        "Primer anuncio verificado de PCIM Europe",
+        "Ficha técnica con parámetros de inserción",
+        "Comunicado detallado con medición térmica",
+        "Fotografía de prensa original y crédito"
+      ],
+      "ru": [
+        "Самый ранний подтверждённый анонс PCIM Europe",
+        "Технический паспорт с параметрами запрессовки",
+        "Подробное сообщение изготовителя с тепловыми измерениями",
+        "Оригинальная пресс-фотография и указание источника"
+      ],
+      "pt": [
+        "Primeiro anúncio verificado da PCIM Europe",
+        "Ficha técnica com parâmetros de inserção",
+        "Comunicado detalhado com medição térmica",
+        "Foto de imprensa original e crédito"
+      ],
+      "tr": [
+        "Doğrulanan en eski PCIM Europe duyurusu",
+        "Pres geçme değerlerini içeren teknik veri sayfası",
+        "Isıl ölçüm içeren ayrıntılı üretici duyurusu",
+        "Orijinal basın fotoğrafı ve kaynak"
+      ],
+      "fa": [
+        "قدیمی‌ترین پیش‌خبر تأییدشدهٔ PCIM Europe",
+        "برگهٔ فنی با پارامترهای پرس",
+        "اطلاعیهٔ تفصیلی سازنده با اندازه‌گیری حرارتی",
+        "عکس مطبوعاتی اصلی و اعتبار تصویر"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "伍尔特电子 ICS 提供的 PowerBusbar PF 原始新闻图片。"
+      ],
+      "ja": [
+        "ヴュルト・エレクトロニクス ICS 提供の PowerBusbar PF 公式報道写真。"
+      ],
+      "ko": [
+        "뷔르트 일렉트로닉 ICS가 제공한 PowerBusbar PF 원본 보도 사진."
+      ],
+      "fr": [
+        "Photo de presse originale PowerBusbar PF de Würth Elektronik ICS."
+      ],
+      "it": [
+        "Foto stampa originale di PowerBusbar PF fornita da Würth Elektronik ICS."
+      ],
+      "es": [
+        "Fotografía de prensa original de PowerBusbar PF de Würth Elektronik ICS."
+      ],
+      "ru": [
+        "Оригинальная пресс-фотография PowerBusbar PF от Würth Elektronik ICS."
+      ],
+      "pt": [
+        "Foto de imprensa original da PowerBusbar PF fornecida pela Würth Elektronik ICS."
+      ],
+      "tr": [
+        "Würth Elektronik ICS’nin orijinal PowerBusbar PF basın fotoğrafı."
+      ],
+      "fa": [
+        "عکس مطبوعاتی اصلی PowerBusbar PF از Würth Elektronik ICS."
+      ]
+    }
+  }
+}

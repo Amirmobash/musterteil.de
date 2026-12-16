@@ -1,0 +1,211 @@
+{
+  "japan-material-jmw-jm-sam-armored-aoc-2026-12-10": {
+    "source_sha256": "0d4e6adcc095c4c9de8fdd27716191c2464f308224cd3b30f945b2a02ade2f5a",
+    "versions": {
+      "zh-Hans": {
+        "title": "Japan Material 为 JM-SAM 铠装光纤 HDMI 线缆采用 3.8 毫米护套",
+        "summary": "Japan Material 于 2026 年 12 月 10 日宣布推出 10 至 30 米的 JM-SAM 系列。纤细的铠装组件结合光纤和铜导线，标称护套外径为 3.8 毫米，面向设备机柜等狭窄布线路径。",
+        "principle": "这款线缆具有方向性，两端的电路在电信号与光信号之间转换高速信号。厂商列出的结构为 OM3 石英光纤、铜导线、螺旋不锈钢铠装及 TPU 护套。有源电路由两端连接的 HDMI 设备供电。",
+        "novelty": "Japan Material 已提供最长 100 米的标准铠装 JM-AM 系列。此次变更针对最长 30 米的布线路径缩小了线缆外径。JMW 对比目录中，JM-SAM 和 JM-AM 的标称外径分别为 3.8 毫米和 5.8 毫米。",
+        "specifications": "四款型号以 0010、0015、0020、0030 结尾，分别对应 10、15、20、30 米。厂商标称最高 48 Gbit/s、7680 × 4320（60 Hz，YUV 4:2:0）、插头最大宽度 19 毫米、线缆允许拉力 400 牛顿。固定安装的最小弯曲半径为 38 毫米，瞬时弯曲为 10 毫米。",
+        "advantages": "外径较小可为拥挤的线槽留出更多空间，螺旋铠装则保护光纤与铜导线。按厂商支持的方式连接时，两端可取用设备的电源，省去独立供电。",
+        "limitations": "Japan Material 的运行保证仅涵盖一台信号源与一台显示设备直接相连。经切换器、分配器或延长器连接不在这项通用保证范围内。厂商资料没有给出独立的循环弯曲或抗压结果。400 牛顿属于线缆额定值，不能用于插头。",
+        "applications": "厂商面向专业音视频用途，包括机柜布线、数字标牌、活动现场和会议室。",
+        "assessment": "安装验收时应核对插头 19 毫米宽度与实际开口，固定之后保持最小 38 毫米弯曲半径。敷设前标明信号源端与显示端。封闭难以接近的路径前，用实际设备运行目标输出模式并重新通断电。金属铠装本身不能证明线缆具备反复弯曲额定性能。",
+        "maturity": "厂商于 2026 年 12 月 10 日宣布上市，首次出货日期尚未核实。"
+      },
+      "ja": {
+        "title": "ジャパンマテリアル、外径3.8 mmの光アーマーHDMIケーブルJM-SAMを発売",
+        "summary": "ジャパンマテリアルは2026年12月10日、10～30 mのJM-SAMシリーズの発売を発表した。光ファイバーと銅線を収めたアーマー付きケーブルで、外径を公称3.8 mmに抑え、機器ラックなど狭い配線経路を想定する。",
+        "principle": "方向性のあるケーブルの両端で、高速信号を電気と光の間で変換する。メーカー仕様では、OM3石英ファイバーと銅線の外側にらせん状のステンレス製アーマーとTPUジャケットを配置する。内蔵回路は接続機器のHDMI端子から給電される。",
+        "novelty": "同社は最長100 mの標準アーマーケーブルJM-AMも販売している。JM-SAMの変更点は、最長30 mの経路に向けて細径化したことだ。JMWの比較カタログでは、JM-SAMの公称外径は3.8 mm、JM-AMは5.8 mmとされる。",
+        "specifications": "型番末尾は0010、0015、0020、0030で、長さは順に10、15、20、30 m。公称仕様は最大48 Gbit/s、7680 × 4320・60 Hz・YUV 4:2:0、コネクター最大幅19 mm、ケーブル許容張力400 N。最小曲げ半径は常設時38 mm、瞬間的な曲げで10 mm。",
+        "advantages": "細径化は混み合う配線ダクトに余裕を生み、らせん状アーマーは光ファイバーと銅線を保護する。メーカーが対応する接続構成では、接続機器からの給電で両端の独立した電源を省ける。",
+        "limitations": "メーカーの動作保証は、ソース機器と表示機器を1台ずつ直接接続する構成に限られる。切替器・分配器・延長器を介した接続は一般の保証範囲外。メーカー資料に独立した繰り返し曲げ試験や耐圧壊試験の結果はなく、許容張力はコネクターに適用されない。",
+        "applications": "ラック配線、デジタルサイネージ、イベント、会議室などの業務用AV向け。",
+        "assessment": "施工検査では最大19 mmのプラグが実際の開口部を通ることと、固定後も常設時の曲げ半径38 mmを保つことを確認する。敷設前にソース側と表示側を識別し、経路を覆う前に実機で目的の出力モードと電源の再投入を試す。金属アーマーから繰り返し屈曲への適合は判断できない。",
+        "maturity": "2026年12月10日に発売を発表。初回出荷日は未確認。"
+      },
+      "ko": {
+        "title": "재팬 머티리얼, 외경 3.8 mm의 JM-SAM 광 HDMI 장갑 케이블 출시",
+        "summary": "재팬 머티리얼은 2026년 12월 10일 JM-SAM 시리즈를 10~30 m 길이로 출시한다고 발표했다. 광섬유와 구리 도체를 넣은 장갑 케이블의 공칭 외경은 3.8 mm로, 장비 랙과 같은 좁은 배선 경로를 겨냥한다.",
+        "principle": "방향성이 있는 케이블 양단의 회로가 고속 신호를 전기와 광 사이에서 변환한다. 제조사 사양은 OM3 석영 광섬유, 구리 도체, 나선형 스테인리스강 장갑과 TPU 외피를 명시한다. 능동 회로는 연결된 HDMI 장비에서 전력을 얻는다.",
+        "novelty": "재팬 머티리얼은 최대 100 m의 표준 장갑 케이블 JM-AM도 판매한다. 새 제품의 차이점은 최대 30 m 경로에 맞춰 외경을 줄인 것이다. JMW 비교 카탈로그의 공칭 외경은 JM-SAM 3.8 mm, JM-AM 5.8 mm다.",
+        "specifications": "모델 번호 끝자리 0010, 0015, 0020, 0030은 각각 10, 15, 20, 30 m다. 제조사 사양은 최대 48 Gbit/s, 7680 × 4320·60 Hz·YUV 4:2:0, 커넥터 최대 폭 19 mm, 케이블 허용 인장력 400 N이다. 최소 굽힘 반경은 고정 설치 시 38 mm, 순간 굽힘 시 10 mm다.",
+        "advantages": "외경을 줄이면 케이블이 밀집한 덕트에 공간이 생긴다. 나선형 장갑은 광섬유와 구리 도체를 보호한다. 제조사가 지원하는 구성에서는 연결 장비에서 전원을 받아 케이블 양단에 별도 전원 장치가 필요 없다.",
+        "limitations": "제조사는 소스 하나와 디스플레이 하나를 직접 연결한 경우만 동작을 보증한다. 전환기, 분배기, 연장기를 거친 연결은 일반 보증 범위에서 제외된다. 제조사 자료에는 독립적인 반복 굽힘 또는 압궤 시험 결과가 없다. 케이블 인장력 사양은 플러그에 적용되지 않는다.",
+        "applications": "장비 랙 배선, 디지털 사이니지, 행사 시스템, 회의실과 같은 전문 AV 용도다.",
+        "assessment": "설치 확인 시 최대 19 mm인 플러그가 실제 개구부를 통과하는지 보고, 고정 뒤에도 굽힘 반경 38 mm를 확보한다. 배선 전 소스와 디스플레이 양단을 표시한다. 접근이 어려운 경로를 마감하기 전에 실제 장비로 필요한 출력 모드와 전원 재인가를 확인한다. 금속 장갑이 반복 굽힘 등급을 입증하지는 않는다.",
+        "maturity": "2026년 12월 10일 출시 발표. 첫 출하일은 확인되지 않았다."
+      },
+      "fr": {
+        "title": "Japan Material adopte une gaine de 3,8 mm pour son câble HDMI optique armé JM-SAM",
+        "summary": "Le 10 décembre 2026, Japan Material a annoncé la série JM-SAM, de 10 à 30 m. Ce câble optique et cuivre armé présente un diamètre extérieur nominal de 3,8 mm pour les baies et autres cheminements exigus.",
+        "principle": "Les circuits aux deux extrémités du câble directionnel convertissent le signal haut débit entre ses formes électrique et optique. Le fabricant indique des fibres de silice OM3 et des conducteurs en cuivre sous une armure hélicoïdale en acier inoxydable et une gaine en TPU. Les appareils HDMI raccordés alimentent les circuits.",
+        "novelty": "Japan Material propose déjà les câbles armés JM-AM jusqu’à 100 m. La modification documentée est un câble plus mince pour des parcours jusqu’à 30 m. Le catalogue comparatif JMW donne des diamètres nominaux de 3,8 mm pour JM-SAM et de 5,8 mm pour JM-AM.",
+        "specifications": "Les références se terminent par 0010, 0015, 0020 et 0030, pour 10, 15, 20 et 30 m. Japan Material annonce jusqu’à 48 Gbit/s, 7680 × 4320 à 60 Hz en YUV 4:2:0, une largeur de connecteur de 19 mm au maximum et un effort de traction admissible de 400 N pour le câble. Le rayon minimal de courbure est de 38 mm en pose permanente et de 10 mm pour une courbure momentanée.",
+        "advantages": "Le diamètre réduit ménage de la place dans les goulottes encombrées. L’armure hélicoïdale protège les fibres et le cuivre. Dans la configuration prévue par le fabricant, les appareils raccordés dispensent d’une alimentation séparée aux extrémités.",
+        "limitations": "La garantie de fonctionnement couvre une liaison directe entre une source et un écran. Elle ne s’étend pas de façon générale aux commutateurs, répartiteurs et prolongateurs. Le fabricant ne publie pas de résultats indépendants de flexion répétée ou d’écrasement. La charge de traction indiquée concerne le câble seul.",
+        "applications": "Le fabricant vise l’audiovisuel professionnel, notamment les baies, l’affichage numérique, l’événementiel et les salles de réunion.",
+        "assessment": "À la réception, vérifier que le connecteur de 19 mm traverse l’ouverture réelle et que le rayon de courbure reste de 38 mm après fixation. Repérer le sens avant la pose. Avant de fermer un passage difficile d’accès, vérifier le mode vidéo requis et le redémarrage avec les appareils définitifs. L’armure métallique ne donne aucune qualification en flexion répétée.",
+        "maturity": "Mise en vente annoncée le 10 décembre 2026. Première expédition non confirmée."
+      },
+      "it": {
+        "title": "Japan Material usa una guaina da 3,8 mm per il cavo HDMI ottico armato JM-SAM",
+        "summary": "Il 10 dicembre 2026 Japan Material ha annunciato la serie JM-SAM, con lunghezze da 10 a 30 m. Il cavo armato riunisce fibra e rame in una guaina da 3,8 mm nominali per rack e percorsi di cablaggio stretti.",
+        "principle": "L’elettronica alle due estremità del cavo direzionale converte il segnale ad alta velocità da elettrico a ottico e viceversa. Il produttore indica fibre di silice OM3 e fili di rame avvolti da un’armatura elicoidale di acciaio inossidabile e da una guaina in TPU. I dispositivi HDMI collegati alimentano l’elettronica.",
+        "novelty": "Japan Material vende già la serie armata standard JM-AM con lunghezze fino a 100 m. La modifica documentata è una costruzione più sottile per percorsi fino a 30 m. Il catalogo comparativo JMW indica diametri nominali di 3,8 mm per JM-SAM e 5,8 mm per JM-AM.",
+        "specifications": "I suffissi 0010, 0015, 0020 e 0030 corrispondono a 10, 15, 20 e 30 m. Japan Material dichiara fino a 48 Gbit/s, 7680 × 4320 a 60 Hz con YUV 4:2:0, larghezza massima del connettore di 19 mm e forza di trazione ammissibile di 400 N per il cavo. Il raggio minimo di curvatura è 38 mm in posa permanente e 10 mm per una piega momentanea.",
+        "advantages": "Il diametro ridotto libera spazio nelle canaline affollate e l’armatura elicoidale protegge fibre e rame. Nella configurazione supportata dal produttore, i dispositivi collegati permettono di evitare un alimentatore separato alle estremità.",
+        "limitations": "Il produttore garantisce un collegamento diretto fra una sorgente e un display. Commutatori, ripartitori ed estensori sono esclusi da questa garanzia generale. La documentazione non riporta risultati indipendenti di flessione ciclica o schiacciamento. Il limite di trazione vale per il cavo.",
+        "applications": "Il produttore si rivolge alle applicazioni audiovisive professionali, tra cui rack, segnaletica digitale, eventi e sale riunioni.",
+        "assessment": "In collaudo verificare che il connettore da 19 mm attraversi l’apertura reale e che dopo il fissaggio il raggio resti di 38 mm. Identificare i lati sorgente e display prima della posa. Prima di chiudere un passaggio poco accessibile, provare la modalità video richiesta e un ciclo di spegnimento e riavvio sui dispositivi effettivi. L’armatura metallica non costituisce una qualifica per flessione ripetuta.",
+        "maturity": "Lancio annunciato il 10 dicembre 2026. Data della prima spedizione non verificata."
+      },
+      "es": {
+        "title": "Japan Material emplea una cubierta de 3,8 mm en su cable HDMI óptico armado JM-SAM",
+        "summary": "Japan Material anunció el 10 de diciembre de 2026 la serie JM-SAM, de 10 a 30 m. El cable armado combina fibra óptica y cobre en una cubierta de 3,8 mm de diámetro nominal para bastidores y recorridos estrechos.",
+        "principle": "La electrónica en ambos extremos del cable direccional convierte la señal de alta velocidad entre sus formas eléctrica y óptica. El fabricante especifica fibras de sílice OM3 y conductores de cobre bajo una armadura helicoidal de acero inoxidable y una cubierta de TPU. Los equipos HDMI conectados alimentan los circuitos activos.",
+        "novelty": "Japan Material ya comercializa su serie armada estándar JM-AM en longitudes de hasta 100 m. La modificación documentada es un cable más delgado para recorridos de hasta 30 m. El catálogo comparativo JMW indica diámetros nominales de 3,8 mm para JM-SAM y 5,8 mm para JM-AM.",
+        "specifications": "Los sufijos 0010, 0015, 0020 y 0030 corresponden a 10, 15, 20 y 30 m. Japan Material especifica hasta 48 Gbit/s, 7680 × 4320 a 60 Hz en YUV 4:2:0, una anchura máxima de conector de 19 mm y una tracción admisible del cable de 400 N. El radio mínimo de curvatura es de 38 mm en instalación permanente y de 10 mm en una flexión momentánea.",
+        "advantages": "El menor diámetro deja más espacio en conductos congestionados. La armadura helicoidal protege la fibra y el cobre. En la configuración admitida por el fabricante, la alimentación desde los equipos conectados evita fuentes separadas en los extremos.",
+        "limitations": "La garantía de funcionamiento de Japan Material se limita a la conexión directa de una fuente y una pantalla. Los conmutadores, distribuidores y extensores quedan fuera de esa garantía general. La documentación no incluye resultados independientes de flexión cíclica ni aplastamiento. La carga de tracción indicada se aplica al cable.",
+        "applications": "El fabricante se dirige al sector audiovisual profesional, incluida la instalación en bastidores, señalización digital, eventos y salas de reuniones.",
+        "assessment": "Durante la aceptación de la instalación, verificar el paso del conector de 19 mm por la abertura real y mantener 38 mm de radio tras fijar el cable. Marcar los extremos antes del tendido. Antes de cerrar un acceso difícil, probar con los equipos definitivos el modo de salida requerido y el reinicio tras cortar la alimentación. La armadura metálica no acredita resistencia a flexión repetida.",
+        "maturity": "Lanzamiento anunciado el 10 de diciembre de 2026. Primera entrega sin verificar."
+      },
+      "ru": {
+        "title": "Japan Material выпустила бронированный оптический кабель HDMI JM-SAM диаметром 3,8 мм",
+        "summary": "10 декабря 2026 года Japan Material объявила о выпуске JM-SAM длиной от 10 до 30 м. Бронированный кабель с оптоволокном и медными проводниками имеет номинальный диаметр 3,8 мм и рассчитан на стойки и тесные кабельные каналы.",
+        "principle": "Электроника на концах направленного кабеля преобразует высокоскоростной сигнал между электрической и оптической формами. Производитель указывает кварцевое волокно OM3 и медные проводники под спиральной бронёй из нержавеющей стали и оболочкой из ТПУ. Активные цепи питаются от подключённых устройств HDMI.",
+        "novelty": "Japan Material уже выпускает стандартную бронированную серию JM-AM длиной до 100 м. Документированное изменение состоит в уменьшении габаритов кабеля для трасс до 30 м. В сравнительном каталоге JMW указаны номинальные диаметры 3,8 мм для JM-SAM и 5,8 мм для JM-AM.",
+        "specifications": "Окончания номеров 0010, 0015, 0020 и 0030 обозначают 10, 15, 20 и 30 м соответственно. Japan Material заявляет до 48 Гбит/с, 7680 × 4320 при 60 Гц и YUV 4:2:0, ширину штекера до 19 мм и допустимое усилие растяжения кабеля 400 Н. Минимальный радиус изгиба составляет 38 мм при стационарной прокладке и 10 мм при кратковременном изгибе.",
+        "advantages": "Меньший диаметр освобождает место в заполненном кабельном канале. Спиральная броня защищает оптоволокно и медные проводники. В предусмотренной производителем схеме отдельные блоки питания на концах кабеля не требуются.",
+        "limitations": "Japan Material гарантирует работу при прямом подключении одного источника к одному дисплею. Общая гарантия не распространяется на подключение через коммутаторы, разветвители и удлинители. В документации нет независимых результатов испытаний на многократный изгиб и раздавливание. Нагрузка при растяжении указана для кабеля.",
+        "applications": "Кабель предназначен для профессиональных аудиовизуальных систем, включая стойки, цифровые вывески, оборудование мероприятий и переговорные комнаты.",
+        "assessment": "При приёмке убедитесь, что штекер шириной 19 мм проходит через реальный проём и после фиксации сохраняется радиус изгиба 38 мм. Пометьте направление до прокладки. Перед закрытием труднодоступной трассы проверьте нужный режим сигнала и повторное включение питания на штатных устройствах. Металлическая броня не подтверждает пригодность к многократному изгибу.",
+        "maturity": "Выпуск объявлен 10 декабря 2026 года. Дата первой отгрузки не подтверждена."
+      },
+      "pt": {
+        "title": "A Japan Material adota uma bainha de 3,8 mm no cabo HDMI ótico armado JM-SAM",
+        "summary": "A Japan Material anunciou a série JM-SAM, de 10 a 30 m, em 10 de dezembro de 2026. O novo cabo armado reúne fibra e cobre numa bainha com diâmetro nominal de 3,8 mm para bastidores e outros percursos estreitos.",
+        "principle": "A eletrónica nas duas extremidades do cabo direcional converte o sinal de alta velocidade entre os domínios elétrico e ótico. O fabricante indica fibra de sílica OM3 e condutores de cobre dentro de uma armadura helicoidal de aço inoxidável e de uma bainha de TPU. Os equipamentos HDMI ligados alimentam os circuitos ativos.",
+        "novelty": "A Japan Material já vende a série armada convencional JM-AM com comprimentos até 100 m. A alteração documentada é um cabo mais fino para percursos até 30 m. O catálogo comparativo JMW indica diâmetros nominais de 3,8 mm para JM-SAM e de 5,8 mm para JM-AM.",
+        "specifications": "Os modelos terminados em 0010, 0015, 0020 e 0030 medem 10, 15, 20 e 30 m, respetivamente. A Japan Material especifica até 48 Gbit/s, 7680 × 4320 a 60 Hz em YUV 4:2:0, largura máxima do conector de 19 mm e força de tração admissível de 400 N para o cabo. O raio mínimo de curvatura é 38 mm em instalação permanente e 10 mm numa dobra momentânea.",
+        "advantages": "O menor diâmetro deixa mais espaço em condutas ocupadas, enquanto a armadura helicoidal protege a fibra e os condutores de cobre. Na configuração suportada pelo fabricante, a alimentação pelos equipamentos ligados dispensa uma fonte separada nas extremidades.",
+        "limitations": "A Japan Material garante o funcionamento para a ligação direta entre uma fonte e um ecrã. Comutadores, repartidores e extensores ficam fora dessa garantia geral. A documentação não traz ensaios independentes de flexão cíclica ou esmagamento. A força de tração admissível refere-se ao cabo.",
+        "applications": "O fabricante destina o produto ao audiovisual profissional, incluindo bastidores, sinalização digital, eventos e salas de reunião.",
+        "assessment": "Na aceitação, confirmar que o conector de 19 mm atravessa a abertura e manter 38 mm de raio após a fixação. Identificar as extremidades antes de passar o cabo. Antes de fechar um percurso de difícil acesso, testar o modo de imagem e desligar e voltar a ligar os equipamentos finais. A armadura metálica não comprova resistência à flexão repetida.",
+        "maturity": "Lançamento anunciado em 10 de dezembro de 2026. Primeira expedição por confirmar."
+      },
+      "tr": {
+        "title": "Japan Material, JM-SAM zırhlı optik HDMI kablosunda 3,8 mm dış kılıf kullanıyor",
+        "summary": "Japan Material, 10–30 m uzunluğundaki JM-SAM serisini 10 Aralık 2026’da duyurdu. Fiber ve bakırı birleştiren yeni zırhlı kablo, ekipman kabinetleri ve dar güzergâhlar için 3,8 mm nominal dış çapa sahip.",
+        "principle": "Yönlü kablonun uçlarındaki elektronik, yüksek hızlı sinyali elektriksel ve optik biçimler arasında dönüştürür. Üretici OM3 silika fiber, bakır iletken, helisel paslanmaz çelik zırh ve TPU dış kılıf belirtir. Aktif devreler bağlı HDMI cihazlarından beslenir.",
+        "novelty": "Japan Material standart JM-AM zırhlı kablo ailesini 100 m’ye kadar zaten sunuyor. Belgelenen yenilik, 30 m’ye kadar olan güzergâhlar için daha ince bir kablo. JMW karşılaştırma kataloğunda JM-SAM için 3,8 mm, JM-AM için 5,8 mm nominal çap verilir.",
+        "specifications": "0010, 0015, 0020 ve 0030 ile biten modeller sırasıyla 10, 15, 20 ve 30 m’dir. Japan Material 48 Gbit/s’ye kadar aktarım, YUV 4:2:0 ile 60 Hz’de 7680 × 4320, en çok 19 mm fiş genişliği ve kablo için 400 N izin verilen çekme kuvveti bildirir. En küçük bükülme yarıçapı kalıcı kurulumda 38 mm, anlık bükülmede 10 mm’dir.",
+        "advantages": "Daha küçük çap dolu kablo kanallarında yer açar. Helisel zırh fiber ve bakır çekirdeği korur. Üreticinin desteklediği bağlantıda güç bağlı cihazlardan geldiği için uçlarda ayrı güç kaynağı gerekmez.",
+        "limitations": "Japan Material yalnızca bir kaynak ve bir ekran arasındaki doğrudan bağlantıda çalışmayı garanti eder. Anahtarlayıcı, dağıtıcı ve uzatıcı kullanılan bağlantılar bu genel garantiye girmez. Yayımlanan verilerde bağımsız çevrimli bükülme veya ezilme sonuçları yoktur. Çekme kuvveti kabloya aittir.",
+        "applications": "Üretici, kabinet kablolaması, dijital tabelalar, etkinlik sistemleri ve toplantı odaları dahil profesyonel AV kullanımını hedefliyor.",
+        "assessment": "Kurulum kabulünde 19 mm fişin gerçek açıklıktan geçtiğini ve sabitlemeden sonra 38 mm yarıçapın korunduğunu doğrulayın. Kabloyu döşemeden önce kaynak ve ekran uçlarını işaretleyin. Erişimi zor güzergâhı kapatmadan önce gerçek cihazlarda gerekli çıkış modunu ve enerji kesip yeniden verme işlemini deneyin. Metal zırh tekrarlı bükülme yeterliliğini kanıtlamaz.",
+        "maturity": "Çıkış 10 Aralık 2026’da duyuruldu. İlk sevkiyat tarihi doğrulanmadı."
+      },
+      "fa": {
+        "title": "Japan Material کابل نوری HDMI زره‌دار JM-SAM را با روکش ۳٫۸ میلی‌متری عرضه می‌کند",
+        "summary": "ژاپن متریال در ۱۰ دسامبر ۲۰۲۶ سری JM-SAM را در طول‌های ۱۰ تا ۳۰ متر معرفی کرد. این کابل زره‌دار برای رک تجهیزات و مسیرهای تنگ، فیبر نوری و هادی‌های مسی را در روکشی با قطر نامی ۳٫۸ میلی‌متر جا می‌دهد.",
+        "principle": "مدارهای دو سر کابل جهت‌دار، سیگنال پرسرعت را بین شکل الکتریکی و نوری تبدیل می‌کنند. سازنده فیبر سیلیکای OM3 و هادی مسی را درون زره مارپیچی فولاد زنگ‌نزن با روکش TPU قرار داده است. مدارهای فعال از تجهیزات HDMI متصل تغذیه می‌شوند.",
+        "novelty": "ژاپن متریال سری زره‌دار معمولی JM-AM را در طول‌های تا ۱۰۰ متر عرضه می‌کند. تغییر مستند، کاهش قطر کابل برای مسیرهای تا ۳۰ متر است. کاتالوگ مقایسه‌ای JMW قطر نامی ۳٫۸ میلی‌متر برای JM-SAM و ۵٫۸ میلی‌متر برای JM-AM را نشان می‌دهد.",
+        "specifications": "چهار مدل با پسوندهای ۰۰۱۰، ۰۰۱۵، ۰۰۲۰ و ۰۰۳۰ به‌ترتیب ۱۰، ۱۵، ۲۰ و ۳۰ متر طول دارند. سازنده حداکثر سرعت ۴۸ گیگابیت‌برثانیه، وضوح ۷۶۸۰ × ۴۳۲۰ در ۶۰ هرتز با YUV 4:2:0، بیشینهٔ عرض دوشاخهٔ ۱۹ میلی‌متر و نیروی کشش مجاز ۴۰۰ نیوتن برای کابل را اعلام کرده است. کمینهٔ شعاع خمش در نصب دائمی ۳۸ میلی‌متر و برای خمش لحظه‌ای ۱۰ میلی‌متر است.",
+        "advantages": "قطر کمتر فضای بیشتری در کانال‌های پُر ایجاد می‌کند و زره مارپیچی از فیبر و مس محافظت می‌کند. در آرایش مورد پشتیبانی سازنده، تغذیه از تجهیزات متصل نیاز به منبع برق جداگانه در دو سر را برطرف می‌کند.",
+        "limitations": "سازنده عملکرد را برای اتصال مستقیم یک منبع و یک نمایشگر تضمین می‌کند. سوئیچر، توزیع‌کننده و افزایش‌دهنده در این تضمین عمومی قرار نمی‌گیرند. اسناد سازنده نتیجهٔ آزمون مستقل خمش تکراری یا لهیدگی را نشان نمی‌دهند. حد نیروی کشش برای خود کابل است.",
+        "applications": "کاربرد اعلام‌شده تجهیزات حرفه‌ای صوتی و تصویری، از جمله رک‌ها، تابلوهای دیجیتال، رویدادها و اتاق‌های جلسه است.",
+        "assessment": "در کنترل نصب، مسیر عبور دوشاخهٔ ۱۹ میلی‌متری را با دهانهٔ واقعی تطبیق دهید و پس از مهار کابل، شعاع خمش ۳۸ میلی‌متر را حفظ کنید. پیش از عبور کابل دو سر منبع و نمایشگر را علامت بزنید. پیش از بستن مسیر کم‌دسترس، حالت خروجی موردنیاز و خاموش و روشن کردن تجهیزات واقعی را بیازمایید. وجود زره فلزی به‌خودی‌خود گواه تحمل خمش تکراری نیست.",
+        "maturity": "عرضه در ۱۰ دسامبر ۲۰۲۶ اعلام شد. تاریخ نخستین ارسال تأیید نشده است."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "Japan Material 新闻稿",
+        "Japan Material 产品规格",
+        "JMW 线缆对比目录"
+      ],
+      "ja": [
+        "ジャパンマテリアルのプレスリリース",
+        "ジャパンマテリアルの製品仕様",
+        "JMWケーブル比較カタログ"
+      ],
+      "ko": [
+        "재팬 머티리얼 보도자료",
+        "재팬 머티리얼 제품 사양",
+        "JMW 케이블 비교 카탈로그"
+      ],
+      "fr": [
+        "Communiqué de Japan Material",
+        "Caractéristiques produit de Japan Material",
+        "Catalogue comparatif des câbles JMW"
+      ],
+      "it": [
+        "Comunicato stampa di Japan Material",
+        "Specifiche del prodotto di Japan Material",
+        "Catalogo comparativo dei cavi JMW"
+      ],
+      "es": [
+        "Comunicado de Japan Material",
+        "Especificaciones de Japan Material",
+        "Catálogo comparativo de cables JMW"
+      ],
+      "ru": [
+        "Пресс-релиз Japan Material",
+        "Характеристики Japan Material",
+        "Сравнительный каталог кабелей JMW"
+      ],
+      "pt": [
+        "Comunicado da Japan Material",
+        "Especificações da Japan Material",
+        "Catálogo comparativo de cabos JMW"
+      ],
+      "tr": [
+        "Japan Material basın duyurusu",
+        "Japan Material ürün bilgileri",
+        "JMW kablo karşılaştırma kataloğu"
+      ],
+      "fa": [
+        "اطلاعیهٔ Japan Material",
+        "داده‌های فنی محصول Japan Material",
+        "کاتالوگ مقایسهٔ کابل‌های JMW"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "JM-SAM 线缆上标有 Source 和 Display 的两端"
+      ],
+      "ja": [
+        "Source・Displayと表示されたJM-SAMの両端"
+      ],
+      "ko": [
+        "Source와 Display로 표시된 JM-SAM 케이블 양단"
+      ],
+      "fr": [
+        "Extrémités du câble JM-SAM marquées Source et Display"
+      ],
+      "it": [
+        "Estremità del cavo JM-SAM contrassegnate Source e Display"
+      ],
+      "es": [
+        "Extremos del JM-SAM marcados como Source y Display"
+      ],
+      "ru": [
+        "Концы кабеля JM-SAM с маркировкой Source и Display"
+      ],
+      "pt": [
+        "Extremidades do cabo JM-SAM marcadas Source e Display"
+      ],
+      "tr": [
+        "JM-SAM kablosunun Source ve Display işaretli uçları"
+      ],
+      "fa": [
+        "دو سر کابل JM-SAM با علامت‌های Source و Display"
+      ]
+    }
+  }
+}
