@@ -947,5 +947,296 @@
       "content_sha256": "1c37a36fb32335eae6f85822f194eebbf7031e3a7ae46187bb9844eaefd55f9f",
       "evidence_id": "2026-12-16/v15/nogay-cat6"
     }
+  },
+  {
+    "slug": "kel-fg-drawer-connector-sale-2026-06-26",
+    "featured": false,
+    "organization": "KEL Corporation",
+    "country": "JP",
+    "category": "connectors",
+    "type": "product",
+    "model": "KEL FG · FG01-06 / FG11-06",
+    "freshness": "historical",
+    "source_date": "2026-06-26",
+    "event_date": null,
+    "product_introduction_date": "2026-06-26",
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": "2026-12-12",
+    "de": {
+      "title": "KEL FG kombiniert Blindstecken und 50 A je Leistungskontakt",
+      "summary": "KEL meldete den Verkauf am 26. Juni 2026. Die Entwicklung hatte das Unternehmen am 31. März angekündigt.",
+      "principle": "Ein Einführmechanismus zentriert das Steckpaar. Eine kleinere bewegliche Schraubaufnahme am Stecker nimmt getrennt Versatz auf. Unterschiedliche wirksame Kontaktlängen erlauben zeitversetzten Kontakt. KEL nennt einen wirksamen Kontaktweg von 3,0 mm an den Leistungspolen und 2,4 mm an den Signalpolen. Die Reihenfolge muss für die konkrete Einbausituation überprüft werden.",
+      "novelty": "FG01 und FG11 verbinden zwei Leistungspole und sechs Signalkontakte. KEL nennt acht Berührpunkte je Leistungskontakt. Die Produktvarianten FG01-06 (kabelseitige Buchse) und FG11-06 (Kabel-Kabel-Stecker) haben getrennte Leistungs- und Signalschnittstellen im selben Gehäuse. KEL führt zwei Berührpunkte je Signalkontakt an und begründet die Mehrpunktgeometrie mit stabiler Kontaktkraft.",
+      "specifications": "KEL gibt 50 A je Leistungskontakt mit AWG 6, 40 A mit AWG 8, Einführversatz ±3,5 mm in X und ±2,8 mm in Y, separate Schwimmung bis ±0,7 mm in XY und 500 Steckzyklen an. Die Signalpole sind mit 3 A je Kontakt bei AWG 18/20 spezifiziert. KEL gibt an den Leistungspolen höchstens 3 mΩ und an den Signalpolen höchstens 10 mΩ Kontaktwiderstand sowie einen Temperaturbereich von −55 bis +105 °C an. FG01 nutzt glasfaserverstärktes PBT und Kupferlegierung, FG11 glasfaserverstärktes PA9T und Messing. Die Kontaktflächen sind vergoldet, beide Gehäusewerkstoffe sind als UL94 V-0 angegeben.",
+      "advantages": "Die mechanische Führung erleichtert verdecktes Stecken bei wechselbaren Baugruppen mit Leistungs- und Signalanschluss.",
+      "limitations": "Die Toleranzwerte beschreiben unterschiedliche Funktionen. Zulässige Unterlasttrennung und gleichzeitige Vollbestromung sind aus diesen Angaben nicht ableitbar. Die Produktseite nennt ausschließlich konfektionierte Kabelbäume als Lieferform. Der Hersteller veröffentlicht in diesen Mitteilungen keine Strom-Derating-Kurve oder Einsteckkraft; die angegebene Spannungsfestigkeit ist eine einminütige Prüfung, kein Nachweis der Betriebsbemessungsspannung.",
+      "applications": "Wechselbatterien in Industrieausrüstung, USV und Landmaschinen.",
+      "assessment": "Einsteckkraft, Kontaktreihenfolge, Temperaturanstieg und Kontaktwiderstand im zulässigen Toleranzfeld messen. Für eine Einschublösung zunächst Führungsschienen und Befestigung so einstellen, dass der Kabelbaum die schwimmende Aufnahme nicht vorspannt. Dann die Steckfolge über beide Signal- und Leistungskreise instrumentieren, während der Prüfling stromlos ist. Bei definiertem Laststrom die Temperatur an den Anschlussstellen und den Widerstand vor und nach den vorgesehenen Steckzyklen erfassen. Der Systementwickler sollte die Abschalt- und Verriegelungslogik gemeinsam mit der mechanischen Führung validieren. Kostengünstiger Versuch: Mit einem spannungsfreien Musterpaar, Distanzblechen und einem Multimeter die zulässigen Versätze und die Kontaktreihenfolge prüfen.",
+      "maturity": "Verkaufsstart laut datiertem KEL-Index am 26. Juni 2026."
+    },
+    "en": {
+      "title": "KEL FG combines blind mating and 50 A per power contact",
+      "summary": "KEL announced sales on 26 June 2026, following its 31 March development notice.",
+      "principle": "A lead-in guide aligns the mating pair. A separate floating screw mount at the plug absorbs smaller offsets. Different effective mating lengths support staggered contact. KEL gives effective engagement lengths of 3.0 mm at the power contacts and 2.4 mm at the signal contacts. The actual sequence needs verification in the intended assembly.",
+      "novelty": "FG01 and FG11 combine two power contacts and six signal contacts. KEL specifies eight touch points on each power contact. The FG01-06 cable-side receptacle and FG11-06 cable-to-cable plug share a single housing interface for power and signals. KEL specifies two touch points per signal contact and attributes stable contact force to the multipoint geometry.",
+      "specifications": "KEL reports 50 A per power contact with AWG 6, 40 A with AWG 8, lead-in allowance of ±3.5 mm in X and ±2.8 mm in Y, separate mounting float up to ±0.7 mm in XY, and 500 mating cycles. The signal contact rating is 3 A with AWG 18/20. KEL specifies contact resistance of at most 3 mΩ for power and 10 mΩ for signal contacts, and an operating temperature range of −55 to +105 °C. FG01 uses glass-filled PBT and copper alloy, while FG11 uses glass-filled PA9T and brass. Contact surfaces are gold plated and both housing materials are specified as UL94 V-0.",
+      "advantages": "Guided blind mating can simplify replaceable units with shared power and signal connectivity.",
+      "limitations": "The offset limits describe distinct functions. The data do not establish load breaking or simultaneous full current on all contacts. The product page specifies supply as finished wire harnesses only. The manufacturer has not published a current derating curve or insertion-force data in these releases. Its listed dielectric withstand is a one-minute test and does not establish a rated operating voltage.",
+      "applications": "Replaceable batteries in industrial equipment, backup power and agricultural machines.",
+      "assessment": "Measure insertion force, contact sequence, temperature rise and contact resistance across the design tolerance range. For a drawer assembly, set the guide rails and mounting position first so the harness does not preload the floating mount. Instrument the power and signal mating sequence with the assembly de-energized. At a defined load current, record temperature at the terminations and resistance before and after the planned mating cycles. The system designer should validate power isolation and interlocking together with the mechanical alignment strategy. Low-cost experiment: use an unpowered sample pair, shims and a multimeter to check alignment offsets and contact sequence.",
+      "maturity": "Sales start recorded in KEL's dated index on 26 June 2026."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/news_detail/id=12832",
+        "de": "Originale Verkaufsankündigung",
+        "en": "Original sales announcement"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.kel.jp/product/product_detail/id=12833",
+        "de": "Technische Produktseite FG01-06 / FG11-06",
+        "en": "FG01-06 / FG11-06 technical product page"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/product_news/?pageID=1+",
+        "de": "Datierter Nachrichtenindex von KEL",
+        "en": "Dated KEL news index"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/news_detail/id=12809",
+        "de": "Vorherige Entwicklungsmeldung",
+        "en": "Earlier development notice"
+      },
+      {
+        "kind": "manufacturer",
+        "url": "https://prtimes.jp/main/html/rd/p/000000037.000130270.html",
+        "de": "KEL-Pressemitteilung mit Originalfoto",
+        "en": "KEL press release with original photograph"
+      }
+    ],
+    "image": {
+      "path": "assets/media/kel-fg-original.jpg",
+      "rights": "Exact public press photograph distributed by KEL through PR TIMES. Basic Terms Arts. 1(1)(2), 3(8), 3(12), Company Terms Art. 7(1),(3) and Reporting Terms Art. 3(1) authorize noncommercial reporting with attribution. Retain the photograph unaltered and cooperate with corrections or takedown requests.",
+      "source_url": "https://prcdn.freetls.fastly.net/release_image/130270/37/130270-37-9517d4a1bf5724ff3202b6d397a1356d-600x337.jpg",
+      "rights_url": "https://prtimes.jp/main/html/kiyaku",
+      "credit": "KEL Corporation / PR TIMES",
+      "de": "KEL FG: kabelseitige Buchse links, Stecker rechts",
+      "en": "KEL FG cable-side receptacle on the left and plug on the right"
+    },
+    "review": {
+      "policy_version": "V7",
+      "content_sha256": "4ff3c9768353945127806a03e7ea5a3a374652744173569e2c4c9b9490516f13",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "evidence_id": "2026-12-17/v15-cycle-2300/kel-fg-drawer-connector-sale-2026-06-26"
+    },
+    "original_event_date": null,
+    "original_source_publication_date": "2026-06-26",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-18",
+    "historical_archive": true,
+    "rd_priority": 65
+  },
+  {
+    "slug": "fau-faps-wireharness-multiagent-1910151-2026-11-06",
+    "featured": false,
+    "organization": "FAU / FAPS",
+    "country": "DE",
+    "category": "research",
+    "type": "research",
+    "model": "WireHarness-MultiAgent-RL · DOI 10.3389/fmech.2026.1910151",
+    "freshness": "historical",
+    "source_date": "2026-11-06",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-11",
+    "published_at": "2026-12-18",
+    "de": {
+      "title": "FAU/FAPS vergleicht lernende Steuerung und geometrische Planung beim Formen von Kabelsätzen",
+      "summary": "Eine am 6. November 2026 veröffentlichte Studie der Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU/FAPS) vergleicht Regelungsstrategien zum Umformen eines teilweise geformten Kabelsatzes in einer Computersimulation. Der stärkste Lernansatz erreichte durchschnittlich 97,9 % der Einzelziele.",
+      "principle": "Fünf bewegliche Plattformen tragen Steckeraufnahmen und sind durch vier modellierte Kabelzweige verbunden. Jede Bewegung verändert die Lage der Plattformen und ihrer biegsamen Verbindungen. Eine weitere Plattform kann somit einen geplanten Weg blockieren oder einen Kabelzweig spannen. Das Experiment nutzt MuJoCo für die mechanische Simulation und eine Gymnasium-Schnittstelle für Training und Auswertung. Der modellierte Arbeitsraum misst 7,2 × 5 m.",
+      "novelty": "Die Autoren stellen regelbasierte Theta*-Suchen mit priorisierter Koordination und reaktiven Randbedingungen lernenden Bewegungsstrategien gegenüber, einschließlich residualem und End-to-End-Reinforcement-Learning. Eine vollständig erlernte Soft-Actor-Critic-Strategie (SAC) lieferte das beste Ergebnis. Der Vergleich lenkt den Blick von der Handhabung einzelner Leitungen auf die Koordination der Aufnahmen eines zusammenhängenden Kabelsatzes.",
+      "specifications": "Im vollständigen Vergleich der regelbasierten Planer und ausgewählten SAC-Trainingsstände galten 120 Reihenfolgen mit je fünf Zielanordnungen, insgesamt 600 mögliche Einzelzielversuche, mit höchstens 1.000 Simulationsschritten pro Ziel. Die fünf ausgewählten SAC-Trainingsstände erreichten im Mittel 97,9 % der Einzelziele (94,7–99,2 %) und bewältigten durchschnittlich 113,6 komplette Sequenzen. Der beste direkte Planer erreichte 78 % und 65 vollständige Sequenzen.",
+      "advantages": "Koordinierte Aufnahmen könnten beim Formprozess eine produktspezifische Anordnung ohne feste Sondervorrichtungen für jede Zwischenstellung des Kabels ermöglichen. Die Lernstrategie kann Ausweichbewegungen wählen, die ein Planer mit unmittelbarer Zielorientierung nur schwer findet. Das bietet einen Ansatz für die Forschung zur flexiblen Fertigung.",
+      "limitations": "Untersucht wurde ein simulierter Arbeitsraum mit fünf Plattformen und einem Parametersatz. Die 31 Beobachtungsgrößen der Lernstrategie beschreiben relative Lage, Zielgeometrie und Sequenzposition ohne explizite Erfassung des Kabelzustands. Physischer Nachweis, Produktionstakt, Zuverlässigkeit für unterschiedliche Kabelsatztypen und sicherheitstechnische Qualifikation sind offen.",
+      "applications": "Möglicher Einsatz beim modulbasierten Formen vor dem Bündeln oder Bandagieren, insbesondere in der Forschung zur Fahrzeugkabelsatzmontage.",
+      "assessment": "Bei einem physischen Versuch zunächst Biegesteifigkeit, Kontaktreibung und Steckerhaltekraft charakterisieren sowie den Simulator gegen gemessene Bewegungen kalibrieren. Vollständig erreichte Routingsequenzen getrennt von erfolgreichen Einzelbewegungen erfassen. Wiederherstellbare Fehler, Kabelzug und Formerfassung, Takt, Zugänglichkeit der Aufnahmen und absehbare Änderungen der Produktgeometrie berücksichtigen. Unabhängige Schutzmaßnahmen müssen Leitung und Bedienpersonal auch bei unerwartetem Verhalten der Lernstrategie schützen. Kostengünstiger Versuch: Dieselbe kurze Zielfolge in einer lokalen Simulation mit variierten Steifigkeits- und Reibungsparametern wiederholen und die vollständig erreichten Folgen zählen.",
+      "maturity": "Forschungsarbeit, veröffentlicht am 6. November 2026. Simulationsergebnisse. Öffentliches Code-Repository verfügbar, Software-Nutzungsrechte gesondert prüfen."
+    },
+    "en": {
+      "title": "FAU/FAPS compares learned control and geometric planning for wire harness forming",
+      "summary": "A study from Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU/FAPS), published on 6 November 2026, compares control strategies for reshaping a partially formed harness in a computer simulation. Its strongest learning approach reached 97.9% of individual targets on average.",
+      "principle": "Five movable platforms hold connector fixtures and are joined by four modeled cable branches. Each movement changes the positions of both the platforms and their deformable connections. An additional platform can therefore block a planned path or put a cable under tension. The experiment uses MuJoCo to simulate the mechanical interaction, with a Gymnasium interface for training and evaluation. The model's working area is 7.2 × 5 m.",
+      "novelty": "The authors compare rule-based Theta* searches with prioritized coordination and reactive constraints against learned motion policies, including residual and end-to-end reinforcement learning. A purely learned Soft Actor-Critic (SAC) policy gave the strongest result. This comparison shifts the focus from individual cable handling to the coordination of fixtures carrying a connected harness.",
+      "specifications": "The full comparison of rule-based planners and selected SAC checkpoints used 120 sequences of five target arrangements, totaling 600 possible individual target attempts, with a limit of 1,000 simulation steps per target. The five selected SAC run checkpoints reached 97.9% mean individual-target success (94.7–99.2%) and completed an average of 113.6 full sequences. The best direct planner reached 78% of targets and completed 65 sequences.",
+      "advantages": "In a forming process, coordinated fixtures may permit a product-specific layout to emerge without dedicated fixed tooling for each intermediate cable position. The learned policy can select evasive motions that a planner pursuing immediate target progress has difficulty finding. This is a research opportunity for flexible production.",
+      "limitations": "The study evaluated one simulated workspace with five movers and one parameter set. The learned controller's 31 observation features describe relative positions, target geometry and sequence position, without explicit cable-state observation. No physical validation, production cycle time, reliability across different harness types or safety qualification is established.",
+      "applications": "Potential application is module-based harness forming before bundling or taping, particularly in automotive cable harness assembly research.",
+      "assessment": "A physical test should first characterize cable stiffness, contact friction and connector retention and calibrate the simulator to measured motion. Record complete routing sequences separately from individual successful moves. Include recoverable failures, cable tension and shape sensing, cycle time, fixture access and foreseeable changes to product geometry. Independent safeguards must protect the cable and operators even if the learned controller behaves unexpectedly. Low-cost experiment: repeat the same short target sequence in a local simulation with varied stiffness and friction parameters, counting fully completed sequences.",
+      "maturity": "Published research, 6 November 2026. Simulation results only. Public code repository available; software reuse terms require separate verification."
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2026.1910151/full",
+        "de": "Originalstudie, DOI 10.3389/fmech.2026.1910151",
+        "en": "Original study, DOI 10.3389/fmech.2026.1910151"
+      },
+      {
+        "kind": "research",
+        "url": "https://github.com/ludwigstr/WireHarness-MultiAgent-RL",
+        "de": "Öffentliches Simulations-Repository der Autoren",
+        "en": "Authors’ public simulation repository"
+      }
+    ],
+    "image": {
+      "path": "assets/media/faps-harness-simulation-original.webp",
+      "source_url": "https://www.frontiersin.org/files/Articles/1910151/xml-images/fmech-12-1910151-g001.webp",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "CC BY 4.0 as declared in the copyright statement of the source article DOI 10.3389/fmech.2026.1910151. Original author Figure 1 unchanged. Credit authors and original journal article, link to license.",
+      "credit": "© 2026 Streloke, Peyerl, Franke and Bründl · Frontiers in Mechanical Engineering · DOI 10.3389/fmech.2026.1910151 · Fig. 1 · CC BY 4.0",
+      "de": "Originalabbildung 1: fünf kabelverbundene Plattformen im simulierten Formarbeitsraum",
+      "en": "Original Figure 1: five cable-connected movers in the simulated forming workspace"
+    },
+    "review": {
+      "policy_version": "V7",
+      "content_sha256": "9d92f64f469247c897a2fec4635d9b066bb9a8e0828337354b8cbb55a2fae2a8",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "evidence_id": "2026-12-17/v15-cycle-2300/fau-faps-wireharness-multiagent-1910151-2026-11-06"
+    },
+    "original_event_date": null,
+    "original_source_publication_date": "2026-11-06",
+    "article_created_at": "2026-12-17",
+    "article_updated_at": "2026-12-18",
+    "historical_archive": true,
+    "rd_priority": 82
+  },
+  {
+    "slug": "rittal-wire-terminal-wt-l5-l10-2026-04-20",
+    "featured": false,
+    "organization": "Rittal Automation Systems",
+    "country": "DE",
+    "category": "automation",
+    "type": "product",
+    "model": "Wire Terminal WT L5/L10",
+    "freshness": "historical",
+    "source_date": "2026-04-20",
+    "event_date": "2026-04-20",
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-17",
+    "published_at": "2026-12-18",
+    "de": {
+      "title": "Wire Terminal WT L automatisiert die Drahtkonfektion auf kleiner Stellfläche",
+      "summary": "Rittal stellte den Wire Terminal WT L auf der Hannover Messe 2026 vor. Die ausführliche Herstellermeldung stammt vom 20. April; ein Messevorbericht vom 17. März nannte die Kleinmaschinenserie bereits. Die Anlage richtet sich besonders an kleinere und mittlere Schaltschrankbauer.",
+      "principle": "Aus den Projektdaten in Eplan übernimmt die Maschine Drahtlänge, Querschnitt und Kennzeichnung. Sie führt die gewählte Ader zu, längt sie ab, isoliert ab, verarbeitet Aderendhülsen mit Kunststoffkragen und kennzeichnet die Leitungen. Das Crimpmodul arbeitet servomotorisch, die Drahtzuführung nutzt RFID zur Identifikation.",
+      "novelty": "Die L-Serie verwendet die Plattform des größeren WT C, beschränkt die Drahtzuführung jedoch auf bis zu zwölf verschiedene Drähte und hat ein Ausgabesystem pro Maschine. Sechs Varianten kombinieren L5 oder L10 mit Drahtschienen, Kettenbündel oder einer Übergabe an das Wire Handling System. Die Grundfläche beträgt laut Hersteller etwa zwei Quadratmeter.",
+      "specifications": "Für die vollständige Konfektionierung einschließlich Crimpen gilt: WT L5 verarbeitet 0,5–2,5 mm² und hat fünf Vibrationsfördertöpfe; WT L10 verarbeitet 0,5–6 mm² und hat zehn. Für WT L5 B (4051.191) nennt das Datenblatt Drahtlängen von 150 mm bis 10 m, etwa 320 Drähte pro Stunde bei 11 s Zyklus, 5,5–6 bar Druckluft, 230 V und etwa 1 kW. Das Datenblatt nennt feindrähtige Kupferleiter der Klasse 5 und Aderendhülsen nach DIN 46228-4. Das aktuelle Datenblatt für WT L5 B lässt bei 4–6 mm² zusätzlich Ablängen, Abisolieren und Kennzeichnen zu. Der Crimpbereich endet bei 2,5 mm².",
+      "advantages": "Die auftragsbezogene Bereitstellung verkürzt Wege beim Verdrahten. In der T-Variante kann das externe pneumatische Wire Handling System die Drähte in Reihenfolge an bis zu vier Arbeitsplätze liefern.",
+      "limitations": "Die Herstellerangabe einer bis zu elfmal schnelleren Drahtkonfektion und einer Amortisation in 2,5 Jahren bei jährlich 150 Schaltschränken mit jeweils 500 Drähten ist ein Rechenbeispiel. Reale Durchsätze hängen vom Auftragsmix, Nachfüllen und Störungen ab. Außerhalb der Hüllentoleranzen kann ein neuer oder angepasster Fördertopf und Vereinzelungsmechanismus erforderlich sein.",
+      "applications": "Die Anlage bereitet lange und kurze, markierte und mit Aderendhülsen versehene Drähte für Steuerungs-, Verteil- und Schaltschränke auf.",
+      "assessment": "Bei der Einführung sollte man den tatsächlichen Teilemix erproben, Abisolierlänge und Leiterbeschädigung kontrollieren, die Crimpgeometrie und Ausziehkraft prüfen und die Reihenfolge der Drähte mit den Projektdaten abgleichen. Rüst- und Störzeiten gehören mit in die Wirtschaftlichkeitsrechnung. Kostengünstiger Versuch bei einer Maschinenvorführung: 20 repräsentative Leitungen vorbereiten lassen, Ablaufzeit stoppen und Längen- sowie Kennzeichnungsabweichungen erfassen.",
+      "maturity": "Dokumentierte Produktfamilie mit Datenblättern und Herstellerangaben; unabhängige Durchsatzmessung wurde nicht gefunden."
+    },
+    "en": {
+      "title": "Wire Terminal WT L automates wire preparation on a compact footprint",
+      "summary": "Rittal unveiled the Wire Terminal WT L at Hannover Messe 2026. Its detailed manufacturer announcement is dated April 20; a March 17 trade-fair preview had already named the smaller machine series. The machine is aimed primarily at small and medium-sized panel builders.",
+      "principle": "Using project data from Eplan, the machine takes the wire length, cross-section and identification. It feeds the selected wire, cuts it to length, strips the insulation, applies plastic-collared ferrules and labels the wires. The crimping module uses a servo drive, while the wire infeed uses RFID identification.",
+      "novelty": "The L series is based on the larger WT C platform, but is limited to feeding up to twelve different wires and has one output system per machine. Six variants combine L5 or L10 with wire rails, chain bundles or transfer to the Wire Handling System. The manufacturer specifies a footprint of around two square metres.",
+      "specifications": "For complete processing including crimping, WT L5 processes 0.5–2.5 mm² with five vibratory feeder bowls; WT L10 processes 0.5–6 mm² with ten. For WT L5 B (4051.191), the datasheet specifies wire lengths of 150 mm to 10 m, approximately 320 wires per hour at an 11 s cycle, 5.5–6 bar compressed air, 230 V and about 1 kW. The datasheet lists Class 5 fine-stranded copper conductors and ferrules to DIN 46228-4. The current WT L5 B datasheet also permits length cutting, stripping and labelling for 4–6 mm² wires. Its crimping range ends at 2.5 mm².",
+      "advantages": "Order-specific wire preparation reduces handling at wiring stations. With the T variant, the separate pneumatic Wire Handling System can deliver wires sequentially to up to four workstations.",
+      "limitations": "The manufacturer's claim of up to eleven times faster wire preparation and a 2.5-year payback for annual production of 150 enclosures with 500 wires each is a calculation example. Actual throughput depends on the order mix, replenishment and stoppages. Ferrules outside the dimensional tolerances may require a new or adapted feeder bowl and singulation mechanism.",
+      "applications": "The machine prepares long and short labelled, ferrule-terminated wires for control, distribution and switchgear cabinets.",
+      "assessment": "During implementation, test the actual component mix, check strip length and conductor damage, inspect crimp geometry and pull-out force, and match the wire sequence against the project data. Include changeover and stoppage time in the financial evaluation. Low-cost experiment at a machine demonstration: prepare 20 representative wires, time the operation and record length and marking deviations.",
+      "maturity": "Documented product family with datasheets and manufacturer figures; no independent throughput measurement was found."
+    },
+    "image": {
+      "path": "assets/media/rittal-wt-l-original.jpg",
+      "source_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/vzj1k6zseg3qruf660zrv2",
+      "rights_url": "https://www.mynewsdesk.com/se/rittal/images/rittal-wireterminal-l-3488964",
+      "rights": "Exact Rittal product press image licensed for journalistic media reporting with creator credit. Use unchanged and whole, including displaying the full frame without cropping.",
+      "credit": "Rittal GmbH & Co. KG",
+      "de": "Originales Herstellerbild des Wire Terminal WT L von Rittal GmbH & Co. KG.",
+      "en": "Original Wire Terminal WT L manufacturer image from Rittal GmbH & Co. KG."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.rittal.com/de-de/Unternehmen/Presse/Pressemeldungen/PR_New_Wire_Terminal",
+        "de": "Ausführliche Herstellermeldung vom 20. April",
+        "en": "Detailed April 20 manufacturer announcement"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.rittal.com/gr-en/Company/Presse/Press-Releases/PR_New_Wire_Terminal",
+        "de": "Englische Herstellermeldung",
+        "en": "English manufacturer announcement"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://www.rittal.com/pdf-creator/variant/com-en/4051191#page=2",
+        "de": "Datenblatt WT L5 B, 4051.191",
+        "en": "WT L5 B datasheet, 4051.191"
+      },
+      {
+        "kind": "manufacturer",
+        "url": "https://www.rittal.com/com-en/products/PG20231215RAS101/PG20240408RAS202/PG20240408RAS205/Wire-processing/wire-terminal-wt-l",
+        "de": "Katalog der sechs Varianten",
+        "en": "Catalogue of six variants"
+      },
+      {
+        "kind": "secondary",
+        "url": "https://www.startup-report.de/rittal-eplan-smart-sourcing-pcn-rilinex-ri4power-wt-l/",
+        "de": "Messevorbericht vom 17. März",
+        "en": "March 17 trade-fair preview"
+      },
+      {
+        "kind": "image",
+        "url": "https://www.mynewsdesk.com/se/rittal/images/rittal-wireterminal-l-3488964",
+        "de": "Originales Pressebild mit Mediennutzungsrecht",
+        "en": "Original press image and media-use licence"
+      }
+    ],
+    "review": {
+      "policy_version": "V7",
+      "content_sha256": "b3696034364d720ea1e071db0c06f6969b163a8f5720231bcaefe4768e8c316c",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "evidence_id": "2026-12-17/v15-cycle-2300/rittal-wire-terminal-wt-l5-l10-2026-04-20"
+    },
+    "original_event_date": "2026-04-20",
+    "original_source_publication_date": "2026-04-20",
+    "article_created_at": "2026-12-17",
+    "article_updated_at": "2026-12-18",
+    "historical_archive": true,
+    "rd_priority": 75
   }
 ]

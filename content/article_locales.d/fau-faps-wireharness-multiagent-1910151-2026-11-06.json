@@ -1,0 +1,201 @@
+{
+  "fau-faps-wireharness-multiagent-1910151-2026-11-06": {
+    "source_sha256": "9d92f64f469247c897a2fec4635d9b066bb9a8e0828337354b8cbb55a2fae2a8",
+    "versions": {
+      "zh-Hans": {
+        "title": "FAU/FAPS 对比线束成形的学习控制与几何规划",
+        "summary": "德国埃尔朗根-纽伦堡大学（FAU/FAPS）于 2026 年 11 月 6 日发表研究，在计算机仿真中比较已部分成形线束的重新布形控制策略。表现最好的学习方法平均达到 97.9% 的单个目标。",
+        "principle": "五个移动平台载有连接器夹具，由四条建模的线缆分支互连。每次移动都会改变平台及其柔性连接的位置，其他平台可能阻挡规划路径或拉紧一条线缆。实验以 MuJoCo 模拟机械交互，并使用 Gymnasium 接口进行训练与评估。建模工作面积为 7.2 × 5 m。",
+        "novelty": "作者对比基于规则的 Theta* 搜索（结合优先级协调和响应式约束）与学习运动策略，包括残差学习和端到端强化学习。完整学习的 Soft Actor-Critic（SAC）策略表现最佳。研究把重点从单根线缆处理扩展到相互连接的线束夹具协调。",
+        "specifications": "规则规划方法与所选 SAC 检查点的完整对比评估使用 120 组由五个目标布局组成的序列，共 600 次可能的单目标尝试，每个目标最多 1,000 个仿真步。五次 SAC 训练所选检查点平均达到 97.9% 的单目标成功率（94.7–99.2%），平均完成 113.6 组完整序列。最佳直接规划方法达到 78% 的单目标成功率并完成 65 组序列。",
+        "advantages": "在成形过程中，协调的夹具可能实现特定产品布局，省去针对每种中间线缆位置的专用固定工装。学习策略能选择以直接接近目标为导向的规划方法难以找到的避让动作。这为柔性生产提供了研究方向。",
+        "limitations": "研究评估的是一个模拟工作区、五个平台及一组参数。学习控制器的 31 个观测变量描述相对位置、目标几何和序列位置，未显式观测线缆状态。尚无实物验证、生产节拍、不同线束类型的可靠性或安全资质。",
+        "applications": "潜在用途是在捆扎或缠带前进行模块化线束成形，尤其适用于汽车线束装配研究。",
+        "assessment": "实物实验应先测定线缆刚度、接触摩擦和连接器保持能力，并用测得的运动校准仿真。完整布线路径序列的成功与单次运动成功应分别记录。关注可恢复故障、线缆张力与形状感知、节拍、夹具可达性及预期的产品几何变化。独立防护措施须在线控策略异常时也能保护线缆与操作人员。 低成本试验：在本地仿真中改变刚度和摩擦参数，重复同一短目标序列并统计完整完成的序列数。",
+        "maturity": "2026 年 11 月 6 日发表的研究，仅为仿真结果。代码仓库已公开，软件复用条款须另行核实。"
+      },
+      "ja": {
+        "title": "FAU/FAPS、ワイヤーハーネスの成形に学習制御と幾何学的計画を比較",
+        "summary": "2026年11月6日、エアランゲン・ニュルンベルク大学（FAU/FAPS）は、部分的に成形済みのハーネスを再配置する制御手法をコンピューターシミュレーションで比較した研究を発表した。最良の学習手法は個別目標の平均97.9%を達成した。",
+        "principle": "コネクター治具を載せた5台の移動台を、モデル化した4本のケーブル分岐がつなぐ。移動のたびに台と柔軟な接続部の位置が変わり、別の台が予定経路をふさいだり、ケーブルが引っ張られたりする。実験はMuJoCoで機械的相互作用を再現し、学習と評価にGymnasiumインターフェースを使う。作業領域は7.2 × 5 m。",
+        "novelty": "著者らは、優先順位による協調と反応型制約を組み合わせたルールベースのTheta*探索を、残差型およびエンドツーエンド強化学習を含む学習型動作方策と比較した。完全学習型Soft Actor-Critic（SAC）が最良の結果を得た。個々のケーブル操作から、連結されたハーネス治具の協調へ焦点を移した比較である。",
+        "specifications": "ルールベースの計画と選択したSACチェックポイントの比較評価では5つの目標配置からなる120通りの順序、計600回の個別目標試行を設定し、目標当たり1,000シミュレーションステップを上限とした。SACの5回の学習から選んだチェックポイントは個別目標達成率が平均97.9%（94.7～99.2%）、全順序を達成したのは平均113.6件。最良の直接経路計画は78%、全順序65件だった。",
+        "advantages": "治具の協調動作により、成形途中のケーブル位置ごとに固定専用治具を置かずに製品別の配置を作れる可能性がある。学習方策は直接目標へ近づく経路計画が見つけにくい回避動作を選択できる。柔軟な生産に向けた研究課題となる。",
+        "limitations": "評価対象は5台の移動台を備えた1つのシミュレーション作業領域と1組のパラメーターである。学習制御の31個の観測特徴は相対位置、目標との幾何関係、順序の進行位置で、ケーブル状態の明示的観測はない。実機検証、生産サイクルタイム、異なるハーネス型式への信頼性、安全認証は未確認。",
+        "applications": "結束やテーピング前のモジュール方式によるハーネス成形が用途候補で、特に自動車用ハーネス組立研究が対象となる。",
+        "assessment": "実機試験では、まずケーブルの剛性、接触摩擦、コネクター保持を測定し、シミュレーターを実測動作で調整する。経路全体の達成と個別動作の成功を分けて記録する。復旧可能な失敗、張力や形状のセンシング、サイクルタイム、治具へのアクセス、想定される製品形状変更を含める。学習制御の予期せぬ動作からも作業者とケーブルを守る独立した安全対策が必要となる。 低コスト実験：ローカルシミュレーションで剛性と摩擦のパラメータを変え、同じ短い目標列を繰り返し、完了した列数を数える。",
+        "maturity": "2026年11月6日発表の研究。シミュレーション結果のみ。公開コードの再利用条件は別途確認が必要。"
+      },
+      "ko": {
+        "title": "FAU/FAPS, 와이어 하네스 성형에서 학습 제어와 기하학적 계획 비교",
+        "summary": "독일 에를랑겐-뉘른베르크대(FAU/FAPS)가 2026년 11월 6일 발표한 연구는 부분 성형된 하네스를 재배치하는 제어 전략을 컴퓨터 시뮬레이션에서 비교했다. 성능이 가장 높은 학습 방식은 개별 목표의 평균 97.9%를 달성했다.",
+        "principle": "커넥터 지그를 담는 이동 플랫폼 5개가 모델링된 케이블 가지 4개로 연결된다. 이동할 때마다 플랫폼과 유연한 연결부 위치가 달라진다. 다른 플랫폼이 계획된 경로를 가로막거나 케이블을 당길 수 있다. MuJoCo로 기계적 상호작용을 모사하고 Gymnasium 인터페이스로 학습 및 평가한다. 작업 공간의 크기는 7.2 × 5 m다.",
+        "novelty": "연구진은 우선순위 조정 및 반응형 제약을 결합한 규칙 기반 Theta* 탐색을 잔차 학습과 엔드투엔드 강화학습을 포함한 학습형 동작 정책과 비교했다. 온전히 학습한 Soft Actor-Critic(SAC) 정책의 성능이 가장 높았다. 개별 케이블 조작에서 연결된 하네스 지그의 협조 제어로 연구 초점을 옮긴 것이다.",
+        "specifications": "규칙 기반 계획기와 선택한 SAC 체크포인트의 최종 비교에서는 5개 목표 배치로 구성한 120개 순서, 총 600회의 개별 목표 시도에서 평가했다. 목표당 한계는 시뮬레이션 1,000스텝이다. SAC 학습 5회에서 선택한 체크포인트의 개별 목표 평균 성공률은 97.9%(94.7~99.2%)였으며 완전한 순서 평균 113.6개를 해결했다. 최고 직접 계획기는 78% 및 완전한 순서 65개를 달성했다.",
+        "advantages": "성형 단계에서 지그를 협조 제어하면 중간 케이블 위치마다 전용 고정 지그 없이 제품별 배치를 구현할 가능성이 있다. 학습 정책은 목표로 곧장 진행하는 계획기가 찾기 어려운 회피 동작을 선택할 수 있다. 이는 유연 생산을 위한 연구 방향이다.",
+        "limitations": "평가는 이동 플랫폼 5개와 파라미터 한 세트를 갖춘 시뮬레이션 작업 공간 한 곳에서 수행됐다. 학습 제어기의 31개 관측 특징은 상대 위치, 목표 기하학과 순서 진행 위치이며 케이블 상태를 명시적으로 관측하지 않는다. 실물 검증, 생산 사이클 시간, 다양한 하네스 유형의 신뢰성이나 안전 인증은 확인되지 않았다.",
+        "applications": "묶음 또는 테이핑 전 모듈 기반 하네스 성형이 잠재 적용 분야이며 특히 자동차 하네스 조립 연구에 해당한다.",
+        "assessment": "실물 시험에서는 케이블 강성, 접촉 마찰, 커넥터 유지력을 먼저 측정하고 실제 동작으로 시뮬레이터를 보정한다. 완전한 경로 순서 달성과 개별 이동 성공을 따로 기록한다. 복구 가능한 실패와 케이블 장력 및 형상 감지, 사이클 시간, 지그 접근성과 제품 형상 변경을 포함한다. 제어 정책이 예상 밖의 동작을 해도 작업자와 케이블을 보호하는 독립적인 안전장치가 필요하다. 저비용 실험: 로컬 시뮬레이션에서 강성과 마찰 매개변수를 바꾸며 같은 짧은 목표 시퀀스를 반복하고 완전히 완료된 시퀀스 수를 센다.",
+        "maturity": "2026년 11월 6일 발표 연구. 시뮬레이션 결과에 한함. 공개 코드 저장소의 소프트웨어 재사용 조건은 별도로 확인해야 한다."
+      },
+      "fr": {
+        "title": "FAU/FAPS compare commande apprise et planification géométrique pour former les faisceaux de câbles",
+        "summary": "Une étude de l’université Friedrich-Alexander d’Erlangen-Nuremberg (FAU/FAPS), publiée le 6 novembre 2026, compare des stratégies pour reformer un faisceau partiellement mis en forme en simulation. La meilleure approche d’apprentissage atteint en moyenne 97,9 % des cibles individuelles.",
+        "principle": "Cinq plateformes mobiles portent des supports de connecteurs reliés par quatre branches de câble modélisées. Chaque déplacement modifie la position des plateformes et de leurs liaisons déformables. Une autre plateforme peut donc bloquer une trajectoire ou tendre un câble. MuJoCo simule les interactions mécaniques et une interface Gymnasium sert à l’entraînement et à l’évaluation. La zone de travail modélisée mesure 7,2 × 5 m.",
+        "novelty": "Les auteurs comparent des recherches Theta* à règles, avec coordination par priorités et contraintes réactives, aux politiques de mouvement apprises, dont l’apprentissage par renforcement résiduel et de bout en bout. La politique Soft Actor-Critic (SAC) entièrement apprise donne le meilleur résultat. L’étude passe de la manipulation de câbles individuels à la coordination de supports portant un faisceau connecté.",
+        "specifications": "La comparaison complète des planificateurs à règles et des états SAC sélectionnés porte sur 120 séquences de cinq configurations cibles, soit 600 tentatives individuelles possibles, avec 1 000 pas de simulation au maximum par cible. Les états sélectionnés de cinq entraînements SAC atteignent en moyenne 97,9 % des cibles (94,7–99,2 %) et résolvent 113,6 séquences complètes en moyenne. Le meilleur planificateur direct atteint 78 % et 65 séquences complètes.",
+        "advantages": "Durant la mise en forme, la coordination des supports pourrait permettre de réaliser une disposition spécifique au produit sans outillage fixe dédié à chaque position intermédiaire. La politique apprise peut choisir des manœuvres d’évitement difficiles à trouver pour un planificateur orienté vers la cible immédiate. C’est une piste de recherche pour la production flexible.",
+        "limitations": "L’étude porte sur une zone de travail simulée avec cinq plateformes et un ensemble de paramètres. Les 31 variables observées par la commande apprise décrivent géométrie relative, géométrie cible et position dans la séquence, sans observation explicite des câbles. Aucune validation physique, cadence de production, fiabilité pour divers faisceaux ou qualification de sécurité n’est établie.",
+        "applications": "Application potentielle à la mise en forme modulaire des faisceaux avant leur groupage ou rubanage, notamment dans la recherche sur l’assemblage automobile.",
+        "assessment": "Un essai physique devrait d’abord caractériser la rigidité des câbles, les frottements de contact et la retenue des connecteurs, puis étalonner le simulateur sur les déplacements mesurés. Distinguer les séquences complètes de routage des mouvements réussis individuellement. Inclure les échecs récupérables, la mesure de tension et de forme, les temps de cycle, l’accès aux supports et les variations prévisibles de géométrie du produit. Des protections indépendantes doivent préserver câbles et opérateurs face aux mouvements inattendus de la commande apprise. Essai à faible coût : répéter la même courte séquence de cibles en simulation locale en faisant varier la rigidité et le frottement, et compter les séquences complètes.",
+        "maturity": "Étude publiée le 6 novembre 2026. Résultats en simulation. Dépôt public de code disponible, conditions de réutilisation logicielle à vérifier séparément."
+      },
+      "it": {
+        "title": "FAU/FAPS confronta controllo appreso e pianificazione geometrica per formare i cablaggi",
+        "summary": "Uno studio della Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU/FAPS), pubblicato il 6 novembre 2026, confronta strategie di controllo per rimodellare un cablaggio già parzialmente formato in una simulazione al computer. L’approccio di apprendimento migliore raggiunge in media il 97,9% degli obiettivi individuali.",
+        "principle": "Cinque piattaforme mobili trasportano supporti dei connettori e sono unite da quattro rami di cavo modellati. Ogni movimento cambia la posizione delle piattaforme e dei collegamenti deformabili. Un’altra piattaforma può quindi ostacolare il percorso previsto oppure tendere un cavo. MuJoCo simula le interazioni meccaniche e un’interfaccia Gymnasium consente addestramento e valutazione. L’area operativa modellata misura 7,2 × 5 m.",
+        "novelty": "Gli autori confrontano ricerche Theta* basate su regole, con coordinamento per priorità e vincoli reattivi, con politiche apprese, tra cui apprendimento per rinforzo residuo ed end-to-end. La politica Soft Actor-Critic (SAC) appresa interamente ottiene il risultato migliore. L’attenzione passa dalla manipolazione del singolo cavo al coordinamento dei supporti di un cablaggio connesso.",
+        "specifications": "Il confronto completo tra i pianificatori a regole e i checkpoint SAC selezionati considera 120 sequenze di cinque configurazioni obiettivo, per 600 possibili tentativi individuali, con un limite di 1.000 passi di simulazione per obiettivo. I checkpoint selezionati di cinque addestramenti SAC raggiungono in media il 97,9% degli obiettivi (94,7–99,2%) e completano in media 113,6 sequenze. Il miglior pianificatore diretto raggiunge il 78% e completa 65 sequenze.",
+        "advantages": "Nel processo di formatura, supporti coordinati potrebbero produrre disposizioni specifiche senza un’attrezzatura fissa dedicata a ogni posizione intermedia del cavo. La politica appresa può scegliere manovre elusive difficili da individuare per un pianificatore orientato al progresso immediato. È una possibilità di ricerca per la produzione flessibile.",
+        "limitations": "Lo studio valuta un’unica area di lavoro simulata con cinque piattaforme e un unico insieme di parametri. Le 31 variabili osservate dal controllo appreso descrivono geometria relativa, geometria obiettivo e posizione nella sequenza, senza osservare esplicitamente lo stato dei cavi. Validazione fisica, tempo ciclo produttivo, affidabilità per altri cablaggi e qualificazione di sicurezza rimangono da dimostrare.",
+        "applications": "Potenziale applicazione alla formatura modulare dei cablaggi prima del raggruppamento o della nastratura, soprattutto nella ricerca sull’assemblaggio automotive.",
+        "assessment": "In una prova fisica, caratterizzare prima rigidezza dei cavi, attrito di contatto e tenuta dei connettori, quindi calibrare il simulatore sulla movimentazione misurata. Registrare separatamente il completamento delle sequenze e il successo dei singoli movimenti. Includere guasti recuperabili, tensione e rilevamento della forma dei cavi, tempo ciclo, accessibilità dei supporti e variazioni prevedibili della geometria di prodotto. Protezioni indipendenti devono salvaguardare cavi e operatori anche in caso di comportamento inatteso del controllo appreso. Prova a basso costo: ripetere la stessa breve sequenza di obiettivi in una simulazione locale variando rigidità e attrito e contare le sequenze completate.",
+        "maturity": "Ricerca pubblicata il 6 novembre 2026. Risultati in simulazione. Repository di codice pubblico disponibile, condizioni di riutilizzo del software da verificare separatamente."
+      },
+      "es": {
+        "title": "FAU/FAPS compara control aprendido y planificación geométrica para formar mazos de cables",
+        "summary": "Un estudio de la Universidad Friedrich-Alexander de Erlangen-Núremberg (FAU/FAPS), publicado el 6 de noviembre de 2026, compara en una simulación estrategias de control para remodelar un mazo parcialmente conformado. El mejor enfoque de aprendizaje alcanzó el 97,9% de objetivos individuales de media.",
+        "principle": "Cinco plataformas móviles soportan fijaciones de conectores y están unidas por cuatro ramales de cable modelados. Cada movimiento modifica la posición de las plataformas y de sus conexiones deformables. Otra plataforma puede obstruir la ruta prevista o tensar un cable. MuJoCo simula las interacciones mecánicas y una interfaz Gymnasium permite el entrenamiento y la evaluación. El espacio de trabajo modelado mide 7,2 × 5 m.",
+        "novelty": "Los autores comparan búsquedas Theta* basadas en reglas, con coordinación priorizada y restricciones reactivas, frente a políticas de movimiento aprendidas, incluido el aprendizaje por refuerzo residual y de extremo a extremo. La política Soft Actor-Critic (SAC) aprendida íntegramente obtuvo el mejor resultado. El estudio traslada la atención desde el manejo de cables individuales a la coordinación de fijaciones de un mazo conectado.",
+        "specifications": "La comparación completa de los planificadores por reglas y los puntos de control SAC seleccionados se realizó en 120 secuencias de cinco configuraciones objetivo, 600 posibles intentos individuales, con un límite de 1.000 pasos de simulación por objetivo. Los puntos de control seleccionados de cinco entrenamientos SAC alcanzaron una media del 97,9% (94,7–99,2%) de objetivos y completaron 113,6 secuencias completas de media. El mejor planificador directo alcanzó el 78% y completó 65 secuencias.",
+        "advantages": "Durante el conformado, las fijaciones coordinadas podrían conseguir geometrías específicas del producto sin utillajes fijos especiales para cada posición intermedia del cable. La política aprendida puede elegir maniobras de evasión difíciles de encontrar para un planificador centrado en avanzar directamente hacia la meta. Es una oportunidad de investigación para la fabricación flexible.",
+        "limitations": "Se evaluó un espacio de trabajo simulado con cinco plataformas y un solo conjunto de parámetros. Las 31 variables observadas por el controlador aprendido describen geometría relativa, geometría objetivo y posición en la secuencia, sin observación explícita de los cables. No se ha establecido validación física, tiempo de ciclo productivo, fiabilidad para otros tipos de mazos ni cualificación de seguridad.",
+        "applications": "La formación modular de mazos antes de agruparlos o encintarlos es una aplicación potencial, especialmente en la investigación sobre el montaje de mazos de automoción.",
+        "assessment": "Un ensayo físico debería caracterizar primero rigidez de cables, fricción de contacto y retención de conectores, y calibrar el simulador según los movimientos medidos. Registrar por separado secuencias completas de guiado y movimientos logrados individualmente. Incluir fallos recuperables, detección de tensión y forma, tiempo de ciclo, acceso a fijaciones y cambios previsibles de geometría del producto. Protecciones independientes deben preservar cables y operarios aunque el controlador aprendido actúe inesperadamente. Ensayo de bajo coste: repetir la misma secuencia corta de objetivos en una simulación local variando la rigidez y la fricción y contar las secuencias completadas.",
+        "maturity": "Estudio publicado el 6 de noviembre de 2026. Resultados de simulación. Repositorio público de código disponible, condiciones de reutilización del software por verificar aparte."
+      },
+      "ru": {
+        "title": "FAU/FAPS сравнивает обучаемое управление и геометрическое планирование формирования жгутов",
+        "summary": "В работе университета им. Фридриха-Александра в Эрлангене и Нюрнберге (FAU/FAPS), опубликованной 6 ноября 2026 года, в компьютерной симуляции сравниваются стратегии изменения формы частично подготовленного жгута. Лучший обучаемый подход достиг в среднем 97,9% отдельных целей.",
+        "principle": "Пять подвижных платформ с приспособлениями для разъёмов соединены четырьмя моделируемыми ветвями кабеля. Каждое перемещение изменяет положение платформ и гибких связей. Другая платформа может блокировать заданный путь или натягивать кабель. Механические взаимодействия моделируются в MuJoCo, для обучения и оценки используется интерфейс Gymnasium. Размер модели рабочей зоны составляет 7,2 × 5 м.",
+        "novelty": "Авторы сравнили поиск Theta* по правилам с приоритетной координацией и реактивными ограничениями с обучаемыми стратегиями движений, включая остаточное и сквозное обучение с подкреплением. Полностью обученная стратегия Soft Actor-Critic (SAC) показала лучший результат. Работа переносит внимание с манипуляций отдельными кабелями на согласование движений приспособлений связанного жгута.",
+        "specifications": "Полное сравнение планировщиков по правилам и выбранных контрольных состояний SAC проводилось на 120 последовательностях из пяти целевых конфигураций, всего 600 возможных отдельных попыток при ограничении в 1 000 шагов симуляции на цель. Выбранные контрольные состояния пяти запусков обучения SAC достигли в среднем 97,9% целей (94,7–99,2%) и завершили в среднем 113,6 полных последовательностей. Лучший прямой планировщик достиг 78% и завершил 65 последовательностей.",
+        "advantages": "При формировании жгута согласованные движения приспособлений могут создавать конфигурацию изделия без специальной неподвижной оснастки для каждого промежуточного положения кабеля. Обучаемая стратегия может выбирать уклоняющие движения, которые трудно найти планировщику, ориентированному на немедленное приближение к цели. Это направление исследований гибкого производства.",
+        "limitations": "Исследована одна моделируемая рабочая зона с пятью платформами и одним набором параметров. 31 наблюдаемая переменная обучаемого контроллера описывает относительную геометрию, геометрию цели и позицию в последовательности без явного наблюдения состояния кабеля. Физические испытания, производственное время цикла, надёжность для других типов жгутов и квалификация безопасности отсутствуют.",
+        "applications": "Потенциальное применение — модульное формирование кабельных жгутов до объединения или обмотки лентой, прежде всего в исследованиях автомобильной сборки.",
+        "assessment": "При физическом испытании сначала измерить жёсткость кабеля, контактное трение и удержание разъёмов, затем откалибровать симулятор по измеренным движениям. Раздельно фиксировать завершение полных последовательностей прокладки и успешные отдельные перемещения. Учитывать восстанавливаемые ошибки, измерение натяжения и формы кабеля, время цикла, доступ к приспособлениям и ожидаемые изменения геометрии изделия. Независимые защитные меры должны защищать кабель и операторов даже при неожиданном поведении обучаемого контроллера. Недорогой эксперимент: в локальной симуляции повторять одну короткую последовательность целей при разных параметрах жёсткости и трения, подсчитывая полностью выполненные последовательности.",
+        "maturity": "Исследование опубликовано 6 ноября 2026 года. Результаты симуляции. Общедоступный репозиторий кода, условия повторного использования ПО требуют отдельной проверки."
+      },
+      "pt": {
+        "title": "FAU/FAPS compara controle aprendido e planejamento geométrico para formar chicotes",
+        "summary": "Um estudo da Universidade Friedrich-Alexander de Erlangen-Nuremberg (FAU/FAPS), publicado em 6 de novembro de 2026, compara estratégias de controle para remodelar um chicote parcialmente formado em simulação computacional. A melhor abordagem de aprendizagem atingiu, em média, 97,9% dos alvos individuais.",
+        "principle": "Cinco plataformas móveis sustentam dispositivos de fixação dos conectores e estão unidas por quatro ramais de cabos modelados. Cada movimento altera as posições das plataformas e das ligações deformáveis. Outra plataforma pode bloquear uma trajetória prevista ou tensionar um cabo. MuJoCo simula a interação mecânica e a interface Gymnasium permite treinamento e avaliação. A área de trabalho modelada mede 7,2 × 5 m.",
+        "novelty": "Os autores comparam buscas Theta* baseadas em regras, com coordenação por prioridade e restrições reativas, a políticas de movimento aprendidas, entre elas aprendizagem por reforço residual e de ponta a ponta. A política Soft Actor-Critic (SAC) inteiramente aprendida obteve o melhor resultado. A comparação transfere a atenção da manipulação de cabos individuais para a coordenação dos dispositivos de um chicote conectado.",
+        "specifications": "A comparação completa dos planejadores baseados em regras e dos checkpoints SAC selecionados avaliou 120 sequências de cinco configurações-alvo, totalizando 600 tentativas individuais possíveis, com limite de 1.000 passos de simulação por alvo. Os checkpoints selecionados de cinco treinamentos SAC atingiram, em média, 97,9% dos alvos (94,7–99,2%) e completaram 113,6 sequências completas em média. O melhor planejador direto alcançou 78% e completou 65 sequências.",
+        "advantages": "Durante a conformação, dispositivos coordenados podem permitir disposições específicas do produto sem ferramentas fixas dedicadas a cada posição intermediária do cabo. A política aprendida pode escolher manobras evasivas difíceis de encontrar para um planejador orientado ao avanço imediato até o alvo. É uma oportunidade de pesquisa para produção flexível.",
+        "limitations": "O estudo avaliou uma área de trabalho simulada com cinco plataformas e um único conjunto de parâmetros. As 31 variáveis observadas pelo controlador aprendido descrevem geometria relativa, geometria do alvo e posição na sequência sem observação explícita do estado dos cabos. Validação física, tempo de ciclo produtivo, confiabilidade para outros tipos de chicotes e qualificação de segurança permanecem em aberto.",
+        "applications": "A conformação modular de chicotes antes do agrupamento ou da aplicação de fita é uma aplicação potencial, sobretudo em pesquisas de montagem automotiva.",
+        "assessment": "Em um ensaio físico, primeiro caracterizar rigidez dos cabos, atrito de contato e retenção dos conectores e calibrar o simulador com o movimento medido. Registrar separadamente sequências completas de roteamento e movimentos individuais bem-sucedidos. Incluir falhas recuperáveis, sensoriamento da tensão e da forma dos cabos, tempo de ciclo, acesso aos suportes e mudanças previsíveis na geometria do produto. Proteções independentes devem preservar cabos e operadores mesmo diante de comportamento inesperado do controlador aprendido. Ensaio de baixo custo: repetir a mesma sequência curta de alvos numa simulação local, variando a rigidez e o atrito, e contar as sequências concluídas.",
+        "maturity": "Pesquisa publicada em 6 de novembro de 2026. Resultados de simulação. Repositório público de código disponível, condições de reutilização do software a verificar separadamente."
+      },
+      "tr": {
+        "title": "FAU/FAPS kablo demeti biçimlendirmesinde öğrenilmiş kontrol ile geometrik planlamayı karşılaştırıyor",
+        "summary": "Friedrich-Alexander Erlangen-Nürnberg Üniversitesinin (FAU/FAPS) 6 Kasım 2026’da yayımlanan çalışması, kısmen biçimlendirilmiş bir kablo demetini yeniden şekillendirme kontrolünü bilgisayar simülasyonunda karşılaştırdı. En başarılı öğrenme yaklaşımı bireysel hedeflerin ortalama %97,9’una ulaştı.",
+        "principle": "Konnektör tutucularını taşıyan beş hareketli platform, modellenmiş dört kablo dalıyla birbirine bağlıdır. Her hareket platformların ve şekil değiştirebilen bağlantılarının konumunu değiştirir. Başka bir platform planlanan yolu kapatabilir ya da kabloyu gerebilir. MuJoCo mekanik etkileşimleri simüle eder, Gymnasium arayüzü eğitim ve değerlendirme sağlar. Modellenen çalışma alanı 7,2 × 5 m’dir.",
+        "novelty": "Yazarlar öncelikli koordinasyon ve tepkisel kısıtlarla kural tabanlı Theta* aramasını, artık ve uçtan uca pekiştirmeli öğrenme dahil öğrenilmiş hareket politikalarıyla karşılaştırdı. Tamamen öğrenilmiş Soft Actor-Critic (SAC) politikası en iyi sonucu verdi. Odak tekil kabloların taşınmasından bağlı kablo demeti tutucularının koordinasyonuna kayıyor.",
+        "specifications": "Kural tabanlı planlayıcılarla seçilen SAC kontrol noktalarının tam karşılaştırması beş hedef düzeninden oluşan 120 sıralamada, toplam 600 olası bireysel hedef denemesinde ve hedef başına en fazla 1.000 simülasyon adımında değerlendirildi. Beş SAC eğitiminin seçilen kontrol noktaları ortalama %97,9 (%94,7–99,2) bireysel hedefe ulaştı ve ortalama 113,6 tam sıralamayı tamamladı. En iyi doğrudan planlayıcı %78’e ulaştı ve 65 sıralamayı tamamladı.",
+        "advantages": "Biçimlendirmede eşgüdümlü tutucular her ara kablo konumuna özel sabit kalıp olmadan ürüne özgü düzen sağlayabilir. Öğrenilmiş politika, doğrudan hedefe ilerlemeye odaklanan planlayıcının bulmakta zorlandığı kaçınma hareketlerini seçebilir. Bu, esnek üretim için bir araştırma fırsatıdır.",
+        "limitations": "Çalışmada beş platformlu tek bir simüle çalışma alanı ve tek parametre kümesi kullanıldı. Öğrenilmiş denetleyicinin 31 gözlem özelliği göreli geometriyi, hedef geometrisini ve sıralama konumunu tanımlar. Kablo durumu açıkça gözlemlenmez. Fiziksel doğrulama, üretim çevrim süresi, farklı demet türlerinde güvenilirlik ve güvenlik yeterliliği gösterilmemiştir.",
+        "applications": "Olası uygulama, demetleme veya bantlama öncesinde modül bazlı kablo demeti biçimlendirmesi, özellikle otomotiv kablo demeti montaj araştırmalarıdır.",
+        "assessment": "Fiziksel deneyde önce kablo sertliği, temas sürtünmesi ve konnektör tutma kuvveti ölçülmeli, simülatör ölçülen hareketle kalibre edilmelidir. Tam yönlendirme sıraları ve başarılı bireysel hareketler ayrı kaydedilmelidir. Kurtarılabilir hatalar, kablo gerginliği ve şekil algılama, çevrim süresi, tutucu erişimi ve beklenen ürün geometrisi değişimleri değerlendirilmelidir. Bağımsız korumalar, öğrenilmiş denetleyici beklenmedik davranış gösterdiğinde de kablo ve operatörleri korumalıdır. Düşük maliyetli deney: yerel bir simülasyonda rijitlik ve sürtünme parametrelerini değiştirerek aynı kısa hedef dizisini tekrarlayın ve tamamlanan dizileri sayın.",
+        "maturity": "6 Kasım 2026’da yayımlanan araştırma. Simülasyon sonuçları. Açık kod deposu erişilebilir, yazılımın yeniden kullanım koşulları ayrıca doğrulanmalı."
+      },
+      "fa": {
+        "title": "FAU/FAPS کنترل یادگرفته‌شده و برنامه‌ریزی هندسی را برای شکل‌دهی دسته‌سیم مقایسه می‌کند",
+        "summary": "پژوهشی از دانشگاه فریدریش الکساندر ارلانگن-نورنبرگ (FAU/FAPS) که ۶ نوامبر ۲۰۲۶ منتشر شد، راهبردهای کنترل تغییر شکل یک دسته‌سیم نیمه‌شکل‌گرفته را در شبیه‌سازی رایانه‌ای مقایسه می‌کند. بهترین روش یادگیری به طور میانگین به ۹۷٫۹ درصد هدف‌های منفرد دست یافت.",
+        "principle": "پنج سکوی متحرک حامل نگهدارندهٔ کانکتور به وسیلهٔ چهار شاخهٔ مدل‌شدهٔ کابل به هم متصل‌اند. هر حرکت موقعیت سکوها و اتصال‌های تغییرشکل‌پذیر را عوض می‌کند. سکوی دیگر ممکن است مسیر برنامه‌ریزی‌شده را مسدود کند یا کابل را بکشد. MuJoCo تعامل مکانیکی را شبیه‌سازی می‌کند و رابط Gymnasium برای آموزش و ارزیابی به کار می‌رود. ابعاد محدودهٔ کاری مدل‌شده ۷٫۲ در ۵ متر است.",
+        "novelty": "نویسندگان جست‌وجوی قاعده‌محور Theta* با هماهنگی اولویت‌دار و قیود واکنشی را با راهبردهای حرکتی یادگرفته‌شده، شامل یادگیری تقویتی باقی‌مانده و سرتاسری، مقایسه کرده‌اند. راهبرد Soft Actor-Critic (SAC) که به طور کامل یاد گرفته شده بود بهترین نتیجه را داشت. توجه پژوهش از جابه‌جایی کابل منفرد به هماهنگی نگهدارنده‌های یک دسته‌سیم متصل منتقل می‌شود.",
+        "specifications": "مقایسهٔ کامل برنامه‌ریزهای قاعده‌محور و نقاط ذخیرهٔ منتخب SAC بر روی ۱۲۰ ترتیب شامل پنج آرایش هدف، مجموعاً ۶۰۰ تلاش ممکن برای هدف‌های منفرد، با سقف ۱٬۰۰۰ گام شبیه‌سازی برای هر هدف ارزیابی شدند. نقاط ذخیرهٔ منتخب از پنج اجرای آموزش SAC به میانگین موفقیت ۹۷٫۹ درصد (۹۴٫۷ تا ۹۹٫۲ درصد) در هدف‌های منفرد رسیدند و به طور میانگین ۱۱۳٫۶ ترتیب کامل را حل کردند. بهترین برنامه‌ریز مستقیم به ۷۸ درصد هدف‌ها و ۶۵ ترتیب کامل رسید.",
+        "advantages": "در فرایند شکل‌دهی، نگهدارنده‌های هماهنگ ممکن است ایجاد آرایش مخصوص محصول را بدون ابزار ثابت اختصاصی برای هر موقعیت میانی کابل امکان‌پذیر کنند. راهبرد یادگرفته‌شده می‌تواند حرکت‌های اجتنابی را انتخاب کند که برنامه‌ریز متمرکز بر پیشروی مستقیم به هدف به دشواری پیدا می‌کند. این موضوع مسیر پژوهشی برای تولید انعطاف‌پذیر است.",
+        "limitations": "مطالعه یک محیط شبیه‌سازی‌شده با پنج سکو و یک مجموعه پارامتر را ارزیابی کرده است. ۳۱ ویژگی مشاهدهٔ کنترل‌کنندهٔ یادگرفته‌شده هندسهٔ نسبی، هندسهٔ هدف و موقعیت در ترتیب را بیان می‌کنند و مشاهدهٔ صریح وضعیت کابل ندارند. اعتبارسنجی فیزیکی، زمان چرخهٔ تولید، قابلیت اطمینان در انواع دیگر دسته‌سیم و تأیید ایمنی هنوز اثبات نشده‌اند.",
+        "applications": "کاربرد بالقوه شکل‌دهی ماژولی دسته‌سیم پیش از دسته‌بندی یا نوارپیچی است، به ویژه در پژوهش مونتاژ دسته‌سیم خودرو.",
+        "assessment": "در آزمون فیزیکی ابتدا سفتی کابل، اصطکاک تماس و نگهداری کانکتور اندازه‌گیری و شبیه‌ساز با حرکت اندازه‌گیری‌شده تنظیم شود. ترتیب‌های کامل هدایت کابل جدا از حرکت‌های موفق منفرد ثبت شوند. خطاهای قابل بازیابی، اندازه‌گیری کشش و شکل کابل، زمان چرخه، دسترسی به نگهدارنده‌ها و تغییرات قابل پیش‌بینی شکل محصول لحاظ شوند. حفاظت مستقل باید از کابل و کارکنان حتی هنگام رفتار غیرمنتظرهٔ کنترل‌کنندهٔ یادگرفته‌شده محافظت کند. آزمایش کم‌هزینه: در شبیه‌سازی محلی، با تغییر پارامترهای سختی و اصطکاک، یک توالی کوتاه هدف را تکرار و تعداد توالی‌های کاملاً انجام‌شده را ثبت کنید.",
+        "maturity": "پژوهش منتشرشده در ۶ نوامبر ۲۰۲۶. نتایج شبیه‌سازی. مخزن کد عمومی در دسترس است و شرایط استفادهٔ مجدد نرم‌افزار باید جداگانه بررسی شوند."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "原始研究，DOI 10.3389/fmech.2026.1910151",
+        "作者公开仿真代码仓库"
+      ],
+      "ja": [
+        "原著論文、DOI 10.3389/fmech.2026.1910151",
+        "著者の公開シミュレーションリポジトリ"
+      ],
+      "ko": [
+        "원 논문 DOI 10.3389/fmech.2026.1910151",
+        "저자의 공개 시뮬레이션 저장소"
+      ],
+      "fr": [
+        "Étude originale, DOI 10.3389/fmech.2026.1910151",
+        "Dépôt public de simulation des auteurs"
+      ],
+      "it": [
+        "Studio originale, DOI 10.3389/fmech.2026.1910151",
+        "Repository pubblico di simulazione degli autori"
+      ],
+      "es": [
+        "Estudio original, DOI 10.3389/fmech.2026.1910151",
+        "Repositorio público de simulación de los autores"
+      ],
+      "ru": [
+        "Оригинальная статья, DOI 10.3389/fmech.2026.1910151",
+        "Общедоступный репозиторий симуляции авторов"
+      ],
+      "pt": [
+        "Estudo original, DOI 10.3389/fmech.2026.1910151",
+        "Repositório público de simulação dos autores"
+      ],
+      "tr": [
+        "Özgün çalışma, DOI 10.3389/fmech.2026.1910151",
+        "Yazarların açık simülasyon deposu"
+      ],
+      "fa": [
+        "پژوهش اصلی، DOI 10.3389/fmech.2026.1910151",
+        "مخزن عمومی شبیه‌سازی نویسندگان"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "原图 1：仿真成形工作区内五个由线缆连接的移动平台"
+      ],
+      "ja": [
+        "原図1：模擬成形作業領域内のケーブルで連結された5台の移動台"
+      ],
+      "ko": [
+        "원본 그림 1: 모의 성형 작업 공간에서 케이블로 연결된 이동 플랫폼 5개"
+      ],
+      "fr": [
+        "Figure originale 1 montrant cinq plateformes reliées par des câbles dans la zone de mise en forme simulée"
+      ],
+      "it": [
+        "Figura originale 1: cinque piattaforme collegate da cavi nell’area di formatura simulata"
+      ],
+      "es": [
+        "Figura original 1: cinco plataformas unidas por cables en el espacio de conformado simulado"
+      ],
+      "ru": [
+        "Оригинальный рисунок 1: пять соединённых кабелями платформ в моделируемой зоне формирования"
+      ],
+      "pt": [
+        "Figura original 1: cinco plataformas interligadas por cabos no espaço de conformação simulado"
+      ],
+      "tr": [
+        "Özgün Şekil 1: simüle biçimlendirme alanında kabloyla bağlı beş hareketli platform"
+      ],
+      "fa": [
+        "شکل اصلی ۱: پنج سکوی متصل با کابل در محدودهٔ کاری شبیه‌سازی‌شدهٔ شکل‌دهی"
+      ]
+    }
+  }
+}

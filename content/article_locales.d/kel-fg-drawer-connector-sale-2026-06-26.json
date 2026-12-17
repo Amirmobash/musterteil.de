@@ -1,0 +1,231 @@
+{
+  "kel-fg-drawer-connector-sale-2026-06-26": {
+    "source_sha256": "4ff3c9768353945127806a03e7ea5a3a374652744173569e2c4c9b9490516f13",
+    "versions": {
+      "zh-Hans": {
+        "title": "KEL FG 将盲插与每个电源触点 50 A 结合",
+        "summary": "KEL 于 2026 年 6 月 26 日宣布开始销售，3 月 31 日已公告开发进展。",
+        "principle": "导入机构对正插头和插座。插头单独的浮动螺钉安装件吸收较小的偏差。不同的有效啮合长度使触点按先后次序接通。 KEL 公布电源触点的有效啮合长度为 3.0 mm，信号触点为 2.4 mm。需在目标装配中验证实际接通次序。",
+        "novelty": "FG01 和 FG11 将两个电源触点与六个信号触点组合。KEL 指出每个电源触点有八个接触点。 线缆侧插座 FG01-06 和线对线插头 FG11-06 在同一外壳接口中集成电源与信号。KEL 指出每个信号触点有两个接触点，并认为多点接触结构有助于稳定接触力。",
+        "specifications": "KEL 公布每个电源触点采用 AWG 6 时 50 A、采用 AWG 8 时 40 A。导入允许 X 向 ±3.5 mm、Y 向 ±2.8 mm，另有 XY 向最大 ±0.7 mm 的安装浮动量。插拔耐久性为 500 次。 信号触点的额定电流为 3 A（AWG 18/20）。KEL 公布电源和信号触点的接触电阻分别不超过 3 mΩ 和 10 mΩ，工作温度范围为 −55 至 +105 °C。FG01 采用玻纤增强 PBT 和铜合金，FG11 采用玻纤增强 PA9T 和黄铜。触点表面镀金，两种外壳材料均标为 UL94 V-0。",
+        "advantages": "导向盲插有助于简化带电源和信号连接的可换模块。",
+        "limitations": "各偏差限值针对不同机构。资料不能证明可带载分断或所有触点可同时满载。 产品页说明只供应成品线束。厂商在这些公告中未公布电流降额曲线或插入力数据；所列耐压值为一分钟试验值，不能据此确定额定工作电压。",
+        "applications": "工业设备、备用电源和农用机械中的可更换电池。",
+        "assessment": "在设计公差范围内测量插入力、接触顺序、温升和接触电阻。 抽屉式组件应先调整导轨和安装位置，避免线束向浮动安装件施加预载。在断电状态下测量电源和信号触点的接通次序。在规定负载电流下记录端接处温度，并记录计划插拔循环前后的电阻。系统设计人员应结合机械对正策略验证电源隔离与联锁。 低成本试验：使用未通电的样品连接器对、垫片和万用表，检查对准偏移量和接触顺序。",
+        "maturity": "KEL 的日期索引记载 2026 年 6 月 26 日开始销售。"
+      },
+      "ja": {
+        "title": "KEL FGはブラインド嵌合と電源接点当たり50 Aを両立",
+        "summary": "KELは2026年3月31日に開発を発表し、6月26日に販売開始を発表した。",
+        "principle": "誘い込み機構で嵌合位置を合わせる。プラグ側の独立した可動ねじ取付部が小さな偏差を吸収する。有効嵌合長の違いにより時差接触が可能になる。 KELによると、有効嵌合長は電源接点が3.0 mm、信号接点が2.4 mm。実際の接触順序は対象の組立状態で確認する必要がある。",
+        "novelty": "FG01とFG11は電源2極と信号6極を組み合わせる。KELによると電源接点は各8点接触。 ケーブル側レセプタクルFG01-06と中継プラグFG11-06は同じハウジングの嵌合部に電源と信号を集約する。信号接点は各2点接触で、KELは多点接触構造により安定した接触力を得られるとしている。",
+        "specifications": "KEL公表値は電源1極当たりAWG 6で50 A、AWG 8で40 A。誘い込み量はX方向±3.5 mm、Y方向±2.8 mmで、独立した取付フロートはXY方向に最大±0.7 mm。挿抜耐久性は500回。 信号接点の定格はAWG 18/20で3 A。接触抵抗は電源接点が3 mΩ以下、信号接点が10 mΩ以下、使用温度は−55～+105 °Cとされる。FG01はガラス繊維入りPBTと銅合金、FG11はガラス繊維入りPA9Tと黄銅を使用。接触面は金めっきで、両ハウジング材ともUL94 V-0と記載される。",
+        "advantages": "誘い込み付きブラインド嵌合により、電源と信号を一体化した交換ユニットの組み付けを簡略化できる。",
+        "limitations": "各位置ずれ量は別々の機構を示す。負荷を切り離せるか、全極に同時に最大電流を流せるかはこのデータでは確認できない。 製品ページによる供給形態は完成ハーネスのみ。これらの発表資料には電流ディレーティング曲線や挿入力の測定値がなく、記載の耐電圧は1分間の試験値であり定格使用電圧を示すものではない。",
+        "applications": "産業機器、バックアップ電源、農業機械の交換式バッテリー。",
+        "assessment": "設計公差の範囲で挿入力、接触順序、温度上昇、接触抵抗を測定する。 ドロワー型組立ではまずガイドレールと取付位置を調整し、ハーネスでフロート機構を予圧しないようにする。無通電状態で電源と信号の接触順序を計測する。定めた負荷電流で端末接続部の温度を測り、予定挿抜回数の前後で抵抗を記録する。システム設計者は電源遮断とインターロックを機械的位置合わせと併せて検証する。 低コスト実験：通電していないサンプルの接続対、シム、マルチメーターで位置ずれと接点の接触順序を確認する。",
+        "maturity": "KELのニュース一覧によると、2026年6月26日販売開始。"
+      },
+      "ko": {
+        "title": "KEL FG, 블라인드 결합과 전원 접점당 50 A를 결합",
+        "summary": "KEL은 3월 31일 개발을 알린 뒤 2026년 6월 26일 판매를 발표했다.",
+        "principle": "유도 가이드가 커넥터 쌍을 정렬한다. 플러그의 별도 플로팅 나사 고정부가 작은 위치 오차를 흡수한다. 유효 결합 길이의 차이로 접촉 순서를 달리할 수 있다. KEL은 전원 접점의 유효 결합 길이를 3.0 mm, 신호 접점은 2.4 mm로 제시한다. 실제 접촉 순서는 적용하는 조립체에서 확인해야 한다.",
+        "novelty": "FG01과 FG11은 전원 접점 2개와 신호 접점 6개를 조합한다. 제조사는 전원 접점당 접촉점 8개를 명시한다. 케이블 측 리셉터클 FG01-06과 케이블 중계용 플러그 FG11-06은 동일 하우징의 결합부에 전원과 신호 접점을 함께 배치한다. KEL은 신호 접점마다 접촉점 2개를 명시하며 다점 접촉 구조가 안정적인 접촉력을 제공한다고 설명한다.",
+        "specifications": "제조사 기준 전원 접점당 AWG 6에서 50 A, AWG 8에서 40 A다. 가이드 허용치는 X ±3.5 mm, Y ±2.8 mm이고, 별도의 XY 플로팅 고정부는 최대 ±0.7 mm를 흡수한다. 결합 내구 수치는 500회다. 신호 접점 정격은 AWG 18/20에서 3 A다. KEL에 따르면 접촉 저항은 전원 접점 3 mΩ 이하, 신호 접점 10 mΩ 이하이고 사용 온도 범위는 −55~+105 °C다. FG01은 유리섬유 강화 PBT와 구리 합금, FG11은 유리섬유 강화 PA9T와 황동을 사용한다. 접촉면은 금 도금이며 두 하우징 재료는 UL94 V-0으로 명시된다.",
+        "advantages": "가이드가 있는 블라인드 결합은 전원과 신호를 함께 연결하는 교체형 모듈의 조립을 단순화할 수 있다.",
+        "limitations": "편차 한계는 서로 다른 기능을 설명한다. 부하 중 차단이나 모든 접점의 동시 최대 전류는 이 데이터로 확인할 수 없다. 제품 페이지는 완성된 와이어 하네스 형태로만 공급한다고 설명한다. 해당 발표 자료에는 전류 디레이팅 곡선이나 삽입력 데이터가 없다. 기재된 내전압은 1분 시험값으로 정격 동작 전압을 입증하지 않는다.",
+        "applications": "산업 장비, 백업 전원과 농업 기계의 교체형 배터리.",
+        "assessment": "설계 공차 범위에서 삽입력, 접촉 순서, 온도 상승과 접촉 저항을 측정한다. 서랍형 조립체에서는 하네스가 플로팅 고정부에 예압을 가하지 않도록 우선 가이드 레일과 고정 위치를 조정한다. 무전원 상태에서 전원과 신호 접점의 접촉 순서를 계측한다. 정한 부하 전류에서 단말부 온도를 기록하고 예정 결합 사이클 전후의 저항을 측정한다. 시스템 설계자는 기계적 정렬과 함께 전원 차단 및 인터록을 검증해야 한다. 저비용 실험: 전원을 연결하지 않은 커넥터 샘플 한 쌍, 심과 멀티미터로 정렬 오차와 접점 접촉 순서를 확인한다.",
+        "maturity": "KEL 뉴스 색인에 2026년 6월 26일 판매 시작으로 기록됐다."
+      },
+      "fr": {
+        "title": "KEL FG combine connexion à l’aveugle et 50 A par contact de puissance",
+        "summary": "KEL a annoncé la commercialisation le 26 juin 2026 après l’annonce de développement du 31 mars.",
+        "principle": "Un guide d’entrée aligne les deux connecteurs. Une fixation flottante à vis, côté fiche, absorbe séparément les petits désalignements. Les longueurs utiles différentes permettent des contacts décalés. KEL indique une longueur utile de 3,0 mm pour les contacts de puissance et 2,4 mm pour les contacts de signal. La séquence effective doit être vérifiée dans l’assemblage prévu.",
+        "novelty": "Les FG01 et FG11 combinent deux contacts de puissance et six de signal. KEL indique huit points de contact par pôle de puissance. L’embase côté câble FG01-06 et la fiche de liaison câble-câble FG11-06 partagent une interface de boîtier pour la puissance et les signaux. KEL précise deux points de contact par pôle de signal et attribue à la géométrie multipoint la stabilité de la force de contact.",
+        "specifications": "KEL indique 50 A par contact de puissance en AWG 6 et 40 A en AWG 8. Le guidage admet ±3,5 mm en X et ±2,8 mm en Y. Le flottement de montage, distinct, atteint ±0,7 mm en XY. L’endurance est de 500 cycles d’accouplement. Le courant nominal de signal est de 3 A avec AWG 18/20. KEL indique une résistance de contact maximale de 3 mΩ en puissance et 10 mΩ en signal, et une plage d’utilisation de −55 à +105 °C. FG01 associe PBT renforcé de fibres de verre et alliage de cuivre, FG11 PA9T renforcé et laiton. Les surfaces de contact sont dorées et les matériaux des deux boîtiers sont classés UL94 V-0 selon le fabricant.",
+        "advantages": "Le guidage facilite la connexion à l’aveugle de modules remplaçables associant puissance et signaux.",
+        "limitations": "Les tolérances correspondent à des fonctions différentes. Les données ne démontrent ni la coupure en charge ni le courant maximal simultané sur tous les contacts. La fiche produit indique une livraison exclusivement sous forme de faisceaux terminés. Les annonces ne donnent ni courbe de déclassement du courant ni force d’insertion. La tenue diélectrique indiquée concerne un essai d’une minute et ne fixe pas la tension nominale d’utilisation.",
+        "applications": "Batteries remplaçables dans les équipements industriels, les alimentations de secours et les machines agricoles.",
+        "assessment": "Mesurer la force d’insertion, la séquence de contact, l’échauffement et la résistance de contact dans la plage de tolérances. Dans un tiroir, régler d’abord les rails de guidage et le montage pour que le faisceau ne précharge pas la fixation flottante. Instrumenter la séquence de connexion puissance et signal hors tension. Sous un courant de charge défini, relever la température aux raccordements et la résistance avant et après les cycles d’accouplement prévus. Valider le sectionnement et le verrouillage électrique avec le guidage mécanique. Essai à faible coût : utiliser une paire de connecteurs hors tension, des cales et un multimètre pour vérifier les décalages et l’ordre de contact.",
+        "maturity": "Début des ventes le 26 juin 2026 selon l’index daté de KEL."
+      },
+      "it": {
+        "title": "KEL FG combina accoppiamento alla cieca e 50 A per contatto di potenza",
+        "summary": "KEL ha annunciato l’inizio delle vendite il 26 giugno 2026, dopo l’annuncio di sviluppo del 31 marzo.",
+        "principle": "Una guida di invito allinea la coppia. Un fissaggio flottante a vite sul lato spina compensa separatamente i piccoli disallineamenti. Lunghezze utili diverse permettono contatti in tempi sfalsati. KEL indica lunghezze utili di accoppiamento di 3,0 mm per i contatti di potenza e 2,4 mm per quelli di segnale. La sequenza effettiva va verificata nell’assemblaggio previsto.",
+        "novelty": "FG01 e FG11 combinano due contatti di potenza e sei di segnale. KEL indica otto punti di contatto per ciascun contatto di potenza. La presa lato cavo FG01-06 e la spina di collegamento cavo-cavo FG11-06 condividono un’interfaccia per potenza e segnali nello stesso involucro. KEL indica due punti di contatto per ciascun contatto di segnale e attribuisce alla geometria multipunto la stabilità della forza di contatto.",
+        "specifications": "KEL indica 50 A per contatto di potenza con AWG 6 e 40 A con AWG 8. La guida ammette ±3,5 mm in X e ±2,8 mm in Y; il fissaggio flottante separato arriva a ±0,7 mm in XY. Sono indicati 500 cicli di accoppiamento. La corrente nominale dei contatti di segnale è 3 A con AWG 18/20. KEL indica una resistenza massima di 3 mΩ per la potenza e 10 mΩ per i segnali e temperature di esercizio da −55 a +105 °C. FG01 impiega PBT rinforzato con fibra di vetro e lega di rame, FG11 PA9T rinforzato e ottone. Le superfici di contatto sono dorate e i materiali dei due involucri sono dichiarati UL94 V-0.",
+        "advantages": "La guida agevola l’accoppiamento alla cieca nei moduli sostituibili con alimentazione e segnali.",
+        "limitations": "I limiti di disallineamento si riferiscono a funzioni distinte. I dati non dimostrano l’interruzione sotto carico o il pieno carico simultaneo su tutti i contatti. La pagina prodotto specifica la fornitura esclusiva di cablaggi finiti. I comunicati non riportano curve di declassamento della corrente o dati sulla forza di inserzione. La tenuta dielettrica indicata è una prova di un minuto e non stabilisce la tensione nominale di esercizio.",
+        "applications": "Batterie sostituibili in attrezzature industriali, alimentazione di emergenza e macchine agricole.",
+        "assessment": "Misurare forza di inserzione, sequenza dei contatti, aumento della temperatura e resistenza di contatto nel campo di tolleranza. In un modulo estraibile, regolare prima le guide e il fissaggio affinché il cablaggio non precarichi il supporto flottante. Misurare la sequenza di contatto della potenza e dei segnali a circuito disalimentato. Con una corrente di carico definita, registrare temperatura ai terminali e resistenza prima e dopo i cicli di accoppiamento previsti. Validare isolamento dell’alimentazione e interblocco insieme al sistema di guida meccanica. Prova a basso costo: usare una coppia di connettori non alimentata, spessori e un multimetro per verificare disallineamenti e sequenza dei contatti.",
+        "maturity": "Inizio delle vendite il 26 giugno 2026 secondo l’indice datato KEL."
+      },
+      "es": {
+        "title": "KEL FG combina acoplamiento a ciegas y 50 A por contacto de potencia",
+        "summary": "KEL anunció las ventas el 26 de junio de 2026, tras el anuncio de desarrollo del 31 de marzo.",
+        "principle": "Una guía de entrada alinea los conectores. Un montaje flotante roscado independiente en el lado de la clavija absorbe desviaciones menores. Las distintas longitudes efectivas permiten el contacto escalonado. KEL indica longitudes útiles de acoplamiento de 3,0 mm en los contactos de potencia y 2,4 mm en los de señal. La secuencia efectiva debe verificarse en el montaje previsto.",
+        "novelty": "FG01 y FG11 combinan dos contactos de potencia y seis de señal. KEL especifica ocho puntos de contacto por polo de potencia. El receptáculo del lado del cable FG01-06 y la clavija de unión entre cables FG11-06 comparten una interfaz de carcasa para potencia y señales. KEL especifica dos puntos de contacto por polo de señal y atribuye una fuerza de contacto estable a la geometría multipunto.",
+        "specifications": "KEL indica 50 A por contacto de potencia con AWG 6 y 40 A con AWG 8. La guía admite ±3,5 mm en X y ±2,8 mm en Y. El montaje flotante separado admite hasta ±0,7 mm en XY. La resistencia es de 500 ciclos de conexión. La corriente nominal de señal es de 3 A con AWG 18/20. KEL indica resistencias máximas de contacto de 3 mΩ en potencia y 10 mΩ en señal, y temperaturas de funcionamiento de −55 a +105 °C. FG01 utiliza PBT reforzado con fibra de vidrio y aleación de cobre, FG11 PA9T reforzado y latón. Los contactos están dorados y se especifica UL94 V-0 para ambos materiales de carcasa.",
+        "advantages": "La guía facilita acoplar a ciegas módulos reemplazables que combinan potencia y señal.",
+        "limitations": "Las tolerancias describen funciones distintas. Estos datos no establecen corte bajo carga ni corriente máxima simultánea en todos los contactos. La página del producto indica suministro exclusivamente como mazos de cables terminados. Los comunicados no incluyen curvas de reducción de corriente ni datos de fuerza de inserción. La rigidez dieléctrica indicada corresponde a un ensayo de un minuto y no define la tensión nominal de funcionamiento.",
+        "applications": "Baterías reemplazables para equipos industriales, alimentación de respaldo y maquinaria agrícola.",
+        "assessment": "Medir fuerza de inserción, secuencia de contacto, calentamiento y resistencia de contacto dentro del margen de tolerancia. En un conjunto extraíble, ajustar primero los carriles de guía y la posición de montaje para evitar que el mazo precargue el soporte flotante. Instrumentar la secuencia de conexión de potencia y señales con el conjunto desenergizado. Con una corriente de carga definida, registrar temperatura en los terminales y resistencia antes y después de los ciclos previstos. Validar el aislamiento de la alimentación y el enclavamiento junto con la guía mecánica. Ensayo de bajo coste: usar un par de conectores sin tensión, calzas y un multímetro para comprobar la desalineación y la secuencia de contacto.",
+        "maturity": "El índice fechado de KEL registra el inicio de ventas el 26 de junio de 2026."
+      },
+      "ru": {
+        "title": "KEL FG сочетает слепое соединение и 50 А на силовой контакт",
+        "summary": "KEL объявила о начале продаж 26 июня 2026 года после сообщения о разработке от 31 марта.",
+        "principle": "Направляющая центрирует соединяемые части. Отдельное плавающее винтовое крепление вилки компенсирует меньшие смещения. Разная рабочая длина позволяет замыкать контакты последовательно. По данным KEL рабочая длина соединения составляет 3,0 мм для силовых и 2,4 мм для сигнальных контактов. Фактическую очередность необходимо проверить в конструкции узла.",
+        "novelty": "FG01 и FG11 объединяют два силовых и шесть сигнальных контактов. По данным KEL на каждый силовой контакт приходится восемь точек касания. Кабельная розетка FG01-06 и проходная вилка FG11-06 объединяют силовые и сигнальные цепи в одном корпусном интерфейсе. KEL указывает две точки касания для каждого сигнального контакта и связывает стабильность контактного усилия с многоточечной геометрией.",
+        "specifications": "KEL указывает 50 А на силовой контакт с AWG 6 и 40 А с AWG 8. Направляющая компенсирует ±3,5 мм по X и ±2,8 мм по Y, отдельный плавающий крепёж — до ±0,7 мм в XY. Ресурс составляет 500 циклов соединения. Номинальный ток сигнального контакта составляет 3 А с AWG 18/20. По данным KEL сопротивление силовых контактов не превышает 3 мОм, сигнальных — 10 мОм, рабочая температура от −55 до +105 °C. FG01 изготовлен из армированного стекловолокном ПБТ и медного сплава, FG11 — из армированного PA9T и латуни. Контактные поверхности позолочены, материалы обоих корпусов указаны как UL94 V-0.",
+        "advantages": "Направляемое слепое соединение упрощает установку сменных модулей с питанием и сигналами.",
+        "limitations": "Допуски относятся к разным механизмам. Данные не подтверждают размыкание под нагрузкой или одновременный максимальный ток на всех контактах. На странице изделия указана поставка только в виде готовых кабельных жгутов. В сообщениях производителя нет кривой снижения допустимого тока и данных об усилии вставки. Указанная электрическая прочность относится к испытанию длительностью одну минуту и не определяет номинальное рабочее напряжение.",
+        "applications": "Сменные батареи в промышленном оборудовании, резервном питании и сельскохозяйственной технике.",
+        "assessment": "Измерить усилие вставки, очередность замыкания, нагрев и контактное сопротивление во всём поле проектных допусков. В выдвижном блоке сначала настроить направляющие и крепление, чтобы жгут не создавал предварительную нагрузку на плавающее крепление. Измерить последовательность соединения силовых и сигнальных цепей на обесточенном узле. При заданном токе нагрузки записать температуру выводов и сопротивление до и после запланированных циклов соединения. Проверить отключение питания и блокировку совместно с механическим направлением. Недорогой эксперимент: на обесточенной паре образцов с помощью прокладок и мультиметра проверить смещения и последовательность замыкания контактов.",
+        "maturity": "Начало продаж 26 июня 2026 года согласно датированному списку KEL."
+      },
+      "pt": {
+        "title": "KEL FG combina acoplamento cego e 50 A por contato de potência",
+        "summary": "A KEL anunciou as vendas em 26 de junho de 2026, após o comunicado de desenvolvimento de 31 de março.",
+        "principle": "Uma guia de entrada alinha o par. Uma fixação flutuante a parafuso, separada no plugue, compensa os desvios menores. Comprimentos úteis diferentes permitem contatos em momentos distintos. A KEL indica comprimento efetivo de acoplamento de 3,0 mm nos contatos de potência e 2,4 mm nos de sinal. A sequência efetiva precisa ser verificada na montagem prevista.",
+        "novelty": "FG01 e FG11 combinam dois contatos de potência e seis de sinal. A KEL especifica oito pontos de contato por polo de potência. O receptáculo do lado do cabo FG01-06 e o plugue de ligação entre cabos FG11-06 integram potência e sinal na mesma interface do alojamento. A KEL especifica dois pontos de contato por polo de sinal e atribui à geometria multiponto a estabilidade da força de contato.",
+        "specifications": "A KEL informa 50 A por contato de potência com AWG 6 e 40 A com AWG 8. A guia admite ±3,5 mm em X e ±2,8 mm em Y. A fixação flutuante separada admite até ±0,7 mm em XY. A durabilidade é de 500 ciclos de encaixe. Os contatos de sinal têm corrente nominal de 3 A com AWG 18/20. A KEL indica resistência de contato máxima de 3 mΩ para potência e 10 mΩ para sinal e faixa de temperatura de −55 a +105 °C. FG01 emprega PBT reforçado com fibra de vidro e liga de cobre, FG11 PA9T reforçada e latão. As superfícies de contato são douradas e os materiais de ambos os alojamentos são especificados como UL94 V-0.",
+        "advantages": "A guia facilita o acoplamento cego de módulos substituíveis com alimentação e sinal.",
+        "limitations": "Os limites de desvio correspondem a funções distintas. Os dados não comprovam interrupção sob carga ou corrente máxima simultânea em todos os contatos. A página do produto indica fornecimento exclusivo como chicotes de fios acabados. Os comunicados não apresentam curva de redução da corrente nem dados sobre a força de inserção. A tensão suportável indicada refere-se a um ensaio de um minuto e não estabelece a tensão nominal de operação.",
+        "applications": "Baterias substituíveis em equipamentos industriais, alimentação de reserva e máquinas agrícolas.",
+        "assessment": "Medir força de inserção, sequência dos contatos, aquecimento e resistência de contato na faixa de tolerância de projeto. Num conjunto extraível, ajustar primeiro os trilhos de guia e a fixação para evitar que o chicote pré-carregue o suporte flutuante. Instrumentar a sequência de contato de potência e sinal com o conjunto desenergizado. Sob corrente de carga definida, registrar a temperatura nas terminações e a resistência antes e depois dos ciclos previstos. Validar o isolamento da alimentação e o intertravamento em conjunto com o alinhamento mecânico. Ensaio de baixo custo: usar um par de conectores sem tensão, calços e um multímetro para verificar desalinhamentos e a sequência de contacto.",
+        "maturity": "Início das vendas em 26 de junho de 2026 no índice datado da KEL."
+      },
+      "tr": {
+        "title": "KEL FG kör eşleşmeyi güç kontağı başına 50 A ile birleştiriyor",
+        "summary": "KEL, 31 Mart tarihli geliştirme açıklamasının ardından 26 Haziran 2026’da satış başladığını duyurdu.",
+        "principle": "Giriş kılavuzu konnektör çiftini hizalar. Fiş tarafındaki ayrı hareketli vida bağlantısı küçük sapmaları karşılar. Farklı etkin eşleşme boyları kademeli temasa izin verir. KEL, etkin eşleşme uzunluğunu güç kontaklarında 3,0 mm, sinyal kontaklarında 2,4 mm olarak veriyor. Gerçek temas sırası hedef montajda doğrulanmalı.",
+        "novelty": "FG01 ve FG11, iki güç ve altı sinyal kontağını birleştirir. KEL her güç kontağında sekiz temas noktası bildirir. Kablo tarafı FG01-06 soketi ve kablodan kabloya FG11-06 fişi aynı gövde arayüzünde güç ve sinyali bir araya getirir. KEL, sinyal kontağı başına iki temas noktası bildiriyor ve çok noktalı geometrinin temas kuvvetini kararlı kıldığını belirtiyor.",
+        "specifications": "KEL, güç kontağı başına AWG 6 için 50 A, AWG 8 için 40 A bildiriyor. Giriş toleransı X’te ±3,5 mm ve Y’de ±2,8 mm; ayrı montaj hareketi XY’de ±0,7 mm’ye kadar. Dayanım 500 takma-çıkarma çevrimidir. Sinyal kontağının anma akımı AWG 18/20 ile 3 A’dır. KEL, güç kontakları için en fazla 3 mΩ, sinyal kontakları için 10 mΩ temas direnci ve −55 ile +105 °C çalışma sıcaklığı bildiriyor. FG01 cam elyaf takviyeli PBT ve bakır alaşımı, FG11 takviyeli PA9T ve pirinç kullanır. Temas yüzeyleri altın kaplıdır ve her iki gövde malzemesi UL94 V-0 olarak belirtilir.",
+        "advantages": "Kılavuzlu kör eşleşme, güç ve sinyal bağlantılı değiştirilebilir birimlerin montajını kolaylaştırabilir.",
+        "limitations": "Sapma sınırları farklı işlevler içindir. Bu veriler yük altında kesmeyi veya tüm kontaklarda eşzamanlı tam akımı doğrulamaz. Ürün sayfası yalnızca tamamlanmış kablo demetleri olarak tedarik edildiğini belirtiyor. Bu duyurularda akım azaltma eğrisi veya takma kuvveti verisi yoktur. Belirtilen dayanım gerilimi bir dakikalık test değeridir ve anma çalışma gerilimini göstermez.",
+        "applications": "Endüstriyel ekipman, yedek güç ve tarım makinelerindeki değiştirilebilir aküler.",
+        "assessment": "Tasarım toleransı aralığında takma kuvvetini, temas sırasını, sıcaklık artışını ve temas direncini ölçün. Çekmeceli bir montajda önce kılavuz rayları ve montaj konumunu, kablo demeti hareketli bağlantıya ön yük uygulamayacak şekilde ayarlayın. Enerji kesilmişken güç ve sinyal temas sırasını ölçün. Belirlenmiş yük akımında bağlantı uçlarının sıcaklığını ve planlanan takma çevrimleri öncesi ve sonrası direnci kaydedin. Güç izolasyonunu ve kilitlemeyi mekanik hizalamayla birlikte doğrulayın. Düşük maliyetli deney: enerjisiz bir numune konnektör çifti, şimler ve multimetre ile hizalama sapmalarını ve kontak sırasını kontrol edin.",
+        "maturity": "KEL’in tarihli dizinine göre satış başlangıcı 26 Haziran 2026."
+      },
+      "fa": {
+        "title": "KEL FG اتصال بدون دید و ۵۰ آمپر برای هر کنتاکت توان را ترکیب می‌کند",
+        "summary": "KEL پس از اطلاعیه توسعه ۳۱ مارس، آغاز فروش را در ۲۶ ژوئن ۲۰۲۶ اعلام کرد.",
+        "principle": "راهنمای ورودی جفت کانکتور را هم‌راستا می‌کند. پایه پیچی شناور و جداگانه در سمت فیش انحراف کوچک‌تر را جذب می‌کند. طول‌های مؤثر متفاوت، تماس با ترتیب زمانی را ممکن می‌کنند. KEL طول مؤثر درگیری را برای کنتاکت‌های توان ۳٫۰ و برای کنتاکت‌های سیگنال ۲٫۴ میلی‌متر اعلام کرده است. ترتیب واقعی تماس باید در مجموعهٔ مورد نظر بررسی شود.",
+        "novelty": "FG01 و FG11 دو کنتاکت توان و شش کنتاکت سیگنال دارند. KEL برای هر کنتاکت توان هشت نقطه تماس اعلام می‌کند. سوکت سمت کابل FG01-06 و فیش رابط کابل به کابل FG11-06 توان و سیگنال را در یک رابط محفظه ترکیب می‌کنند. KEL برای هر کنتاکت سیگنال دو نقطهٔ تماس ذکر می‌کند و پایداری نیروی تماس را به هندسهٔ چندنقطه‌ای نسبت می‌دهد.",
+        "specifications": "KEL برای هر کنتاکت توان با AWG 6 جریان ۵۰ آمپر و با AWG 8 جریان ۴۰ آمپر اعلام می‌کند. تحمل راهنمای ورودی در X برابر ±۳٫۵ و در Y برابر ±۲٫۸ میلی‌متر است. شناوری مجزای نصب در XY تا ±۰٫۷ میلی‌متر و دوام اتصال ۵۰۰ چرخه است. جریان نامی کنتاکت سیگنال با AWG 18/20 برابر ۳ آمپر است. KEL مقاومت تماس توان را حداکثر ۳ و سیگنال را حداکثر ۱۰ میلی‌اهم و بازهٔ دمای کارکرد را از ۵۵- تا ۱۰۵+ درجهٔ سلسیوس ذکر می‌کند. در FG01 از PBT تقویت‌شده با الیاف شیشه و آلیاژ مس و در FG11 از PA9T تقویت‌شده و برنج استفاده شده است. سطح تماس‌ها طلااندود است و مواد هر دو محفظه با ردهٔ UL94 V-0 معرفی شده‌اند.",
+        "advantages": "اتصال بدون دید همراه با راهنما می‌تواند مونتاژ ماژول‌های قابل تعویض با اتصال توان و سیگنال را آسان‌تر کند.",
+        "limitations": "حدود انحراف به عملکردهای مجزا مربوط‌اند. داده‌ها قطع زیر بار یا جریان کامل هم‌زمان در همه کنتاکت‌ها را تأیید نمی‌کنند. صفحهٔ محصول عرضه را صرفاً به صورت دسته‌سیم کامل مشخص کرده است. در این اطلاعیه‌ها منحنی کاهش جریان مجاز یا دادهٔ نیروی جا زدن منتشر نشده است. ولتاژ تحمل اعلام‌شده مربوط به آزمون یک‌دقیقه‌ای است و ولتاژ نامی کارکرد را تعیین نمی‌کند.",
+        "applications": "باتری‌های قابل تعویض برای تجهیزات صنعتی، برق پشتیبان و ماشین‌آلات کشاورزی.",
+        "assessment": "نیروی ورود، ترتیب تماس، افزایش دما و مقاومت تماس را در گستره تلرانس طراحی اندازه بگیرید. در مجموعهٔ کشویی، ابتدا ریل‌های راهنما و موقعیت نصب را طوری تنظیم کنید که دسته‌سیم به پایهٔ شناور پیش‌بار وارد نکند. در حالت بی‌برق ترتیب تماس مدارهای توان و سیگنال را اندازه بگیرید. در جریان بار مشخص دمای محل اتصال و مقاومت پیش و پس از چرخه‌های اتصال برنامه‌ریزی‌شده را ثبت کنید. طراح سیستم باید قطع تغذیه و قفل ایمنی را همراه با راهبرد هم‌راستاسازی مکانیکی اعتبارسنجی کند. آزمایش کم‌هزینه: با یک جفت نمونهٔ کانکتور بدون برق، ورق‌های تنظیم فاصله و مولتی‌متر، ناهم‌راستایی و ترتیب اتصال کنتاکت‌ها را بررسی کنید.",
+        "maturity": "طبق فهرست تاریخ‌دار KEL فروش در ۲۶ ژوئن ۲۰۲۶ آغاز شد."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "原始销售公告",
+        "FG01-06 / FG11-06 技术产品页",
+        "有日期的 KEL 新闻索引",
+        "早期开发公告",
+        "KEL 新闻稿与原始照片"
+      ],
+      "ja": [
+        "販売開始の原資料",
+        "FG01-06 / FG11-06 製品仕様ページ",
+        "日付付きKELニュース一覧",
+        "先行開発発表",
+        "KELのプレスリリースと原写真"
+      ],
+      "ko": [
+        "판매 개시 원문",
+        "FG01-06 / FG11-06 기술 제품 페이지",
+        "날짜가 표시된 KEL 뉴스 색인",
+        "이전 개발 발표",
+        "KEL 보도자료 및 원본 사진"
+      ],
+      "fr": [
+        "Annonce de commercialisation d’origine",
+        "Fiche technique FG01-06 / FG11-06",
+        "Index des annonces datées de KEL",
+        "Annonce de développement antérieure",
+        "Communiqué KEL avec photographie d’origine"
+      ],
+      "it": [
+        "Annuncio originale di vendita",
+        "Scheda tecnica FG01-06 / FG11-06",
+        "Indice datato delle notizie KEL",
+        "Precedente annuncio di sviluppo",
+        "Comunicato KEL con fotografia originale"
+      ],
+      "es": [
+        "Anuncio de ventas original",
+        "Ficha técnica FG01-06 / FG11-06",
+        "Índice de noticias de KEL con fechas",
+        "Anuncio de desarrollo anterior",
+        "Comunicado de KEL con foto original"
+      ],
+      "ru": [
+        "Оригинальное объявление о начале продаж",
+        "Техническая страница FG01-06 / FG11-06",
+        "Датированный список новостей KEL",
+        "Раннее сообщение о разработке",
+        "Пресс-релиз KEL с оригинальной фотографией"
+      ],
+      "pt": [
+        "Comunicado original de vendas",
+        "Ficha técnica FG01-06 / FG11-06",
+        "Índice de notícias da KEL com datas",
+        "Comunicado anterior de desenvolvimento",
+        "Comunicado da KEL com fotografia original"
+      ],
+      "tr": [
+        "Özgün satış duyurusu",
+        "FG01-06 / FG11-06 teknik ürün sayfası",
+        "Tarihli KEL haber dizini",
+        "Önceki geliştirme duyurusu",
+        "KEL basın açıklaması ve özgün fotoğraf"
+      ],
+      "fa": [
+        "اطلاعیه اصلی فروش",
+        "صفحهٔ مشخصات فنی FG01-06 / FG11-06",
+        "فهرست تاریخ‌دار خبرهای KEL",
+        "اطلاعیه قبلی توسعه",
+        "اطلاعیهٔ KEL همراه با عکس اصلی"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "KEL FG 左侧为线缆侧插座，右侧为插头"
+      ],
+      "ja": [
+        "KEL FG、左がケーブル側レセプタクル、右がプラグ"
+      ],
+      "ko": [
+        "KEL FG 왼쪽은 케이블 측 리셉터클, 오른쪽은 플러그"
+      ],
+      "fr": [
+        "KEL FG, embase côté câble à gauche et fiche à droite"
+      ],
+      "it": [
+        "KEL FG, presa lato cavo a sinistra e spina a destra"
+      ],
+      "es": [
+        "KEL FG, receptáculo del lado del cable a la izquierda y clavija a la derecha"
+      ],
+      "ru": [
+        "KEL FG, кабельная розетка слева, вилка справа"
+      ],
+      "pt": [
+        "KEL FG, receptáculo do lado do cabo à esquerda e plugue à direita"
+      ],
+      "tr": [
+        "KEL FG, solda kablo tarafı soketi, sağda fiş"
+      ],
+      "fa": [
+        "KEL FG؛ سوکت سمت کابل در چپ و فیش در راست"
+      ]
+    }
+  }
+}

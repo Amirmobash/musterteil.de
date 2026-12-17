@@ -42,5 +42,34 @@
   "assets/media/nogay-cat6-fig2.jpg": {
     "sha256": "9400b68bc9300bdaf92de08d39ce7de829cbd2b936fc0c05ce55ba9962a85bf1",
     "permission_evidence_url": "https://www.degruyterbrill.com/document/doi/10.1515/eng-2025-0204/html"
+  },
+  "assets/media/faps-harness-simulation-original.webp": {
+    "sha256": "451b60f72d5264e02762ad2c5bde7d69ec4bdd39d2356a161352bff10ad77854",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://www.frontiersin.org/files/Articles/1910151/xml-images/fmech-12-1910151-g001.webp",
+    "release_url": "https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2026.1910151/full",
+    "credit": "© 2026 Streloke, Peyerl, Franke and Bründl · Frontiers in Mechanical Engineering · DOI 10.3389/fmech.2026.1910151 · Fig. 1 · CC BY 4.0",
+    "rights_holder": "Ludwig Streloke, Marco Peyerl, Jörg Franke and Patrick Bründl",
+    "scope": "CC BY 4.0. Figure 1 unmodified from the source article. Journal and DOI credited, license link required. No code or repository media permission inferred.",
+    "size_bytes": 26534
+  },
+  "assets/media/kel-fg-original.jpg": {
+    "sha256": "70aed88ff3976222622723850bad4de3fa68f4b08403abeeee5b5f613f1e1e75",
+    "permission_evidence_url": "https://prtimes.jp/main/html/kiyaku",
+    "source_url": "https://prcdn.freetls.fastly.net/release_image/130270/37/130270-37-9517d4a1bf5724ff3202b6d397a1356d-600x337.jpg",
+    "release_url": "https://prtimes.jp/main/html/rd/p/000000037.000130270.html",
+    "credit": "KEL Corporation / PR TIMES",
+    "rights_holder": "KEL Corporation (press release issuer and rights warrantor)",
+    "scope": "Exact original image in noncommercial reporting with attribution. Honor takedown or corrections; no onward rights or unrelated KEL site assets.",
+    "dimensions_px": [
+      600,
+      337
+    ],
+    "size_bytes": 20938
+  },
+  "assets/media/rittal-wt-l-original.jpg": {
+    "sha256": "dc6eb2d7c1a1801a46ceb2066af599224e0d1420f0362330038b72176f764059",
+    "permission_evidence_url": "https://www.mynewsdesk.com/se/rittal/images/rittal-wireterminal-l-3488964",
+    "source_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/vzj1k6zseg3qruf660zrv2"
   }
 }

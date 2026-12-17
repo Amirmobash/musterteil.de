@@ -1,0 +1,241 @@
+{
+  "rittal-wire-terminal-wt-l5-l10-2026-04-20": {
+    "source_sha256": "b3696034364d720ea1e071db0c06f6969b163a8f5720231bcaefe4768e8c316c",
+    "versions": {
+      "zh-Hans": {
+        "title": "Wire Terminal WT L 在紧凑空间内实现导线自动加工",
+        "summary": "威图在 2026 年汉诺威工业博览会上展示 Wire Terminal WT L。制造商于 4 月 20 日发布详细新闻稿，3 月 17 日的展前报道已提及该紧凑机型系列。设备主要面向中小型电控柜制造商。",
+        "principle": "设备从 Eplan 项目数据中获取导线长度、截面积及标识信息，输送选定导线，定长切断并剥除绝缘层，然后压接带塑料护套的管形端头并标记导线。压接模块采用伺服驱动，导线进料系统使用 RFID 识别。",
+        "novelty": "L 系列基于体积较大的 WT C 平台，但最多可供给十二种不同导线，每台设备配置一个出料系统。六种型号由 L5 或 L10 与导线导轨、链式捆束或向 Wire Handling System 转送的方案组合而成。制造商标称占地面积约两平方米。",
+        "specifications": "对于包括压接在内的完整加工流程，WT L5 可加工 0.5–2.5 mm² 导线，设五个振动供料盘；WT L10 加工 0.5–6 mm² 导线，设十个供料盘。WT L5 B（4051.191）数据表给出的导线长度为 150 mm 至 10 m，节拍 11 s，约每小时 320 根，压缩空气压力 5.5–6 bar，电压 230 V，功率约 1 kW。数据表指定 5 类细绞铜导体以及符合 DIN 46228-4 的管形端头。 当前 WT L5 B 数据表还允许对 4–6 mm² 导线进行定长切断、剥线和标记。压接范围上限为 2.5 mm²。",
+        "advantages": "按订单准备导线可以减少接线工位的搬运操作。在 T 型方案中，独立的气动 Wire Handling System 可按顺序向最多四个工位输送导线。",
+        "limitations": "制造商提出导线加工速度最高提升至原来的十一倍，并以每年生产 150 台、每台含 500 根导线的电柜为例估算 2.5 年投资回收期。实际产量取决于订单组合、物料补充及停机情况。端头尺寸超出公差时，可能需要重新设计或调整供料盘和单件分离机构。",
+        "applications": "设备用于制备控制柜、配电柜和开关柜所需的不同长度、带标记和压接管形端头的导线。",
+        "assessment": "导入时应测试实际使用的零部件组合，检查剥线长度和导体损伤，检验压接几何形状及拉脱力，并将出线顺序和项目数据核对。投资收益评估应包括换型和停机时间。 低成本试验：在设备演示中加工20根代表性导线，记录操作耗时、长度偏差和标识偏差。",
+        "maturity": "已有产品数据表及制造商数据，尚未发现独立的产量测量结果。"
+      },
+      "ja": {
+        "title": "Wire Terminal WT Lで省スペースの電線自動加工",
+        "summary": "リタールはハノーバーメッセ2026でWire Terminal WT Lを発表した。メーカーの詳細な発表資料は4月20日付であり、3月17日の展示会事前記事でもこの小型機種が紹介されていた。主な対象は中小規模の制御盤メーカーである。",
+        "principle": "装置はEplanのプロジェクトデータから電線の長さ、断面積、識別情報を取得する。選択した電線を送り出し、定尺切断、被覆剥離、樹脂カラー付き棒端子の圧着、マーキングを行う。圧着モジュールはサーボ駆動を採用し、電線供給部はRFID識別を利用する。",
+        "novelty": "小型のLシリーズは上位のWT Cを基盤とするが、供給できる電線は最大12種類で、各装置の排出方式は一つである。L5またはL10にレール収納、チェーン状の束、Wire Handling Systemへの受け渡しの方式を組み合わせた6機種が提供される。メーカーによる設置面積は約2平方メートルである。",
+        "specifications": "圧着まで含む全工程については、WT L5は断面積0.5～2.5 mm²に対応し振動式ボウルフィーダー5基、WT L10は0.5～6 mm²に対応し10基を備える。WT L5 B（4051.191）のデータシートでは電線長150 mm～10 m、サイクル11秒で1時間当たり約320本、圧縮空気5.5～6 bar、230 V、約1 kWを示す。クラス5の細より銅線とDIN 46228-4準拠の棒端子が指定されている。 現行のWT L5 Bデータシートでは4～6 mm²の電線の定尺切断、被覆剥離、マーキングにも対応する。圧着範囲の上限は2.5 mm²である。",
+        "advantages": "注文単位で電線を準備することで配線工程での取り回しを減らせる。T仕様では独立した空気圧式Wire Handling Systemが電線を順番どおり最大4か所の作業台に供給できる。",
+        "limitations": "メーカーが公表する最大11倍の加工速度と、年間150面の盤に各500本を使用する場合の2.5年の投資回収期間は試算例である。実際の生産量は品種構成、材料補給、停止時間に左右される。端子寸法が公差範囲外の場合、ボウルフィーダーや個別分離機構の新設・調整が必要となることがある。",
+        "applications": "制御盤、配電盤、開閉装置用に、長短さまざまな長さの識別済み端子付き電線を準備する。",
+        "assessment": "導入時は実際の部品構成で試験し、剥離長と導体損傷、圧着形状と引抜力を確認し、出線順序をプロジェクトデータと照合する。採算評価には段取り替えと停止時間も含めるべきである。 低コスト実験：機械の実演で代表的な20本の電線を加工し、作業時間、長さ、マーキングの偏差を記録する。",
+        "maturity": "データシートとメーカー公表値のある製品群で、独立した生産量測定結果は確認できなかった。"
+      },
+      "ko": {
+        "title": "Wire Terminal WT L, 작은 설치 공간에서 전선 준비를 자동화하다",
+        "summary": "리탈은 2026년 하노버 산업박람회에서 Wire Terminal WT L을 소개했다. 제조사의 상세 발표는 4월 20일자이며 3월 17일자 전시회 사전 기사에서도 이 소형 제품군을 이미 언급했다. 주된 대상은 중소 규모 제어반 제조업체다.",
+        "principle": "장비는 Eplan 프로젝트 데이터에서 전선 길이, 단면적과 식별 정보를 받는다. 선택한 전선을 공급하고 정해진 길이로 절단하며 피복을 벗긴 뒤 플라스틱 칼라가 있는 페룰을 압착하고 전선에 표시한다. 압착 모듈은 서보 구동 방식이며 전선 공급부는 RFID 식별을 이용한다.",
+        "novelty": "L 시리즈는 더 큰 WT C 플랫폼을 기반으로 하되 최대 12종의 전선을 공급하고 장비 한 대당 하나의 배출 시스템을 갖는다. L5 또는 L10에 전선 레일, 체인 묶음 또는 Wire Handling System으로의 전달 방식이 조합되어 총 여섯 가지 모델이 구성된다. 제조사에 따르면 설치 면적은 약 2 m²이다.",
+        "specifications": "압착을 포함한 전체 가공 공정의 경우 WT L5는 0.5–2.5 mm² 전선을 처리하며 진동식 공급 보울 5개를 갖추고, WT L10은 0.5–6 mm²에 공급 보울 10개를 사용한다. WT L5 B(4051.191) 데이터시트에는 전선 길이 150 mm~10 m, 사이클 11초, 시간당 약 320개, 압축 공기 5.5–6 bar, 전압 230 V 및 약 1 kW가 명시되어 있다. 5등급 세선 연선 구리 도체와 DIN 46228-4 규격 페룰이 지정되어 있다. 현행 WT L5 B 데이터시트에는 4–6 mm² 전선의 정해진 길이 절단, 피복 제거 및 마킹도 허용된다. 압착 범위의 최대값은 2.5 mm²다.",
+        "advantages": "주문별 준비는 배선 작업대에서의 취급을 줄인다. T 모델과 함께 별도의 공압식 Wire Handling System을 사용하면 전선을 순서대로 최대 네 작업대에 전달할 수 있다.",
+        "limitations": "최대 11배의 전선 준비 속도와 전선 500개씩 사용하는 제어반을 연간 150대 생산할 경우 2.5년의 투자 회수 기간이라는 제조사의 수치는 계산 예시다. 실제 처리량은 주문 구성, 자재 보충, 장비 정지에 따라 달라진다. 페룰이 치수 공차를 벗어나면 새 공급 보울 또는 개조된 보울과 개별 분리 장치가 필요할 수 있다.",
+        "applications": "제어반, 배전반 및 개폐장치에 필요한 길고 짧은 전선에 표시와 페룰 압착을 수행한다.",
+        "assessment": "도입할 때 실제 부품 조합으로 시험하고 피복 제거 길이와 도체 손상 여부, 압착 형상과 인발력을 확인하며 전선 배출 순서를 프로젝트 데이터와 비교해야 한다. 경제성 평가에는 품종 변경과 정지 시간도 포함해야 한다. 저비용 실험: 장비 시연에서 대표 전선 20개를 가공하고 작업 시간을 측정하며 길이와 표시의 편차를 기록한다.",
+        "maturity": "데이터시트와 제조사 수치가 있는 제품군이다. 독립적인 처리량 측정 자료는 확인되지 않았다."
+      },
+      "fr": {
+        "title": "Wire Terminal WT L automatise la préparation des fils dans un espace réduit",
+        "summary": "Rittal a présenté le Wire Terminal WT L au salon de Hanovre 2026. Son communiqué détaillé date du 20 avril et une présentation préalable du 17 mars mentionnait déjà cette série compacte. La machine vise principalement les petits et moyens constructeurs d’armoires électriques.",
+        "principle": "À partir des données du projet Eplan, la machine récupère la longueur, la section et le repérage du fil. Elle alimente le fil choisi, le coupe, le dénude, sertit les embouts à collerette plastique et le marque. Le module de sertissage est entraîné par servomoteur et l’alimentation du fil utilise l’identification RFID.",
+        "novelty": "La série L repose sur la plateforme du WT C, plus grand, mais alimente jusqu’à douze fils différents et dispose d’un seul système de sortie par machine. Six variantes combinent L5 ou L10 avec des rails, des faisceaux en chaîne ou le transfert au Wire Handling System. Selon le fabricant, l’emprise au sol est d’environ deux mètres carrés.",
+        "specifications": "Pour la confection complète, sertissage compris, le WT L5 traite 0,5–2,5 mm² avec cinq bols vibrants ; le WT L10 traite 0,5–6 mm² avec dix bols. Pour le WT L5 B (4051.191), la fiche indique des longueurs de 150 mm à 10 m, environ 320 fils par heure pour un cycle de 11 s, 5,5–6 bar d’air comprimé, 230 V et environ 1 kW. Elle précise l’emploi de conducteurs souples en cuivre de classe 5 et d’embouts DIN 46228-4. La fiche actuelle du WT L5 B prévoit également la coupe à longueur, le dénudage et le marquage pour 4–6 mm². La plage de sertissage s’arrête à 2,5 mm².",
+        "advantages": "La préparation par commande réduit les manipulations aux postes de câblage. Dans la variante T, le Wire Handling System pneumatique séparé peut distribuer les fils dans l’ordre à quatre postes au maximum.",
+        "limitations": "Le gain annoncé, jusqu’à onze fois plus rapide, et le retour sur investissement de 2,5 ans pour 150 armoires annuelles de 500 fils chacune constituent un exemple de calcul du fabricant. Le débit réel dépend de la diversité des commandes, du réapprovisionnement et des arrêts. Des embouts hors tolérances peuvent nécessiter un bol et un dispositif de séparation nouveaux ou adaptés.",
+        "applications": "La machine prépare les fils longs et courts, repérés et munis d’embouts, pour les armoires de commande, de distribution et de commutation.",
+        "assessment": "Lors de l’intégration, tester la diversité réelle des composants, contrôler la longueur de dénudage et l’endommagement des conducteurs, inspecter la géométrie du sertissage et l’effort d’arrachement, puis vérifier l’ordre des fils par rapport au projet. Inclure les changements de série et les arrêts dans le calcul économique. Essai à faible coût lors d’une démonstration : préparer 20 fils représentatifs, chronométrer l’opération et relever les écarts de longueur et de marquage.",
+        "maturity": "Gamme documentée par des fiches et des indications du fabricant. Aucune mesure indépendante du débit n’a été trouvée."
+      },
+      "it": {
+        "title": "Wire Terminal WT L automatizza la preparazione dei fili in poco spazio",
+        "summary": "Rittal ha presentato Wire Terminal WT L alla Hannover Messe 2026. Il comunicato dettagliato del produttore è datato 20 aprile; un’anteprima della fiera del 17 marzo aveva già citato la serie compatta. La macchina è destinata principalmente ai piccoli e medi costruttori di quadri elettrici.",
+        "principle": "Partendo dai dati di progetto Eplan, la macchina acquisisce lunghezza, sezione e identificazione del filo. Alimenta il filo selezionato, lo taglia a misura, ne spela l’isolante, crimpa i puntalini con collare in plastica e lo marca. Il modulo di crimpatura è servoazionato e l’alimentazione dei fili usa l’identificazione RFID.",
+        "novelty": "La serie L deriva dalla piattaforma WT C, di maggiori dimensioni, ma alimenta fino a dodici fili diversi e ha un unico sistema di uscita per macchina. Sei varianti combinano L5 o L10 con guide, fasci a catena o trasferimento al Wire Handling System. Secondo il produttore, l’ingombro a pavimento è di circa due metri quadrati.",
+        "specifications": "Per la lavorazione completa, crimpatura compresa, WT L5 lavora sezioni di 0,5–2,5 mm² con cinque alimentatori vibranti; WT L10 lavora 0,5–6 mm² con dieci. Per WT L5 B (4051.191), la scheda indica lunghezze da 150 mm a 10 m, circa 320 fili all’ora con ciclo di 11 s, aria compressa a 5,5–6 bar, 230 V e circa 1 kW. Specifica conduttori flessibili in rame di classe 5 e puntalini conformi alla DIN 46228-4. La scheda attuale del WT L5 B consente anche il taglio a misura, la spelatura e la marcatura per 4–6 mm². Il campo di crimpatura termina a 2,5 mm².",
+        "advantages": "La preparazione per commessa riduce la movimentazione ai posti di cablaggio. Nella variante T il Wire Handling System pneumatico separato può fornire i fili in sequenza a un massimo di quattro postazioni.",
+        "limitations": "L’affermazione del produttore di una preparazione fino a undici volte più rapida e di un ammortamento in 2,5 anni per 150 quadri all’anno da 500 fili ciascuno è un esempio di calcolo. La produttività reale dipende dalle commesse, dai rifornimenti e dai fermi. Puntalini fuori tolleranza possono richiedere un alimentatore e un sistema di separazione nuovi o adattati.",
+        "applications": "La macchina prepara fili lunghi e corti, marcati e dotati di puntalini, per quadri di comando, distribuzione e commutazione.",
+        "assessment": "In fase d’integrazione provare il mix reale di componenti, controllare lunghezza di spelatura ed eventuali danni al conduttore, verificare geometria della crimpatura e forza di estrazione, quindi confrontare la sequenza dei fili con il progetto. Includere tempi di cambio produzione e fermi nel calcolo economico. Prova a basso costo durante una dimostrazione: preparare 20 fili rappresentativi, cronometrare l’operazione e registrare gli scostamenti di lunghezza e marcatura.",
+        "maturity": "Famiglia documentata con schede tecniche e dati del produttore. Non è stata trovata una misura indipendente della produttività."
+      },
+      "es": {
+        "title": "Wire Terminal WT L automatiza la preparación de hilos en poco espacio",
+        "summary": "Rittal presentó el Wire Terminal WT L en la feria de Hannover 2026. Su comunicado detallado está fechado el 20 de abril y una presentación previa del 17 de marzo ya mencionaba la serie compacta. Se dirige principalmente a pequeñas y medianas empresas fabricantes de armarios eléctricos.",
+        "principle": "A partir de los datos del proyecto Eplan, la máquina toma la longitud, sección e identificación del hilo. Alimenta el hilo seleccionado, lo corta a medida, pela el aislamiento, crimpa punteras con collar de plástico y lo marca. El módulo de crimpado funciona con servomotor y la alimentación del hilo usa identificación RFID.",
+        "novelty": "La serie L deriva de la plataforma del WT C, de mayor tamaño, pero admite hasta doce hilos diferentes y dispone de un sistema de salida por máquina. Seis variantes combinan L5 o L10 con carriles, haces encadenados o transferencia al Wire Handling System. El fabricante indica unos dos metros cuadrados de superficie ocupada.",
+        "specifications": "Para el procesamiento completo, incluido el crimpado, WT L5 procesa 0,5–2,5 mm² con cinco alimentadores vibratorios y WT L10 procesa 0,5–6 mm² con diez. Para WT L5 B (4051.191), la ficha indica longitudes de 150 mm a 10 m, aproximadamente 320 hilos por hora con un ciclo de 11 s, aire comprimido de 5,5–6 bar, 230 V y unos 1 kW. Especifica conductores flexibles de cobre de clase 5 y punteras según DIN 46228-4. La ficha actual del WT L5 B también permite cortar a medida, pelar y marcar hilos de 4–6 mm². El rango de crimpado termina en 2,5 mm².",
+        "advantages": "La preparación por pedido reduce la manipulación en las estaciones de cableado. En la variante T, el Wire Handling System neumático independiente puede suministrar los hilos secuencialmente a un máximo de cuatro puestos.",
+        "limitations": "La afirmación del fabricante de una preparación hasta once veces más rápida y una amortización de 2,5 años para una producción anual de 150 armarios con 500 hilos cada uno es un ejemplo de cálculo. La producción real depende de la mezcla de pedidos, la reposición y las paradas. Las punteras fuera de tolerancia pueden exigir un alimentador y separador nuevos o adaptados.",
+        "applications": "La máquina prepara hilos largos y cortos, marcados y con punteras, para armarios de control, distribución y aparellaje.",
+        "assessment": "Durante la integración, probar la mezcla real de componentes, controlar longitud de pelado y daños al conductor, comprobar geometría de crimpado y fuerza de extracción y contrastar la secuencia de hilos con los datos del proyecto. Incluir tiempos de cambio y paradas en el cálculo económico. Ensayo de bajo coste durante una demostración: preparar 20 cables representativos, cronometrar el proceso y registrar las desviaciones de longitud y marcado.",
+        "maturity": "Familia documentada con fichas técnicas y cifras del fabricante. No se encontró una medición independiente de la capacidad."
+      },
+      "ru": {
+        "title": "Wire Terminal WT L автоматизирует подготовку проводов на компактной площади",
+        "summary": "Компания Rittal представила Wire Terminal WT L на выставке Hannover Messe 2026. Подробное сообщение производителя датировано 20 апреля; в предварительном обзоре выставки от 17 марта эта компактная серия уже упоминалась. Установка ориентирована прежде всего на малых и средних изготовителей электрических шкафов.",
+        "principle": "Из проектных данных Eplan машина получает длину, сечение и маркировку провода. Она подает выбранный провод, отрезает его, снимает изоляцию, обжимает втулочный наконечник с пластиковым воротником и наносит маркировку. Модуль обжима оснащен сервоприводом, а система подачи использует RFID-идентификацию.",
+        "novelty": "Серия L создана на платформе более крупного WT C, но позволяет подавать до двенадцати разных проводов и имеет одну выходную систему на машину. Шесть вариантов сочетаний L5 или L10 предусматривают выход на направляющие, в цепные связки или передачу в Wire Handling System. Производитель указывает занимаемую площадь около двух квадратных метров.",
+        "specifications": "Для полного цикла подготовки с обжимом WT L5 обрабатывает 0,5–2,5 мм² с пятью вибробункерами, WT L10 — 0,5–6 мм² с десятью. В паспорте WT L5 B (4051.191) указаны длина провода от 150 мм до 10 м, около 320 проводов в час при цикле 11 с, сжатый воздух 5,5–6 бар, 230 В и около 1 кВт. Применяются гибкие медные проводники класса 5 и втулочные наконечники по DIN 46228-4. В актуальном паспорте WT L5 B для проводов 4–6 мм² дополнительно предусмотрены резка, снятие изоляции и маркировка. Диапазон обжима заканчивается на 2,5 мм².",
+        "advantages": "Подготовка по заказу сокращает перемещения на участке монтажа. В модификации T отдельная пневматическая система Wire Handling System может выдавать провода в заданной последовательности максимум на четыре рабочих места.",
+        "limitations": "Заявленные производителем ускорение подготовки до одиннадцати раз и срок окупаемости 2,5 года при годовом выпуске 150 шкафов по 500 проводов являются расчетным примером. Реальная производительность зависит от состава заказов, пополнения материалов и простоев. Наконечники за пределами допусков могут потребовать нового или адаптированного вибробункера и механизма поштучной подачи.",
+        "applications": "Установка подготавливает короткие и длинные маркированные провода с наконечниками для шкафов управления, распределения и коммутационной аппаратуры.",
+        "assessment": "При внедрении следует испытать фактический ассортимент компонентов, проверить длину снятия изоляции и повреждение жил, геометрию обжима и усилие вырыва, а также соответствие последовательности проводов проектным данным. В экономический расчет необходимо включить переналадки и простои. Недорогой эксперимент на демонстрации машины: обработать 20 типичных проводов, измерить время операции и зарегистрировать отклонения длины и маркировки.",
+        "maturity": "Семейство продукции с документацией и показателями производителя. Независимые измерения производительности не найдены."
+      },
+      "pt": {
+        "title": "Wire Terminal WT L automatiza a preparação de fios num espaço compacto",
+        "summary": "A Rittal apresentou o Wire Terminal WT L na Hannover Messe 2026. O comunicado detalhado do fabricante é de 20 de abril e uma antevisão da feira de 17 de março já mencionava esta série compacta. A máquina destina-se sobretudo a pequenos e médios fabricantes de quadros elétricos.",
+        "principle": "A partir dos dados de projeto Eplan, a máquina obtém o comprimento, a secção e a identificação do fio. Alimenta o fio selecionado, corta-o à medida, descasca o isolamento, crava terminais tubulares com colar plástico e marca os fios. O módulo de cravação utiliza servomotor e a alimentação dos fios usa identificação RFID.",
+        "novelty": "A série L deriva da plataforma WT C, de maior dimensão, mas alimenta até doze fios diferentes e possui um único sistema de saída por máquina. Seis variantes combinam L5 ou L10 com calhas, feixes em cadeia ou transferência para o Wire Handling System. O fabricante indica uma ocupação de cerca de dois metros quadrados.",
+        "specifications": "Para o processamento completo, incluindo cravação, O WT L5 processa 0,5–2,5 mm² com cinco alimentadores vibratórios e o WT L10 processa 0,5–6 mm² com dez. Para o WT L5 B (4051.191), a ficha indica comprimentos de 150 mm a 10 m, cerca de 320 fios por hora com ciclo de 11 s, ar comprimido a 5,5–6 bar, 230 V e cerca de 1 kW. Especifica condutores flexíveis de cobre de classe 5 e terminais tubulares segundo DIN 46228-4. A ficha atual do WT L5 B permite também cortar à medida, descarnar e marcar fios de 4–6 mm². A gama de cravação termina em 2,5 mm².",
+        "advantages": "A preparação por encomenda reduz o manuseamento nos postos de cablagem. Na variante T, o Wire Handling System pneumático separado pode distribuir os fios em sequência por até quatro postos de trabalho.",
+        "limitations": "A afirmação do fabricante de uma preparação até onze vezes mais rápida e um retorno em 2,5 anos para a produção anual de 150 quadros com 500 fios cada é um exemplo de cálculo. O rendimento real depende da combinação de encomendas, reabastecimento e paragens. Terminais fora das tolerâncias podem exigir um alimentador e um mecanismo de separação novos ou adaptados.",
+        "applications": "A máquina prepara fios longos e curtos, identificados e munidos de terminais tubulares, para quadros de comando, distribuição e aparelhagem.",
+        "assessment": "Durante a integração, testar a combinação real de componentes, verificar o comprimento descarnado e danos no condutor, inspecionar a geometria da cravação e força de extração e confrontar a sequência de fios com o projeto. Incluir tempos de mudança e paragem na análise económica. Ensaio de baixo custo durante uma demonstração: preparar 20 fios representativos, cronometrar a operação e registar desvios de comprimento e marcação.",
+        "maturity": "Família documentada com fichas técnicas e dados do fabricante. Não foi encontrada uma medição independente da capacidade."
+      },
+      "tr": {
+        "title": "Wire Terminal WT L dar alanda otomatik tel hazırlama sağlıyor",
+        "summary": "Rittal, Wire Terminal WT L'yi Hannover Messe 2026'da tanıttı. Ayrıntılı üretici duyurusu 20 Nisan tarihli; 17 Mart tarihli fuar ön haberinde kompakt makine serisine zaten yer verilmişti. Makine esas olarak küçük ve orta ölçekli pano üreticileri için tasarlanmıştır.",
+        "principle": "Makine, Eplan proje verilerinden tel uzunluğunu, kesitini ve tanımlamasını alır. Seçilen teli besler, boyuna keser, izolasyonu sıyırır, plastik yakalı yüksükleri sıkar ve teli işaretler. Krimp modülü servo tahriklidir, tel beslemesinde RFID ile tanımlama kullanılır.",
+        "novelty": "L serisi daha büyük WT C platformuna dayanır, ancak en fazla on iki farklı teli besler ve makine başına tek çıkış sistemi vardır. Altı varyant, L5 veya L10'u tel rayları, zincir demetleri ya da Wire Handling System'e aktarma ile birleştirir. Üretici yaklaşık iki metrekarelik yer ihtiyacı bildirir.",
+        "specifications": "Krimp dahil tam işlem için WT L5, beş titreşimli besleme haznesiyle 0,5–2,5 mm²; WT L10, on hazneyle 0,5–6 mm² kesitleri işler. WT L5 B (4051.191) veri sayfasında 150 mm ila 10 m uzunluk, 11 s çevrimle saatte yaklaşık 320 tel, 5,5–6 bar basınçlı hava, 230 V ve yaklaşık 1 kW belirtilir. Sınıf 5 ince telli bakır iletkenler ve DIN 46228-4'e uygun yüksükler öngörülür. Güncel WT L5 B veri sayfasında 4–6 mm² tellerin boyuna kesilmesi, soyulması ve işaretlenmesi de öngörülür. Krimp aralığı 2,5 mm²'de sona erer.",
+        "advantages": "Siparişe göre hazırlık, kablolama tezgâhlarındaki elleçlemeyi azaltır. T varyantıyla ayrı pnömatik Wire Handling System, telleri sırayla en fazla dört iş istasyonuna iletebilir.",
+        "limitations": "Üreticinin on bir kata kadar hızlı hazırlama ve yılda her biri 500 telli 150 pano için 2,5 yıllık geri ödeme süresi iddiası bir hesap örneğidir. Gerçek verim sipariş çeşitliliğine, malzeme ikmaline ve duruşlara bağlıdır. Tolerans dışındaki yüksükler için yeni veya uyarlanmış besleme haznesi ve tekilleştirme mekanizması gerekebilir.",
+        "applications": "Makine, kumanda, dağıtım ve şalt panoları için kısa veya uzun, işaretli ve uç yüksüklü teller hazırlar.",
+        "assessment": "Devreye alırken gerçek parça çeşitleriyle deneme yapılmalı, soyma uzunluğu ve iletken hasarı kontrol edilmeli, krimp geometrisi ve çekme kuvveti ölçülmeli, tel çıkış sırası proje verileriyle karşılaştırılmalıdır. Değişim ve duruş süreleri ekonomik değerlendirmeye dahil edilmelidir. Makine gösteriminde düşük maliyetli deney: temsilî 20 teli hazırlatın, işlem süresini ölçün ve uzunluk ile işaretleme sapmalarını kaydedin.",
+        "maturity": "Veri sayfaları ve üretici bilgileriyle belgelenmiş ürün ailesi. Bağımsız kapasite ölçümü bulunmadı."
+      },
+      "fa": {
+        "title": "Wire Terminal WT L · آماده‌سازی خودکار سیم در فضای محدود",
+        "summary": "شرکت Rittal دستگاه Wire Terminal WT L را در نمایشگاه هانوفر ۲۰۲۶ معرفی کرد. اطلاعیهٔ مفصل سازنده مورخ ۲۰ آوریل است و پیش‌خبر نمایشگاه در ۱۷ مارس نیز از این سری کوچک نام برده بود. دستگاه برای سازندگان کوچک و متوسط تابلوهای برق طراحی شده است.",
+        "principle": "ماشین طول، سطح مقطع و شناسهٔ سیم را از داده‌های پروژه در Eplan می‌گیرد. سپس سیم انتخابی را تغذیه می‌کند، به اندازه می‌برد، عایق آن را جدا می‌کند، سرسیم لوله‌ای با یقهٔ پلاستیکی را پرس می‌کند و سیم را نشانه‌گذاری می‌کند. ماژول پرس با موتور سروو کار می‌کند و سامانهٔ تغذیه از شناسایی RFID بهره می‌برد.",
+        "novelty": "سری L بر پایهٔ مدل بزرگ‌تر WT C ساخته شده است، اما تا دوازده نوع سیم را تغذیه می‌کند و هر دستگاه تنها یک سامانهٔ خروجی دارد. شش گونه از ترکیب L5 یا L10 با خروجی ریل سیم، بستهٔ زنجیره‌ای یا انتقال به Wire Handling System تشکیل می‌شوند. فضای نصب اعلام‌شده حدود دو متر مربع است.",
+        "specifications": "برای آماده‌سازی کامل شامل پرس سرسیم، WT L5 سیم با مقطع ۰٫۵ تا ۲٫۵ میلی‌متر مربع را با پنج فیدر ارتعاشی و WT L10 مقطع ۰٫۵ تا ۶ را با ده فیدر آماده می‌کند. برگهٔ فنی WT L5 B (4051.191) طول ۱۵۰ میلی‌متر تا ۱۰ متر، حدود ۳۲۰ سیم در ساعت، سیکل ۱۱ ثانیه، هوای فشرده ۵٫۵ تا ۶ بار، ۲۳۰ ولت و حدود ۱ کیلووات را ذکر می‌کند. هادی مسی افشان کلاس ۵ و سرسیم مطابق DIN 46228-4 مشخص شده‌اند. برگهٔ فنی فعلی WT L5 B برش به اندازه، عایق‌برداری و نشانه‌گذاری سیم‌های ۴ تا ۶ میلی‌متر مربع را نیز مجاز می‌داند. محدودهٔ پرس سرسیم تا ۲٫۵ میلی‌متر مربع است.",
+        "advantages": "آماده‌سازی به تفکیک سفارش، جابجایی مواد در محل سیم‌کشی را کاهش می‌دهد. در گونهٔ T سامانهٔ پنوماتیک جداگانهٔ Wire Handling System سیم‌ها را به ترتیب به حداکثر چهار ایستگاه می‌رساند.",
+        "limitations": "ادعای شرکت دربارهٔ آماده‌سازی تا یازده برابر سریع‌تر و بازگشت سرمایهٔ ۲٫۵ ساله برای تولید سالانهٔ ۱۵۰ تابلو با ۵۰۰ سیم در هر تابلو یک مثال محاسباتی است. ظرفیت واقعی به ترکیب سفارش‌ها، پرکردن فیدرها و توقف‌ها بستگی دارد. سرسیم‌های خارج از حدود تلرانس ممکن است به فیدر و سازوکار جداسازی جدید یا اصلاح‌شده نیاز داشته باشند.",
+        "applications": "دستگاه سیم‌های کوتاه و بلند، علامت‌گذاری‌شده و مجهز به سرسیم را برای تابلوهای کنترل، توزیع و کلیدزنی آماده می‌کند.",
+        "assessment": "هنگام راه‌اندازی باید ترکیب واقعی قطعات آزموده شود، طول عایق‌برداری و آسیب هادی کنترل شود، هندسهٔ پرس و نیروی کشش ارزیابی شود و ترتیب سیم‌ها با داده‌های پروژه تطبیق داده شود. زمان تعویض و توقف در ارزیابی اقتصادی منظور شود. آزمایش کم‌هزینه هنگام نمایش دستگاه: ۲۰ سیم نماینده را آماده کنید، زمان عملیات و انحراف‌های طول و علامت‌گذاری را ثبت کنید.",
+        "maturity": "خانوادهٔ محصول با برگهٔ فنی و ارقام سازنده مستند شده است؛ اندازه‌گیری مستقل ظرفیت یافت نشد."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "制造商 4 月 20 日详细新闻稿",
+        "英文制造商新闻稿",
+        "WT L5 B 数据表，4051.191",
+        "六种型号目录",
+        "3 月 17 日展前报道",
+        "原始新闻配图及媒体使用许可"
+      ],
+      "ja": [
+        "4月20日付メーカー詳細発表",
+        "メーカー英文発表",
+        "WT L5 B（4051.191）データシート",
+        "6機種の製品カタログ",
+        "3月17日付展示会事前記事",
+        "メーカー報道用原画像と利用許諾"
+      ],
+      "ko": [
+        "4월 20일자 제조사 상세 발표",
+        "영문 제조사 발표",
+        "WT L5 B 데이터시트, 4051.191",
+        "여섯 모델 제품 카탈로그",
+        "3월 17일자 전시회 사전 기사",
+        "제조사 원본 보도 이미지 및 미디어 사용 허가"
+      ],
+      "fr": [
+        "Communiqué détaillé du fabricant du 20 avril",
+        "Communiqué du fabricant en anglais",
+        "Fiche WT L5 B, 4051.191",
+        "Catalogue des six variantes",
+        "Présentation préalable du salon du 17 mars",
+        "Image de presse originale et licence d’utilisation médiatique"
+      ],
+      "it": [
+        "Comunicato dettagliato del produttore del 20 aprile",
+        "Comunicato del produttore in inglese",
+        "Scheda WT L5 B, 4051.191",
+        "Catalogo delle sei varianti",
+        "Anteprima fieristica del 17 marzo",
+        "Immagine stampa originale e licenza per uso mediatico"
+      ],
+      "es": [
+        "Comunicado detallado del fabricante del 20 de abril",
+        "Comunicado del fabricante en inglés",
+        "Ficha WT L5 B, 4051.191",
+        "Catálogo de las seis variantes",
+        "Presentación previa de la feria del 17 de marzo",
+        "Imagen de prensa original y licencia de uso mediático"
+      ],
+      "ru": [
+        "Подробное сообщение производителя от 20 апреля",
+        "Англоязычное сообщение производителя",
+        "Паспорт WT L5 B, 4051.191",
+        "Каталог шести вариантов",
+        "Предварительный обзор выставки от 17 марта",
+        "Оригинальное пресс-изображение и лицензия для СМИ"
+      ],
+      "pt": [
+        "Comunicado detalhado do fabricante de 20 de abril",
+        "Comunicado do fabricante em inglês",
+        "Ficha WT L5 B, 4051.191",
+        "Catálogo das seis variantes",
+        "Antevisão da feira de 17 de março",
+        "Imagem original de imprensa e licença para utilização mediática"
+      ],
+      "tr": [
+        "20 Nisan tarihli ayrıntılı üretici duyurusu",
+        "İngilizce üretici duyurusu",
+        "WT L5 B veri sayfası, 4051.191",
+        "Altı varyant kataloğu",
+        "17 Mart tarihli fuar ön haberi",
+        "Orijinal basın görseli ve medya kullanım izni"
+      ],
+      "fa": [
+        "اطلاعیهٔ مفصل سازنده در ۲۰ آوریل",
+        "اطلاعیهٔ انگلیسی سازنده",
+        "برگهٔ فنی WT L5 B، 4051.191",
+        "کاتالوگ شش گونه",
+        "پیش‌خبر نمایشگاه در ۱۷ مارس",
+        "تصویر مطبوعاتی اصلی و مجوز رسانه‌ای"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "威图 Rittal GmbH & Co. KG 提供的 Wire Terminal WT L 原始产品配图。"
+      ],
+      "ja": [
+        "Rittal GmbH & Co. KG提供のWire Terminal WT Lのオリジナルメーカー画像。"
+      ],
+      "ko": [
+        "Rittal GmbH & Co. KG 제공 Wire Terminal WT L 원본 제조사 이미지."
+      ],
+      "fr": [
+        "Image originale du Wire Terminal WT L fournie par Rittal GmbH & Co. KG."
+      ],
+      "it": [
+        "Immagine originale del produttore Wire Terminal WT L, Rittal GmbH & Co. KG."
+      ],
+      "es": [
+        "Imagen original del fabricante del Wire Terminal WT L, Rittal GmbH & Co. KG."
+      ],
+      "ru": [
+        "Оригинальное изображение Wire Terminal WT L от производителя Rittal GmbH & Co. KG."
+      ],
+      "pt": [
+        "Imagem original do fabricante do Wire Terminal WT L, Rittal GmbH & Co. KG."
+      ],
+      "tr": [
+        "Rittal GmbH & Co. KG'nin orijinal Wire Terminal WT L üretici görseli."
+      ],
+      "fa": [
+        "تصویر اصلی سازنده از Wire Terminal WT L، شرکت Rittal GmbH & Co. KG."
+      ]
+    }
+  }
+}
