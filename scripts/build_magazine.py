@@ -68,7 +68,7 @@ COUNTRIES = {
     "MY": ("Malaysia", "Malaysia"), "NL": ("Niederlande", "Netherlands"),
     "NO": ("Norwegen", "Norway"), "PL": ("Polen", "Poland"), "RO": ("Rumänien", "Romania"),
     "SE": ("Schweden", "Sweden"), "SG": ("Singapur", "Singapore"),
-    "TW": ("Taiwan", "Taiwan"), "US": ("USA", "United States"),
+    "TR": ("Türkei", "Türkiye"), "TW": ("Taiwan", "Taiwan"), "US": ("USA", "United States"),
     "ZZ": ("Nicht bestätigt", "Unconfirmed"),
 }
 NAV = {
