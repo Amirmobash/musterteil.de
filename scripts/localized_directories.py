@@ -23,6 +23,12 @@ def organization_name(name):
     return ORGANIZATION_ALIASES.get(name, name)
 
 
+def archive_periods(article):
+    original = (article.get("original_event_date") or article.get("original_source_publication_date")) if article.get("historical_archive") else None
+    source = original or article.get("source_date")
+    return (source[:4], source[:7]) if source else ("undated", None)
+
+
 def read_directory_locales(root):
     data = json.loads((root / "research/directory_locales.json").read_text(encoding="utf-8"))
     if set(data) != set(LOCALES):
@@ -193,8 +199,10 @@ def article_groups(articles, organization_slug, release):
         groups["manufacturers"][registry_key].append(article)
         groups["countries"][country].append(article)
         groups["topics"][category].append(article)
-        source_date = article.get("source_date")
-        groups["archive"][source_date[:4] if source_date else "undated"].append(article)
+        year, month = archive_periods(article)
+        groups["archive"][year].append(article)
+        if month:
+            groups["archive"][f"{year}/{month}"].append(article)
         issue = article.get("published_at" if release else "discovered_at")
         if issue:
             groups["daily"][issue].append(article)
@@ -224,7 +232,8 @@ def generate_localized_directories(root, destination, articles, *, release, taxo
             "manufacturers": organizations,
             "countries": {country: country_label(directory, country.upper()) for country in groups["countries"]},
             "topics": directory["topics"],
-            "archive": {year: (labels["undated"] if year == "undated" else year) for year in groups["archive"]},
+            "archive": {period: (labels["undated"] if period == "undated" else period.rsplit("/", 1)[-1])
+                        for period in groups["archive"]},
             "daily": {day: day for day in groups["daily"]},
         }
         for section in SECTIONS:
@@ -236,7 +245,8 @@ def generate_localized_directories(root, destination, articles, *, release, taxo
             entries = [(names[key], f"{section}/{key}", len(groups[section][key])) for key in keys]
             body = list_directory(code, entries)
             if section == "archive":
-                body = f'<p class="directory-intro">{escape(labels["archive_basis"])}</p>' + body
+                years = [entry for entry in entries if entry[1].count("/") == 1]
+                body = f'<p class="directory-intro">{escape(labels["archive_basis"])}</p>' + list_directory(code, years)
             if section == "daily" and keys:
                 newest = keys[0]
                 date_kind = labels["edition_date"] if release else labels["preview_date"]
@@ -251,6 +261,10 @@ def generate_localized_directories(root, destination, articles, *, release, taxo
             for key, (title, segment, _) in zip(keys, entries, strict=True):
                 records = groups[section][key]
                 intro = current_counts(labels, records)
+                if section == "archive" and "/" not in key:
+                    months = [entry for entry in entries if entry[1].startswith(segment + "/")]
+                    if months:
+                        intro += list_directory(code, months)
                 if section == "manufacturers":
                     models = dict.fromkeys(record["model"] for record in records if record.get("model"))
                     if models:

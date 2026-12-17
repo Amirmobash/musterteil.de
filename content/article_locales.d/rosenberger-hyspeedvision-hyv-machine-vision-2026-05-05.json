@@ -1,6 +1,6 @@
 {
   "rosenberger-hyspeedvision-hyv-machine-vision-2026-05-05": {
-    "source_sha256": "2d48d1e5fa83a86a9a6f27accea96f47cb3c3e066f2d335f016634a2aca18843",
+    "source_sha256": "bf88c33ac93b542855a89bdaaa0eb0052197aa425c8568ea6ddb788ec9f9f816",
     "versions": {
       "zh-Hans": {
         "title": "Rosenberger HYV 通过 M12 接口传输相机数据和电力",

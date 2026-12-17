@@ -214,3 +214,12 @@ footer{background:#fafafa;border-top:2px solid var(--orange)}
 @media(max-width:600px){.source-highlight{padding:.75rem}.source-actions{display:grid}.article-languages{gap:.3rem}.article-languages a,.article-languages span{font-size:.8rem;padding:.28rem .48rem}}
 .edition-languages a,.article-languages a{min-block-size:24px;min-inline-size:24px;align-content:center}
 .edition-languages{margin-block:1rem}
+
+.technical-videos{margin-block:2rem}
+.technical-video{margin-block:1rem;padding:clamp(.8rem,2vw,1.25rem);border:1px solid var(--line);border-inline-start:4px solid var(--orange);border-radius:5px;overflow-wrap:anywhere}
+.technical-video h3{margin-block:0 .4rem;color:var(--ink)}
+.video-toggle{font:inherit;font-weight:650;padding:.55rem .85rem;color:white;background:var(--accent);border:0;border-radius:4px;cursor:pointer}
+.video-toggle:hover{background:#803000}
+.video-player:not([hidden]){margin-block:1rem;display:grid;grid-template-columns:minmax(0,1fr);inline-size:100%;min-inline-size:0;min-block-size:200px;aspect-ratio:16/9;background:#17212b;border-radius:4px;overflow:hidden}
+.video-player iframe{border:0;inline-size:100%;min-inline-size:0;block-size:100%;min-block-size:200px;display:block}
+.video-player--linkedin:not([hidden]){min-block-size:480px;aspect-ratio:auto}

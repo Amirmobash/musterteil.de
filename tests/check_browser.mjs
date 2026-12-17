@@ -242,6 +242,53 @@ try {
     assert.equal(new URL(plain.url()).pathname, `/en${article}`);
     assert.deepEqual(externalRequests, []);
     assert.deepEqual(browserErrors, []);
+    const registry = JSON.parse(await readFile(new URL("../content/article_videos.json", import.meta.url), "utf-8"));
+    const videoArticles = approved.filter(item => registry[item.slug]?.videos.some(video => video.mode === "embed"));
+    let consentChecks = 0;
+    for (const { name, ...options } of layouts) {
+        const context = await browser.newContext({ ...options, serviceWorkers: "block" });
+        let allowedPlayer = null;
+        const requests = [];
+        await context.route("**/*", async intercepted => {
+            const url = intercepted.request().url();
+            if (new URL(url).origin === origin) return intercepted.continue();
+            requests.push(url);
+            assert.equal(url, allowedPlayer, "Unexpected third-party request before consent");
+            return intercepted.fulfill({ contentType: "text/html", body: "<!doctype html><title>Player fixture</title><p>Player loaded</p>" });
+        });
+        const tab = await context.newPage();
+        for (const language of ["de", "fa"]) {
+            for (const item of videoArticles) {
+                allowedPlayer = null;
+                requests.length = 0;
+                const path = `${homePath(language)}articles/${item.slug}/`;
+                await checkPage(tab, path, language);
+                assert.equal(await tab.locator("iframe").count(), 0, path);
+                assert.deepEqual(requests, [], path);
+                const consent = tab.locator(".video-toggle").first();
+                assert(await consent.isVisible(), path);
+                allowedPlayer = await consent.getAttribute("data-player");
+                const expectedOrigin = new URL(allowedPlayer).origin;
+                assert(["https://www.youtube-nocookie.com", "https://player.vimeo.com", "https://www.linkedin.com"].includes(expectedOrigin));
+                await consent.click();
+                const frame = tab.locator(".video-player iframe");
+                assert.equal(await frame.getAttribute("src"), allowedPlayer, path);
+                assert.match(await frame.getAttribute("allow"), /autoplay 'none'/, path);
+                await tab.frameLocator(".video-player iframe").getByText("Player loaded").waitFor();
+                assert.deepEqual(requests, [allowedPlayer], path);
+                const viewport = tab.viewportSize();
+                const bounds = await frame.boundingBox();
+                assert(bounds.width <= viewport.width && bounds.height >= 200, `${name} ${path}: ${JSON.stringify(bounds)}`);
+                await consent.click();
+                assert.equal(await tab.locator("iframe").count(), 0, path);
+                assert.equal(await consent.getAttribute("aria-expanded"), "false", path);
+                consentChecks++;
+            }
+        }
+        assert.deepEqual(await context.cookies(), [], name);
+        await context.close();
+    }
+    console.log(`Consent-gated player fixtures passed ${consentChecks} responsive cases. No provider request before activation.`);
     const testedArticles = [...articleRoutes].filter(([, route]) => route).map(([code]) => code);
     console.log(`Chromium checked ${responsivePages} responsive page loads and ${approved.length * languages.length} full article loads with decoded original images. Sampled responsive editions: ${testedArticles.join(", ")}. Search, figure credits, first-party requests and zero browser storage passed.`);
 } finally {

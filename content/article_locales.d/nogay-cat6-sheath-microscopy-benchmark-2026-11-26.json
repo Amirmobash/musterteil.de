@@ -1,0 +1,211 @@
+{
+  "nogay-cat6-sheath-microscopy-benchmark-2026-11-26": {
+    "source_sha256": "1c37a36fb32335eae6f85822f194eebbf7031e3a7ae46187bb9844eaefd55f9f",
+    "versions": {
+      "zh-Hans": {
+        "title": "2400 张显微图像用于 CAT6 护套缺陷基准测试",
+        "summary": "布尔萨乌鲁达大学的 Hidir Selcuk Nogay 于 2026 年 11 月 26 日发表了 CAT6 外护套图像分类器的对比研究。含图像和划分列表的 V2 数据集于 10 月 12 日发布。图像来自一根用过的约 10 m 线缆。",
+        "principle": "固定安装的 USB 显微镜在固定距离、角度和 LED 照明条件下拍摄护套。论文给出的分辨率为 1920 × 1080 像素，以卷尺刻度估算的比例约为 0.7 µm/像素。作者按可见表面特征手动标注。",
+        "novelty": "基准区分三种表面状态。2400 张原始图像均分为完好、无可见断裂的弯曲变形和严重损伤。五种预训练 CNN 在相同图像划分上作比较。",
+        "specifications": "图像划分为训练 1680 张、验证 360 张、测试 360 张。各模型首轮测试准确率为 95.83%–99.17%。五次不同随机初始化下的平均值为 98.11%–99.22%。首轮 MobileNetV2 领先，ResNet18 的平均值最高。",
+        "advantages": "开放图像和准确的划分清单使比较可复现。分开各等级有助于分别分析弯曲痕迹导致的误报与可见裂纹的漏检。",
+        "limitations": "所有图像来自同一根线缆。划分以单张图像为单位，没有按线缆或取像区域隔离。标注由一人完成。准确率没有验证跨材料迁移、生产速度下的检验或自动剔除。",
+        "applications": "离线缺陷库、护套视觉检测预试验和数据线缆在线试点前的分类器对比。",
+        "assessment": "低成本试验可在固定照明下拍摄不同生产批次的合格件和报废件。按线缆或批次隔离训练和测试，分别记录误剔、严重缺陷漏检及每个位置的处理时间，再做受控运动线缆试验。",
+        "maturity": "已发表的实验室基准，数据开放。"
+      },
+      "ja": {
+        "title": "CAT6外被欠陥を分類する2,400枚の顕微鏡画像ベンチマーク",
+        "summary": "ブルサ・ウルダー大学のHidir Selcuk Nogayは2026年11月26日にCAT6外被の画像分類器の比較を発表した。画像と分割リストを含むデータセット第2版は10月12日に公開された。画像は約10 mの使用済みケーブル1本から得た。",
+        "principle": "固定したUSB顕微鏡で外被を一定の距離、角度、LED照明で撮影した。論文は1,920 × 1,080画素で、巻尺の目盛りから約0.7 µm/画素と推定したと記す。著者が見える表面特徴を基に手動で分類した。",
+        "novelty": "外被の状態を3段階に分ける。2,400枚の原画像は健全、目に見える破断がない曲げ変形、重度損傷に均等配分した。事前学習済みCNN 5種類を同じ画像分割で比較した。",
+        "specifications": "画像単位で訓練1,680枚、検証360枚、テスト360枚。初回のテスト正解率は95.83～99.17％、5つの乱数シードでは平均98.11～99.22％。初回はMobileNetV2、平均はResNet18が最高だった。",
+        "advantages": "公開画像と正確な分割リストにより比較を再現できる。分類を分けることで曲げ跡の誤検出と目視可能な亀裂の見逃しを個別に分析できる。",
+        "limitations": "画像はすべて同じケーブルのもので、ケーブル単位や撮影領域単位の分割ではない。ラベル付けは1人で行った。別材料への適用、生産速度での検査、自動排除は実証していない。",
+        "applications": "オフライン欠陥ライブラリー、外被の画像検査予備試験、データケーブル用インライン実証前の分類器比較。",
+        "assessment": "低コストの試験では、別ロットの良品と不良品を同じ照明で撮る。ケーブルまたはロット別に訓練とテストを分け、誤排除、重度損傷の見逃し、位置当たり処理時間を別々に記録する。その後、ケーブルを制御下で動かして試す。",
+        "maturity": "公開データセットを伴う実験室ベンチマーク。"
+      },
+      "ko": {
+        "title": "CAT6 외피 결함을 분류하는 현미경 이미지 2,400장 벤치마크",
+        "summary": "부르사 울루다으대 Hidir Selcuk Nogay는 2026년 11월 26일 CAT6 외피 이미지 분류기 비교 연구를 발표했다. 이미지와 분할 목록을 담은 데이터셋 V2는 10월 12일 공개됐다. 이미지는 길이 약 10 m인 사용한 케이블 하나에서 나왔다.",
+        "principle": "고정 장착한 USB 현미경으로 외피를 일정한 거리, 각도, LED 조명에서 촬영했다. 논문은 1,920 × 1,080 픽셀과 줄자 눈금으로 계산한 약 0.7 µm/픽셀을 보고한다. 저자가 눈에 보이는 표면 특징에 따라 수동으로 라벨링했다.",
+        "novelty": "외피 상태를 세 단계로 나눈다. 2,400장의 원본 이미지는 정상, 가시적인 파열이 없는 굽힘 변형, 심한 손상으로 균등하게 분류된다. 사전 학습한 CNN 5종을 동일한 이미지 분할로 비교했다.",
+        "specifications": "학습 1,680장, 검증 360장, 시험 360장이다. 첫 실행 정확도는 95.83~99.17%였다. 서로 다른 학습 시드 5개에서 평균은 98.11~99.22%였다. 첫 실행에서는 MobileNetV2, 평균에서는 ResNet18이 가장 높았다.",
+        "advantages": "공개 이미지와 정확한 분할 목록으로 비교를 재현할 수 있다. 상태를 나누면 굽힘 흔적의 오검출과 가시 균열의 미검출을 따로 분석할 수 있다.",
+        "limitations": "영상은 모두 같은 케이블에서 왔다. 분할은 개별 이미지 단위이며 케이블이나 촬영 구역을 분리하지 않았다. 라벨링은 한 사람이 수행했다. 다른 소재, 생산 속도 검사, 자동 배출 성능은 검증되지 않았다.",
+        "applications": "오프라인 결함 자료 구축, 외피 비전 검사 예비 시험, 데이터 케이블 인라인 실증 전 분류기 비교.",
+        "assessment": "저비용 시험은 서로 다른 생산 로트의 양품과 불량품을 일정한 조명에서 촬영한다. 케이블이나 로트별로 학습과 시험을 분리하고 오배출, 심한 손상의 미검출, 위치당 처리 시간을 따로 기록한다. 그 뒤 제어된 케이블 움직임에서 시험한다.",
+        "maturity": "공개 데이터셋을 갖춘 실험실 벤치마크."
+      },
+      "fr": {
+        "title": "Un benchmark de 2 400 images microscopiques pour les défauts de gaine CAT6",
+        "summary": "Hidir Selcuk Nogay, de l’université Bursa Uludağ, a publié le 26 novembre 2026 une comparaison de classificateurs de gaines CAT6. Le jeu V2, avec ses images et ses listes de répartition, est paru le 12 octobre. Les images proviennent d’un seul câble usagé d’environ 10 m.",
+        "principle": "Un microscope USB fixé sur un support a photographié la gaine à distance, angle et éclairage LED constants. L’étude indique 1 920 × 1 080 pixels et une échelle d’environ 0,7 µm/pixel, estimée avec un mètre ruban. L’auteur a étiqueté les images selon les traits visibles.",
+        "novelty": "Le jeu répartit les 2 400 images originales à parts égales entre surface intacte, pliure sans rupture visible et dommage grave. Cinq réseaux convolutifs préentraînés ont été comparés sur la même répartition.",
+        "specifications": "La répartition comporte 1 680 images d’entraînement, 360 de validation et 360 de test. La première exécution donne 95,83 à 99,17 % d’exactitude. Sur cinq graines aléatoires, les moyennes vont de 98,11 à 99,22 %. MobileNetV2 arrive en tête au premier essai, ResNet18 en moyenne.",
+        "advantages": "Les images ouvertes et les listes exactes rendent la comparaison reproductible. Les classes distinctes aident à analyser séparément les faux rejets dus aux plis et les fissures visibles manquées.",
+        "limitations": "Les images proviennent du même câble. Les ensembles sont séparés par image, sans séparation par câble ou zone d’acquisition. Une seule personne a étiqueté les images. Les résultats ne valident ni la généralisation à d’autres matériaux ni l’inspection en cadence ou l’éjection automatique.",
+        "applications": "Bibliothèque de défauts hors ligne, essais visuels préliminaires et comparaison des classificateurs avant un pilote en ligne pour les câbles de données.",
+        "assessment": "Photographier des pièces conformes et rebutées de lots séparés sous éclairage fixe. Séparer entraînement et test par câble ou lot. Relever les faux rejets, défauts graves manqués et temps de traitement par position, puis tester le câble en mouvement contrôlé.",
+        "maturity": "Benchmark de laboratoire publié avec jeu de données ouvert."
+      },
+      "it": {
+        "title": "Un benchmark di 2.400 immagini microscopiche dei difetti sulla guaina CAT6",
+        "summary": "Hidir Selcuk Nogay, dell’Università Bursa Uludağ, ha pubblicato il 26 novembre 2026 un confronto di classificatori per guaine CAT6. Il dataset V2, con le immagini e le liste di suddivisione, è uscito il 12 ottobre. Le immagini provengono da un solo cavo usato lungo circa 10 m.",
+        "principle": "Un microscopio USB fissato rigidamente ha fotografato la guaina a distanza, angolo e illuminazione LED costanti. Lo studio indica 1.920 × 1.080 pixel e circa 0,7 µm per pixel stimati con un metro a nastro. L’autore ha etichettato a mano le immagini in base agli aspetti visibili.",
+        "novelty": "Le 2.400 immagini originali si dividono in tre gruppi uguali: superficie integra, deformata per flessione senza rottura visibile e gravemente danneggiata. Sono state confrontate cinque CNN preaddestrate con la stessa partizione.",
+        "specifications": "La partizione contiene 1.680 immagini di addestramento, 360 di validazione e 360 di prova. La prima esecuzione dà accuratezze da 95,83 a 99,17%. Con cinque semi di addestramento le medie vanno da 98,11 a 99,22%. MobileNetV2 guida la prima prova, ResNet18 la media.",
+        "advantages": "Le immagini aperte e le liste esatte rendono riproducibile il confronto. Le classi distinte aiutano ad analizzare falsi allarmi dovuti a pieghe e mancate rilevazioni delle crepe visibili.",
+        "limitations": "Le immagini riguardano un solo cavo. La partizione separa le singole immagini, senza separare cavi o zone di acquisizione. L’annotazione è di una sola persona. I valori non validano altri materiali, la velocità di produzione o lo scarto automatico.",
+        "applications": "Archivio difetti offline, prove preliminari di visione e confronto dei classificatori prima di un pilota in linea sui cavi dati.",
+        "assessment": "Fotografare pezzi conformi e scarti di lotti distinti con luce costante. Separare addestramento e prova per cavo o lotto. Registrare falsi scarti, mancati difetti gravi e tempo per posizione, poi testare il cavo in moto controllato.",
+        "maturity": "Benchmark di laboratorio pubblicato con dataset aperto."
+      },
+      "es": {
+        "title": "2.400 imágenes microscópicas para evaluar defectos en cubiertas CAT6",
+        "summary": "Hidir Selcuk Nogay, de la Universidad Bursa Uludağ, publicó el 26 de noviembre de 2026 una comparación de clasificadores para cubiertas CAT6. El conjunto V2 con imágenes y listas de partición salió el 12 de octubre. Las imágenes proceden de un único cable usado de unos 10 m.",
+        "principle": "Un microscopio USB montado de forma rígida fotografió la cubierta a distancia y ángulo fijos con iluminación LED constante. El artículo indica 1.920 × 1.080 píxeles y una escala aproximada de 0,7 µm por píxel estimada con cinta métrica. El autor etiquetó las imágenes por sus rasgos visibles.",
+        "novelty": "Las 2.400 imágenes originales se reparten por igual en tres clases: intacta, deformación por flexión sin rotura visible y daño grave. Se compararon cinco CNN preentrenadas con la misma partición.",
+        "specifications": "La partición comprende 1.680 imágenes para entrenamiento, 360 para validación y 360 para prueba. La exactitud inicial fue del 95,83 al 99,17 %. Con cinco semillas de entrenamiento las medias fueron del 98,11 al 99,22 %. MobileNetV2 ganó en la primera ejecución y ResNet18 obtuvo la media más alta.",
+        "advantages": "Las imágenes abiertas y las listas exactas permiten reproducir la comparación. Las clases separadas ayudan a analizar por separado los falsos rechazos por marcas de flexión y las grietas visibles no detectadas.",
+        "limitations": "Todas las imágenes son del mismo cable. La partición separa imágenes individuales, sin separar cables ni zonas de captura. Una sola persona etiquetó los datos. Las cifras no validan otros materiales, la inspección a velocidad de producción ni el rechazo automático.",
+        "applications": "Biblioteca de defectos fuera de línea, pruebas preliminares de visión y comparación de clasificadores antes de un piloto en línea para cables de datos.",
+        "assessment": "Fotografiar piezas conformes y rechazadas de lotes distintos con luz constante. Separar entrenamiento y prueba por cable o lote. Contabilizar falsos rechazos, daños graves omitidos y tiempo por posición antes de ensayar con cable en movimiento controlado.",
+        "maturity": "Referencia de laboratorio publicada con datos abiertos."
+      },
+      "ru": {
+        "title": "Набор из 2 400 микроснимков для классификации дефектов оболочки CAT6",
+        "summary": "Хидыр Сельчук Ногай из Университета Бурса Улудаг опубликовал 26 ноября 2026 года сравнение классификаторов изображений оболочек CAT6. Версия 2 с изображениями и списками разбиения вышла 12 октября. Изображения получены с одного использованного кабеля длиной около 10 м.",
+        "principle": "Жёстко закреплённый USB-микроскоп снимал оболочку при фиксированных расстоянии, угле и светодиодном освещении. В статье указаны 1 920 × 1 080 пикселей и приблизительно 0,7 мкм на пиксель по шкале рулетки. Автор вручную присвоил метки по видимым признакам поверхности.",
+        "novelty": "2 400 исходных снимков поровну распределены на три класса: целая поверхность, деформация при изгибе без видимого разрыва и сильное повреждение. Пять предварительно обученных CNN сравнили на одном разбиении.",
+        "specifications": "Для обучения использованы 1 680 снимков, для валидации 360 и для теста 360. В первом запуске доля верных ответов составила 95,83–99,17 %. Для пяти начальных значений средние показатели составили 98,11–99,22 %. В первом запуске лидировала MobileNetV2, по среднему — ResNet18.",
+        "advantages": "Открытые снимки и точные списки разбиения позволяют воспроизвести сравнение. Раздельные классы помогают анализировать ложное отбраковывание следов изгиба и пропуск видимых трещин.",
+        "limitations": "Все снимки сделаны с одного кабеля. Разбиение выполнено по снимкам, без отделения кабелей или участков съёмки. Разметку делал один человек. Полученные показатели не подтверждают перенос на другие материалы, контроль на производственной скорости или автоматическую отбраковку.",
+        "applications": "Архив дефектов, предварительные исследования визуального контроля и сравнение классификаторов до линейного пилотного проекта для кабелей данных.",
+        "assessment": "Снять годные и отбракованные изделия из разных партий при одинаковом свете. Разделить обучение и тест по кабелю или партии. Отдельно записать ложные отказы, пропуски сильных повреждений и время обработки на позицию, затем испытать кабель при контролируемом движении.",
+        "maturity": "Опубликованный лабораторный тестовый набор с открытыми данными."
+      },
+      "pt": {
+        "title": "Uma referência de 2.400 imagens microscópicas para defeitos na capa de cabos CAT6",
+        "summary": "Hidir Selcuk Nogay, da Universidade Bursa Uludağ, publicou em 26 de novembro de 2026 uma comparação de classificadores de imagens de capas CAT6. O conjunto V2 com imagens e listas de divisão saiu em 12 de outubro. As imagens são de um único cabo usado de cerca de 10 m.",
+        "principle": "Um microscópio USB rigidamente fixado captou a capa sob distância, ângulo e luz LED constantes. O estudo informa 1.920 × 1.080 pixels e aproximadamente 0,7 µm por pixel, estimados com uma fita métrica. O autor rotulou manualmente pelas características visíveis.",
+        "novelty": "As 2.400 imagens originais estão divididas igualmente em três classes: íntegra, deformação por flexão sem ruptura visível e dano grave. Cinco CNNs pré-treinadas foram comparadas com a mesma divisão de imagens.",
+        "specifications": "A divisão inclui 1.680 imagens de treino, 360 de validação e 360 de teste. Na primeira rodada, a acurácia foi de 95,83 a 99,17%. Em cinco sementes de treinamento, as médias ficaram entre 98,11 e 99,22%. MobileNetV2 liderou a primeira rodada e ResNet18 obteve a maior média.",
+        "advantages": "As imagens abertas e listas exatas tornam a comparação reprodutível. Classes separadas ajudam a analisar deflexões que provocam falsos rejeitos e trincas visíveis não detectadas.",
+        "limitations": "Todas as imagens vieram do mesmo cabo. A separação é por imagem e não por cabo ou região de captura. Uma única pessoa rotulou os dados. Os resultados não validam transferência entre materiais, inspeção em velocidade de produção ou rejeição automática.",
+        "applications": "Biblioteca offline de defeitos, ensaios visuais preliminares e comparação de classificadores antes de um piloto em linha para cabos de dados.",
+        "assessment": "Fotografar peças boas e rejeitadas de lotes diferentes sob luz fixa. Separar treino e teste por cabo ou lote. Registrar falsos rejeitos, danos graves omitidos e tempo por posição, e então testar sob movimento controlado do cabo.",
+        "maturity": "Referência publicada de laboratório com conjunto de dados aberto."
+      },
+      "tr": {
+        "title": "CAT6 kablo dış kılıfı kusurları için 2.400 mikroskop görüntülü karşılaştırma seti",
+        "summary": "Bursa Uludağ Üniversitesinden Hıdır Selçuk Nogay, CAT6 dış kılıf görüntü sınıflandırıcılarını 26 Kasım 2026’da karşılaştırmalı olarak yayımladı. Görüntüleri ve bölme listelerini içeren V2 veri seti 12 Ekim’de çıktı. Görüntüler yaklaşık 10 m uzunluğunda tek kullanılmış kablodan elde edildi.",
+        "principle": "Sabit montajlı USB mikroskop, sabit mesafe, açı ve LED aydınlatmasında kılıfı görüntüledi. Makale 1.920 × 1.080 piksel ve şerit metreyle tahmin edilen yaklaşık 0,7 µm/piksel bildiriyor. Yazar görünür yüzey özelliklerine göre elle etiketledi.",
+        "novelty": "2.400 özgün görüntü sağlam, görünür yırtık bulunmayan bükülme deformasyonu ve ağır hasar sınıflarına eşit bölündü. Önceden eğitilmiş beş CNN aynı görüntü bölmesinde karşılaştırıldı.",
+        "specifications": "1.680 görüntü eğitim, 360 görüntü doğrulama ve 360 görüntü test için ayrıldı. İlk test doğrulukları %95,83–99,17 arasındaydı. Beş başlangıç tohumu için ortalamalar %98,11–99,22 aralığındaydı. İlk çalışmada MobileNetV2, ortalamada ResNet18 öne çıktı.",
+        "advantages": "Açık görüntüler ve kesin bölme listeleri karşılaştırmayı tekrarlanabilir kılar. Ayrı sınıflar, bükülme izlerinden kaynaklanan yanlış retler ile kaçırılan görünür çatlakların ayrı incelenmesini sağlar.",
+        "limitations": "Tüm görüntüler aynı kablodandır. Bölme görüntü düzeyindedir; farklı kablolar veya çekim bölgeleri ayrılmamıştır. Etiketlemeyi bir kişi yaptı. Sonuçlar malzemeler arası aktarımı, üretim hızında muayeneyi veya otomatik ayırmayı doğrulamaz.",
+        "applications": "Çevrimdışı kusur kütüphanesi, ön görsel kılıf deneyleri ve veri kablosu için hat içi pilottan önce sınıflandırıcı değerlendirmesi.",
+        "assessment": "Farklı üretim partilerindeki sağlam ve hatalı parçaları sabit aydınlatmada çekin. Eğitim ve testi kabloya veya partiye göre ayırın. Yanlış retleri, kaçırılan ağır kusurları ve konum başına işlem süresini ayrı kaydedin, ardından kontrollü kablo hareketinde deneyin.",
+        "maturity": "Açık veri setiyle yayımlanmış laboratuvar karşılaştırması."
+      },
+      "fa": {
+        "title": "۲۴۰۰ تصویر میکروسکوپی برای ارزیابی عیوب غلاف CAT6",
+        "summary": "Hidir Selcuk Nogay از دانشگاه Bursa Uludağ در ۲۶ نوامبر ۲۰۲۶ مقایسه طبقه‌بندهای تصویر غلاف CAT6 را منتشر کرد. نسخه ۲ داده‌ها با تصویرها و فهرست تقسیم در ۱۲ اکتبر منتشر شد. تصویرها از یک کابل کارکرده حدوداً ۱۰ متری گرفته شدند.",
+        "principle": "میکروسکوپ USB روی پایه ثابت، غلاف را با فاصله، زاویه و روشنایی LED ثابت ثبت کرد. مقاله وضوح ۱۹۲۰ × ۱۰۸۰ پیکسل و مقیاس تقریبی ۰٫۷ میکرومتر بر پیکسل را با استفاده از درجه‌بندی متر نواری گزارش می‌کند. نویسنده ویژگی‌های دیدنی سطح را دستی برچسب زد.",
+        "novelty": "۲۴۰۰ تصویر اصلی بین سه کلاس سالم، تغییرشکل خمشی بدون پارگی قابل‌مشاهده و آسیب شدید به‌طور برابر تقسیم شدند. پنج شبکه CNN ازپیش‌آموزش‌دیده با یک تقسیم مشترک مقایسه شدند.",
+        "specifications": "۱۶۸۰ تصویر برای آموزش، ۳۶۰ برای اعتبارسنجی و ۳۶۰ برای آزمون بودند. دقت اجرای نخست ۹۵٫۸۳ تا ۹۹٫۱۷ درصد بود. میانگین‌ها با پنج مقدار اولیه تصادفی ۹۸٫۱۱ تا ۹۹٫۲۲ درصد بودند. MobileNetV2 در اجرای اول و ResNet18 در میانگین رتبه اول داشتند.",
+        "advantages": "تصاویر باز و فهرست دقیق تقسیم، مقایسه را بازتولیدپذیر می‌کنند. کلاس‌های جداگانه بررسی خطای رد ناشی از اثر خمش و از قلم افتادن ترک دیدنی را مستقل می‌کنند.",
+        "limitations": "همه تصاویر از یک کابل‌اند. تقسیم بر اساس تصویر انجام شد و کابل‌ها یا نواحی تصویربرداری جدا نشدند. برچسب‌گذاری را یک نفر انجام داد. ارقام، تعمیم به مواد دیگر، بازرسی با سرعت تولید یا جداسازی خودکار را تأیید نمی‌کنند.",
+        "applications": "کتابخانه آفلاین عیوب، آزمون مقدماتی بازرسی دیداری غلاف و مقایسه طبقه‌بندها پیش از پایلوت بازرسی درون‌خطی کابل داده.",
+        "assessment": "قطعات سالم و مردود از دسته‌های جدا را با نور ثابت تصویربرداری کنید. آموزش و آزمون را بر پایه کابل یا دسته تولید جدا کنید. رد اشتباه، آسیب شدید تشخیص‌نداده و زمان پردازش هر موقعیت را جداگانه ثبت کنید. سپس در حرکت کنترل‌شده کابل آزمایش کنید.",
+        "maturity": "معیار آزمایشگاهی منتشرشده با مجموعه‌داده باز."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "含实验装置和结果的原始研究",
+        "带有准确划分的开放数据集 V2",
+        "原始图像许可条件 （CC BY 4.0）"
+      ],
+      "ja": [
+        "実験構成と結果を含む原著",
+        "正確な分割を含む公開データセット第2版",
+        "原図のライセンス条件（CC BY 4.0）"
+      ],
+      "ko": [
+        "실험 구성과 결과를 담은 원 논문",
+        "정확한 분할이 담긴 공개 데이터셋 V2",
+        "원본 그림 사용 조건(CC BY 4.0)"
+      ],
+      "fr": [
+        "Étude originale avec montage expérimental et résultats",
+        "Jeu de données V2 ouvert avec partition exacte",
+        "Licence de la figure d’origine (CC BY 4.0)"
+      ],
+      "it": [
+        "Studio originale con apparato di prova e risultati",
+        "Dataset V2 aperto con suddivisione esatta",
+        "Licenza della figura originale (CC BY 4.0)"
+      ],
+      "es": [
+        "Estudio original con montaje experimental y resultados",
+        "Conjunto V2 abierto con la partición exacta",
+        "Licencia de la figura original (CC BY 4.0)"
+      ],
+      "ru": [
+        "Оригинальное исследование с установкой и результатами",
+        "Открытый набор V2 с точным разбиением",
+        "Условия лицензии оригинального рисунка (CC BY 4.0)"
+      ],
+      "pt": [
+        "Estudo original com arranjo experimental e resultados",
+        "Conjunto V2 aberto com a divisão exata",
+        "Licença da figura original (CC BY 4.0)"
+      ],
+      "tr": [
+        "Deney düzeneği ve sonuçlarıyla özgün çalışma",
+        "Kesin bölmeyle açık V2 veri seti",
+        "Özgün şeklin lisans koşulları (CC BY 4.0)"
+      ],
+      "fa": [
+        "مطالعه اصلی با چیدمان آزمایش و نتایج",
+        "مجموعه‌داده باز نسخه ۲ با تقسیم مشخص",
+        "شرایط مجوز تصویر اصلی (CC BY 4.0)"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "CAT6 护套显微对比：弯曲损伤、完好和严重损伤"
+      ],
+      "ja": [
+        "CAT6外被の顕微鏡画像：曲げ損傷、健全、重度損傷"
+      ],
+      "ko": [
+        "CAT6 외피 현미경 이미지: 굽힘 손상, 정상 표면, 심한 손상"
+      ],
+      "fr": [
+        "Trois vues microscopiques de gaine CAT6 : pliure, surface intacte et dommage grave"
+      ],
+      "it": [
+        "Tre immagini microscopiche CAT6: danno da flessione, superficie integra e danno grave"
+      ],
+      "es": [
+        "Tres imágenes microscópicas de la cubierta CAT6: deformación por flexión, superficie intacta y daño grave"
+      ],
+      "ru": [
+        "Три микроснимка оболочки CAT6: след изгиба, целая поверхность и сильное повреждение"
+      ],
+      "pt": [
+        "Três imagens microscópicas da capa CAT6: dano por flexão, superfície íntegra e dano grave"
+      ],
+      "tr": [
+        "CAT6 kılıfının üç mikroskop görüntüsü: bükülme hasarı, sağlam yüzey ve ağır hasar"
+      ],
+      "fa": [
+        "سه تصویر میکروسکوپی غلاف CAT6: آسیب خمشی، سطح سالم و آسیب شدید"
+      ]
+    }
+  }
+}

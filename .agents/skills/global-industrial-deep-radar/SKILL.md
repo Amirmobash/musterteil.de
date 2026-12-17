@@ -4,6 +4,7 @@ description: Live multilingual cable-industry discovery, mandatory daily languag
 ---
 
 # Daily research workflow (Europe/Berlin)
+Follow the V15 two-hour schedule in AGENTS.md. Run the existing multilingual query planner with the inspection vocabulary. Check each supplier watchlist entry plus all four inspection groups in every research language. If necessary, follow fresh, recent, deep, extended, year, then archive --year from 2014 onward. Record covered historical periods and failed searches privately. For every eligible article actively verify exact original technical videos and permission for embedding, with a dated result.
 Read AGENTS.md and research/languages.json. Run every day at 08:00 using a supported Codex schedule. Use live search tools, not cached model knowledge; verify real tool availability in scheduled runs.
 
 ## Mandatory search

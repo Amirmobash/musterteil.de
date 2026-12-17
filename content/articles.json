@@ -101,7 +101,27 @@
         "de": "Öffentlich indexierte GFC-Meldung von Rosenberger (Unternehmensseite)",
         "en": "Publicly indexed Rosenberger GFC update (company page)"
       }
-    ]
+    ],
+    "original_event_date": null,
+    "original_source_publication_date": "2026-10-01",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": true,
+    "rd_priority": 83,
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "31ebab42734d16a8f830fd0c1bf78510b64ec8154705fe98419c682f21350858",
+      "evidence_id": "2026-12-17/v15/metadata-review/rosenberger-gfc-expanded-beam-automotive"
+    }
   },
   {
     "slug": "source-robotics-stepfoc-v111-2026-12-08",
@@ -170,7 +190,6 @@
     ],
     "review": {
       "policy_version": "V7",
-      "content_sha256": "e52fc1820a2ef31a8b914b6936d51719530eac139f38a173835af543f9c88d4b",
       "checks": {
         "dates": true,
         "deduplication": true,
@@ -180,8 +199,15 @@
         "technical_review": true,
         "translation": true
       },
-      "evidence_id": "2026-12-13/v11/source-robotics-stepfoc-v111-2026-12-08"
-    }
+      "content_sha256": "2f4c5fdc3fdd4140319baffce0fcd56c03d1e4dda37ba9b957be06d823835285",
+      "evidence_id": "2026-12-17/v15/metadata-review/source-robotics-stepfoc-v111-2026-12-08"
+    },
+    "original_event_date": "2026-12-08",
+    "original_source_publication_date": "2026-12-08",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": false,
+    "rd_priority": 84
   },
   {
     "slug": "integral-ai-romado-tangled-wire-2024-10-14",
@@ -259,7 +285,6 @@
     },
     "review": {
       "policy_version": "V7",
-      "content_sha256": "15167c8523302a88cd4f983e613c1729c50351806c4343e1f8e84c05841c2a83",
       "checks": {
         "dates": true,
         "deduplication": true,
@@ -269,8 +294,15 @@
         "technical_review": true,
         "translation": true
       },
-      "evidence_id": "2026-12-13/v11/integral-ai-romado-tangled-wire-2024-10-14"
-    }
+      "content_sha256": "b6cf9017bb0fea5d9efb7e301fe9efdc8020d848373b28595713f462f31c3a2f",
+      "evidence_id": "2026-12-17/v15/metadata-review/integral-ai-romado-tangled-wire-2024-10-14"
+    },
+    "original_event_date": "2024-10-14",
+    "original_source_publication_date": "2024-10-14",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": true,
+    "rd_priority": 70
   },
   {
     "slug": "chalmers-fau-vision-clamp-harness-assembly-2026-07-23",
@@ -342,7 +374,6 @@
     },
     "review": {
       "policy_version": "V7",
-      "content_sha256": "7192652de51a9034379b4076da5618f51336733fdb5b94e52ac691b7e5319c85",
       "checks": {
         "dates": true,
         "deduplication": true,
@@ -352,8 +383,15 @@
         "technical_review": true,
         "translation": true
       },
-      "evidence_id": "2026-12-13/v11/chalmers-fau-vision-clamp-harness-assembly-2026-07-23"
-    }
+      "content_sha256": "5a354603743eaf4916fe6a32fea249aefb3a1e1685cf2e32709d36150f1493fb",
+      "evidence_id": "2026-12-17/v15/metadata-review/chalmers-fau-vision-clamp-harness-assembly-2026-07-23"
+    },
+    "original_event_date": null,
+    "original_source_publication_date": "2026-07-23",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": true,
+    "rd_priority": 76
   },
   {
     "slug": "rosenberger-hyspeedvision-hyv-machine-vision-2026-05-05",
@@ -437,7 +475,6 @@
     ],
     "review": {
       "policy_version": "V7",
-      "content_sha256": "2d48d1e5fa83a86a9a6f27accea96f47cb3c3e066f2d335f016634a2aca18843",
       "checks": {
         "dates": true,
         "deduplication": true,
@@ -447,8 +484,15 @@
         "technical_review": true,
         "translation": true
       },
-      "evidence_id": "2026-12-13/v11/rosenberger-hyspeedvision-hyv-machine-vision-2026-05-05"
-    }
+      "content_sha256": "bf88c33ac93b542855a89bdaaa0eb0052197aa425c8568ea6ddb788ec9f9f816",
+      "evidence_id": "2026-12-17/v15/metadata-review/rosenberger-hyspeedvision-hyv-machine-vision-2026-05-05"
+    },
+    "original_event_date": null,
+    "original_source_publication_date": "2026-05-05",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": true,
+    "rd_priority": 74
   },
   {
     "slug": "patent-cn118693556a-us12825608b2-grant-2026-12-08",
@@ -513,7 +557,6 @@
     ],
     "review": {
       "policy_version": "V7",
-      "content_sha256": "3bf9ccfdaeaec7b2bb32865c8dc2f3adeb5e564d51db13251b095c04185aeae9",
       "checks": {
         "dates": true,
         "deduplication": true,
@@ -523,7 +566,8 @@
         "technical_review": true,
         "translation": true
       },
-      "evidence_id": "2026-12-14/v12/te-patent-figure-7"
+      "content_sha256": "bc6dadfbdbfb355974e580eedaaf82ef0259accbcff35288af1f6ae640a8901e",
+      "evidence_id": "2026-12-17/v15/metadata-review/patent-cn118693556a-us12825608b2-grant-2026-12-08"
     },
     "image": {
       "path": "assets/media/te-de102023107388a1-fig7.png",
@@ -533,7 +577,13 @@
       "credit": "Deutsches Patent- und Markenamt · DE 10 2023 107 388 A1 · Fig. 7 · TE Connectivity Solutions GmbH",
       "de": "Schnittzeichnung mit Gewindebuchse (50), Rastnase (120) und ihrer Anlagefläche (135).",
       "en": "Section drawing showing the threaded socket (50), latching lug (120) and its bearing surface (135)."
-    }
+    },
+    "original_event_date": "2026-12-08",
+    "original_source_publication_date": "2026-12-08",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": false,
+    "rd_priority": 74
   },
   {
     "slug": "patent-wo2022014520a1-us12822367b2-grant-2026-12-08",
@@ -598,7 +648,6 @@
     ],
     "review": {
       "policy_version": "V7",
-      "content_sha256": "8c6489a39c21528750019aaf86815d990eeb815d1999e29d5d4dbe6e2bad2df1",
       "checks": {
         "dates": true,
         "deduplication": true,
@@ -608,7 +657,8 @@
         "technical_review": true,
         "translation": true
       },
-      "evidence_id": "2026-12-14/v12/fanuc-patent-figures-7-8"
+      "content_sha256": "a19a0e8cdaf124c81d0dbdbad4c5122e9d1e838bc7d2562768d23576830af1a3",
+      "evidence_id": "2026-12-17/v15/metadata-review/patent-wo2022014520a1-us12822367b2-grant-2026-12-08"
     },
     "image": {
       "path": "assets/media/fanuc-de112021003858t5-fig7-8.png",
@@ -618,7 +668,13 @@
       "credit": "Deutsches Patent- und Markenamt · DE 11 2021 003 858 T5 · Fig. 7–8 · FANUC Corporation",
       "de": "Greifsequenz mit hinterer Kabelbaumklemme und vorfahrenden Druckflächen am Steckergehäuse.",
       "en": "Gripping sequence showing the rear harness clamp and the advancing pressure faces at the connector housing."
-    }
+    },
+    "original_event_date": "2026-12-08",
+    "original_source_publication_date": "2026-12-08",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": false,
+    "rd_priority": 75
   },
   {
     "slug": "wuerth-ics-powerbusbar-pf-2026-05-13",
@@ -696,7 +752,6 @@
     ],
     "review": {
       "policy_version": "V7",
-      "content_sha256": "cab111b278e35ffcfd78bf04d879fc2a15ddb2c0e6c5012fec8a37efd78d1807",
       "checks": {
         "dates": true,
         "deduplication": true,
@@ -706,8 +761,15 @@
         "technical_review": true,
         "translation": true
       },
-      "evidence_id": "2026-12-16/v12/wuerth-ics-powerbusbar-pf-2026-05-13"
-    }
+      "content_sha256": "1cf16e1c331fa5b488fb42341e01273096179bc5294dc0b1144983fa510d8644",
+      "evidence_id": "2026-12-17/v15/metadata-review/wuerth-ics-powerbusbar-pf-2026-05-13"
+    },
+    "original_event_date": null,
+    "original_source_publication_date": "2026-05-13",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": true,
+    "rd_priority": 77
   },
   {
     "slug": "japan-material-jmw-jm-sam-armored-aoc-2026-12-10",
@@ -778,7 +840,6 @@
     ],
     "review": {
       "policy_version": "V7",
-      "content_sha256": "0d4e6adcc095c4c9de8fdd27716191c2464f308224cd3b30f945b2a02ade2f5a",
       "checks": {
         "dates": true,
         "deduplication": true,
@@ -788,7 +849,103 @@
         "technical_review": true,
         "translation": true
       },
-      "evidence_id": "2026-12-16/v12/japan-material-jmw-jm-sam-armored-aoc-2026-12-10"
+      "content_sha256": "2e85ccd534986b697f78fdca721e503e3c04ffd3b99aedd1d1a0beb609b1d75f",
+      "evidence_id": "2026-12-17/v15/metadata-review/japan-material-jmw-jm-sam-armored-aoc-2026-12-10"
+    },
+    "original_event_date": null,
+    "original_source_publication_date": "2026-12-10",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-17",
+    "historical_archive": false,
+    "rd_priority": 78
+  },
+  {
+    "slug": "nogay-cat6-sheath-microscopy-benchmark-2026-11-26",
+    "featured": false,
+    "organization": "Bursa Uludağ University",
+    "country": "TR",
+    "category": "quality",
+    "type": "research",
+    "model": "CAT6 outer-sheath microscopy benchmark · Mendeley Data V2",
+    "freshness": "historical",
+    "source_date": "2026-11-26",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-16",
+    "published_at": "2026-12-17",
+    "de": {
+      "title": "2.400 Mikroskopbilder für die Fehlerklassifikation an CAT6-Kabelmänteln",
+      "summary": "Hidir Selcuk Nogay von der Bursa Uludağ University veröffentlichte am 26. November 2026 einen Vergleich von Bildklassifikatoren für CAT6-Außenmäntel. Der Datensatz V2 mit Bildern und Aufteilungslisten erschien am 12. Oktober. Er enthält Aufnahmen von einem rund 10 m langen gebrauchten Kabel.",
+      "principle": "Ein starr montiertes USB-Mikroskop erfasste den Außenmantel bei gleichbleibendem Abstand, Betrachtungswinkel und LED-Beleuchtung. Die Veröffentlichung nennt 1.920 × 1.080 Pixel und einen mit einer Maßbandskala geschätzten Bildmaßstab von etwa 0,7 µm pro Pixel. Der Autor ordnete die Bilder anhand der sichtbaren Oberflächenstruktur von Hand zu.",
+      "novelty": "Der Benchmark unterscheidet drei Zustände statt einer bloßen Gut-Schlecht-Entscheidung. Die 2.400 Originalbilder verteilen sich gleichmäßig auf intakte Flächen, Biegeverformung ohne sichtbaren Materialriss und starke Schäden. Fünf vortrainierte CNNs wurden mit derselben Bildaufteilung verglichen.",
+      "specifications": "Die Aufteilung auf Bildebene umfasst 1.680 Trainings-, 360 Validierungs- und 360 Testbilder. Die Testgenauigkeit des ersten Durchlaufs lag je nach Modell zwischen 95,83 und 99,17 %. Bei fünf Startwerten lagen die mittleren Genauigkeiten zwischen 98,11 und 99,22 %. Der höchste Einzelwert stammt von MobileNetV2. ResNet18 erreichte den höchsten Mittelwert.",
+      "advantages": "Offene Originalbilder und die exakten Aufteilungslisten machen den Vergleich nachprüfbar. Die Klassentrennung hilft dabei, Fehlalarme durch Biegespuren getrennt von übersehenen Rissen zu untersuchen.",
+      "limitations": "Alle Bilder stammen aus demselben Kabel. Die Aufteilung trennt einzelne Bilder, keine Kabel oder Aufnahmebereiche. Es gab nur eine Person für die Klassenzuordnung. Die Trefferquoten belegen weder Übertragbarkeit auf andere Materialien noch eine Prüfung bei Produktionsgeschwindigkeit oder eine Funktion zur automatischen Ausschleusung.",
+      "applications": "Offline-Fehlerkatalog, Vorversuche für visuelle Mantelprüfung und Vergleich von Klassifikatoren vor einem Inline-Pilotprojekt für Datenkabel.",
+      "assessment": "Für einen kostengünstigen Prüfversuch vorhandene Gutteile und Ausschussteile aus getrennten Losen mit gleichbleibender Beleuchtung aufnehmen. Training und Test nach Kabel oder Los trennen. Fehlalarmrate, übersehene schwere Schäden und Verarbeitungszeit je Position separat messen. Erst danach kontrolliert bei bewegtem Kabel prüfen.",
+      "maturity": "Publizierter Laborbenchmark mit offenem Datensatz."
+    },
+    "en": {
+      "title": "A 2,400-image microscope benchmark for CAT6 sheath defects",
+      "summary": "Hidir Selcuk Nogay of Bursa Uludağ University published a comparison of image classifiers for CAT6 outer sheaths on 26 November 2026. Dataset version 2, with images and split lists, appeared on 12 October. The images came from one used cable about 10 m long.",
+      "principle": "A rigidly mounted USB microscope imaged the sheath at fixed distance, angle and LED lighting. The paper reports 1,920 × 1,080 pixels and an estimated scale of roughly 0.7 µm per pixel, calibrated against a tape measure. The author assigned labels manually from visible surface features.",
+      "novelty": "The benchmark separates three surface conditions beyond a binary pass/fail decision. The 2,400 original images are balanced across intact areas, bending deformation without visible rupture, and severe damage. Five pretrained CNNs were compared on the same image split.",
+      "specifications": "The image-level split used 1,680 images for training, 360 for validation and 360 for testing. First-run test accuracy ranged from 95.83% to 99.17% across models. Over five training seeds mean accuracy ranged from 98.11% to 99.22%. MobileNetV2 led the first run. ResNet18 had the highest mean.",
+      "advantages": "The open images and exact split lists make the comparison reproducible. Separate classes help analyze false alarms from bending marks and misses on visible cracks independently.",
+      "limitations": "All images came from the same cable. The split separates individual images and provides no separation by cable or acquisition region. One person assigned the labels. The accuracy figures establish neither transfer across materials nor inspection at production speed or automatic rejection.",
+      "applications": "Offline defect library, preliminary visual sheath-inspection experiments and classifier comparison before an inline data-cable pilot.",
+      "assessment": "For a low-cost trial, collect images of known good and rejected pieces from separate production lots under fixed lighting. Separate training and testing by cable or lot. Record false rejects, missed severe damage and processing time per position separately. Then test under controlled cable motion.",
+      "maturity": "Published laboratory benchmark with an open dataset."
+    },
+    "image": {
+      "path": "assets/media/nogay-cat6-fig2.jpg",
+      "rights": "The publisher identifies article 10.1515/eng-2025-0204 as author-owned CC BY 4.0. Figure 2 contains the author's original microscope images and has no separate credit line or rights exception. Unchanged JPEG. Credit the author and link the licence.",
+      "rights_url": "https://www.degruyterbrill.com/document/doi/10.1515/eng-2025-0204/html",
+      "credit": "Hidir Selcuk Nogay, Open Engineering, Fig. 2, CC BY 4.0 (unchanged)",
+      "source_url": "https://www.degruyterbrill.com/document/doi/10.1515/eng-2025-0204/asset/graphic/j_eng-2025-0204_fig_002.jpg",
+      "de": "Drei Mikroskopbilder des CAT6-Außenmantels: Biegeschaden, intakte Oberfläche und starker Schaden",
+      "en": "Three microscope images of the CAT6 sheath: bending damage, intact surface and severe damage"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/eng-2025-0204/html",
+        "de": "Originalstudie mit Versuchsaufbau und Ergebnissen",
+        "en": "Original study with experimental setup and results"
+      },
+      {
+        "kind": "research",
+        "url": "https://data.mendeley.com/datasets/zs55dv63kv/2",
+        "de": "Offener Datensatz V2 mit der genauen Aufteilung",
+        "en": "Open dataset V2 with the exact data split"
+      },
+      {
+        "kind": "license",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "de": "Lizenzbedingungen für die Originalabbildung (CC BY 4.0)",
+        "en": "Original figure licence terms (CC BY 4.0)"
+      }
+    ],
+    "article_created_at": "2026-12-16",
+    "article_updated_at": "2026-12-17",
+    "original_event_date": null,
+    "original_source_publication_date": "2026-11-26",
+    "historical_archive": true,
+    "rd_priority": 74,
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "1c37a36fb32335eae6f85822f194eebbf7031e3a7ae46187bb9844eaefd55f9f",
+      "evidence_id": "2026-12-16/v15/nogay-cat6"
     }
   }
 ]

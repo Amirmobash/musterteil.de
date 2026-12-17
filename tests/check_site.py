@@ -17,6 +17,7 @@ DOMAIN = "https://musterteil.de"
 sys.path.insert(0, str(ROOT / "scripts"))
 from localized_editions import EDITIONS, RTL, edition_path
 from article_enhancements import load_article_editions
+from article_videos import article_policy, load_video_reviews, player_url
 from localized_directories import SECTIONS as DIRECTORY_SECTIONS
 from release_gate import LEGAL_ROUTES, legal_hash, legal_path
 
@@ -41,6 +42,8 @@ class Page(HTMLParser):
         self.footer = False
         self.footer_links = set()
         self.mail_links = set()
+        self.video_players = []
+        self.scripts = []
         self.feed(self.html)
 
     def handle_endtag(self, tag):
@@ -62,7 +65,11 @@ class Page(HTMLParser):
         if tag == "h1":
             self.h1 += 1
         if tag == "script":
-            assert attrs == {"src": "/assets/search.js", "defer": None}, attrs
+            assert attrs.get("src") in {"/assets/search.js", "/assets/article-video.js"} and set(attrs) == {"src", "defer"}, attrs
+            self.scripts.append(attrs["src"])
+        if "data-player" in attrs:
+            assert tag == "button" and "hidden" in attrs and attrs.get("aria-expanded") == "false", attrs
+            self.video_players.append(attrs["data-player"])
         if tag == "img":
             assert attrs["src"].startswith("/assets/media/") and attrs["alt"], attrs
             self.images.add(attrs["src"])
@@ -147,6 +154,7 @@ def verify(root, release):
     home_alternates = {lang: DOMAIN + edition_path(lang) for lang in EDITIONS}
     home_alternates["x-default"] = DOMAIN + "/"
     catalogue = json.loads((ROOT / "content" / "articles.json").read_text(encoding="utf-8"))
+    reviews = load_video_reviews(ROOT)
     localized = load_article_editions(ROOT, catalogue)["articles"]
     for entry in ("research/languages.json", "research/locale_editions.json", "content/articles.json", "publication.json"):
         text = (ROOT / entry).read_text(encoding="utf-8")
@@ -194,8 +202,18 @@ def verify(root, release):
             required = {"/en/impressum/", "/en/privacy/"} if page.lang == "en" else {"/impressum/", "/privacy/"}
             assert required <= page.footer_links, path
         assert page.referrer == "no-referrer" and page.policy, path
-        for directive in ("default-src 'none'", "connect-src 'none'", "frame-src 'none'", "form-action 'none'"):
+        for directive in ("default-src 'none'", "connect-src 'none'", "form-action 'none'"):
             assert directive in page.policy.split("; "), (path, directive)
+        article_match = re.fullmatch(r"/(?:[^/]+/)?articles/([^/]+)/", original)
+        videos = reviews.get(article_match[1], {}).get("videos", []) if article_match else []
+        if article_match and article_match[1] in reviews:
+            expected_players = [player_url(video, page.lang) for video in videos if video["mode"] == "embed"]
+            assert page.policy == article_policy(videos) and page.video_players == expected_players, path
+            assert {video["source_url"] for video in videos} <= page.sources, path
+            assert ("/assets/article-video.js" in page.scripts) == bool(expected_players), path
+        else:
+            assert "frame-src 'none'" in page.policy.split("; ") and not page.video_players, path
+            assert "/assets/article-video.js" not in page.scripts, path
         assert {"script-src 'self'", "script-src 'none'"} & set(page.policy.split("; ")), path
         for url in page.links:
             target, exists, fragment = internal_target(root, path, url)

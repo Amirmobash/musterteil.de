@@ -6,9 +6,9 @@
   "legal_source_commit": "0aa9cd6aa31e265224fcc53bdd4a7021e9e90824",
   "legal_page_sha256": {
     "/en/impressum/": "e1c4ece0e5a4592e147e469c9d7fa27bd395720f03ad276a281a083472e4c10e",
-    "/en/privacy/": "c27bb9984e456f7fa171f01da6e552ecc911c94eebbbd211dd70b539921fce1e",
+    "/en/privacy/": "f17e70d25cced31af34bfdd6f2354bc89f871a867dbeb9f15dcd89cd006901fd",
     "/impressum/": "ecd0d00ab2b498a01eeb2f5713c12c7e1d2c4a0e350ef10cfcbb42c61b5cfeee",
-    "/privacy/": "a567b15cdd014379b22b7f15267f781342c48ac9c90b17c6514279f53e05ea42"
+    "/privacy/": "f3d53b4f6c8b7916764536a3ec655b7f50ac51e83f874b3ef4c009ce5aa4b894"
   },
   "article_approvals": {
     "rosenberger-gfc-expanded-beam-automotive": "df40ab5dc84bc40a17c2243c7eaf0a7bfe3375d3e51dd137900809ac61be19c6",
@@ -43,5 +43,6 @@
     "harmontronics-wf163-cm-series-harness-machines-2026-08-21": "5448705bfdad2ee8046b7e6717c6db950822e0194e7d370603fc1b62c6d81517",
     "zhaoke-julu-w725l-uv-marking-stripper-catalogue-2026-09-03": "3e45b41256dc1f1077c5fc60cf3d1bb15ff3fb5ad91f9798d475d8b9296d9047",
     "phoenix-contact-heavycon-ck16-selective-gold-crimp-2026-09-24": "117542cd13b7b7abce38b9aeca3ccd59502cdad1bc165b704725852b94e9ba56"
-  }
+  },
+  "privacy_amendment_reference": "2026-12-16 owner V15 instruction to use optional click-to-load videos. Amendment discloses resulting third-party processing. Original legal-source commit and legal-notice hashes retained."
 }

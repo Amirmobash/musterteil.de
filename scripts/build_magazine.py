@@ -18,7 +18,7 @@ from xml.etree import ElementTree as ET
 from localized_editions import edition_alternates, edition_navigation, edition_path, generate_localized_editions
 from localized_directories import (SECTIONS as DIRECTORY_SECTIONS, directory_alternates,
                                    directory_language_navigation, generate_localized_directories,
-                                   ORGANIZATION_ALIASES, organization_name, read_directory_locales)
+                                   ORGANIZATION_ALIASES, archive_periods, organization_name, read_directory_locales)
 from release_gate import LEGAL_ROUTES, legal_path
 from article_enhancements import enhance_articles, load_article_editions
 
@@ -202,6 +202,11 @@ def validated_articles(catalogue):
             if row.get(field):
                 if date.fromisoformat(row[field]).isoformat() != row[field]:
                     raise ValueError(f"Expected YYYY-MM-DD in {key}.{field}")
+        for field in ("original_event_date", "original_source_publication_date", "article_created_at", "article_updated_at"):
+            if row.get(field) and date.fromisoformat(row[field]).isoformat() != row[field]:
+                raise ValueError(f"Expected YYYY-MM-DD in {key}.{field}")
+        if "rd_priority" in row and (type(row["rd_priority"]) is not int or not 0 <= row["rd_priority"] <= 100):
+            raise ValueError(f"R&D priority must be from 0 to 100: {key}")
         for lang in ("de", "en"):
             for field in ("title", "summary", "maturity", *SECTION):
                 if not row[lang][field].strip():
@@ -450,14 +455,16 @@ class Magazine:
         return intro + '<div class="profile-list">' + "".join(items) + '</div>'
 
     def directories(self, lang):
-        organizations, countries, by_topic, by_type, years = (defaultdict(list) for _ in range(5))
+        organizations, countries, by_topic, by_type, years, months = (defaultdict(list) for _ in range(6))
         for item in self.articles:
             organizations[organization_name(item["organization"])].append(item)
             countries[item["country"]].append(item)
             by_topic[item["category"]].append(item)
             by_type[item["type"]].append(item)
-            key = (item.get("source_date") or "undated").split("-")[0]
-            years[key].append(item)
+            year, month = archive_periods(item)
+            years[year].append(item)
+            if month:
+                months[month].append(item)
         for route, table, groups in (("topics", TAXONOMY, by_topic), ("type", TYPES, by_type)):
             self.index(lang, route, label(NAV, route, lang) if route in NAV else
                        tr(("Beitragsarten", "Article types"), lang),
@@ -481,6 +488,15 @@ class Magazine:
                 self.index(lang, route, label(NAV, route, lang), directory)
             for value, (text, destination, _) in zip(keys, directory, strict=True):
                 body = self.manufacturer_profile(lang, text, groups[value]) if route == "manufacturers" else f"<h1>{esc(text)}</h1>" + self.grid(groups[value], lang)
+                if route == "archive":
+                    month_links = []
+                    for month, records in sorted(months.items(), reverse=True):
+                        if month[:4] == value:
+                            month_route = f"archive/{value}/{month}"
+                            month_links.append(f'<a href="{path_for(lang, month_route)}">{month}</a>')
+                            self.page(lang, month_route, month, month, f"<h1>{month}</h1>" + self.grid(records, lang))
+                    if month_links:
+                        body = f'<h1>{esc(text)}</h1><nav class="topics">{"".join(month_links)}</nav>' + self.grid(groups[value], lang)
                 self.page(lang, destination, text, text, body)
         for alias, official in ORGANIZATION_ALIASES.items():
             if official in organizations:
@@ -606,7 +622,7 @@ class Magazine:
     def generate(self):
         assets = self.path / "assets"
         assets.mkdir()
-        for filename in ("edition.css", "magazine.css", "search.js"):
+        for filename in ("edition.css", "magazine.css", "search.js", "article-video.js"):
             shutil.copyfile(ROOT / "assets" / filename, assets / filename)
         for item in self.articles:
             for media in images_for(item):

@@ -4,10 +4,12 @@ import argparse
 import hashlib
 import json
 from collections import Counter
+from html import unescape
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from article_enhancements import load_article_editions
+from article_videos import article_policy, load_video_reviews, render_videos
 from localized_editions import EDITIONS, edition_path
 
 
@@ -51,39 +53,58 @@ def publication_report(root, rows, rendered=None):
     data = load_article_editions(root, rows)
     rights_file = root / "content/image_rights.json"
     rights = json.loads(rights_file.read_text(encoding="utf-8")) if rights_file.is_file() else {}
+    video_reviews = load_video_reviews(root)
     public = [item for item in rows if item.get("published_at")]
     counts = Counter()
+    video_counts = dict(discovered=0, embedded=0, external=0, unavailable=0, awaiting_authorization=0)
     gaps = []
     for item in public:
         slug = item["slug"]
         image = image_ok(root, item.get("image"), rights)
         figures = all(image_ok(root, figure, rights) for figure in item.get("figures", []))
         versions = data["articles"].get(slug, {}).get("versions", {})
+        review = video_reviews.get(slug)
+        videos = review["videos"] if review else []
+        media_errors = [] if review else ["Missing dated video search review"]
+        video_counts["discovered"] += len(videos)
+        video_counts["embedded"] += sum(video["mode"] == "embed" for video in videos)
+        video_counts["external"] += sum(video["mode"] == "external" for video in videos)
+        video_counts["awaiting_authorization"] += sum(video.get("reason") == "permission_unverified" for video in videos)
+        if review and not videos:
+            video_counts[review["result"]] += 1
         missing = []
         for language in EDITIONS:
             prose = item.get(language, {}) if language in {"de", "en"} else versions.get(language, {})
             complete = all(text(prose.get(field)) for field in data["keys"])
             if rendered is not None:
                 path = edition_path(language, f"articles/{slug}").strip("/")
-                complete = complete and (rendered / path / "index.html").is_file()
+                candidate = rendered / path / "index.html"
+                complete = complete and candidate.is_file()
+                if complete:
+                    html = candidate.read_text(encoding="utf-8")
+                    if (render_videos(videos, language) not in html or '<iframe' in html.lower()
+                            or article_policy(videos) not in unescape(html)):
+                        media_errors.append(f"Video output or consent policy differs: {language}")
             if complete:
                 counts[language] += 1
             else:
                 missing.append(language)
         primary = any(https(source.get("url")) and source.get("kind") not in DISCOVERY_ONLY
                       for source in item.get("sources", []))
-        if not (image and figures and primary and not missing):
+        priority = type(item.get("rd_priority")) is int and 0 <= item["rd_priority"] <= 100
+        if not (image and figures and primary and priority and not missing and not media_errors):
             gaps.append({"slug": slug, "primary_image_complete": image, "supplementary_images_complete": figures,
-                         "missing_full_languages": missing, "primary_source_present": primary})
+                         "missing_full_languages": missing, "primary_source_present": primary,
+                         "rd_priority_complete": priority, "video_errors": media_errors})
     return {"public_records": len(public), "noncompliant_records": len(gaps),
             "missing_primary_image": sum(not gap["primary_image_complete"] for gap in gaps),
             "missing_full_translations": sum(len(gap["missing_full_languages"]) for gap in gaps),
-            "full_articles_by_language": {code: counts[code] for code in EDITIONS}, "gaps": gaps}
+            "full_articles_by_language": {code: counts[code] for code in EDITIONS}, "videos": video_counts, "gaps": gaps}
 
 
 def enforce(report):
     if not report["public_records"] or report["noncompliant_records"]:
-        raise ValueError("V12 publication blocked: the public catalogue must be nonempty and every record must pass source, image and translation checks.")
+        raise ValueError("Publication blocked: every public article must pass source, image, translation and video checks.")
 
 
 def main():

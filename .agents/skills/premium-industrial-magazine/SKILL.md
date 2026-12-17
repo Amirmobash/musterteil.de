@@ -32,3 +32,6 @@ Publish only de, en, zh-Hans, ja, ko, fr, it, es, ru, pt, tr, fa (12 website edi
 
 ## V12 mandatory publication override
 Read V12 in AGENTS.md. Routine commit, push, merge and deploy are authorized without repeated permission within policy. All new articles require a cleared real local primary image and twelve full translations. Hold incomplete items; resolve existing gaps or withdraw from the next compliant snapshot. Run scripts/audit_publication.py --enforce before autonomous deployment in addition to all existing checks. Never fake approval or publish a broken snapshot.
+
+## V15 video and advanced cable inspection
+Follow AGENTS.md V14/V15. Document original video discovery for each public slug, exact creator/title, source, permission and caption evidence. Use the supported consent-gated local renderer and allow only the approved provider after explicit consent. Retest embeds and no pre-consent network activity. Preserve the existing image and localization gate. Verify the article's source and genuine historical dates, actual publication date, local language links and original media rights.

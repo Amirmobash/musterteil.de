@@ -1,6 +1,6 @@
 {
   "wuerth-ics-powerbusbar-pf-2026-05-13": {
-    "source_sha256": "cab111b278e35ffcfd78bf04d879fc2a15ddb2c0e6c5012fec8a37efd78d1807",
+    "source_sha256": "1cf16e1c331fa5b488fb42341e01273096179bc5294dc0b1144983fa510d8644",
     "versions": {
       "zh-Hans": {
         "title": "PowerBusbar PF 在电路板上建立垂直的大电流通路",

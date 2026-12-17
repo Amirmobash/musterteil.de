@@ -5,6 +5,7 @@ from html import escape
 from urllib.parse import urlsplit
 from localized_editions import EDITIONS, RTL, edition_path as route
 from localized_directories import SECTIONS as DIRECTORY_SECTIONS
+from article_videos import article_policy, load_video_reviews, render_videos
 from release_gate import article_hash
 
 DOMAIN = "https://musterteil.de"
@@ -14,6 +15,8 @@ RIGHTS_LABELS = {
     "es": "Derechos de reutilización", "ru": "Условия использования", "pt": "Direitos de reutilização",
     "tr": "Yeniden kullanım hakları", "fa": "مجوز استفادهٔ مجدد",
 }
+ARCHIVE_LABELS = {"de": "Historischer Archivbeitrag", "en": "Retrospective archive article", "zh-Hans": "档案回顾", "ja": "アーカイブ回顧記事", "ko": "아카이브 회고 기사", "fr": "Article rétrospectif", "it": "Articolo retrospettivo", "es": "Artículo retrospectivo", "ru": "Ретроспективная статья", "pt": "Artigo retrospetivo", "tr": "Arşiv retrospektifi", "fa": "مقالهٔ مروری آرشیو"}
+PRIORITY_LABELS = {"de": "Redaktionelle F&E-Priorität", "en": "Editorial R&D priority", "zh-Hans": "编辑部研发优先级", "ja": "編集部の研究開発優先度", "ko": "편집부 연구개발 우선순위", "fr": "Priorité de R&D selon la rédaction", "it": "Priorità di R&S secondo la redazione", "es": "Prioridad editorial de I+D", "ru": "Редакционный приоритет НИОКР", "pt": "Prioridade editorial de I&D", "tr": "Editoryal Ar-Ge önceliği", "fa": "اولویت تحقیق و توسعه از دید تحریریه"}
 
 
 def load_article_editions(root, articles):
@@ -57,7 +60,7 @@ def ext(url, label):
         raise ValueError("Invalid source URL")
     return f'<a href="{esc(url)}" rel="noopener noreferrer" referrerpolicy="no-referrer">{esc(label)}</a>'
 
-def render(template, data, item, lang, langs, release, directory_locales, edition_locales):
+def render(template, data, item, lang, langs, release, directory_locales, edition_locales, videos):
     ui, keys, names = data["ui"][lang], data["keys"], data["names"]
     entry = data["articles"].get(item["slug"], {})
     fallback = lang not in {"de", "en"}
@@ -94,6 +97,8 @@ def render(template, data, item, lang, langs, release, directory_locales, editio
         facts += f'<div><dt>{esc(ui[21])}</dt><dd><bdi>{esc(item["model"])}</bdi></dd></div>'
     if item.get("patent"):
         facts += f'<div><dt>Patent</dt><dd>{esc(item["patent"])}</dd></div>'
+    if "rd_priority" in item:
+        facts += f'<div><dt>{esc(PRIORITY_LABELS[lang])}</dt><dd><bdi>{item["rd_priority"]}/100</bdi></dd></div>'
     media = ([item["image"]] if item.get("image") else []) + item.get("figures",[])
     images = ""
     for i,im in enumerate(media):
@@ -119,24 +124,32 @@ def render(template, data, item, lang, langs, release, directory_locales, editio
     legal_base = "de" if fallback else base
     legal_suffix = " (DE)" if fallback else ""
     vals = {"LANG":lang,"DIR":"rtl" if lang in RTL else "ltr","ROBOTS":"index,follow" if release else "noindex,nofollow","TITLE":esc(prose["title"]),"SUMMARY":esc(prose["summary"]),"ROUTE":here,"ALTERNATES":alts,"SOCIAL":social,"HOME":route(lang),"OTHER":route(other,segment),"OTHER_LANG":other,"OTHER_NAME":other.upper(),"HOME_LABEL":esc(ui[14]),"HEADER_NAV":links,"NAV_LABEL":esc(nav_label),"SKIP":esc(skip),"ABOUT_ROUTE":route(base,"editorial"),"ABOUT":esc(ui[11])+suffix,"LANG_NAV":nav,"MATURITY":esc(prose["maturity"]),"ORG":esc(item["organization"]),"CREDIT":esc(ui[12]),"AI":esc(ui[13]),"PANEL":panel,"FACTS":facts,"IMAGES":images,"SECTIONS":sections,"SOURCE_TITLE":esc(ui[7]),"SOURCES":"".join(f'<li><bdi>{ext(s["url"],label)}</bdi></li>' for s,label in zip(item["sources"],labels,strict=True)),"LEGAL_ROUTE":route(legal_base,"impressum"),"PRIVACY_ROUTE":route(legal_base,"privacy"),"LEGAL":esc(ui[15])+legal_suffix,"PRIVACY":esc(ui[16])+legal_suffix}
+    vals.update(POLICY=esc(article_policy(videos)), VIDEOS=render_videos(videos, lang),
+                VIDEO_SCRIPT='<script src="/assets/article-video.js" defer></script>'
+                if any(video["mode"] == "embed" for video in videos) else "")
+    if item.get("historical_archive"):
+        vals["MATURITY"] = esc(ARCHIVE_LABELS[lang]) + " · " + vals["MATURITY"]
     return re.sub(r'\[\[([A-Z_]+)\]\]',lambda m:vals[m.group(1)],template)
 
 def enhance_articles(root, destination, articles, release, data, directory_locales):
     template = (root / "templates/article.html").read_text(encoding="utf-8")
     edition_locales = json.loads((root / "research/locale_editions.json").read_text(encoding="utf-8"))
+    video_reviews = load_video_reviews(root)
     new_routes = set()
     for item in articles:
         if not item.get("sources"):
             continue
         slug = item["slug"]
         entry = data["articles"].get(slug)
+        videos = video_reviews.get(slug, {}).get("videos", [])
         versions = entry["versions"] if entry else {}
         langs = [l for l in data["names"] if l in {"de","en"} or l in versions]
         for lang in langs:
             here = route(lang,"articles/"+slug)
             target = destination / here.strip("/") / "index.html"
             target.parent.mkdir(parents=True,exist_ok=True)
-            target.write_text(render(template,data,item,lang,langs,release,directory_locales,edition_locales),encoding="utf-8")
+            target.write_text(render(template, data, item, lang, langs, release, directory_locales, edition_locales, videos),
+                              encoding="utf-8")
             new_routes.add(here)
     profiles = json.loads((root / "content/about_editorial.json").read_text(encoding="utf-8"))
     for lang, profile in profiles.items():

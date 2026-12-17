@@ -38,5 +38,9 @@
   "assets/media/jmw-jm-sam-original.png": {
     "sha256": "0fc34604533b65818851b9bc6e8f98fe8f7809fd0a82c4de3be353b436ef35da",
     "permission_evidence_url": "https://prtimes.jp/main/html/kiyaku"
+  },
+  "assets/media/nogay-cat6-fig2.jpg": {
+    "sha256": "9400b68bc9300bdaf92de08d39ce7de829cbd2b936fc0c05ce55ba9962a85bf1",
+    "permission_evidence_url": "https://www.degruyterbrill.com/document/doi/10.1515/eng-2025-0204/html"
   }
 }

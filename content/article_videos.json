@@ -1,0 +1,118 @@
+{
+  "rosenberger-gfc-expanded-beam-automotive": {
+    "checked_on": "2026-12-16",
+    "result": "unavailable",
+    "videos": []
+  },
+  "source-robotics-stepfoc-v111-2026-12-08": {
+    "checked_on": "2026-12-16",
+    "videos": [
+      {
+        "provider": "youtube",
+        "mode": "embed",
+        "source_url": "https://www.youtube.com/watch?v=EosuDy-heqM",
+        "title": "MSG 3D Printed Gripper Assembly tutorial",
+        "creator": "Source Robotics",
+        "captions": [],
+        "permission": "provider_embed_enabled",
+        "permission_url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DEosuDy-heqM&format=json"
+      }
+    ]
+  },
+  "integral-ai-romado-tangled-wire-2024-10-14": {
+    "checked_on": "2026-12-16",
+    "videos": [
+      {
+        "provider": "youtube",
+        "mode": "embed",
+        "source_url": "https://www.youtube.com/watch?v=ERykKBeNQ20",
+        "title": "Paper 07: Simulator-Based Machine Learning for Picking Up and Manipulating Tangled Wires",
+        "creator": "Daniel Seita",
+        "captions": [
+          "en"
+        ],
+        "permission": "provider_embed_enabled",
+        "permission_url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DERykKBeNQ20&format=json"
+      }
+    ]
+  },
+  "chalmers-fau-vision-clamp-harness-assembly-2026-07-23": {
+    "checked_on": "2026-12-16",
+    "videos": [
+      {
+        "provider": "original",
+        "mode": "external",
+        "reason": "permission_unverified",
+        "source_url": "https://github.com/HWANG7308/ClampTracking/blob/main/doc/demo/demo.mp4",
+        "title": "demo.mp4",
+        "creator": "Hao Wang · ClampTracking"
+      },
+      {
+        "provider": "original",
+        "mode": "external",
+        "reason": "permission_unverified",
+        "source_url": "https://github.com/HWANG7308/ClampTracking/blob/main/doc/demo/detect_move_single.mov",
+        "title": "detect_move_single.mov",
+        "creator": "Hao Wang · ClampTracking"
+      },
+      {
+        "provider": "original",
+        "mode": "external",
+        "reason": "permission_unverified",
+        "source_url": "https://github.com/HWANG7308/ClampTracking/blob/main/doc/demo/hand_marker_detection.webm",
+        "title": "hand_marker_detection.webm",
+        "creator": "Hao Wang · ClampTracking"
+      }
+    ]
+  },
+  "rosenberger-hyspeedvision-hyv-machine-vision-2026-05-05": {
+    "checked_on": "2026-12-16",
+    "videos": [
+      {
+        "provider": "youtube",
+        "mode": "embed",
+        "source_url": "https://www.youtube.com/watch?v=Bz6qN6jYnEU",
+        "title": "Rosenberger HySpeedVision All-in-One Connectivity Solution for Machine Vision",
+        "creator": "Rosenberger Group",
+        "captions": [],
+        "permission": "provider_embed_enabled",
+        "permission_url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DBz6qN6jYnEU&format=json"
+      }
+    ]
+  },
+  "patent-cn118693556a-us12825608b2-grant-2026-12-08": {
+    "checked_on": "2026-12-16",
+    "result": "unavailable",
+    "videos": []
+  },
+  "patent-wo2022014520a1-us12822367b2-grant-2026-12-08": {
+    "checked_on": "2026-12-16",
+    "result": "unavailable",
+    "videos": []
+  },
+  "wuerth-ics-powerbusbar-pf-2026-05-13": {
+    "checked_on": "2026-12-16",
+    "videos": [
+      {
+        "provider": "linkedin",
+        "mode": "embed",
+        "source_url": "https://www.linkedin.com/posts/wuerth-elektronik-group_high-current-pcb-designs-shouldnt-have-to-activity-7536702353840939010-j9Or",
+        "title": "High-current PCB designs shouldn’t have to compromise on performance or complexity.",
+        "creator": "Würth Elektronik Group · Umut Ünlü",
+        "embed_id": "7536702300262842370",
+        "permission": "provider_embed_enabled",
+        "permission_url": "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7536702300262842370"
+      }
+    ]
+  },
+  "japan-material-jmw-jm-sam-armored-aoc-2026-12-10": {
+    "checked_on": "2026-12-16",
+    "result": "unavailable",
+    "videos": []
+  },
+  "nogay-cat6-sheath-microscopy-benchmark-2026-11-26": {
+    "checked_on": "2026-12-16",
+    "result": "unavailable",
+    "videos": []
+  }
+}

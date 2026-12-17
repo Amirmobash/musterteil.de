@@ -10,7 +10,6 @@ from xml.etree import ElementTree as ET
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BUILD = ROOT / "dist"
 
 
 def published_pages(sitemap):
@@ -24,21 +23,22 @@ def published_pages(sitemap):
         yield name
 
 
-def stage(check_only=False):
+def stage(check_only=False, output="dist"):
+    build = ROOT / output
     subprocess.run([sys.executable, "-B", "scripts/audit_publication.py", "--enforce"], cwd=ROOT, check=True)
-    subprocess.run([sys.executable, "-B", "scripts/build_magazine.py", "--release"], cwd=ROOT, check=True)
-    subprocess.run([sys.executable, "-B", "scripts/audit_publication.py", "--enforce", "--rendered", "dist"],
+    subprocess.run([sys.executable, "-B", "scripts/build_magazine.py", "--release", "--output", output], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "-B", "scripts/audit_publication.py", "--enforce", "--rendered", output],
                    cwd=ROOT, check=True)
-    subprocess.run([sys.executable, "-B", "tests/check_site.py", "dist", "--release"], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "-B", "tests/check_site.py", output, "--release"], cwd=ROOT, check=True)
     current = set(published_pages(ROOT / "sitemap.xml"))
-    next_edition = set(published_pages(BUILD / "sitemap.xml"))
-    artifacts = {path.relative_to(BUILD) for path in BUILD.rglob("*") if path.is_file()}
+    next_edition = set(published_pages(build / "sitemap.xml"))
+    artifacts = {path.relative_to(build) for path in build.rglob("*") if path.is_file()}
     if check_only:
         if current != next_edition:
             raise ValueError("Static snapshot routes are out of sync.")
         for name in artifacts:
             target = ROOT / name
-            expected = BUILD / name
+            expected = build / name
             if not target.is_file() or target.read_bytes() != expected.read_bytes():
                 # Git's line ending conversion does not change the served text.
                 if not target.is_file() or expected.suffix not in {".html", ".css", ".js", ".xml", ".txt"}:
@@ -52,8 +52,8 @@ def stage(check_only=False):
     for name in sorted(artifacts):
         target = ROOT / name
         target.parent.mkdir(parents=True, exist_ok=True)
-        if not target.is_file() or (BUILD / name).read_bytes() != target.read_bytes():
-            shutil.copyfile(BUILD / name, target)
+        if not target.is_file() or (build / name).read_bytes() != target.read_bytes():
+            shutil.copyfile(build / name, target)
     for name in current - next_edition - artifacts:
         (ROOT / name).unlink(missing_ok=True)
     print(f"Prepared {len(artifacts)} generated files for the Pages publishing branch.")
@@ -62,4 +62,6 @@ def stage(check_only=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Verify the committed snapshot without copying files.")
-    stage(parser.parse_args().check)
+    parser.add_argument("--output", default="dist", help="Use an isolated build-directory name supported by build_magazine.py.")
+    args = parser.parse_args()
+    stage(args.check, args.output)
