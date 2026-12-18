@@ -71,5 +71,21 @@
     "sha256": "dc6eb2d7c1a1801a46ceb2066af599224e0d1420f0362330038b72176f764059",
     "permission_evidence_url": "https://www.mynewsdesk.com/se/rittal/images/rittal-wireterminal-l-3488964",
     "source_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/vzj1k6zseg3qruf660zrv2"
+  },
+  "assets/media/kel-fwsa-original.jpg": {
+    "sha256": "93c207ada4a7b267450a2e5b54925d53fe81db3c7def69d7735c7d4398f05376",
+    "permission_evidence_url": "https://prtimes.jp/main/html/kiyaku",
+    "source_url": "https://prcdn.freetls.fastly.net/release_image/130270/35/130270-35-748c60eb116ea9838cbb2795f8677cce-600x337.jpg"
+  },
+  "assets/media/zhao-tfdr-experiment-original.jpg": {
+    "sha256": "db1f777633448d1201b869782f3ff8669600190d8696a960783bc9b5ab3bbac9",
+    "permission_evidence_url": "https://mdpi-res.com/energies/energies-18-05214/article_deploy/energies-18-05214.pdf#page=1",
+    "source_url": "https://mdpi-res.com/energies/energies-18-05214/article_deploy/html/images/energies-18-05214-g011-550.jpg",
+    "release_url": "https://mdpi-res.com/energies/energies-18-05214/article_deploy/energies-18-05214.pdf",
+    "owner": "Kun Zhao, Stefano Grivet-Talocia, Paolo Manfredi, Yuan Yan and Hongjie Li",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Kun Zhao, Stefano Grivet-Talocia, Paolo Manfredi, Yuan Yan and Hongjie Li · Energies 18, 5214 (2025), Fig. 11 · CC BY 4.0 (unchanged)",
+    "restrictions": "Attribution, licence link, indicate changes. Unchanged publisher JPEG."
   }
 }

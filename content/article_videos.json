@@ -1,12 +1,22 @@
 {
   "rosenberger-gfc-expanded-beam-automotive": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "result": "unavailable",
     "videos": []
   },
   "source-robotics-stepfoc-v111-2026-12-08": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "videos": [
+      {
+        "provider": "youtube",
+        "mode": "embed",
+        "source_url": "https://www.youtube.com/watch?v=60UMc95H8iE",
+        "title": "STEPFOC Motor Setup",
+        "creator": "Source Robotics",
+        "captions": [],
+        "permission": "provider_embed_enabled",
+        "permission_url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D60UMc95H8iE&format=json"
+      },
       {
         "provider": "youtube",
         "mode": "embed",
@@ -20,7 +30,7 @@
     ]
   },
   "integral-ai-romado-tangled-wire-2024-10-14": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "videos": [
       {
         "provider": "youtube",
@@ -37,7 +47,7 @@
     ]
   },
   "chalmers-fau-vision-clamp-harness-assembly-2026-07-23": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "videos": [
       {
         "provider": "original",
@@ -66,7 +76,7 @@
     ]
   },
   "rosenberger-hyspeedvision-hyv-machine-vision-2026-05-05": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "videos": [
       {
         "provider": "youtube",
@@ -81,17 +91,17 @@
     ]
   },
   "patent-cn118693556a-us12825608b2-grant-2026-12-08": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "result": "unavailable",
     "videos": []
   },
   "patent-wo2022014520a1-us12822367b2-grant-2026-12-08": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "result": "unavailable",
     "videos": []
   },
   "wuerth-ics-powerbusbar-pf-2026-05-13": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "videos": [
       {
         "provider": "linkedin",
@@ -106,27 +116,27 @@
     ]
   },
   "japan-material-jmw-jm-sam-armored-aoc-2026-12-10": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "result": "unavailable",
     "videos": []
   },
   "nogay-cat6-sheath-microscopy-benchmark-2026-11-26": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "result": "unavailable",
     "videos": []
   },
   "kel-fg-drawer-connector-sale-2026-06-26": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "result": "unavailable",
     "videos": []
   },
   "fau-faps-wireharness-multiagent-1910151-2026-11-06": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "result": "unavailable",
     "videos": []
   },
   "rittal-wire-terminal-wt-l5-l10-2026-04-20": {
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "videos": [
       {
         "provider": "original",
@@ -138,5 +148,15 @@
         "captions": []
       }
     ]
+  },
+  "kel-fwsa-ip67-drawer-connector-sale-2026-08-03": {
+    "checked_on": "2026-12-18",
+    "result": "unavailable",
+    "videos": []
+  },
+  "zhao-grivet-talocia-dual-frequency-tfdr-shield-damage-2025-09-30": {
+    "checked_on": "2026-12-18",
+    "result": "unavailable",
+    "videos": []
   }
 }

@@ -1,0 +1,201 @@
+{
+  "zhao-grivet-talocia-dual-frequency-tfdr-shield-damage-2025-09-30": {
+    "source_sha256": "bca33486846e42c3b9ecc5cc614e5b019c74a4c4286a82c95d3b82ba3073f735",
+    "versions": {
+      "zh-Hans": {
+        "title": "双频反射测量估算电缆屏蔽层损伤尺寸",
+        "summary": "西安交通大学与都灵理工大学的赵坤及同事于 2025 年 9 月 30 日发表研究，估算电缆屏蔽缺口的轴向长度和沿圆周的张角。方法通过仿真与实验室同轴电缆模型进行了评估。",
+        "principle": "仪器向电缆发射扫频脉冲并测量回波。金属屏蔽层的缺口改变局部传输线特性阻抗，因此缺口边界反射的波形含有位置和范围信息。第二次测量采用中心频率加倍的脉冲，并比较发射与反射信号的频谱。",
+        "novelty": "单一反射幅度同时受缺口长度和角度影响。两次测量可分别估算局部特性阻抗与损伤比。研究人员先用有限元参考数据推断角度，再在此角度条件下估算长度，使所研究模型中的常规故障定位扩展为缺陷几何估算。",
+        "specifications": "仿真在一根 250 m 电缆的 50 m 处设置缺陷，使用 40 和 80 MHz 中心频率。实验台采用 50 Ω SYV50 同轴电缆，两段完好电缆长度约 30 和 150 m，中间以 SMA 接头连接可替换的 1 m 人工去除部分屏蔽箔试样。11 个试样包括 8 个规则和 3 个不规则缺口。每个试样重新插接 20 次，每次平均 5 条测量曲线。规则缺口的最大相对误差约为长度 11%、角度 5%，不规则试样分别为 8.7% 和 9.06%。",
+        "advantages": "即使外护套完好而无法目视检查，方法也可能量化屏蔽缺失程度。估算值可帮助比较可疑区段并确定深入诊断的优先次序。",
+        "limitations": "实验使用人工损伤的同轴电缆，未采用全尺寸电力电缆。参考计算依赖线缆结构及衰减，接头、分支和其他不连续点会改变反射。小孔、生产中的移动、其他屏蔽几何、环境变化和检测极限尚未得到验证。报告误差仅针对上述实验，不是现场精度保证。",
+        "applications": "潜在用途包括屏蔽电缆废品的离线调查、线缆开发中的抽样质量验证，以及断电电缆区段的状态评估，可补充破坏性截面检查和表面检测。",
+        "assessment": "低成本试验：使用结构已知的断电同轴废料，以及可用的合适信号发生器与示波器。制备完好参考件和几件轴向长度及张角已知的独立屏蔽缺口试样。重新连接后重复测量，盲测各未知试样。投资生产夹具前记录误差、重复性及接头引起的误报。其他电缆结构需单独验证，因为参考模型可能变化。首要目标是在实验台上获得可重复测量结果。",
+        "maturity": "2025 年 9 月 30 日发表的实验室研究，尚无现场或在线生产验证。"
+      },
+      "ja": {
+        "title": "二周波反射測定でケーブルシールド損傷の大きさを推定",
+        "summary": "西安交通大学とトリノ工科大学の Kun Zhao 氏らは、ケーブルシールドの欠損について軸方向の長さと周方向の開口角を推定する研究を2025年9月30日に発表した。シミュレーションと実験室の同軸ケーブルモデルで評価した手法である。",
+        "principle": "測定器からケーブルへ周波数掃引パルスを送り、戻る波形を取得する。金属シールドが欠損すると局所的な特性インピーダンスが変化し、その領域の境界で生じる反射波形には位置と寸法の情報が含まれる。中心周波数が2倍の第2パルスで測定を繰り返し、送信信号と反射信号のスペクトルを比較する。",
+        "novelty": "単一の反射振幅には欠損長さと角度の両方が影響する。2回の測定から局所特性インピーダンスと損傷比を別々に推定する。有限要素法による参照データから角度を求め、その角度を条件として長さを推定するため、対象モデルで通常の故障位置特定を欠陥形状の推定へ拡張できる。",
+        "specifications": "シミュレーションでは250 mのケーブルの50 m地点に欠陥を置き、中心周波数は40 MHzと80 MHzとした。実験装置は50 ΩのSYV50同軸ケーブル、約30 mと150 mの健全部、シールド箔を部分的に除去した交換可能な1 mの試料およびSMA接続からなる。11試料のうち規則的な欠損は8個、不規則な欠損は3個。各試料の接続を20回やり直し、毎回5回の測定を平均した。規則的な欠損の最大相対誤差は長さ約11%、角度約5%。不規則な試料ではそれぞれ8.7%、9.06%だった。",
+        "advantages": "外被が健全なため目視で確認できない場合も、シールド欠損の程度を定量化できる可能性がある。推定値は疑わしい区間の比較と詳細診断の優先順位付けに役立ち得る。",
+        "limitations": "実験は人工的に損傷させた同軸ケーブルで行われ、実寸の電力ケーブルは検証していない。参照計算はケーブル構造と減衰に依存する。コネクタ、分岐、その他の不連続部が反射を変える可能性がある。小さな穴、製造中の移動、別のシールド形状、環境変動や検出限界も未検証であり、報告誤差は対象実験の値で現場精度を保証しない。",
+        "applications": "シールド付きケーブルの不良品のオフライン調査、開発時の抜取品質検証、無通電ケーブル区間の状態評価への応用が考えられる。破壊断面検査や表面検査を補完できる可能性がある。",
+        "assessment": "低コスト実験では構造が既知の無通電同軸ケーブル端材と手持ちの適切な信号発生器、オシロスコープを使用する。健全な参照試料と軸方向長さ・開口角が既知の複数の独立試料を用意する。再接続後の測定を繰り返し、未知試料をブラインド推定する。生産用治具に投資する前に誤差、再現性、コネクタによる誤報を記録する。別構造は参照モデルが変わり得るため個別に試験する。まずは実験台で再現可能な測定を目指す。",
+        "maturity": "2025年9月30日発表の実験室研究。現場またはインライン生産での適格性は未確認。"
+      },
+      "ko": {
+        "title": "두 주파수 반사 측정으로 케이블 차폐 손상 크기 추정",
+        "summary": "시안교통대학교와 토리노공과대학교의 Kun Zhao 연구진은 2025년 9월 30일 실드 개구부의 축방향 길이와 원주 방향 개구각을 추정하는 연구를 발표했다. 시뮬레이션과 실험실 동축 케이블 모델에서 방법을 평가했다.",
+        "principle": "측정기는 주파수가 변하는 펄스를 케이블에 보내고 돌아오는 파형을 측정한다. 금속 차폐층의 결손은 국소 전송선 임피던스를 변화시킨다. 결손 영역의 경계에서 발생하는 반사 파형에는 위치와 크기 정보가 포함된다. 중심 주파수가 두 배인 두 번째 펄스로 측정을 반복하고 송신 신호와 반사 신호의 스펙트럼을 비교한다.",
+        "novelty": "단일 반사 진폭은 결손 길이와 각도의 영향을 모두 받는다. 두 측정으로 국소 특성 임피던스와 손상 비율을 각각 추정하고, 유한요소 참조 데이터로 각도를 구한 뒤 그 각도를 조건으로 길이를 계산한다. 조사한 모델 내에서 기존 고장 위치 탐지를 결함 형상 추정까지 확장한다.",
+        "specifications": "시뮬레이션은 250 m 케이블의 50 m 지점에 결함을 배치하고 중심 주파수 40 및 80 MHz를 사용했다. 실험 장치는 50 Ω SYV50 동축선, 약 30 m 및 150 m의 정상 구간, SMA 접속으로 교체할 수 있는 1 m 차폐 포일 제거 시편으로 구성됐다. 11개 시편 중 8개는 규칙적, 3개는 불규칙 결손이었다. 시편마다 커넥터를 20회 재결합하고 매회 5개 파형을 평균했다. 규칙적 결손의 최대 상대오차는 길이 약 11%, 각도 약 5%였고 불규칙 시편에서는 각각 8.7%, 9.06%였다.",
+        "advantages": "외피가 온전해 육안으로 볼 수 없는 경우에도 차폐 손실의 크기를 정량화할 가능성이 있다. 추정값으로 의심 구간을 비교하고 정밀 진단의 우선순위를 정할 수 있다.",
+        "limitations": "실험은 실제 크기의 전력 케이블이 아닌 인위적으로 손상시킨 동축선을 사용했다. 참조 계산은 케이블 구조와 감쇠에 의존한다. 커넥터, 분기와 다른 불연속점은 반사 신호를 변화시킬 수 있다. 작은 구멍, 생산 중 이동, 다른 차폐 형상, 환경 변화 및 검출 한계는 검증되지 않았다. 보고 오차는 해당 실험 값으로 현장 정밀도를 보장하지 않는다.",
+        "applications": "차폐 케이블 불량품의 오프라인 조사, 개발 과정의 표본 품질 검증, 비통전 케이블 구간의 상태 평가에 활용할 가능성이 있다. 파괴 단면 검사와 표면 검사를 보완할 수 있다.",
+        "assessment": "저비용 시험은 구조를 아는 비통전 동축선 자투리와 보유 중인 적합한 신호 발생기 및 오실로스코프를 사용한다. 정상 참조 시편과 축방향 길이 및 개구각이 알려진 별도의 시편들을 준비한다. 재접속 후 반복 측정하고 미지 시편을 블라인드 추정한다. 생산 지그에 투자하기 전에 오차, 반복성, 커넥터로 인한 오경보를 기록한다. 참조 모델이 달라질 수 있으므로 다른 케이블 구조는 따로 시험한다. 우선 목표는 실험대에서 재현 가능한 측정이다.",
+        "maturity": "2025년 9월 30일 발표된 실험실 연구. 현장 또는 인라인 생산 적합성은 입증되지 않았다."
+      },
+      "fr": {
+        "title": "La réflectométrie à deux fréquences estime la taille des dommages au blindage des câbles",
+        "summary": "Kun Zhao et ses collègues de l’université Jiaotong de Xi’an et du Politecnico di Torino ont publié le 30 septembre 2025 une étude visant à estimer la longueur axiale et l’angle d’ouverture circonférentiel des lacunes du blindage. La démarche a été évaluée par simulation et sur un modèle de câble coaxial en laboratoire.",
+        "principle": "Un instrument envoie une impulsion à fréquence balayée dans le câble et mesure l’onde de retour. Une lacune du blindage métallique modifie l’impédance locale de la ligne. Les réflexions aux limites de cette zone contiennent donc des informations sur sa position et ses dimensions. La mesure est répétée avec une seconde impulsion de fréquence centrale double, puis les spectres émis et réfléchis sont comparés.",
+        "novelty": "L’amplitude d’une réflexion dépend à la fois de la longueur et de l’angle. Les deux mesures permettent d’estimer séparément l’impédance caractéristique locale et un rapport d’endommagement. Les chercheurs déduisent l’angle de données de référence par éléments finis, puis estiment la longueur sous cette condition. La localisation classique des défauts est ainsi étendue à leur géométrie dans les modèles étudiés.",
+        "specifications": "La simulation place le défaut à 50 m sur un câble de 250 m, aux fréquences centrales de 40 et 80 MHz. Le banc utilise un coaxial SYV50 de 50 Ω, deux longueurs saines d’environ 30 et 150 m et des tronçons remplaçables de 1 m avec retrait localisé de la feuille de blindage et connexions SMA. Parmi onze échantillons, huit défauts sont réguliers et trois irréguliers. Pour chaque échantillon, les connecteurs ont été remontés 20 fois, avec la moyenne de cinq acquisitions par remontage. Les erreurs relatives maximales annoncées pour les défauts réguliers avoisinent 11 % en longueur et 5 % en angle, contre 8,7 % et 9,06 % respectivement pour les irréguliers.",
+        "advantages": "L’approche pourrait quantifier le manque de blindage même lorsque la gaine extérieure intacte empêche son observation. Les estimations aideraient à comparer des tronçons suspects et à prioriser un diagnostic plus détaillé.",
+        "limitations": "L’essai porte sur des coaxiaux endommagés artificiellement, sans validation sur câbles de puissance à pleine échelle. Les références dépendent de la construction et de l’atténuation. Connecteurs, dérivations et autres discontinuités modifient les réflexions. Les petits trous, le mouvement en production, d’autres blindages, les variations ambiantes et les seuils de détection restent à étudier. Les erreurs annoncées concernent ces essais et ne garantissent pas la précision sur le terrain.",
+        "applications": "Applications envisageables : analyse hors ligne de rebuts de câbles blindés, validation qualité par échantillonnage en développement et évaluation de l’état de tronçons hors tension. La méthode pourrait compléter la coupe destructive et l’inspection de surface.",
+        "assessment": "Essai économique : utiliser des chutes coaxiales hors tension de construction connue, un générateur de signaux et un oscilloscope adaptés déjà disponibles. Préparer une référence saine et plusieurs échantillons distincts aux ouvertures axiales et angulaires connues. Répéter après reconnexion et estimer les inconnus en aveugle. Mesurer les erreurs, la répétabilité et les fausses alarmes dues aux connecteurs avant tout investissement en outillage. Tester séparément une autre construction, car le modèle de référence peut changer. Le premier objectif est une mesure reproductible sur banc.",
+        "maturity": "Étude en laboratoire publiée le 30 septembre 2025. Qualification sur le terrain ou en ligne de production non établie."
+      },
+      "it": {
+        "title": "La riflettometria a due frequenze stima le dimensioni dei danni alla schermatura dei cavi",
+        "summary": "Kun Zhao e colleghi della Xi’an Jiaotong University e del Politecnico di Torino hanno pubblicato il 30 settembre 2025 uno studio per stimare lunghezza assiale e angolo di apertura circonferenziale delle discontinuità dello schermo. Il metodo è stato valutato mediante simulazione e un modello di cavo coassiale in laboratorio.",
+        "principle": "Uno strumento invia nel cavo un impulso a frequenza variabile e misura la forma d’onda di ritorno. Una lacuna nella schermatura metallica altera l’impedenza locale della linea. Le riflessioni ai bordi della regione contengono quindi informazioni su posizione e dimensioni. La misura viene ripetuta con un secondo impulso a frequenza centrale doppia, confrontando gli spettri trasmesso e riflesso.",
+        "novelty": "L’ampiezza di una sola riflessione dipende sia dalla lunghezza sia dall’angolo. Le due misure permettono di stimare separatamente l’impedenza caratteristica locale e un rapporto di danneggiamento. I ricercatori ricavano l’angolo da dati di riferimento agli elementi finiti e poi la lunghezza vincolata a quell’angolo, estendendo la localizzazione convenzionale alla stima della geometria nei modelli studiati.",
+        "specifications": "La simulazione colloca il difetto a 50 m su un cavo da 250 m, con frequenze centrali di 40 e 80 MHz. Il banco usa un coassiale SYV50 da 50 Ω, due tratti sani di circa 30 e 150 m e segmenti sostituibili da 1 m con rimozione locale della lamina di schermo e collegamenti SMA. Undici campioni comprendono otto difetti regolari e tre irregolari. Per ciascun campione i connettori sono stati rimontati 20 volte, mediando cinque misure per rimontaggio. Gli errori relativi massimi per i difetti regolari riportati sono circa 11% per la lunghezza e 5% per l’angolo; per i campioni irregolari 8,7% e 9,06% rispettivamente.",
+        "advantages": "L’approccio potrebbe quantificare la schermatura mancante anche quando una guaina esterna integra impedisce l’ispezione visiva. Le stime aiuterebbero a confrontare tratti sospetti e definire le priorità di diagnosi.",
+        "limitations": "L’esperimento usa danni artificiali in un coassiale e non valida cavi di potenza in scala reale. I dati di riferimento dipendono da costruzione e attenuazione. Connettori, derivazioni e altre discontinuità possono alterare le riflessioni. Piccoli fori, moto in produzione, altri schermi, variazioni ambientali e limiti di rilevamento restano da qualificare. Gli errori riportati riguardano le prove descritte e non garantiscono la precisione sul campo.",
+        "applications": "Possibili applicazioni sono l’analisi offline degli scarti di cavi schermati, la verifica a campione in sviluppo e la valutazione di tratti fuori tensione. Il metodo può integrare sezioni distruttive e ispezioni superficiali.",
+        "assessment": "Prova a basso costo: utilizzare spezzoni coassiali fuori tensione di costruzione nota e un generatore con oscilloscopio adeguati già disponibili. Preparare un riferimento sano e campioni distinti con aperture assiali e angolari note. Ripetere dopo la riconnessione e stimare alla cieca i campioni ignoti. Registrare errori, ripetibilità e falsi allarmi dovuti ai connettori prima di investire in attrezzature. Provare separatamente una costruzione diversa, poiché il modello di riferimento può cambiare. Il primo obiettivo è una misura riproducibile al banco.",
+        "maturity": "Studio di laboratorio pubblicato il 30 settembre 2025. Qualificazione sul campo o in linea produttiva non dimostrata."
+      },
+      "es": {
+        "title": "La reflectometría de dos frecuencias estima el tamaño de los daños en la pantalla del cable",
+        "summary": "Kun Zhao y sus colegas de la Universidad Jiaotong de Xi’an y del Politecnico di Torino publicaron el 30 de septiembre de 2025 un estudio para estimar la longitud axial y el ángulo de apertura circunferencial de daños en la pantalla. Evaluaron el método mediante simulación y un modelo de cable coaxial de laboratorio.",
+        "principle": "Un instrumento inyecta un pulso de frecuencia variable en el cable y mide la onda que regresa. La pérdida de parte de la pantalla metálica altera la impedancia local de la línea. Las reflexiones en los límites de la zona contienen información sobre su posición y dimensiones. La medición se repite con un segundo pulso de frecuencia central doble y se comparan los espectros transmitido y reflejado.",
+        "novelty": "La amplitud de una reflexión depende tanto de la longitud como del ángulo. Las dos mediciones permiten estimar por separado la impedancia característica local y una relación de daño. Los investigadores infieren el ángulo a partir de datos de referencia de elementos finitos y después estiman la longitud condicionada a ese ángulo. Así se amplía la ubicación convencional de fallos hacia la estimación de la geometría en los modelos estudiados.",
+        "specifications": "La simulación coloca el defecto a 50 m en un cable de 250 m con frecuencias centrales de 40 y 80 MHz. El banco consta de coaxial SYV50 de 50 Ω, dos tramos sanos de unos 30 y 150 m y piezas sustituibles de 1 m con retirada localizada de la lámina de pantalla y conexiones SMA. Once muestras incluyen ocho defectos regulares y tres irregulares. Se reconectó cada muestra 20 veces y se promediaron cinco trazas por reconexión. Los errores relativos máximos indicados para defectos regulares fueron aproximadamente 11 % en longitud y 5 % en ángulo; para los irregulares, 8,7 % y 9,06 %, respectivamente.",
+        "advantages": "La técnica podría cuantificar cuánto blindaje falta aunque una cubierta exterior intacta impida verlo. Las estimaciones facilitarían comparar tramos sospechosos y priorizar diagnósticos detallados.",
+        "limitations": "El ensayo usó coaxial con daños artificiales y no valida cables de potencia a tamaño real. Las referencias dependen de la construcción y la atenuación; conectores, derivaciones y otras discontinuidades pueden alterar las reflexiones. No están cualificados los orificios pequeños, el movimiento en producción, otras geometrías de pantalla, las variaciones ambientales ni los límites de detección. Los errores se refieren a estos ensayos y no garantizan la precisión en campo.",
+        "applications": "Aplicaciones potenciales: investigación fuera de línea de rechazos de cables apantallados, validación de calidad por muestreo en desarrollo y evaluación del estado de tramos sin tensión. Puede complementar el seccionamiento destructivo y la inspección superficial.",
+        "assessment": "Ensayo de bajo coste: utilizar recortes de coaxial sin tensión de construcción conocida y un generador de señales y osciloscopio adecuados ya disponibles. Preparar una referencia sana y muestras independientes con longitudes y ángulos de apertura conocidos. Repetir después de reconectar y estimar las muestras desconocidas a ciegas. Registrar errores, repetibilidad y falsas alarmas de conectores antes de invertir en utillaje. Ensayar aparte otras construcciones porque puede cambiar el modelo de referencia. El objetivo inicial es una medición reproducible en banco.",
+        "maturity": "Investigación de laboratorio publicada el 30 de septiembre de 2025. Sin cualificación demostrada en campo o producción en línea."
+      },
+      "ru": {
+        "title": "Двухчастотная рефлектометрия оценивает размеры повреждений экрана кабеля",
+        "summary": "Кун Чжао и его коллеги из Сианьского университета Цзяотун и Туринского политехнического университета 30 сентября 2025 года опубликовали исследование по оценке осевой длины и угла раскрытия дефектов экрана по окружности. Метод оценивался в моделировании и на лабораторной модели коаксиального кабеля.",
+        "principle": "Прибор подаёт в кабель импульс с изменяемой частотой и измеряет возвратный сигнал. Отсутствие участка металлического экрана меняет локальное волновое сопротивление линии. Отражения от границ дефекта поэтому содержат сведения о его положении и размерах. Измерение повторяют с импульсом удвоенной центральной частоты, затем сопоставляют спектры переданного и отражённого сигналов.",
+        "novelty": "Амплитуда одиночного отражения зависит и от длины, и от угла. Два измерения позволяют раздельно оценить локальное волновое сопротивление и коэффициент повреждения. По эталонным данным конечно-элементного моделирования определяют угол, затем при этом угле оценивают длину. Обычная локализация неисправности расширяется до оценки геометрии дефекта в исследованных моделях.",
+        "specifications": "В моделировании дефект расположен на отметке 50 м кабеля длиной 250 м, центральные частоты составляют 40 и 80 МГц. На стенде применён коаксиальный кабель SYV50 50 Ω, два исправных участка длиной около 30 и 150 м и сменные отрезки по 1 м с локально удалённой фольгой экрана и соединениями SMA. Из одиннадцати образцов восемь имеют регулярные и три нерегулярные дефекты. Каждый образец переподключали 20 раз и усредняли по пять измерений за одно подключение. Максимальные относительные погрешности регулярных дефектов составили около 11% по длине и 5% по углу, нерегулярных — 8,7% и 9,06% соответственно.",
+        "advantages": "Метод потенциально позволяет количественно оценивать потери экрана даже при целой внешней оболочке, скрывающей дефект. Оценки помогут сравнивать подозрительные участки и определять приоритет углублённой диагностики.",
+        "limitations": "Эксперимент проведён на искусственно повреждённом коаксиальном кабеле, не на полномасштабных силовых кабелях. Эталонные расчёты зависят от конструкции и затухания. Соединители, ответвления и другие неоднородности меняют отражения. Малые отверстия, движение в производстве, другие формы экрана, изменение среды и пороги обнаружения не квалифицированы. Указанные погрешности относятся к описанным испытаниям и не гарантируют полевую точность.",
+        "applications": "Возможны автономный анализ брака экранированных кабелей, выборочная проверка качества при разработке и оценка состояния обесточенных участков. Метод может дополнять разрушающий анализ сечения и осмотр поверхности.",
+        "assessment": "Недорогой эксперимент: взять обесточенные коаксиальные обрезки известной конструкции и имеющиеся подходящие генератор сигналов и осциллограф. Подготовить исправный эталон и отдельные образцы с известными осевой длиной и углом раскрытия экрана. Повторять измерения после переподключения и вслепую оценивать неизвестные образцы. До вложений в производственную оснастку записывать ошибки, повторяемость и ложные срабатывания от соединителей. Другую конструкцию проверять отдельно, поскольку эталонная модель может измениться. Первая цель — воспроизводимое стендовое измерение.",
+        "maturity": "Лабораторное исследование опубликовано 30 сентября 2025 года. Полевой или поточной производственной квалификации нет."
+      },
+      "pt": {
+        "title": "A reflectometria de duas frequências estima o tamanho de danos na blindagem de cabos",
+        "summary": "Kun Zhao e colegas da Universidade Jiaotong de Xi’an e do Politecnico di Torino publicaram em 30 de setembro de 2025 um estudo para estimar o comprimento axial e o ângulo de abertura circunferencial de danos na blindagem. Avaliaram o método por simulação e num modelo laboratorial de cabo coaxial.",
+        "principle": "Um instrumento envia um impulso de frequência variável pelo cabo e mede a onda de retorno. Uma lacuna na blindagem metálica altera a impedância local da linha. As reflexões nos limites desta região contêm informação sobre a sua posição e dimensão. Repete-se a medição com um segundo impulso de frequência central dupla e comparam-se os espectros transmitido e refletido.",
+        "novelty": "A amplitude de uma reflexão depende tanto do comprimento como do ângulo. As duas medições permitem estimar separadamente a impedância característica local e uma razão de dano. Os investigadores inferem o ângulo com dados de referência por elementos finitos, estimando depois o comprimento condicionado a esse ângulo. Nos modelos investigados, a localização convencional de falhas passa a estimar a geometria do defeito.",
+        "specifications": "A simulação coloca o defeito aos 50 m de um cabo com 250 m, com frequências centrais de 40 e 80 MHz. A bancada usa coaxial SYV50 de 50 Ω, dois troços sãos de cerca de 30 e 150 m e secções substituíveis de 1 m com remoção localizada da folha de blindagem e ligações SMA. As onze amostras incluíam oito defeitos regulares e três irregulares. Cada amostra foi reconectada 20 vezes, calculando a média de cinco medições por reconexão. Os maiores erros relativos reportados para os regulares foram cerca de 11% em comprimento e 5% em ângulo, e para os irregulares 8,7% e 9,06%, respetivamente.",
+        "advantages": "O método poderá quantificar a blindagem em falta mesmo quando a bainha exterior intacta impede a observação visual. As estimativas ajudariam a comparar troços suspeitos e a priorizar diagnósticos detalhados.",
+        "limitations": "O ensaio usou danos artificiais em coaxial e não validou cabos de potência à escala real. As referências dependem de construção e atenuação. Conectores, derivações e outras descontinuidades podem alterar reflexões. Furos pequenos, movimento na produção, outras geometrias, variações ambientais e limites de deteção não estão qualificados. Os erros reportados referem-se aos ensaios descritos e não garantem precisão em campo.",
+        "applications": "Possíveis aplicações são a análise offline de rejeições de cabos blindados, a validação de qualidade por amostragem em desenvolvimento e a avaliação de troços desenergizados. O método pode complementar cortes destrutivos e inspeção superficial.",
+        "assessment": "Ensaio de baixo custo: utilizar sobras coaxiais desenergizadas de construção conhecida e um gerador de sinais e osciloscópio adequados já disponíveis. Preparar uma referência sã e várias amostras distintas com comprimento axial e ângulo de abertura conhecidos. Repetir após a reconexão e estimar às cegas as amostras desconhecidas. Registar erros, repetibilidade e falsos alarmes dos conectores antes de investir em ferramentas de produção. Testar outra construção separadamente, pois o modelo de referência pode mudar. O primeiro objetivo é uma medição reproduzível em bancada.",
+        "maturity": "Investigação laboratorial publicada em 30 de setembro de 2025. Sem qualificação demonstrada em campo ou produção em linha."
+      },
+      "tr": {
+        "title": "İki frekanslı reflektometri kablo ekranındaki hasarın boyutunu tahmin ediyor",
+        "summary": "Xi’an Jiaotong Üniversitesi ve Torino Politeknik Üniversitesinden Kun Zhao ve çalışma arkadaşları, kablo ekranı açıklıklarının eksenel uzunluğu ile çevresel açıklık açısını tahmin etmeye yönelik bir çalışmayı 30 Eylül 2025’te yayımladı. Yöntem benzetim ve laboratuvarda koaksiyel kablo modeliyle değerlendirildi.",
+        "principle": "Ölçü aleti kabloya frekansı süpürülen bir darbe gönderir ve dönen dalga biçimini ölçer. Metal ekranın eksik bölümü iletim hattının yerel empedansını değiştirir. Bu bölgenin sınırlarındaki yansımalar konum ve boyut bilgisi içerir. Ölçüm, merkez frekansı iki katına çıkarılan ikinci darbeyle tekrarlanır; gönderilen ve yansıyan sinyallerin spektrumları karşılaştırılır.",
+        "novelty": "Tek bir yansımanın genliği hem uzunluğa hem açıya bağlıdır. İki ölçümle yerel karakteristik empedans ve hasar oranı ayrı ayrı tahmin edilir. Araştırmacılar sonlu eleman referans verisinden açıyı, ardından bu açı koşuluyla uzunluğu tahmin eder. İncelenen modellerde olağan arıza konumlandırması kusur geometrisinin tahminine genişletilir.",
+        "specifications": "Benzetim, 250 m’lik kablonun 50 m noktasına kusur yerleştirir ve 40 ile 80 MHz merkez frekanslarını kullanır. Deney düzeneğinde 50 Ω SYV50 koaksiyel kablo, yaklaşık 30 ve 150 m uzunluğunda iki sağlam kısım ve SMA bağlantılı, ekran folyosu kısmen çıkarılmış 1 m’lik değiştirilebilir parçalar bulunur. On bir numunenin sekizinde düzenli, üçünde düzensiz kusur vardır. Her numune 20 kez yeniden bağlanmış ve her bağlantıda beş ölçümün ortalaması alınmıştır. Düzenli kusurlarda bildirilen en büyük bağıl hatalar uzunluk için yaklaşık %11, açı için %5; düzensiz numunelerde sırasıyla %8,7 ve %9,06’dır.",
+        "advantages": "Yöntem, dış kılıf sağlam olduğu için görsel denetim yapılamadığında bile eksik ekran miktarını sayısallaştırabilir. Tahminler şüpheli bölümleri karşılaştırmaya ve ayrıntılı teşhise öncelik vermeye yardımcı olabilir.",
+        "limitations": "Deney gerçek boyutlu güç kablolarında değil, yapay olarak hasar verilmiş koaksiyel kabloda yapılmıştır. Referans hesapları kablo yapısına ve zayıflamaya bağlıdır. Konnektörler, dallanmalar ve diğer süreksizlikler yansımaları değiştirebilir. Küçük delikler, üretimde hareket, başka ekran geometrileri, çevresel değişimler ve algılama sınırları doğrulanmamıştır. Bildirilen hatalar belirtilen deneylere aittir ve saha doğruluğunu garanti etmez.",
+        "applications": "Olası uygulamalar ekranlı kablo ıskartalarının çevrimdışı incelenmesi, geliştirmede örneklemeli kalite doğrulaması ve enerjisiz kablo kesimlerinin durum değerlendirmesidir. Yıkıcı kesit ve yüzey incelemesini tamamlayabilir.",
+        "assessment": "Düşük maliyetli deney: yapısı bilinen enerjisiz koaksiyel kablo artıklarını ve mevcut uygun işaret üreteci ile osiloskobu kullanın. Sağlam referans ve eksenel uzunluğu, açıklık açısı bilinen ayrı numuneler hazırlayın. Yeniden bağladıktan sonra ölçümü tekrarlayın ve bilinmeyen numuneleri kör biçimde tahmin edin. Üretim fikstürüne yatırım yapmadan önce hataları, tekrarlanabilirliği ve konnektörlerden kaynaklanan yanlış alarmları kaydedin. Referans modeli değişebileceğinden başka kablo yapısını ayrı deneyin. İlk hedef deney masasında tekrarlanabilir ölçümdür.",
+        "maturity": "30 Eylül 2025’te yayımlanan laboratuvar çalışması. Saha veya hat içi üretim yeterliliği gösterilmemiştir."
+      },
+      "fa": {
+        "title": "بازتاب‌سنجی دوفرکانسه ابعاد آسیب شیلد کابل را برآورد می‌کند",
+        "summary": "کون ژائو و همکارانش از دانشگاه جیائوتونگ شی‌آن و دانشگاه پلی‌تکنیک تورین در ۳۰ سپتامبر ۲۰۲۵ پژوهشی برای برآورد طول محوری و زاویهٔ گشودگی محیطی آسیب شیلد کابل منتشر کردند. روش آن‌ها با شبیه‌سازی و مدل آزمایشگاهی کابل کواکسیال ارزیابی شد.",
+        "principle": "دستگاه یک پالس با فرکانس جاروب‌شونده به کابل می‌فرستد و شکل موج بازگشتی را اندازه می‌گیرد. بخش حذف‌شدهٔ شیلد فلزی امپدانس مشخصهٔ موضعی خط را تغییر می‌دهد. بنابراین بازتاب‌های مرزهای آن ناحیه اطلاعاتی از موقعیت و ابعاد آن دارند. اندازه‌گیری با پالس دوم با دو برابر فرکانس مرکزی تکرار و طیف سیگنال ارسالی و بازتابی مقایسه می‌شود.",
+        "novelty": "دامنهٔ یک بازتاب هم به طول و هم به زاویهٔ آسیب وابسته است. دو اندازه‌گیری امکان برآورد جداگانهٔ امپدانس مشخصهٔ موضعی و نسبت آسیب را فراهم می‌کند. ابتدا زاویه از داده‌های مرجع اجزای محدود و سپس طول با شرط آن زاویه برآورد می‌شود. در مدل‌های بررسی‌شده، مکان‌یابی معمول عیب به برآورد هندسهٔ آن گسترش می‌یابد.",
+        "specifications": "در شبیه‌سازی، عیب در نقطهٔ ۵۰ متری یک کابل ۲۵۰ متری قرار دارد و فرکانس‌های مرکزی ۴۰ و ۸۰ مگاهرتز به کار می‌روند. میز آزمایش شامل کابل کواکسیال SYV50 با امپدانس ۵۰ اهم، دو بخش سالم حدود ۳۰ و ۱۵۰ متر و قطعات قابل تعویض یک‌متری با فویل شیلد عمداً حذف‌شده به‌صورت موضعی و اتصالات SMA است. از ۱۱ نمونه، ۸ نمونه عیب منظم و ۳ نمونه عیب نامنظم داشتند. هر نمونه ۲۰ بار دوباره متصل و در هر اتصال پنج موج اندازه‌گیری و میانگین‌گیری شد. بیشترین خطاهای نسبی گزارش‌شده برای عیوب منظم حدود ۱۱ درصد برای طول و ۵ درصد برای زاویه و برای نمونه‌های نامنظم به‌ترتیب ۸٫۷ و ۹٫۰۶ درصد بود.",
+        "advantages": "این روش ممکن است مقدار شیلد حذف‌شده را حتی زمانی که روکش بیرونی سالم مانع بازرسی دیداری است کمی‌سازی کند. برآوردها می‌توانند به مقایسهٔ بخش‌های مشکوک و تعیین اولویت تشخیص دقیق‌تر کمک کنند.",
+        "limitations": "آزمایش روی کابل کواکسیال با آسیب مصنوعی انجام شد و کابل قدرت در ابعاد واقعی اعتبارسنجی نشده است. محاسبات مرجع به ساختمان و تضعیف کابل وابسته‌اند. کانکتورها، انشعاب‌ها و سایر ناپیوستگی‌ها می‌توانند بازتاب‌ها را تغییر دهند. سوراخ‌های کوچک، حرکت در تولید، هندسه‌های دیگر شیلد، تغییرات محیطی و حد تشخیص ارزیابی نشده‌اند. خطاهای گزارش‌شده مربوط به همین آزمون‌ها هستند و دقت میدانی را تضمین نمی‌کنند.",
+        "applications": "کاربردهای بالقوه شامل بررسی برون‌خط کابل‌های شیلددار مردود، اعتبارسنجی نمونه‌ای کیفیت در توسعهٔ کابل و ارزیابی وضعیت مقاطع بی‌برق است. روش می‌تواند مکمل برش مقطع مخرب و بازرسی سطح باشد.",
+        "assessment": "آزمایش کم‌هزینه: از ضایعات کواکسیال بی‌برق با ساختمان مشخص و مولد سیگنال و اسیلوسکوپ مناسب موجود استفاده شود. یک مرجع سالم و نمونه‌های جداگانه با طول محوری و زاویهٔ گشودگی معلوم تهیه شوند. پس از اتصال مجدد، اندازه‌گیری تکرار و ابعاد نمونه‌های مجهول به‌صورت کور تخمین زده شوند. قبل از سرمایه‌گذاری در فیکسچر تولید، خطا، تکرارپذیری و هشدار کاذب کانکتورها ثبت شود. ساختار کابل دیگر به دلیل احتمال تغییر مدل مرجع جداگانه آزموده شود. هدف نخست، اندازه‌گیری تکرارپذیر روی میز آزمایش است.",
+        "maturity": "مطالعهٔ آزمایشگاهی منتشرشده در ۳۰ سپتامبر ۲۰۲۵. صلاحیت کاربرد میدانی یا تولید درون‌خط اثبات نشده است."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "含实验装置和结果的原始论文",
+        "原图许可（CC BY 4.0）"
+      ],
+      "ja": [
+        "実験装置と結果を含む原著論文",
+        "原図のライセンス（CC BY 4.0）"
+      ],
+      "ko": [
+        "실험 장치와 결과를 포함한 원문 논문",
+        "원본 그림 라이선스 (CC BY 4.0)"
+      ],
+      "fr": [
+        "Étude originale avec montage expérimental et résultats",
+        "Licence de la figure originale (CC BY 4.0)"
+      ],
+      "it": [
+        "Studio originale con apparato sperimentale e risultati",
+        "Licenza della figura originale (CC BY 4.0)"
+      ],
+      "es": [
+        "Estudio original con montaje experimental y resultados",
+        "Licencia de la figura original (CC BY 4.0)"
+      ],
+      "ru": [
+        "Оригинальная статья с установкой и результатами эксперимента",
+        "Лицензия оригинального рисунка (CC BY 4.0)"
+      ],
+      "pt": [
+        "Estudo original com montagem experimental e resultados",
+        "Licença da figura original (CC BY 4.0)"
+      ],
+      "tr": [
+        "Deney düzeneği ve sonuçlarıyla özgün çalışma",
+        "Özgün şeklin lisansı (CC BY 4.0)"
+      ],
+      "fa": [
+        "پژوهش اصلی شامل چیدمان آزمایش و نتایج",
+        "مجوز تصویر اصلی (CC BY 4.0)"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "原始实验装置：信号发生器、示波器、电脑和三段同轴电缆"
+      ],
+      "ja": [
+        "信号発生器、オシロスコープ、コンピューター、3区間の同軸ケーブルからなる実験装置の原図"
+      ],
+      "ko": [
+        "신호 발생기, 오실로스코프, 컴퓨터와 동축선 세 구간을 포함한 원래 실험 장치"
+      ],
+      "fr": [
+        "Montage original avec générateur, oscilloscope, ordinateur et trois tronçons coaxiaux"
+      ],
+      "it": [
+        "Apparato sperimentale originale con generatore, oscilloscopio, computer e tre tratti coassiali"
+      ],
+      "es": [
+        "Montaje experimental original con generador, osciloscopio, ordenador y tres tramos coaxiales"
+      ],
+      "ru": [
+        "Оригинальная установка с генератором, осциллографом, компьютером и тремя участками коаксиального кабеля"
+      ],
+      "pt": [
+        "Montagem experimental original com gerador, osciloscópio, computador e três troços coaxiais"
+      ],
+      "tr": [
+        "İşaret üreteci, osiloskop, bilgisayar ve üç koaksiyel kablo kesiminden oluşan özgün deney düzeneği"
+      ],
+      "fa": [
+        "چیدمان اصلی آزمایش شامل مولد سیگنال، اسیلوسکوپ، رایانه و سه بخش کابل کواکسیال"
+      ]
+    }
+  }
+}

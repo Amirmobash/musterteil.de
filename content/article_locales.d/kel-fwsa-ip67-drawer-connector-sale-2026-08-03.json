@@ -1,0 +1,231 @@
+{
+  "kel-fwsa-ip67-drawer-connector-sale-2026-08-03": {
+    "source_sha256": "025cb9a852f25d657a9416e630af50d7687a7d6c2a3885f1b91ae1e3eed6bae9",
+    "versions": {
+      "zh-Hans": {
+        "title": "KEL FWSA 为 2 mm 盲插连接器加入密封",
+        "summary": "KEL 于 2026 年 8 月 3 日宣布，先前披露的 FWSA 系列开始销售。",
+        "principle": "导向机构在盲插时对准接口。浮动安装座补偿较小的局部偏差。集成硅胶密封件保护线缆入口和连接界面。 两侧接触点旨在防止插合时端子屈曲，有效插合长度为2 mm。装配时，外壳导向和安装座应在电接触发生前完成对准，并限制线缆载荷，以免占用可用浮动行程。",
+        "novelty": "FWSA 将 2 mm 间距、密封与对准补偿结合，用于户外模块。",
+        "specifications": "KEL 公布防护等级 IP67，采用 AWG 26 时每个触点最高 2.5 A，导入偏差 ±1.5 mm，另有 XY 向最大 ±1.0 mm 的安装浮动量，以及 50 次插拔耐久性。 KEL还规定接触电阻不超过20 mΩ，1000 V AC耐压试验1分钟，500 V DC下绝缘电阻至少1000 MΩ，工作温度−55至+105 °C。AWG 26单芯线所需绝缘外径为1.3至1.55 mm。壳体和盖板为玻纤增强PBT UL94 V-0。铜合金端子先镀镍，接触区镀金，压接区镀锡。密封件为二次硫化硅橡胶。 产品页列有16位线缆插座FWSA01-16-1、线缆中继插头FWSA12-16-1、端子#657/#658及CH-30手动压接钳。",
+        "advantages": "当外壳内的连接器不易看到时，该结构有助于更换模块。",
+        "limitations": "各偏差限值针对不同机构。未找到经过反复环境应力后的密封性能独立数据。",
+        "applications": "户外风扇、监控摄像机和分布式户外传感器。",
+        "assessment": "在插拔循环后和对准公差极限处检查密封与接触电阻。 线束生产中需保证压接高度和线径适合密封件。装配验证应在安装公差极限处检查接触电阻、线缆拉力、完全插合和密封性。厂商未提供这些复合应力下的独立测量结果。 低成本实验：使用断电的连接器对、垫片和万用表，在设定的 XY 偏移量下检查活动范围和电气连续性。",
+        "maturity": "按厂商公告于 2026 年 8 月 3 日发售，早期开发已有记录。 厂商此前在COMNEXT 2023专题页介绍过该概念。2026年8月3日公告为销售启动，PR TIMES版本于8月6日发布。"
+      },
+      "ja": {
+        "title": "KEL FWSA、2 mmピッチのブラインド嵌合コネクタをシール",
+        "summary": "KELは2026年8月3日、以前開発を発表したFWSAシリーズの販売開始を発表した。",
+        "principle": "誘い込み機構でブラインド嵌合時に位置を合わせる。可動取付部はさらに小さい位置ずれを吸収する。シリコーンシールが電線入口と嵌合界面を保護する。 対向する2点接触は嵌合時の端子の座屈を防ぐ設計で、有効嵌合長は2 mm。筐体のガイドと取付部で電気接触前に位置を合わせ、ケーブル荷重でフローティング可動範囲が失われないよう保持する必要がある。",
+        "novelty": "FWSAは、屋外ユニット向けに2 mmピッチ、シール、位置ずれ補償を組み合わせる。",
+        "specifications": "KEL公表値はIP67、AWG 26で1極当たり最大2.5 A、誘い込み量±1.5 mm、別の取付フロートがXY方向に最大±1.0 mm、挿抜耐久性50回。 KELの仕様は接触抵抗20 mΩ以下、耐電圧AC 1000 V・1分、絶縁抵抗DC 500 Vで1000 MΩ以上、使用温度−55～+105 °C。AWG 26の個別電線は被覆外径1.3～1.55 mmが必要。筐体とカバーはガラス繊維入りPBT UL94 V-0、銅合金端子にはニッケル下地、接触部に金、圧着部に錫めっき。シールは二次加硫シリコーンゴム。 製品ページには16極のケーブル側レセプタクルFWSA01-16-1、ケーブル中継プラグFWSA12-16-1、端子#657/#658、手動圧着工具CH-30を掲載している。",
+        "advantages": "筐体内でコネクタが見えにくい交換ユニットの組み付けを容易にする。",
+        "limitations": "位置ずれ量は別々の機構を示す。環境負荷を繰り返した後のシール性能に関する独立データは見つかっていない。",
+        "applications": "屋外ファン、監視カメラ、分散配置する屋外センサー。",
+        "assessment": "挿抜試験後および位置公差の限界で、シール性能と接触抵抗を確認する。 ハーネス製造では圧着高さと電線外径をシールに適合させる。取付公差限界における接触抵抗、引張荷重、完全嵌合と密閉性を検証する。この複合負荷での独立測定値は公表されていない。 低コストの実験：通電していないコネクタ対、シム、マルチメーターを用い、所定のXY方向の位置ずれで可動性と導通を確認する。",
+        "maturity": "メーカー発表では2026年8月3日販売開始。先行する開発発表もある。 メーカーはCOMNEXT 2023特設ページで既に構想を紹介した。2026年8月3日は販売開始の発表で、PR TIMES版は8月6日公開。"
+      },
+      "ko": {
+        "title": "KEL FWSA, 2 mm 블라인드 결합 커넥터에 밀봉 적용",
+        "summary": "KEL은 먼저 개발을 공개했던 FWSA 시리즈의 판매를 2026년 8월 3일 발표했다.",
+        "principle": "가이드는 블라인드 결합 중 인터페이스를 정렬한다. 플로팅 고정부가 작은 위치 오차를 흡수한다. 내장 실리콘 씰은 케이블 인입부와 접속면을 보호한다. 서로 마주하는 두 접촉점은 결합 중 단자 좌굴을 방지하기 위한 것으로 유효 결합 길이는 2 mm이다. 하우징 가이드와 고정부는 전기 접촉 전에 인터페이스를 정렬하고 케이블 하중이 플로팅 이동량을 소모하지 않도록 지지해야 한다.",
+        "novelty": "FWSA는 야외용 모듈에 2 mm 피치, 밀봉과 정렬 보정을 결합한다.",
+        "specifications": "KEL은 IP67, AWG 26에서 접점당 최대 2.5 A, 유도부 허용 오차 ±1.5 mm, 별도의 XY 고정부 움직임 최대 ±1.0 mm 및 결합 내구 50회를 명시한다. KEL 사양은 접촉 저항 최대 20 mΩ, AC 1000 V 1분 내전압 시험, DC 500 V에서 절연 저항 최소 1000 MΩ, −55~+105 °C이다. AWG 26 개별 전선에는 절연 외경 1.3~1.55 mm가 필요하다. 하우징과 커버는 유리섬유 강화 PBT UL94 V-0이다. 구리합금 단자는 니켈 하지 도금, 접촉부 금 도금, 압착부 주석 도금이며 씰은 후가황 실리콘 고무이다. 제품 페이지는 16극 케이블 리셉터클 FWSA01-16-1, 케이블 중계 플러그 FWSA12-16-1, 단자 #657/#658 및 수동 압착 공구 CH-30을 명시한다.",
+        "advantages": "하우징 안에서 커넥터가 잘 보이지 않는 교체형 모듈의 조립을 돕는다.",
+        "limitations": "오차 허용치는 서로 다른 기구를 가리킨다. 반복적인 환경 스트레스 이후 밀봉 성능에 대한 독립 데이터는 확인되지 않았다.",
+        "applications": "실외 팬, 감시 카메라와 분산형 실외 센서.",
+        "assessment": "반복 결합 뒤와 정렬 공차 한계에서 밀봉 성능 및 접촉 저항을 시험한다. 하네스 생산 시 압착 높이와 전선 외경을 씰에 맞춰야 한다. 장착 공차 한계에서 접촉 저항, 케이블 인장, 완전 결합, 밀봉을 검증한다. 이러한 복합 하중에서 독립 측정 결과는 공개되지 않았다. 저비용 실험: 전원을 차단한 커넥터 한 쌍, 심, 멀티미터로 정해진 XY 오프셋에서 가동성과 도통을 확인한다.",
+        "maturity": "제조사 기준 2026년 8월 3일 판매 시작. 이전 개발 기록이 있다. 제조사는 COMNEXT 2023 특집 페이지에 이미 이 개념을 소개했다. 2026년 8월 3일은 판매 시작 발표이며 PR TIMES판은 8월 6일 공개됐다."
+      },
+      "fr": {
+        "title": "KEL FWSA étanchéifie un connecteur à pas de 2 mm pour accouplement à l’aveugle",
+        "summary": "Le 3 août 2026, KEL a annoncé la commercialisation de la gamme FWSA déjà présentée au stade du développement.",
+        "principle": "Un guide aligne l’interface à l’accouplement à l’aveugle. Une fixation flottante absorbe les décalages locaux plus faibles. Des joints silicone intégrés protègent les entrées de câbles et l’interface. Deux points de contact opposés visent à éviter le flambage des contacts, avec une longueur utile d'engagement de 2 mm. Le guidage du boîtier et la fixation doivent aligner l'interface avant le contact électrique et retenir les efforts des câbles pour préserver la course flottante.",
+        "novelty": "FWSA combine un pas de 2 mm, une étanchéité et une compensation d’alignement pour les modules utilisés à l’extérieur.",
+        "specifications": "KEL indique IP67, jusqu’à 2,5 A par contact en AWG 26, une tolérance de guidage de ±1,5 mm et séparément un flottement de montage jusqu’à ±1,0 mm en XY, pour 50 cycles d’accouplement. KEL indique aussi une résistance de contact de 20 mΩ maximum, un essai diélectrique de 1000 V CA pendant une minute, une résistance d'isolement d'au moins 1000 MΩ à 500 V CC et −55 à +105 °C. Le diamètre extérieur de l'isolant du fil individuel AWG 26 doit être de 1,3 à 1,55 mm. Boîtier et couvercle sont en PBT renforcé de fibres de verre UL94 V-0. Les contacts en alliage de cuivre sont nickelés, dorés dans la zone de contact et étamés au sertissage. Les joints sont en silicone post-vulcanisé. La fiche présente l'embase de câble 16 voies FWSA01-16-1, la fiche intermédiaire FWSA12-16-1, les contacts #657/#658 et la pince manuelle CH-30.",
+        "advantages": "Cette disposition facilite le remplacement des modules dont le connecteur est peu visible dans le boîtier.",
+        "limitations": "Les tolérances correspondent à des mécanismes distincts. Aucune mesure indépendante d’étanchéité après des sollicitations environnementales répétées n’a été trouvée.",
+        "applications": "Ventilateurs extérieurs, caméras de surveillance et capteurs extérieurs distribués.",
+        "assessment": "Contrôler l’étanchéité et la résistance de contact après les cycles d’accouplement et aux limites des tolérances d’alignement. En confection de faisceaux, hauteur de sertissage et diamètre du fil doivent convenir aux joints. Vérifier résistance de contact, traction du câble, engagement complet et étanchéité aux limites des tolérances de montage. Le fabricant ne fournit pas de mesures indépendantes sous ces contraintes combinées. Essai à faible coût : utiliser une paire de connecteurs hors tension, des cales et un multimètre pour vérifier la mobilité et la continuité avec des décalages XY définis.",
+        "maturity": "Début des ventes le 3 août 2026 selon KEL. Le développement antérieur est documenté. Le concept était déjà présenté sur la page COMNEXT 2023 du fabricant. L'annonce du 3 août 2026 concerne la vente et sa version PR TIMES date du 6 août."
+      },
+      "it": {
+        "title": "KEL FWSA sigilla un connettore a passo 2 mm per innesto alla cieca",
+        "summary": "Il 3 agosto 2026 KEL ha annunciato le vendite della famiglia FWSA, già presentata in fase di sviluppo.",
+        "principle": "Una guida allinea l’interfaccia durante l’innesto alla cieca. Un attacco flottante compensa gli scostamenti locali minori. Guarnizioni in silicone integrate proteggono ingressi cavo e interfaccia. Due punti di contatto opposti mirano a prevenire il cedimento dei terminali durante l'innesto; la lunghezza utile è 2 mm. Guida dell'involucro e fissaggio devono allineare l'interfaccia prima del contatto elettrico e contenere i carichi dei cavi per preservare la corsa flottante.",
+        "novelty": "FWSA associa il passo 2 mm, la tenuta e la compensazione del disallineamento per moduli da esterno.",
+        "specifications": "KEL indica IP67, fino a 2,5 A per contatto con AWG 26, tolleranza d’invito ±1,5 mm e gioco di fissaggio separato fino a ±1,0 mm in XY, oltre a 50 cicli di accoppiamento. KEL indica inoltre resistenza di contatto massima 20 mΩ, prova dielettrica 1000 V CA per un minuto, isolamento minimo 1000 MΩ a 500 V CC e −55÷+105 °C. Il filo singolo AWG 26 richiede diametro esterno dell'isolamento 1,3–1,55 mm. Involucro e coperchio sono in PBT rinforzato con fibra di vetro UL94 V-0. I terminali in lega di rame hanno sottostrato di nichel, oro sul contatto e stagno sulla crimpatura. Guarnizioni in silicone post-vulcanizzato. La scheda elenca la presa a 16 poli FWSA01-16-1, la spina per collegamento in linea FWSA12-16-1, i terminali #657/#658 e la pinza manuale CH-30.",
+        "advantages": "La disposizione semplifica la sostituzione di moduli quando il connettore è poco visibile nell’involucro.",
+        "limitations": "I valori di disallineamento riguardano meccanismi distinti. Non sono stati individuati dati indipendenti sulla tenuta dopo sollecitazioni ambientali ripetute.",
+        "applications": "Ventole da esterno, videocamere di sorveglianza e sensori esterni distribuiti.",
+        "assessment": "Verificare tenuta e resistenza di contatto dopo i cicli di accoppiamento e ai limiti della tolleranza di allineamento. Nella produzione di cablaggi, altezza di crimpatura e diametro del filo devono essere compatibili con le guarnizioni. Verificare resistenza di contatto, trazione del cavo, innesto completo e tenuta ai limiti della tolleranza di montaggio. Il produttore non pubblica misure indipendenti in tali condizioni combinate. Esperimento a basso costo: usare una coppia di connettori non alimentata, spessori e un multimetro per verificare mobilità e continuità con disallineamenti XY definiti.",
+        "maturity": "Vendite iniziate il 3 agosto 2026 secondo il produttore. Lo sviluppo precedente è documentato. Il concetto era già presentato nella pagina COMNEXT 2023 del produttore. L'annuncio del 3 agosto 2026 riguarda le vendite, quello PR TIMES è del 6 agosto."
+      },
+      "es": {
+        "title": "KEL FWSA incorpora sellado en un conector de paso 2 mm para acoplamiento a ciegas",
+        "summary": "KEL anunció las ventas de la familia FWSA el 3 de agosto de 2026, después de haber comunicado su desarrollo.",
+        "principle": "Una guía alinea la interfaz durante el acoplamiento a ciegas. Un soporte flotante absorbe desviaciones locales menores. Las juntas de silicona protegen las entradas de cable y la interfaz. Dos puntos de contacto opuestos buscan evitar el pandeo de los terminales al acoplarse, con una longitud efectiva de 2 mm. El guiado de la carcasa y la fijación deben alinear la interfaz antes del contacto eléctrico y contener las cargas de los cables para conservar el recorrido flotante.",
+        "novelty": "FWSA combina paso de 2 mm, sellado y compensación de alineación en módulos de exterior.",
+        "specifications": "KEL especifica IP67, hasta 2,5 A por contacto con AWG 26, desviación de guiado ±1,5 mm, flotación de montaje separada de hasta ±1,0 mm en XY y 50 ciclos de acoplamiento. KEL también indica resistencia de contacto máxima de 20 mΩ, prueba dieléctrica de 1000 V CA durante un minuto, aislamiento mínimo de 1000 MΩ a 500 V CC y −55 a +105 °C. El hilo individual AWG 26 requiere un diámetro exterior de aislamiento de 1,3 a 1,55 mm. Carcasa y cubierta son PBT reforzado con fibra de vidrio UL94 V-0. Los terminales de aleación de cobre llevan base de níquel, oro en la zona de contacto y estaño en la de crimpado. Las juntas son de silicona posvulcanizada. La ficha enumera el receptáculo de cable de 16 posiciones FWSA01-16-1, la clavija en línea FWSA12-16-1, los terminales #657/#658 y la crimpadora manual CH-30.",
+        "advantages": "La disposición facilita sustituir módulos cuando el conector resulta poco visible dentro de la carcasa.",
+        "limitations": "Las tolerancias se refieren a mecanismos distintos. No se encontraron datos independientes de estanqueidad tras esfuerzos ambientales repetidos.",
+        "applications": "Ventiladores de exterior, cámaras de vigilancia y sensores exteriores distribuidos.",
+        "assessment": "Comprobar estanqueidad y resistencia de contacto tras ciclos de acoplamiento y en los límites de tolerancia de alineación. En la fabricación de arneses deben adecuarse altura de crimpado y diámetro del hilo a las juntas. Verificar resistencia de contacto, tracción del cable, acoplamiento completo y estanqueidad en los límites de tolerancia. El fabricante no aporta medidas independientes bajo tales cargas combinadas. Experimento de bajo coste: utilizar un par de conectores sin alimentación, calces y un multímetro para comprobar la movilidad y la continuidad con desplazamientos XY definidos.",
+        "maturity": "Inicio de ventas el 3 de agosto de 2026, según el fabricante. El desarrollo anterior está documentado. El fabricante ya presentaba el concepto en su página COMNEXT 2023. El anuncio del 3 de agosto de 2026 concierne al inicio de ventas y la versión PR TIMES apareció el 6 de agosto."
+      },
+      "ru": {
+        "title": "KEL FWSA герметизирует разъём слепого соединения с шагом 2 мм",
+        "summary": "KEL объявила о продажах ранее представленного семейства FWSA 3 августа 2026 года.",
+        "principle": "Направляющая центрирует интерфейс при слепом соединении. Плавающий крепёж компенсирует меньшие местные смещения. Встроенные силиконовые уплотнения защищают вводы кабеля и соединение. Две противоположные точки контакта предотвращают продольный изгиб выводов при стыковке; рабочая длина соединения 2 мм. Направляющая корпуса и крепление должны выровнять соединитель до электрического контакта и ограничить нагрузки от кабеля, сохраняя ход плавающего крепления.",
+        "novelty": "FWSA сочетает шаг 2 мм, уплотнение и компенсацию смещений для наружных модулей.",
+        "specifications": "KEL указывает IP67, до 2,5 А на контакт с AWG 26, допуск направляющей ±1,5 мм и отдельный ход крепления в XY до ±1,0 мм, а также 50 циклов соединения. По данным KEL сопротивление контакта не более 20 мΩ, испытание 1000 В перем. тока в течение минуты, сопротивление изоляции не менее 1000 МΩ при 500 В постоянного тока, температура −55…+105 °C. Для отдельного провода AWG 26 наружный диаметр изоляции 1,3–1,55 мм. Корпус и крышка из стеклонаполненного PBT UL94 V-0. Контакты из медного сплава с никелевым подслоем, золотом в контактной зоне и оловом в зоне обжима. Уплотнения из силикона после дополнительной вулканизации. На странице указаны 16-контактная кабельная розетка FWSA01-16-1, проходная вилка FWSA12-16-1, контакты #657/#658 и ручной инструмент CH-30.",
+        "advantages": "Конструкция облегчает замену модулей с плохо видимым разъёмом внутри корпуса.",
+        "limitations": "Величины смещения относятся к разным механизмам. Независимых данных о герметичности после повторных воздействий среды не найдено.",
+        "applications": "Наружные вентиляторы, камеры наблюдения и распределённые наружные датчики.",
+        "assessment": "Проверить герметичность и контактное сопротивление после циклов соединения и на границах допусков соосности. При изготовлении жгутов высота обжима и диаметр провода должны соответствовать уплотнению. На предельных допусках проверить сопротивление контакта, натяжение кабеля, полное соединение и герметичность. Независимые измерения при сочетании этих нагрузок не опубликованы. Недорогой эксперимент: на обесточенной паре разъёмов с помощью прокладок и мультиметра проверить подвижность и непрерывность цепи при заданных смещениях XY.",
+        "maturity": "По заявлению производителя продажи начались 3 августа 2026 года. Ранняя разработка документирована. Концепция уже представлена на странице COMNEXT 2023 изготовителя. Сообщение от 3 августа 2026 относится к началу продаж, версия PR TIMES опубликована 6 августа."
+      },
+      "pt": {
+        "title": "KEL FWSA veda um conector de passo de 2 mm para acoplamento cego",
+        "summary": "A KEL anunciou em 3 de agosto de 2026 as vendas da família FWSA, apresentada anteriormente em desenvolvimento.",
+        "principle": "Uma guia alinha a interface durante o acoplamento cego. Uma fixação flutuante absorve desvios locais menores. Vedações de silicone integradas protegem as entradas de cabos e a interface. Dois pontos de contacto opostos procuram impedir a flambagem dos terminais durante o encaixe, com comprimento efetivo de 2 mm. A guia da carcaça e a fixação devem alinhar a interface antes do contacto elétrico e conter as cargas dos cabos para preservar o curso flutuante.",
+        "novelty": "A FWSA reúne passo de 2 mm, vedação e compensação de alinhamento para módulos externos.",
+        "specifications": "A KEL indica IP67, até 2,5 A por contato com AWG 26, desvio admissível na guia de ±1,5 mm, movimento separado na fixação de até ±1,0 mm em XY e 50 ciclos de acoplamento. A KEL indica resistência de contacto máxima de 20 mΩ, ensaio dielétrico de 1000 V CA por um minuto, isolamento mínimo de 1000 MΩ a 500 V CC e −55 a +105 °C. O fio individual AWG 26 exige diâmetro externo do isolamento de 1,3 a 1,55 mm. Carcaça e tampa são de PBT reforçado com fibra de vidro UL94 V-0. Terminais de liga de cobre têm subcamada de níquel, ouro na área de contacto e estanho na crimpagem. As vedações são de silicone pós-vulcanizado. A ficha enumera o receptáculo de cabo de 16 posições FWSA01-16-1, o plugue em linha FWSA12-16-1, os terminais #657/#658 e o alicate manual CH-30.",
+        "advantages": "A disposição facilita a troca de módulos quando o conector fica pouco visível no interior do equipamento.",
+        "limitations": "Os limites de desvio se referem a mecanismos diferentes. Não foram localizados dados independentes sobre vedação após esforços ambientais repetidos.",
+        "applications": "Ventiladores externos, câmeras de vigilância e sensores externos distribuídos.",
+        "assessment": "Testar vedação e resistência de contato após ciclos de acoplamento e nos limites da tolerância de alinhamento. Na produção de chicotes, altura de crimpagem e diâmetro do fio devem ser compatíveis com a vedação. Verificar resistência de contacto, tração do cabo, encaixe completo e vedação nos limites da tolerância de montagem. O fabricante não apresenta medições independentes sob essas cargas combinadas. Ensaio de baixo custo: utilizar um par de conectores sem alimentação, calços e um multímetro para verificar a mobilidade e a continuidade com desvios XY definidos.",
+        "maturity": "Início das vendas em 3 de agosto de 2026 segundo o fabricante. O desenvolvimento anterior está documentado. O conceito já foi apresentado na página COMNEXT 2023 do fabricante. O anúncio de 3 de agosto de 2026 refere-se ao início das vendas; a versão PR TIMES saiu em 6 de agosto."
+      },
+      "tr": {
+        "title": "KEL FWSA, 2 mm adımlı kör eşleşen konnektöre sızdırmazlık katıyor",
+        "summary": "KEL, daha önce geliştirilmesini duyurduğu FWSA serisinin satışına 3 Ağustos 2026’da başladığını açıkladı.",
+        "principle": "Kılavuz kör eşleşmede arayüzü hizalar. Hareketli montaj küçük yerel sapmaları karşılar. Entegre silikon contalar kablo girişini ve arayüzü korur. Karşılıklı iki temas noktası takma sırasında terminallerin burkulmasını önlemeyi hedefler; etkin kavrama uzunluğu 2 mm'dir. Muhafaza kılavuzu ve montaj elemanı elektriksel temastan önce arayüzü hizalamalı, kablo yükleri mevcut yüzer hareketi tüketmeyecek biçimde sınırlandırılmalıdır.",
+        "novelty": "FWSA dış ortam modülleri için 2 mm adımı, sızdırmazlığı ve hizalama telafisini birleştiriyor.",
+        "specifications": "KEL, IP67, AWG 26 ile kontak başına en fazla 2,5 A, giriş kılavuzunda ±1,5 mm, ayrı XY montaj hareketinde ±1,0 mm’ye kadar tolerans ve 50 takma-çıkarma çevrimi bildiriyor. KEL ayrıca en çok 20 mΩ temas direnci, bir dakika 1000 V AC dielektrik testi, 500 V DC'de en az 1000 MΩ yalıtım direnci ve −55 ile +105 °C belirtir. AWG 26 tekil tel için yalıtım dış çapı 1,3–1,55 mm'dir. Muhafaza ve kapak cam elyaf takviyeli PBT UL94 V-0'dır. Bakır alaşım terminaller nikel alt kaplama, temas bölgesinde altın ve krimp bölgesinde kalay kaplıdır. Contalar son kürlenmiş silikon kauçuktur. Ürün sayfasında 16 konumlu kablo soketi FWSA01-16-1, kablo ara fişi FWSA12-16-1, #657/#658 terminalleri ve CH-30 el krimp aleti listelenir.",
+        "advantages": "Gövde içinde konnektörün zor görüldüğü değiştirilebilir modülleri kolaylaştırabilir.",
+        "limitations": "Sapma değerleri farklı mekanizmalar içindir. Tekrarlanan çevresel zorlanma sonrası sızdırmazlık için bağımsız veri bulunamadı.",
+        "applications": "Dış ortam fanları, güvenlik kameraları ve dağıtılmış dış ortam sensörleri.",
+        "assessment": "Eşleşme çevrimlerinden sonra ve hizalama toleransının sınırlarında sızdırmazlığı ve kontak direncini test edin. Kablo demeti üretiminde krimp yüksekliği ve tel çapı contaya uygun olmalıdır. Montaj toleransı sınırında temas direnci, kablo çekme yükü, tam kavrama ve sızdırmazlık doğrulanmalıdır. Birleşik yükler altında bağımsız ölçümler yayımlanmamıştır. Düşük maliyetli deney: enerjisiz bir konnektör çifti, ayar pulları ve multimetreyle belirli XY sapmalarında hareketi ve elektriksel sürekliliği kontrol edin.",
+        "maturity": "Üreticiye göre 3 Ağustos 2026’da satış başladı. Önceki geliştirme belgelenmiştir. Üretici konsepti COMNEXT 2023 sayfasında sunmuştu. 3 Ağustos 2026 duyurusu satışın başlamasına ilişkindir; PR TIMES sürümü 6 Ağustos'ta yayımlandı."
+      },
+      "fa": {
+        "title": "KEL FWSA کانکتور اتصال بدون دید با گام ۲ میلی‌متر را آب‌بندی می‌کند",
+        "summary": "KEL در ۳ اوت ۲۰۲۶ آغاز فروش سری FWSA را که پیش‌تر توسعه آن اعلام شده بود، خبر داد.",
+        "principle": "راهنما هنگام اتصال بدون دید رابط را هم‌راستا می‌کند. پایه شناور انحراف‌های محلی کوچک‌تر را جذب می‌کند. آب‌بندهای سیلیکونی یکپارچه از ورودی کابل و سطح اتصال محافظت می‌کنند. دو نقطهٔ تماس روبه‌روی هم برای جلوگیری از کمانش کنتاکت در هنگام اتصال طراحی شده‌اند و طول مؤثر درگیری ۲ میلی‌متر است. در مونتاژ، راهنمای محفظه و پایه باید پیش از تماس الکتریکی اتصال را هم‌راستا کنند و بار کابل مهار شود تا مسیر حرکت شناور از دست نرود.",
+        "novelty": "FWSA گام ۲ میلی‌متر، آب‌بندی و جبران ناهم‌راستایی را برای ماژول‌های فضای باز ترکیب می‌کند.",
+        "specifications": "KEL درجه IP67، حداکثر ۲٫۵ آمپر برای هر کنتاکت با AWG 26، انحراف ورودی ±۱٫۵ میلی‌متر، شناوری مجزای نصب تا ±۱٫۰ میلی‌متر در XY و ۵۰ چرخه اتصال اعلام می‌کند. مشخصات دیگر KEL حداکثر مقاومت تماس ۲۰ میلی‌اهم، آزمون تحمل ولتاژ ۱۰۰۰ ولت AC برای یک دقیقه، حداقل مقاومت عایقی ۱۰۰۰ مگااهم در ۵۰۰ ولت DC و دمای منفی ۵۵ تا مثبت ۱۰۵ درجهٔ سلسیوس است. قطر بیرونی عایق سیم منفرد AWG 26 باید ۱٫۳ تا ۱٫۵۵ میلی‌متر باشد. بدنه و درپوش از PBT تقویت‌شده با الیاف شیشه با رده UL94 V-0 هستند. کنتاکت آلیاژ مس با زیرلایهٔ نیکل، طلای ناحیهٔ تماس و قلع ناحیهٔ پرس است. آب‌بندها از لاستیک سیلیکونی پس‌پخت ساخته شده‌اند. صفحهٔ محصول سوکت ۱۶ پین FWSA01-16-1، فیش رابط کابل FWSA12-16-1، کنتاکت‌های #657/#658 و ابزار دستی پرس CH-30 را فهرست کرده است.",
+        "advantages": "وقتی کانکتور درون محفظه به‌خوبی دیده نمی‌شود، این ساختار تعویض ماژول را آسان‌تر می‌کند.",
+        "limitations": "حدود انحراف مربوط به سازوکارهای متفاوت‌اند. داده مستقل درباره آب‌بندی پس از تنش محیطی تکراری یافت نشد.",
+        "applications": "فن فضای باز، دوربین نظارتی و حسگرهای توزیع‌شده در فضای باز.",
+        "assessment": "آب‌بندی و مقاومت تماس را پس از چرخه‌های اتصال و در حدهای تلرانس هم‌راستایی آزمایش کنید. در تولید دسته‌سیم ارتفاع پرس و قطر سیم باید با آب‌بند سازگار باشند. مقاومت تماس، کشش کابل، اتصال کامل و آب‌بندی در حدود تلرانس نصب باید آزموده شوند. سازنده اندازه‌گیری مستقل برای ترکیب این بارها منتشر نکرده است. آزمایش کم‌هزینه: با یک جفت کانکتور بدون برق، ورق‌های تنظیم فاصله و مولتی‌متر، حرکت و پیوستگی الکتریکی را در جابه‌جایی‌های مشخص XY بررسی کنید.",
+        "maturity": "طبق اعلام سازنده، فروش در ۳ اوت ۲۰۲۶ آغاز شد. مرحله پیشین توسعه مستند است. سازنده پیش‌تر این مفهوم را در صفحهٔ ویژهٔ COMNEXT 2023 معرفی کرده بود. اطلاعیهٔ ۳ اوت ۲۰۲۶ دربارهٔ شروع فروش است و نسخهٔ PR TIMES در ۶ اوت منتشر شد."
+      }
+    },
+    "source_labels": {
+      "zh-Hans": [
+        "原始销售公告",
+        "有日期的 KEL 新闻索引",
+        "FWSA 产品页和零件编号",
+        "KEL 新闻稿与原始照片",
+        "COMNEXT 2023 专题页上的早期介绍"
+      ],
+      "ja": [
+        "販売開始の原資料",
+        "日付付きKELニュース一覧",
+        "FWSA製品ページと部品番号",
+        "KELのプレスリリースと原写真",
+        "COMNEXT 2023特設ページの先行紹介"
+      ],
+      "ko": [
+        "판매 개시 원문",
+        "날짜가 표시된 KEL 뉴스 색인",
+        "FWSA 제품 페이지 및 품번",
+        "KEL 보도자료 및 원본 사진",
+        "COMNEXT 2023 특집 페이지의 이전 소개"
+      ],
+      "fr": [
+        "Annonce de commercialisation d’origine",
+        "Index des annonces datées de KEL",
+        "Fiche FWSA et références des pièces",
+        "Communiqué KEL avec photographie d’origine",
+        "Présentation antérieure sur la page COMNEXT 2023"
+      ],
+      "it": [
+        "Annuncio originale di vendita",
+        "Indice datato delle notizie KEL",
+        "Scheda FWSA e codici dei componenti",
+        "Comunicato KEL con fotografia originale",
+        "Presentazione precedente nella pagina COMNEXT 2023"
+      ],
+      "es": [
+        "Anuncio de ventas original",
+        "Índice de noticias de KEL con fechas",
+        "Ficha FWSA y referencias de piezas",
+        "Comunicado de KEL con foto original",
+        "Presentación anterior en la página COMNEXT 2023"
+      ],
+      "ru": [
+        "Оригинальное объявление о начале продаж",
+        "Датированный список новостей KEL",
+        "Страница FWSA и номера деталей",
+        "Пресс-релиз KEL с оригинальной фотографией",
+        "Раннее представление на странице COMNEXT 2023"
+      ],
+      "pt": [
+        "Comunicado original de vendas",
+        "Índice de notícias da KEL com datas",
+        "Ficha FWSA e códigos das peças",
+        "Comunicado da KEL com fotografia original",
+        "Apresentação anterior na página COMNEXT 2023"
+      ],
+      "tr": [
+        "Özgün satış duyurusu",
+        "Tarihli KEL haber dizini",
+        "FWSA ürün sayfası ve parça numaraları",
+        "KEL basın açıklaması ve özgün fotoğraf",
+        "COMNEXT 2023 sayfasındaki önceki sunum"
+      ],
+      "fa": [
+        "اطلاعیه اصلی فروش",
+        "فهرست تاریخ‌دار خبرهای KEL",
+        "صفحهٔ FWSA و شماره قطعات",
+        "اطلاعیهٔ KEL همراه با عکس اصلی",
+        "معرفی پیشین در صفحهٔ COMNEXT 2023"
+      ]
+    },
+    "image_alt": {
+      "zh-Hans": [
+        "KEL FWSA，两半带线连接器及橙色密封件"
+      ],
+      "ja": [
+        "KEL FWSA、配線済みの両側コネクタとオレンジ色のシール"
+      ],
+      "ko": [
+        "KEL FWSA, 배선된 두 커넥터와 주황색 씰"
+      ],
+      "fr": [
+        "KEL FWSA, les deux parties câblées et leurs joints orange"
+      ],
+      "it": [
+        "KEL FWSA, le due metà cablate con guarnizioni arancioni"
+      ],
+      "es": [
+        "KEL FWSA, las dos mitades cableadas con juntas naranjas"
+      ],
+      "ru": [
+        "KEL FWSA, две половины с подключёнными проводами и оранжевыми уплотнениями"
+      ],
+      "pt": [
+        "KEL FWSA, as duas metades com fios e vedações laranja"
+      ],
+      "tr": [
+        "KEL FWSA, kablolu iki konnektör yarısı ve turuncu contalar"
+      ],
+      "fa": [
+        "KEL FWSA، دو نیمهٔ سیم‌دار کانکتور با آب‌بندهای نارنجی"
+      ]
+    }
+  }
+}

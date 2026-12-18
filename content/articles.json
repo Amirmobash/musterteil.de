@@ -1238,5 +1238,189 @@
     "article_updated_at": "2026-12-18",
     "historical_archive": true,
     "rd_priority": 75
+  },
+  {
+    "slug": "kel-fwsa-ip67-drawer-connector-sale-2026-08-03",
+    "featured": false,
+    "organization": "KEL Corporation",
+    "country": "JP",
+    "category": "connectors",
+    "type": "product",
+    "model": "KEL FWSA / FWSA01-16-1 / FWSA12-16-1",
+    "freshness": "historical",
+    "source_date": "2026-08-03",
+    "event_date": null,
+    "product_introduction_date": "2026-08-03",
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-12",
+    "published_at": "2026-12-12",
+    "de": {
+      "title": "KEL FWSA dichtet einen Docking-Steckverbinder im 2-mm-Raster ab",
+      "summary": "KEL meldete am 3. August 2026 den Verkaufsstart der zuvor entwickelten FWSA-Serie.",
+      "principle": "Die Einführführung zentriert beim Blindstecken. Eine bewegliche Aufnahme nimmt weiteren lokalen Versatz auf. Integrierte Silikondichtungen schützen Leitung und Schnittstelle. Die Kontakte greifen mit zwei Kontaktpunkten ein, um ein Knicken beim Stecken zu vermeiden. Die wirksame Stecklänge beträgt 2 mm. Für die Auslegung bedeutet das, dass Gehäuseführung und Befestigung den Stecker bereits vor dem elektrischen Kontakt ausrichten und die Kabelkräfte nicht unkontrolliert auf die schwimmende Aufnahme übertragen werden sollten.",
+      "novelty": "FWSA kombiniert eine Steckverbindung im 2-mm-Raster mit Dichtungen und mechanischem Toleranzausgleich für Außenbaugruppen.",
+      "specifications": "Herstellerangaben sind IP67, maximal 2,5 A je Kontakt mit AWG 26, Einführversatz ±1,5 mm und separat bis ±1,0 mm Befestigungsausgleich in XY sowie 50 Steckzyklen. Weitere Nennwerte laut KEL sind höchstens 20 mΩ Kontaktwiderstand, 1000 V AC Prüfspannung für eine Minute, mindestens 1000 MΩ bei 500 V DC und −55 bis +105 °C. Einzelleitungen AWG 26 benötigen einen Isolationsaußendurchmesser von 1,3 bis 1,55 mm. Gehäuse und Abdeckung bestehen aus glasfaserverstärktem PBT UL94 V-0, die Kontakte aus Kupferlegierung mit Nickelunterlage, Gold an der Kontaktzone und Zinn an der Crimpzone. Die Dichtungen bestehen aus nachvulkanisiertem Silikon. Die Produktseite führt die 16-polige Kabelbuchse FWSA01-16-1, den Kabelstecker FWSA12-16-1, Kontakte #657/#658 und die Handcrimpzange CH-30 auf.",
+      "advantages": "Das Konzept vereinfacht tauschbare Baugruppen, bei denen der Anschluss im Gehäuse schwer sichtbar ist.",
+      "limitations": "Die Versatzwerte beziehen sich auf verschiedene Mechanismen. Unabhängige Messreihen zur Dichtwirkung nach wiederholter Beanspruchung fehlen.",
+      "applications": "Außenlüfter, Überwachungskameras und verteilte Außensensoren.",
+      "assessment": "Dichtwirkung und Kontaktwiderstand nach Steckzyklen und an den Grenzen des Lagespiels prüfen. Bei der Konfektionierung müssen Crimphöhe und Leitungsdurchmesser zur Dichtung passen. Die Montageprüfung sollte Widerstand, Zugbelastung, vollständiges Einrasten und Dichtheit bei maximalem Montageversatz erfassen. Der Hersteller nennt keine unabhängigen Ergebnisse für diese kombinierte Belastung. Kostengünstiger Versuch: Mit einem spannungsfreien Steckverbinderpaar, Distanzblechen und einem Multimeter die Beweglichkeit und den Durchgang bei definierten XY-Versätzen prüfen.",
+      "maturity": "Verkaufsstart laut Hersteller am 3. August 2026. Frühere Entwicklungsstufe dokumentiert. Das Konzept wurde bereits auf der Herstellerseite zur COMNEXT 2023 vorgestellt. Die Meldung vom 3. August 2026 betrifft den Verkaufsstart; die PR-TIMES-Fassung erschien am 6. August."
+    },
+    "en": {
+      "title": "KEL FWSA seals a blind-mate connector with 2 mm pitch",
+      "summary": "KEL announced sales of the previously disclosed FWSA family on 3 August 2026.",
+      "principle": "A guide aligns the interface during blind mating. A floating mount takes up smaller local offsets. Integrated silicone seals protect cable entries and the interface. Two opposing points of contact are designed to prevent terminal buckling during mating. The effective engagement length is 2 mm. In an assembly, the enclosure guide and mount should align the interface before electrical contact is made, while cable loads should be restrained so that they do not consume the available floating travel.",
+      "novelty": "FWSA combines a 2 mm pitch with sealing and alignment compensation for modules used outdoors.",
+      "specifications": "KEL specifies IP67, up to 2.5 A per contact with AWG 26, lead-in offset of ±1.5 mm and separately up to ±1.0 mm of mounting float in XY, and 50 mating cycles. KEL also specifies contact resistance of at most 20 mΩ, a one-minute 1000 V AC dielectric test, insulation resistance of at least 1000 MΩ at 500 V DC, and −55 to +105 °C. AWG 26 discrete wire requires a 1.3 to 1.55 mm insulation outside diameter. The housing and cover are glass-filled PBT rated UL94 V-0. Copper-alloy terminals have nickel underplating, gold at the mating area and tin at the crimp area. The seals are post-cured silicone rubber. The product page lists the 16-position cable receptacle FWSA01-16-1, cable relay plug FWSA12-16-1, terminals #657/#658 and CH-30 hand crimp tool.",
+      "advantages": "This arrangement helps with replaceable modules where the connector is hard to see inside a housing.",
+      "limitations": "The offset limits refer to different mechanisms. Independent data on sealing after repeated environmental stress were not located.",
+      "applications": "Outdoor fans, surveillance cameras and distributed outdoor sensors.",
+      "assessment": "Test sealing and contact resistance after mating cycles and at the limits of alignment tolerance. For harness production, crimp height and wire diameter must suit the seal. Assembly validation should cover contact resistance, cable pull, complete engagement and sealing at the limits of mounting tolerance. The manufacturer does not provide independently measured results under those combined stresses. Low-cost experiment: use an unpowered connector pair, shims and a multimeter to check movement and continuity at defined XY offsets.",
+      "maturity": "Manufacturer-announced sales start on 3 August 2026. Earlier development is documented. The manufacturer previously presented the concept on its COMNEXT 2023 feature page. The 3 August 2026 announcement concerns the sales start; the PR TIMES version appeared on 6 August."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/news_detail/id=12840",
+        "de": "Originale Verkaufsankündigung und Spezifikationen",
+        "en": "Original sales announcement and specifications"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/product_news/?pageID=1+",
+        "de": "Datierter KEL-Produktindex",
+        "en": "Dated KEL product news index"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.kel.jp/product/product_detail/id=12841&p_cont=46",
+        "de": "FWSA-Produktseite und Teileliste",
+        "en": "FWSA product page and part numbers"
+      },
+      {
+        "kind": "publication",
+        "url": "https://prtimes.jp/main/html/rd/p/000000035.000130270.html",
+        "de": "KEL-Pressemitteilung mit Originalfoto",
+        "en": "KEL press release with original photograph"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.kel.jp/feature/tsl_jp",
+        "de": "Frühere Vorstellung auf der COMNEXT-2023-Seite",
+        "en": "Earlier presentation on the COMNEXT 2023 feature page"
+      }
+    ],
+    "image": {
+      "path": "assets/media/kel-fwsa-original.jpg",
+      "rights": "KEL submitted the exact photograph with the public PR TIMES release. Basic Terms 3(8),(12), Company Terms 7(1),(3) and Reporting Terms 3(1) grant use of the submitted image for noncommercial editorial reporting with attribution; preserve the unmodified original.",
+      "rights_url": "https://prtimes.jp/main/html/kiyaku",
+      "credit": "KEL Corporation / PR TIMES",
+      "source_url": "https://prcdn.freetls.fastly.net/release_image/130270/35/130270-35-748c60eb116ea9838cbb2795f8677cce-600x337.jpg",
+      "de": "KEL FWSA · beide verdrahteten Steckverbinderhälften mit orangefarbenen Dichtelementen",
+      "en": "KEL FWSA · the two wired connector halves with orange sealing elements"
+    },
+    "review": {
+      "policy_version": "V7",
+      "content_sha256": "025cb9a852f25d657a9416e630af50d7687a7d6c2a3885f1b91ae1e3eed6bae9",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "evidence_id": "2026-12-18/v15/kel-fwsa-restoration"
+    },
+    "original_event_date": null,
+    "original_source_publication_date": "2026-08-03",
+    "article_created_at": null,
+    "article_updated_at": "2026-12-18",
+    "historical_archive": true,
+    "rd_priority": 68
+  },
+  {
+    "slug": "zhao-grivet-talocia-dual-frequency-tfdr-shield-damage-2025-09-30",
+    "featured": false,
+    "organization": "Xi’an Jiaotong University / Politecnico di Torino",
+    "country": "CN",
+    "category": "quality",
+    "type": "research",
+    "model": "Dual-frequency TFDR · Energies 18, 5214",
+    "freshness": "historical",
+    "source_date": "2025-09-30",
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "discovered_at": "2026-12-17",
+    "published_at": "2026-12-18",
+    "de": {
+      "title": "Zweifrequenz-Reflektometrie ermittelt die Größe von Kabelschirmschäden",
+      "summary": "Kun Zhao und Kollegen der Xi’an Jiaotong University und des Politecnico di Torino veröffentlichten am 30. September 2025 eine Studie zur Bestimmung der axialen Länge und des Umfangswinkels von Schirmöffnungen. Sie untersuchten das Verfahren in Simulationen und an einem koaxialen Kabelmodell im Labor.",
+      "principle": "Ein Messgerät sendet einen frequenzmodulierten Impuls in das Kabel und erfasst die rücklaufende Wellenform. Eine fehlende Stelle des Metallschirms verändert den lokalen Wellenwiderstand. Reflexionen an den Grenzen dieses Bereichs enthalten Informationen über Position und Ausdehnung. Die Messung wird mit einem zweiten Impuls mit doppelter Mittenfrequenz wiederholt, und die Spektren der gesendeten und reflektierten Signale werden verglichen.",
+      "novelty": "Die Stärke einer einzelnen Reflexion hängt sowohl von Länge als auch Winkel ab. Zwei Messungen erlauben die getrennte Schätzung des lokalen Wellenwiderstands und eines Schadensverhältnisses. Aus Referenzdaten der Finite-Elemente-Methode wird zunächst der Winkel und unter dieser Bedingung anschließend die Länge geschätzt. Damit erweitert sich die übliche Fehlerortung im untersuchten Modell um eine Schätzung der Defektgeometrie.",
+      "specifications": "In der Simulation liegt der Defekt bei 50 m in einem 250 m langen Kabel. Die Mittenfrequenzen betragen 40 und 80 MHz. Der Laboraufbau verwendet ein 50-Ω-Koaxialkabel SYV50 mit zwei intakten Abschnitten von ungefähr 30 und 150 m sowie austauschbare 1-m-Stücke mit gezielt entfernter Schirmfolie und SMA-Verbindungen. Acht der elf Proben wiesen regelmäßige und drei unregelmäßige Defekte auf. Pro Probe wurden die Stecker 20-mal neu verbunden, jeweils mit Mittelwert aus fünf Messungen. Für regelmäßige Defekte betrugen die größten berichteten relativen Fehler etwa 11 % bei der Länge und 5 % beim Winkel. Bei unregelmäßigen Proben waren es 8,7 % und 9,06 %.",
+      "advantages": "Das Verfahren könnte das Ausmaß fehlender Abschirmung quantifizieren, auch wenn ein äußerlich unversehrter Mantel eine optische Kontrolle unmöglich macht. Die Schätzwerte könnten helfen, verdächtige Abschnitte zu vergleichen und vertiefte Untersuchungen gezielt einzusetzen.",
+      "limitations": "Der Versuch verwendete künstliche Schäden im Koaxialkabel, keine Energiekabel in Originalgröße. Referenzberechnungen hängen von Kabelaufbau und Dämpfung ab. Steckverbinder, Abzweige und weitere Impedanzsprünge können Reflexionen verändern. Kleine Öffnungen, bewegte Kabel in der Produktion, andere Schirmgeometrien, Umwelteinflüsse und Nachweisgrenzen sind nicht qualifiziert. Die Fehlerwerte gelten für die genannten Versuche und garantieren keine Genauigkeit im Feld.",
+      "applications": "Mögliche Anwendungen sind die Offline-Untersuchung von Ausschussteilen geschirmter Kabel, stichprobenbasierte Qualitätsvalidierung in der Kabelentwicklung und Zustandsbewertung spannungsfreier Kabelabschnitte. Das Verfahren kann Querschliffe und Oberflächenprüfungen ergänzen.",
+      "assessment": "Kostengünstiger Versuch: spannungsfreie Koaxialkabelreste eines bekannten Aufbaus und einen vorhandenen geeigneten Signalgenerator mit Oszilloskop einsetzen. Eine fehlerfreie Referenz und mehrere getrennte Proben mit bekannten axialen und winkelförmigen Schirmöffnungen vorbereiten. Nach erneutem Stecken wiederholt messen und die unbekannten Proben blind schätzen. Fehler, Wiederholbarkeit und Fehlalarme durch Stecker erfassen, bevor in eine Produktionsvorrichtung investiert wird. Andere Kabelaufbauten gesondert prüfen, da sich das Referenzmodell ändern kann. Erstes Ziel ist eine reproduzierbare Labormessung.",
+      "maturity": "Veröffentlichte Laborstudie, 30. September 2025. Keine nachgewiesene Feld- oder Inline-Produktionsqualifikation."
+    },
+    "en": {
+      "title": "Two-frequency reflectometry estimates the size of cable shield damage",
+      "summary": "Kun Zhao and colleagues from Xi’an Jiaotong University and Politecnico di Torino published a study on 30 September 2025 that estimates both the axial length and the circumferential opening angle of damaged cable shielding. Their method was evaluated by simulation and on a laboratory coaxial cable model.",
+      "principle": "An instrument sends a frequency-swept pulse along the cable and measures the returning waveform. A missing portion of the metallic shield alters the local transmission-line impedance. The waveform reflected at the boundaries of that region therefore contains information about its position and extent. The method repeats the measurement with a second pulse of twice the center frequency and compares the spectra of the transmitted and reflected signals.",
+      "novelty": "A single reflected magnitude can depend on both length and angle. The two measurements allow the researchers to estimate the local characteristic impedance and a damage ratio separately. They infer the angle from finite-element reference data, then estimate the length conditional on that angle. This extends ordinary fault location to an estimate of defect geometry within the investigated models.",
+      "specifications": "The simulation places a defect at 50 m in a 250 m cable and uses center frequencies of 40 and 80 MHz. The bench uses a 50 Ω SYV50 coaxial cable, two healthy lengths of approximately 30 and 150 m, and replaceable 1 m sections with deliberately removed shield foil and SMA connections. Eleven samples comprised eight regular and three irregular defects. For each sample the authors remated the connectors 20 times and averaged five traces per remating. For the regular defects the largest reported relative errors were about 11% for length and 5% for angle. The irregular samples reached 8.7% and 9.06%, respectively.",
+      "advantages": "The approach may quantify how much shielding is missing even when an intact outer sheath makes visual inspection impossible. The numerical estimates could help compare suspect sections and prioritize more detailed diagnosis instead of treating every reflection as an equivalent fault.",
+      "limitations": "The experiment used artificial damage in coaxial cable rather than full-scale power cables. The reference calculations depend on cable construction and attenuation. Connectors, branches and additional discontinuities can modify the reflections. Small holes, motion during production, other shield geometries, environmental variation and detection limits are not qualified by this result. The reported errors apply to the stated experiments and are not field accuracy guarantees.",
+      "applications": "Potential applications include offline investigation of shielded cable rejects, sample-based quality validation during cable development and condition assessment of de-energized cable sections. The method may complement destructive sectioning and surface inspection.",
+      "assessment": "Low-cost experiment: use scrap, de-energized coax of one known construction and a suitable available signal generator and oscilloscope. Prepare a healthy reference and several separate samples with known axial and angular shield openings. Repeat measurements after reconnecting and estimate each unknown sample blind. Record errors, repeatability and false alarms from connectors before investing in a production fixture. Test a new cable construction separately because the reference model may change. The appropriate first objective is a reproducible measurement on the bench.",
+      "maturity": "Published laboratory investigation, 30 September 2025. No field or inline production qualification established."
+    },
+    "image": {
+      "path": "assets/media/zhao-tfdr-experiment-original.jpg",
+      "rights": "© 2025 by the five authors; the original article and Figure 11 (no separate credit in the caption) are under CC BY 4.0. Publisher supplied JPEG is reproduced unchanged; attribute the authors, article DOI and licence.",
+      "rights_url": "https://mdpi-res.com/energies/energies-18-05214/article_deploy/energies-18-05214.pdf#page=1",
+      "credit": "Kun Zhao, Stefano Grivet-Talocia, Paolo Manfredi, Yuan Yan and Hongjie Li · Energies 18, 5214 (2025), Fig. 11 · CC BY 4.0 (unchanged)",
+      "source_url": "https://mdpi-res.com/energies/energies-18-05214/article_deploy/html/images/energies-18-05214-g011-550.jpg",
+      "de": "Originaler Versuchsaufbau mit Signalgenerator, Oszilloskop, Rechner und drei Koaxialkabelabschnitten",
+      "en": "Original experimental setup with signal generator, oscilloscope, computer and three coaxial cable sections"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://mdpi-res.com/energies/energies-18-05214/article_deploy/energies-18-05214.pdf",
+        "de": "Originalstudie mit Versuchsaufbau und Ergebnissen",
+        "en": "Original research paper, including experimental setup and results"
+      },
+      {
+        "kind": "license",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "de": "Lizenz der Originalabbildung (CC BY 4.0)",
+        "en": "Original figure licence (CC BY 4.0)"
+      }
+    ],
+    "original_event_date": null,
+    "original_source_publication_date": "2025-09-30",
+    "article_created_at": "2026-12-18",
+    "article_updated_at": "2026-12-18",
+    "historical_archive": true,
+    "rd_priority": 83,
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "bca33486846e42c3b9ecc5cc614e5b019c74a4c4286a82c95d3b82ba3073f735",
+      "evidence_id": "2026-12-18/v15-cycle-0100/zhao-tfdr"
+    }
   }
 ]
