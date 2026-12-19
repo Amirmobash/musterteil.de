@@ -1,4 +1,4 @@
-"""Public language editions, their routes and the shared content-security policy."""
+"""The public edition, its routes and the shared content-security policy."""
 
 DOMAIN = "https://musterteil.de"
 CURATOR = "Amir Mobasheraghdam"
@@ -12,6 +12,9 @@ OG_LOCALES = {
     "it": "it_IT", "es": "es_ES", "ru": "ru_RU", "pt": "pt_PT", "tr": "tr_TR", "fa": "fa_IR",
 }
 FULL_EDITIONS = ("de", "en")
+# The site is published in English. Translations stay in content/ and can be added here again.
+DEFAULT_EDITION = "en"
+PUBLIC_EDITIONS = ("en",)
 RTL = {"fa"}
 SECTIONS = ("daily", "topics", "manufacturers", "countries", "archive")
 CSP = (
@@ -27,12 +30,14 @@ def direction(language):
 
 
 def edition_path(language, segment=""):
-    base = "/" if language == "de" else f"/{language}/"
+    base = "/" if language == DEFAULT_EDITION else f"/{language}/"
     return base + (f"{segment.strip('/')}/" if segment else "")
 
 
 def alternates(segment, languages):
+    if len(languages) < 2:
+        return ""
     links = [f'<link rel="alternate" hreflang="{code}" href="{DOMAIN}{edition_path(code, segment)}">'
              for code in languages]
-    links.append(f'<link rel="alternate" hreflang="x-default" href="{DOMAIN}{edition_path("de", segment)}">')
+    links.append(f'<link rel="alternate" hreflang="x-default" href="{DOMAIN}{edition_path(DEFAULT_EDITION, segment)}">')
     return "\n".join(links)

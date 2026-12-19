@@ -29,7 +29,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
-body { margin: 0; background: #fff; color: var(--ink); font-family: var(--text); overflow-wrap: break-word; }
+body { margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font-family: var(--text); overflow-wrap: break-word; }
 [hidden] { display: none !important; }
 h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.1; margin: 0; text-wrap: balance; }
 p, ul, dl, dd, figure { margin: 0; padding: 0; }
@@ -73,7 +73,7 @@ html:lang(ko) { word-break: keep-all; }
 /* Opening: the cable enters at the page edge and fans out to the technologies covered */
 .hero { --list: 390px; position: relative; overflow: hidden; padding-block: clamp(2rem, 4vw, 3.25rem) 2.5rem; border-bottom: 1px solid var(--line); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) var(--list); column-gap: clamp(7rem, 16vw, 15rem); }
-.hero h1 { font-size: clamp(2.3rem, 4.3vw, 3.8rem); font-weight: 800; letter-spacing: -.02em; line-height: 1; }
+.hero h1 { font-size: clamp(2.6rem, 5vw, 4.6rem); font-weight: 800; letter-spacing: -.02em; line-height: 1; }
 :is(:lang(zh-Hans), :lang(ja), :lang(ko), :lang(fa)) .hero h1 { font-size: clamp(2rem, 3.5vw, 3.1rem); letter-spacing: 0; line-height: 1.35; }
 .hero-text p { margin-top: 1.1rem; max-width: 34ch; font-size: 1.3rem; line-height: 1.4; color: var(--grey); }
 .hero-text { padding-bottom: 9rem; }
@@ -90,6 +90,33 @@ html:lang(ko) { word-break: keep-all; }
 [dir="rtl"] .wiring { transform: scaleX(-1); }
 .wires path { fill: none; stroke: var(--orange); vector-effect: non-scaling-stroke; }
 .jacket { fill: var(--ink); }
+
+/* Pointing at a technology shows which wire leads there */
+.wires path { transition: stroke .15s ease-out; }
+.hero-grid:has(.harness a:hover) .wires path { stroke: #f9c4a0; }
+.hero-grid:has(.harness li:nth-child(1) a:hover) .wires path:nth-child(1),
+.hero-grid:has(.harness li:nth-child(2) a:hover) .wires path:nth-child(2),
+.hero-grid:has(.harness li:nth-child(3) a:hover) .wires path:nth-child(3),
+.hero-grid:has(.harness li:nth-child(4) a:hover) .wires path:nth-child(4),
+.hero-grid:has(.harness li:nth-child(5) a:hover) .wires path:nth-child(5),
+.hero-grid:has(.harness li:nth-child(6) a:hover) .wires path:nth-child(6),
+.hero-grid:has(.harness li:nth-child(7) a:hover) .wires path:nth-child(7),
+.hero-grid:has(.harness li:nth-child(8) a:hover) .wires path:nth-child(8),
+.hero-grid:has(.harness li:nth-child(9) a:hover) .wires path:nth-child(9),
+.hero-grid:has(.harness li:nth-child(10) a:hover) .wires path:nth-child(10),
+.hero-grid:has(.harness li:nth-child(11) a:hover) .wires path:nth-child(11),
+.hero-grid:has(.harness li:nth-child(12) a:hover) .wires path:nth-child(12),
+.hero-grid:has(.harness li:nth-child(13) a:hover) .wires path:nth-child(13),
+.hero-grid:has(.harness li:nth-child(14) a:hover) .wires path:nth-child(14),
+.hero-grid:has(.harness li:nth-child(15) a:hover) .wires path:nth-child(15),
+.hero-grid:has(.harness li:nth-child(16) a:hover) .wires path:nth-child(16),
+.hero-grid:has(.harness li:nth-child(17) a:hover) .wires path:nth-child(17) { stroke: var(--orange); }
+@media (prefers-reduced-motion: no-preference) {
+    /* The cable feeds in once from the page edge. It explains the drawing and then stays still. */
+    .wiring { animation: feed 1s cubic-bezier(.23, 1, .32, 1) both; }
+    @keyframes feed { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+    .button:active { transform: scale(.98); }
+}
 
 /* Articles */
 .section-title { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-block: clamp(2.5rem, 5vw, 4rem) 1.4rem; }
@@ -110,7 +137,7 @@ html:lang(ko) { word-break: keep-all; }
 .entry-facts { align-items: center; }
 .entry-kind a { font-weight: 650; text-decoration: none; }
 .entry-kind a:hover { text-decoration: underline; }
-.entry h2, .entry h3 { margin-block: .3rem .55rem; font-size: 1.5rem; line-height: 1.15; hyphens: auto; }
+.entry h2, .entry h3 { margin-block: .3rem .55rem; font-size: 1.5rem; line-height: 1.15; }
 .entry h2 a, .entry h3 a { color: var(--ink); text-decoration: none; }
 .entry h2 a:hover, .entry h3 a:hover { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 3px; }
 .entry-summary { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
@@ -122,6 +149,38 @@ html:lang(ko) { word-break: keep-all; }
 .entry--lead .entry-summary { font-size: 1.2rem; -webkit-line-clamp: 6; }
 :is(:lang(zh-Hans), :lang(ja), :lang(ko), :lang(fa)) .entry h2, :is(:lang(zh-Hans), :lang(ja), :lang(ko), :lang(fa)) .entry h3 { font-size: 1.3rem; line-height: 1.45; }
 :is(:lang(zh-Hans), :lang(ja), :lang(ko), :lang(fa)) .entry--lead h2 { font-size: clamp(1.7rem, 2.8vw, 2.4rem); line-height: 1.4; }
+/* Documented values drawn in proportion, on the orange of a high-voltage cable */
+.scales { margin-block: 1rem 0; padding-block: clamp(2.5rem, 5vw, 4rem); background: var(--orange); }
+.scales h2 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); font-weight: 800; letter-spacing: -.015em; }
+.scales :focus-visible { outline-color: var(--ink); }
+.scale-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem clamp(2rem, 4.5vw, 4rem); margin-top: 2rem; }
+.scale { display: grid; grid-template-rows: auto 1fr auto; }
+.scale h3 { font-size: 1.5rem; }
+.scale h3 a { color: var(--ink); text-decoration-thickness: 2px; }
+.scale h3 a:hover { text-decoration-thickness: 4px; }
+.scale dl { display: grid; gap: 1.1rem; align-content: end; margin-block: 1.4rem 1rem; }
+.scale dt { font-size: 1.0625rem; }
+.scale dd { margin-top: .3rem; }
+.scale svg { display: block; width: 100%; }
+.scale strong { display: block; font: 800 2rem/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.scale figcaption { font-size: 1.0625rem; line-height: 1.4; }
+.scale-diameter { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.scale-diameter div { display: flex; flex-direction: column; }
+.scale-diameter dd { display: grid; gap: .5rem; }
+.scale-length svg { height: 30px; margin-bottom: .35rem; }
+.scale-count svg { max-width: 320px; margin-bottom: .35rem; }
+.sheath, .hit { fill: var(--ink); }
+.miss { fill: none; stroke: var(--ink); stroke-width: 2; }
+
+/* The editor's own projects */
+.bench { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2rem clamp(2rem, 6vw, 5.5rem); margin-top: clamp(3.5rem, 7vw, 6rem); }
+.bench h2 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); }
+.bench p { margin-top: 1rem; max-width: 46ch; }
+.bench ul { border-top: 2px solid var(--ink); }
+.bench li { padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.bench li a { font: 650 1.4rem/1.2 var(--display); }
+.bench li span { display: block; margin-top: .25rem; color: var(--grey); }
+
 /* Homepage: one large story, two smaller ones, then headlines */
 .front { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 2.5rem clamp(1.75rem, 4vw, 3.5rem); }
 .front > div:first-child h3 { font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.08; }
@@ -178,7 +237,7 @@ html:lang(ko) { word-break: keep-all; }
 
 /* Article */
 .story-head { padding-block: clamp(1.75rem, 4vw, 3rem) 1.75rem; }
-.story h1 { max-width: 24ch; margin-block: .5rem 1rem; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -.015em; line-height: 1.02; hyphens: auto; }
+.story h1 { max-width: 24ch; margin-block: .5rem 1rem; font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -.015em; line-height: 1.02; }
 :is(:lang(zh-Hans), :lang(ja), :lang(ko), :lang(fa)) .story h1 { font-size: clamp(1.8rem, 3.8vw, 3rem); letter-spacing: 0; line-height: 1.35; }
 .story-head .lead { color: var(--ink); }
 .source-highlight { margin-top: 1.4rem; }
@@ -263,7 +322,7 @@ footer { margin-top: clamp(3rem, 7vw, 5.5rem); padding-block: 1.75rem; backgroun
     .wiring { bottom: 1.5rem; width: calc(var(--gutter) + 5.5rem); }
     .wiring--wide { display: none; }
     .wiring--narrow { display: block; }
-    .front { grid-template-columns: minmax(0, 1fr); }
+    .front, .bench, .scale-grid { grid-template-columns: minmax(0, 1fr); }
     .briefs { columns: 1; }
     .entry--lead, .profile, .story-body { grid-template-columns: minmax(0, 1fr); }
     .register li { grid-template-columns: minmax(0, 1fr) auto; }

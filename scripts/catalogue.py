@@ -9,7 +9,7 @@ from pathlib import Path
 from unicodedata import normalize
 from urllib.parse import urlsplit
 
-from localized_editions import EDITIONS, FULL_EDITIONS
+from localized_editions import EDITIONS, FULL_EDITIONS, PUBLIC_EDITIONS
 from release_gate import article_hash
 
 
@@ -191,9 +191,10 @@ def load_interface(root):
     interface = read_json(root, "content/interface.json")
     directories = read_json(root, "research/directory_locales.json")
     header = read_json(root, "content/article_locales.json")["header_nav"]
-    expected = set(interface["en"])
+    expected = set(interface["en"]) - {"month_names"}
     if set(interface) != set(EDITIONS) or set(directories) != set(EDITIONS) - set(FULL_EDITIONS):
         raise ValueError("Interface strings must cover every public edition.")
+    interface = {code: interface[code] for code in PUBLIC_EDITIONS}
     for code, strings in interface.items():
         if set(strings) - {"month_names"} != expected or set(strings["types"]) != set(TYPES):
             raise ValueError(f"Incomplete interface strings: {code}")

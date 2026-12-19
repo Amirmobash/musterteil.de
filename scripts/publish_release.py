@@ -12,7 +12,7 @@ from urllib.error import URLError
 from urllib.request import Request, urlopen
 
 from audit_publication import publication_report, enforce
-from localized_editions import DOMAIN, EDITIONS, edition_path
+from localized_editions import DOMAIN, PUBLIC_EDITIONS, edition_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,8 +81,8 @@ def publish(slugs, timeout):
         commit = git("rev-parse", "HEAD")
         git("push", "origin", "HEAD:refs/heads/main")
         print(f"Pushed {commit}. Waiting for GitHub Pages.", flush=True)
-        routes = ["/", "/sitemap.xml", "/privacy/", "/en/privacy/"]
-        routes.extend(edition_path(code, f"articles/{slug}") for slug in slugs for code in EDITIONS)
+        routes = ["/", "/sitemap.xml", "/en/privacy/"]
+        routes.extend(edition_path(code, f"articles/{slug}") for slug in slugs for code in PUBLIC_EDITIONS)
         deadline = time.monotonic() + timeout
         while time.monotonic() < deadline:
             if all(live_matches(route) for route in routes):

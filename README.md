@@ -1,10 +1,10 @@
-# musterteil.de | Industrial Innovation Radar
+# musterteil.de
 
-Reporting on cables, connectors, energy chains and industrial production in twelve languages. Research and curation by Amir Mobasheraghdam. The public catalogue contains AI-assisted editorial articles and their technical sources.
+An engineering magazine on cables, connectors, wire processing machines and the research behind them. Compiled by Amir Mobasheraghdam. Non-commercial.
 
 ## Build and preview
 
-Use Python 3.12 or newer. The build needs only the standard library. From this checkout run:
+Python 3.12 or newer, standard library only.
 
 ```sh
 python scripts/build_magazine.py
@@ -12,35 +12,38 @@ python tests/check_site.py dist
 python -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-Open [Deutsch](http://127.0.0.1:8000/) or [English](http://127.0.0.1:8000/en/). The archive contains text search and filters. Language switching stays on the equivalent page. The preview blocks indexing and emits empty RSS feeds. Only `dist` is served, which keeps the catalogue, scripts and private research material outside the site.
-
-On Windows, if the existing preview directory cannot be replaced, build and serve a fresh snapshot using `--output dist-preview-YYYY-MM-DD` or `--output dist-preview-YYYY-MM-DD-HHMMSS`. Use that same directory for the tests and preview server.
-
-For the browser smoke test, use Node.js and the Playwright package bundled with Codex, with Google Chrome installed. Set `MAGAZINE_PLAYWRIGHT_PATH` to an existing Playwright installation when running elsewhere.
+The browser test needs Node.js, Playwright and Google Chrome:
 
 ```sh
 node tests/check_browser.mjs dist
 ```
 
+Set `MAGAZINE_PLAYWRIGHT_PATH` if Playwright is installed elsewhere.
+
 ## Structure
 
 | Path | Purpose |
 | --- | --- |
-| `scripts/build_magazine.py` | Pages, feeds and sitemap |
-| `scripts/layout.py` | Page shell and shared components for every language |
-| `scripts/catalogue.py` | Loading and validation of articles, translations and images |
-| `scripts/localized_editions.py` | Languages, routes and content-security policy |
-| `content/interface.json` | Interface text in twelve languages |
-| `assets/edition.css` | The only stylesheet, see [DESIGN.md](DESIGN.md) |
+| `content/articles.json` | Articles with dates, sources and review record |
+| `content/comparisons.json` | Values shown in "Drawn to scale" on the homepage |
+| `content/interface.json` | Interface text |
+| `content/image_rights.json` | Publication rights and SHA-256 of every image |
+| `scripts/build_magazine.py` | Pages, feed, redirects and sitemap |
+| `scripts/layout.py` | Page shell and components |
+| `scripts/catalogue.py` | Loading and validation |
+| `assets/edition.css` | The stylesheet, see [DESIGN.md](DESIGN.md) |
 
-Run `python scripts/make_previews.py` (needs Pillow) after adding an image larger than 150 KB. It creates smaller delivery copies and binds them to the SHA-256 of the approved original.
+Edit these files, never the generated HTML.
 
-## Editorial catalogue
+## Publish
 
-The paired German and English article texts live in `content/articles.json`. Keep dates distinct for the social post, original publication, product introduction, patent publication or grant, discovery and site publication. Leave unverified dates empty. Add manufacturer, official patent, paper, drawing, image and technical video links as applicable. Run the build and site checks after editing the catalogue.
+1. Add or change an article. Use only images with documented reuse rights. For images larger than 150 KB run `python scripts/make_previews.py` (needs Pillow).
+2. Run `python scripts/stage_site.py`, then `python scripts/stage_site.py --check` and the browser test.
+3. Commit the content together with the generated pages and push `main`. GitHub Pages serves the repository root.
 
-Keep approved original images in `assets/media` with bilingual alt text, image credit, direct source URL and recorded republication permission. Put other visual material in the source list as an ordinary hyperlink. Search uses the loaded page and a local script. The site uses local styles and fonts and makes no automatic third-party requests.
+## Rules
 
-## Production release
-
-The `--release` build requires approved articles and matching legal-page fingerprints. GitHub Pages publishes the static snapshot from the root of `main`. Run `python scripts/stage_site.py` to build, test and prepare the snapshot before committing. The [release procedure](docs/RELEASE.md) covers verification and rollback.
+- Every article links its original sources, separates manufacturer claims from assessment and keeps event, source and publication dates apart.
+- No tracking, cookies, forms, advertising or automatic third-party requests. Videos load only after a click.
+- The four legal pages change only with the owner's approval. `publication.json` holds their fingerprints. Their address and email appear nowhere else.
+- The site is in English. Former language addresses redirect. The earlier translations remain in `content/article_locales.d`. Add a language code to `PUBLIC_EDITIONS` in `scripts/localized_editions.py` to publish one again.

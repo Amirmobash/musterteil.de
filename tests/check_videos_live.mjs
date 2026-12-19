@@ -1,13 +1,11 @@
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { readFile, stat } from "node:fs/promises";
-import { homedir } from "node:os";
 import { extname, resolve, sep } from "node:path";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
-const bundled = resolve(homedir(), ".cache", "codex-runtimes", "codex-primary-runtime", "dependencies", "node", "node_modules", "playwright");
-const { chromium } = require(process.env.MAGAZINE_PLAYWRIGHT_PATH || bundled);
+const { chromium } = require(process.env.MAGAZINE_PLAYWRIGHT_PATH || "playwright");
 const registry = JSON.parse(await readFile(new URL("../content/article_videos.json", import.meta.url), "utf-8"));
 const rootArgument = process.argv.indexOf("--root");
 const directory = resolve(rootArgument < 0 ? "dist" : process.argv[rootArgument + 1]);
@@ -39,7 +37,7 @@ try {
         let externalCount = 0;
         page.on("request", request => { if (new URL(request.url()).origin !== origin) externalCount++; });
         try {
-            await page.goto(`${origin}/en/articles/${slug}/`);
+            await page.goto(`${origin}/articles/${slug}/`);
             assert.equal(await page.locator("iframe").count(), 0);
             assert.equal(externalCount, 0);
             assert.deepEqual(await context.cookies(), []);

@@ -1,4 +1,4 @@
-"""Enforce the illustrated, fully localized V12 catalogue."""
+"""Enforce sources, image rights, complete texts and video reviews for every public article."""
 
 import argparse
 import hashlib
@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 
 from catalogue import load_article_editions
 from article_videos import article_policy, load_video_reviews, render_videos
-from localized_editions import EDITIONS, edition_path
+from localized_editions import FULL_EDITIONS, PUBLIC_EDITIONS, edition_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -73,8 +73,8 @@ def publication_report(root, rows, rendered=None):
         if review and not videos:
             video_counts[review["result"]] += 1
         missing = []
-        for language in EDITIONS:
-            prose = item.get(language, {}) if language in {"de", "en"} else versions.get(language, {})
+        for language in PUBLIC_EDITIONS:
+            prose = item.get(language, {}) if language in FULL_EDITIONS else versions.get(language, {})
             complete = all(text(prose.get(field)) for field in data["keys"])
             if rendered is not None:
                 path = edition_path(language, f"articles/{slug}").strip("/")
@@ -99,7 +99,7 @@ def publication_report(root, rows, rendered=None):
     return {"public_records": len(public), "noncompliant_records": len(gaps),
             "missing_primary_image": sum(not gap["primary_image_complete"] for gap in gaps),
             "missing_full_translations": sum(len(gap["missing_full_languages"]) for gap in gaps),
-            "full_articles_by_language": {code: counts[code] for code in EDITIONS}, "videos": video_counts, "gaps": gaps}
+            "full_articles_by_language": {code: counts[code] for code in PUBLIC_EDITIONS}, "videos": video_counts, "gaps": gaps}
 
 
 def enforce(report):

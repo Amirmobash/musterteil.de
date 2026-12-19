@@ -1,0 +1,59 @@
+[
+ {
+  "article": "japan-material-jmw-jm-sam-armored-aoc-2026-12-10",
+  "kind": "diameter",
+  "title": "Two armored HDMI cables",
+  "unit": "mm",
+  "values": [
+   [
+    "Standard JM-AM",
+    5.8
+   ],
+   [
+    "New JM-SAM",
+    3.8
+   ]
+  ],
+  "note": "Nominal outside diameter, drawn in proportion."
+ },
+ {
+  "article": "chalmers-fau-vision-clamp-harness-assembly-2026-07-23",
+  "kind": "length",
+  "title": "One harness clip, pressed in",
+  "unit": "s",
+  "values": [
+   [
+    "By hand",
+    4.6
+   ],
+   [
+    "With robot help",
+    14.6
+   ]
+  ],
+  "note": "Mean time on a vehicle body. Slower with the robot, but volunteers reported less hand discomfort."
+ },
+ {
+  "article": "source-robotics-stepfoc-v111-2026-12-08",
+  "kind": "count",
+  "title": "Calibration saves that worked",
+  "unit": "",
+  "values": [
+   [
+    "Before the fix",
+    [
+     11,
+     18
+    ]
+   ],
+   [
+    "After the fix",
+    [
+     65,
+     65
+    ]
+   ]
+  ],
+  "note": "Supplier bench test while holding position. Each dot is one save."
+ }
+]

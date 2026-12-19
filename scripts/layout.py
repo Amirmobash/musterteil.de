@@ -5,7 +5,7 @@ from collections import Counter
 from html import escape
 
 from catalogue import ROOT, image_size, images_for, organization_name, require_https, slugify
-from localized_editions import (CSP, CURATOR, DOMAIN, EDITIONS, FULL_EDITIONS, OG_LOCALES, RTL, SCRIPT_CSP, SECTIONS,
+from localized_editions import (CSP, CURATOR, DOMAIN, EDITIONS, FULL_EDITIONS, OG_LOCALES, PUBLIC_EDITIONS, RTL, SCRIPT_CSP, SECTIONS,
                                 alternates, direction, edition_path)
 
 
@@ -190,6 +190,8 @@ class Edition:
             f'<a href="{edition_path(code, segment)}" lang="{code}" hreflang="{code}" dir="{direction(code)}"'
             f'{" aria-current=\"page\"" if code == self.code else ""}>{name}</a>'
             for code, name in EDITIONS.items() if code in available)
+        if len(available) < 2:
+            return ""
         label = esc(self.text["languages"])
         return (f'<details class="languages"><summary aria-label="{label}: {EDITIONS[self.code]}">{EDITIONS[self.code]}</summary>'
                 f'<nav class="{css_class}" aria-label="{label}">{links}</nav></details>')
@@ -201,21 +203,16 @@ class Edition:
         return "\n".join(f'<link rel="preload" href="/assets/fonts/{name}.woff2" as="font" type="font/woff2" crossorigin>' for name in names)
 
     def footer(self):
-        base = self.code if self.code in FULL_EDITIONS else None
-        if base:
-            column = FULL_EDITIONS.index(base)
-            links = [(edition_path(base, page), names[column], base) for page, names in SITE_PAGES.items()]
-            links.append((self.path() + "feed.xml", "RSS", base))
-        else:
-            links = [(edition_path("en", "editorial"), f'{self.text["about"]} (EN)', "en")]
-            links += [(edition_path(code, page), f'{SITE_PAGES[page][column]} ({code.upper()})', code)
-                      for column, code in enumerate(FULL_EDITIONS) for page in ("impressum", "privacy")]
-        nav = "".join(f'<a href="{href}"{"" if language == self.code or name.startswith(self.text["about"]) else f" lang=\"{language}\""}>{esc(name)}</a>'
+        column = FULL_EDITIONS.index(self.code if self.code in FULL_EDITIONS else "en")
+        links = [(self.path(page), SITE_PAGES[page][column], self.code) for page in ("editorial", "sources", "corrections")]
+        links += [("/en/impressum/", "Legal notice", "en"), ("/en/privacy/", "Privacy", "en"),
+                  ("/impressum/", "Impressum", "de"), (self.path() + "feed.xml", "RSS", self.code)]
+        nav = "".join(f'<a href="{href}"{"" if language == self.code else f" lang=\"{language}\""}>{esc(name)}</a>'
                       for href, name, language in links)
-        return (f'<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> {esc(self.text["credit"])}: <a href="{edition_path(base or "en", "editorial")}"><bdi>{CURATOR}</bdi></a></p>'
+        return (f'<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> {esc(self.text["credit"])}: <a href="{self.path("editorial")}"><bdi>{CURATOR}</bdi></a></p>'
                 f'<nav aria-label="{esc(self.text["legal"])}">{nav}</nav></div></footer>')
 
-    def page(self, segment, title, description, body, *, available=tuple(EDITIONS), article=None, searchable=False,
+    def page(self, segment, title, description, body, *, available=PUBLIC_EDITIONS, article=None, searchable=False,
              indexed=True, policy=None, video=False):
         here = self.path(segment)
         section = segment.split("/", 1)[0]
@@ -227,7 +224,7 @@ class Edition:
                   if image else f'<meta property="og:image" content="{DOMAIN}/assets/icon-180.png">')
         if article and self.release:
             social += f'\n<meta property="article:published_time" content="{esc(article["published_at"])}">'
-        token = self.release.get("search_console_verification") if self.release and not segment and self.code == "de" else None
+        token = self.release.get("search_console_verification") if self.release and not segment else None
         if token and not re.fullmatch(r"[A-Za-z0-9_-]+", token):
             raise ValueError("Invalid Google Search Console verification token.")
         extras = f'\n<meta name="google-site-verification" content="{esc(token)}">' if token else ""
@@ -306,3 +303,29 @@ def wiring(counts):
 
     return (drawing("wiring--wide", height - bundle / 2 - 26, 560, 200, 500)
             + drawing("wiring--narrow", height / 2, 330, 160, 240))
+
+
+def scale_drawing(row):
+    """Draw two values so that their sizes compare directly: diameters, lengths or single events."""
+    parts = []
+    for name, value in row["values"]:
+        if row["kind"] == "diameter":
+            largest = max(number for _, number in row["values"])
+            radius = 78 * value / largest
+            drawing = (f'<svg viewBox="0 0 160 160" aria-hidden="true">'
+                       f'<circle class="sheath" cx="{radius + 1:.1f}" cy="{158 - radius:.1f}" r="{radius:.1f}"/></svg>')
+            shown = f'{value} {row["unit"]}'
+        elif row["kind"] == "length":
+            largest = max(number for _, number in row["values"])
+            drawing = (f'<svg viewBox="0 0 400 34" preserveAspectRatio="none" aria-hidden="true">'
+                       f'<rect class="sheath" width="{400 * value / largest:.1f}" height="34"/></svg>')
+            shown = f'{value} {row["unit"]}'
+        else:
+            done, total = value
+            columns = 13
+            dots = "".join(f'<circle class="{"hit" if index < done else "miss"}" cx="{index % columns * 24 + 12}" cy="{index // columns * 24 + 12}" r="8"/>'
+                           for index in range(total))
+            drawing = f'<svg viewBox="0 0 {columns * 24} {((total - 1) // columns + 1) * 24}" aria-hidden="true">{dots}</svg>'
+            shown = f"{done} of {total}"
+        parts.append(f'<div><dt>{esc(name)}</dt><dd>{drawing}<strong>{esc(shown)}</strong></dd></div>')
+    return f'<dl class="scale-{row["kind"]}">{"".join(parts)}</dl>'

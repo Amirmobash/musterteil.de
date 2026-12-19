@@ -15,7 +15,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://musterteil.de"
 sys.path.insert(0, str(ROOT / "scripts"))
-from localized_editions import EDITIONS, RTL, SECTIONS as DIRECTORY_SECTIONS, edition_path
+from localized_editions import DEFAULT_EDITION, FULL_EDITIONS, PUBLIC_EDITIONS, RTL, SECTIONS as DIRECTORY_SECTIONS, edition_path
 from catalogue import ORGANIZATION_ALIASES, load_article_editions, load_previews, slugify
 from article_videos import article_policy, load_video_reviews, player_url
 from release_gate import LEGAL_ROUTES, legal_hash, legal_path
@@ -144,8 +144,18 @@ def verify(root, release):
     missing = Page(root / "404.html")
     assert missing.h1 == 1 and missing.robots.startswith("noindex") and not missing.canonical
     assert all(internal_target(root, root / "404.html", url)[1] for url in missing.links)
-    pages = {path: Page(path) for path in root.rglob("*.html") if path != root / "404.html"}
-    assert pages and root / "index.html" in pages and root / "en" / "index.html" in pages
+    pages, moved = {}, 0
+    for path in root.rglob("*.html"):
+        if path == root / "404.html":
+            continue
+        redirect = re.search(r'http-equiv="refresh" content="0; url=(/[^"]*)"', path.read_text(encoding="utf-8"))
+        if redirect:
+            assert index_target(root / redirect[1].lstrip("/"))[1] and f'href="{DOMAIN}{redirect[1]}"' in path.read_text(encoding="utf-8"), path
+            moved += 1
+        else:
+            pages[path] = Page(path)
+    assert moved, "Former language addresses need redirects."
+    assert pages and root / "index.html" in pages
     legal_pages = {route: pages[legal_path(root, route)] for route in LEGAL_ROUTES}
     protected = set().union(*(p.mail_links for p in legal_pages.values()))
     for page in legal_pages.values():
@@ -154,49 +164,29 @@ def verify(root, release):
                 text = unescape(re.sub(r"<[^>]*>", "", line)).strip()
                 if len(text) > 5 and any(char.isdigit() for char in text):
                     protected.add(text)
-    home_alternates = {lang: DOMAIN + edition_path(lang) for lang in EDITIONS}
-    home_alternates["x-default"] = DOMAIN + "/"
+
+    def alternates(segment):
+        links = {lang: DOMAIN + edition_path(lang, segment) for lang in PUBLIC_EDITIONS
+                 if root / edition_path(lang, segment).strip("/") / "index.html" in pages}
+        return {**links, "x-default": DOMAIN + edition_path(DEFAULT_EDITION, segment)} if len(PUBLIC_EDITIONS) > 1 else {}
+
     catalogue = json.loads((ROOT / "content" / "articles.json").read_text(encoding="utf-8"))
     reviews = load_video_reviews(ROOT)
     localized = load_article_editions(ROOT, catalogue)["articles"]
     previews = load_previews(ROOT)
     aliases = {f"manufacturers/{slugify(alias)}" for alias in ORGANIZATION_ALIASES}
-    for entry in ("research/languages.json", "research/locale_editions.json", "content/articles.json", "publication.json"):
+    for entry in ("content/interface.json", "content/comparisons.json", "content/articles.json", "publication.json"):
         text = (ROOT / entry).read_text(encoding="utf-8")
         assert not any(token.casefold() in text.casefold() for token in protected), entry
     for path, page in pages.items():
         original = route(root, path)
         assert page.h1 == 1 and "main" in page.anchors, path
         assert page.canonical == DOMAIN + original, path
-        if DOMAIN + original in home_alternates.values():
-            assert page.lang in EDITIONS and original == edition_path(page.lang), path
-            assert page.alternates == home_alternates, path
-            if page.lang in RTL:
-                assert page.direction == "rtl", path
-        elif re.fullmatch(r"/(?:[^/]+/)?articles/[^/]+/", original):
-            slug = original.rstrip("/").split("/")[-1]
-            segment = "articles/" + slug
-            assert page.lang in EDITIONS and original == edition_path(page.lang, segment), path
-            expected = {code: DOMAIN + edition_path(code, segment) for code in EDITIONS if root / edition_path(code, segment).strip("/") / "index.html" in pages}
-            expected["x-default"] = DOMAIN + edition_path("de", segment)
-            assert page.alternates == expected, path
-            if page.lang in RTL:
-                assert page.direction == "rtl", path
-        elif original.removeprefix(edition_path(page.lang)).strip("/").split("/")[0] in DIRECTORY_SECTIONS:
+        if original not in LEGAL_ROUTES:
             segment = original.removeprefix(edition_path(page.lang)).strip("/")
-            assert page.lang in EDITIONS and original == edition_path(page.lang, segment), path
-            expected = {code: DOMAIN + edition_path(code, segment) for code in EDITIONS}
-            expected["x-default"] = expected["de"]
-            assert page.alternates == expected, path
-            assert all(root / edition_path(code, segment).strip("/") / "index.html" in pages for code in EDITIONS), path
-            if page.lang in RTL:
-                assert page.direction == "rtl", path
-        else:
-            de = "/" + original.removeprefix("/en/") if original.startswith("/en/") else original
-            en = "/en" + de
-            assert page.lang == ("en" if original == en else "de"), path
-            assert page.alternates == {lang: DOMAIN + target for lang, target in (("de", de), ("en", en), ("x-default", de))}, path
-            assert all(root / target.strip("/") / "index.html" in pages for target in (de, en)), path
+            assert page.lang in PUBLIC_EDITIONS and original == edition_path(page.lang, segment), path
+            assert page.alternates == alternates(segment), path
+            assert page.direction == ("rtl" if page.lang in RTL else "ltr"), path
         is_legal = original in LEGAL_ROUTES
         if is_legal:
             assert page.robots == "noindex,follow" and page.mail_links, path
@@ -208,8 +198,7 @@ def verify(root, release):
             thin = segment in aliases or (segment.split("/")[0] in {"topics", "type"} and "/" in segment and 'class="entries"' not in page.html)
             expected_robots = "noindex,follow" if thin else "index,follow"
             assert page.robots == (expected_robots if release else "noindex,nofollow"), path
-            required = {"/en/impressum/", "/en/privacy/"} if page.lang == "en" else {"/impressum/", "/privacy/"}
-            assert required <= page.footer_links, path
+            assert {"/en/impressum/", "/en/privacy/", "/impressum/"} <= page.footer_links, path
         assert page.referrer == "no-referrer" and page.policy, path
         for directive in ("default-src 'none'", "connect-src 'none'", "form-action 'none'"):
             assert directive in page.policy.split("; "), (path, directive)
@@ -233,11 +222,11 @@ def verify(root, release):
     assert substantive, "The magazine needs verified catalogue articles."
     for entry in substantive:
         slug = entry["slug"]
-        codes = ("de", "en", *localized.get(slug, {}).get("versions", {}))
+        codes = [code for code in PUBLIC_EDITIONS if code in FULL_EDITIONS or code in localized.get(slug, {}).get("versions", {})]
         paths = [root / edition_path(code, "articles/" + slug).strip("/") / "index.html" for code in codes]
         for path in paths:
             assert path in pages, path
-            assert "source-highlight" in pages[path].html and "article-languages" in pages[path].html, path
+            assert "source-highlight" in pages[path].html, path
             panel = re.search(r'<aside class="source-highlight">(.*?)</aside>', pages[path].html, flags=re.S)
             primary = {source["url"] for source in entry["sources"]
                        if source["kind"] not in {"linkedin", "secondary", "image", "drawing", "video"}}
@@ -259,14 +248,11 @@ def verify(root, release):
                                                                    and page.robots != "noindex,follow"}
     robots = (root / "robots.txt").read_text(encoding="utf-8")
     assert ("Sitemap: " + DOMAIN in robots) if release else ("Disallow: /" in robots)
-    for prefix in ("", "en"):
-        feed = ET.parse(root / prefix / "feed.xml")
-        links = {node.text for node in feed.findall("./channel/item/link")}
-        expected = {DOMAIN + ("/en" if prefix else "") + f'/articles/{entry["slug"]}/' for entry in substantive} if release else set()
-        assert links == expected, prefix
-    for route_name in ("daily", "topics", "manufacturers", "countries", "archive", "type", "editorial", "impressum", "privacy", "corrections", "sources"):
-        for prefix in ("", "en"):
-            assert (root / prefix / route_name / "index.html") in pages, route_name
+    feed = ET.parse(root / "feed.xml")
+    expected = {f'{DOMAIN}/articles/{entry["slug"]}/' for entry in substantive} if release else set()
+    assert {node.text for node in feed.findall("./channel/item/link")} == expected
+    for route_name in (*DIRECTORY_SECTIONS, "type", "editorial", "corrections", "sources"):
+        assert (root / route_name / "index.html") in pages, route_name
     return len(pages), len(substantive)
 
 
@@ -276,7 +262,7 @@ def main():
     parser.add_argument("--release", action="store_true")
     args = parser.parse_args()
     pages, articles = verify(args.root.resolve(), args.release)
-    print(f"Validated {pages} pages, {len(EDITIONS)} language editions and {articles} catalogue articles, including legal isolation and crawl rules.")
+    print(f"Validated {pages} pages, {len(PUBLIC_EDITIONS)} language edition and {articles} catalogue articles, including legal isolation and crawl rules.")
 
 
 if __name__ == "__main__":

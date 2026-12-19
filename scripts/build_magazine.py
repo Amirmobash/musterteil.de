@@ -1,4 +1,4 @@
-"""Build the static magazine in all public languages from the editorial catalogue."""
+"""Build the static magazine from the editorial catalogue."""
 
 import argparse
 import re
@@ -13,8 +13,8 @@ from xml.etree import ElementTree as ET
 from article_videos import article_policy, load_video_reviews, render_videos
 from catalogue import (ORGANIZATION_ALIASES, ROOT, TAXONOMY, TYPES, archive_periods, images_for, load_article_editions,
                        load_articles, load_interface, load_previews, organization_name, primary_sources, read_json, slugify)
-from layout import SITE_PAGES, Edition, esc, external
-from localized_editions import CURATOR, DOMAIN, EDITIONS, FULL_EDITIONS, edition_path
+from layout import SITE_PAGES, Edition, esc, external, scale_drawing
+from localized_editions import CURATOR, DEFAULT_EDITION, DOMAIN, EDITIONS, FULL_EDITIONS, PUBLIC_EDITIONS
 from release_gate import LEGAL_ROUTES, legal_path
 
 
@@ -28,6 +28,14 @@ SOURCES_INTRO = ("Die direkten Belege stehen in jedem Beitrag. Herstellerangaben
                  "Direct evidence is listed with each article. Manufacturer claims, patent status and editorial assessment are treated separately.")
 CORRECTIONS = ("Sachliche Korrekturen werden mit Datum, betroffener Aussage und zusätzlichem Beleg am Beitrag dokumentiert. Den Kontaktweg finden Sie im Impressum.",
                "Factual corrections are recorded on the article with the date, affected statement and supporting evidence. The legal notice provides contact details.")
+
+
+BENCH = '''<section class="bench" aria-labelledby="bench"><div><h2 id="bench">From the editor\u2019s workbench</h2>
+<p>Amir Mobasheraghdam compiles this magazine. He works in mechanical design, embedded systems and industrial automation, and publishes his own test equipment as open projects.</p>
+<p><a href="/editorial/">About Amir</a></p></div>
+<ul><li><a href="https://github.com/Amirmobash/fiber-optic-tester" rel="noopener noreferrer" referrerpolicy="no-referrer">Fiber Optic Tester</a><span>Two-channel Arduino device that shows whether light gets through a fiber. It is not a calibrated loss meter.</span></li>
+<li><a href="https://github.com/Amirmobash/kabeldiagnose-system" rel="noopener noreferrer" referrerpolicy="no-referrer">Cable diagnosis system</a><span>Eight-channel prototype that finds shorts, open circuits and wiring faults.</span></li>
+<li><a href="https://github.com/Amirmobash/LROX-STEP" rel="noopener noreferrer" referrerpolicy="no-referrer">LROX STEP</a><span>CAD reference models for mounting sensors.</span></li></ul></section>'''
 
 
 def unique(values):
@@ -65,11 +73,25 @@ class Magazine:
         latest = [item for item in articles if item is not lead][:HOME_ARTICLES]
         body = (f'<div class="hero"><div class="wrap hero-grid"><div class="hero-text"><h1>{esc(text["home_title"])}</h1>'
                 f'<p>{esc(text["home_intro"])}</p></div>{edition.harness(articles)}</div></div>'
-                f'<div class="wrap">{edition.entry(lead, heading="h2", lead=True)}'
+                f'<div class="wrap">{edition.entry(lead, heading="h2", lead=True)}</div>'
+                f'{self.comparisons(edition, articles)}<div class="wrap">'
                 f'<section aria-labelledby="latest"><h2 class="section-title" id="latest">{esc(text["latest"])}</h2>'
                 f'{self.front(edition, latest)}'
-                f'<p class="more"><a class="button" href="{edition.path("archive")}">{esc(text["all_articles"])}</a></p></section></div>')
-        self.write(edition, "", text["home_title"], text["home_intro"], body)
+                f'<p class="more"><a class="button" href="{edition.path("archive")}">{esc(text["all_articles"])}</a></p></section>{BENCH if edition.code == "en" else ""}</div>')
+        self.write(edition, "", text["home_title"], text["home_description"], body)
+
+    @staticmethod
+    def comparisons(edition, articles):
+        """Pairs of documented values from the articles, drawn in proportion."""
+        if edition.code != "en":
+            return ""
+        known = {item["slug"]: item for item in articles}
+        figures = "".join(
+            f'<figure class="scale"><h3>{edition.article_link(known[row["article"]], esc(row["title"]))}</h3>'
+            f'{scale_drawing(row)}<figcaption>{esc(row["note"])}</figcaption></figure>'
+            for row in read_json(ROOT, "content/comparisons.json") if row["article"] in known)
+        return (f'<section class="scales" aria-labelledby="scales"><div class="wrap"><h2 id="scales">Drawn to scale</h2>'
+                f'<div class="scale-grid">{figures}</div></div></section>') if figures else ""
 
     @staticmethod
     def front(edition, articles):
@@ -85,7 +107,7 @@ class Magazine:
 
     def listing(self, edition, segment, title, articles, *, heading=None, intro="", before="", **options):
         """Title, optional introduction and a set of articles."""
-        description = intro or f'{title}. {edition.text["home_intro"]}'
+        description = intro or f'{title}. {edition.text["home_description"]}'
         lead = f'<p class="lead">{esc(intro)}</p>' if intro else ""
         body = (f'<div class="wrap"><header class="page-head"><h1>{heading or esc(title)}</h1>{lead}</header>'
                 f'{before}{edition.entries(articles, heading="h2")}</div>')
@@ -94,22 +116,22 @@ class Magazine:
     def index(self, edition, segment, title, intro, rows, *, after="", **options):
         body = (f'<div class="wrap"><header class="page-head"><h1>{esc(title)}</h1>'
                 f'{f"<p class=\"lead\">{esc(intro)}</p>" if intro else ""}</header>{edition.register(rows)}{after}</div>')
-        self.write(edition, segment, title, intro or f'{title}. {edition.text["home_intro"]}', body, **options)
+        self.write(edition, segment, title, intro or f'{title}. {edition.text["home_description"]}', body, **options)
 
     def classifications(self, edition, articles):
-        tables = [("topics", edition.text["nav"]["topics"], edition.text["topics"], "category", tuple(EDITIONS))]
+        tables = [("topics", edition.text["nav"]["topics"], edition.text["topics"], "category")]
         if edition.code in FULL_EDITIONS:
             column = FULL_EDITIONS.index(edition.code)
-            tables.append(("type", TYPE_INDEX[column], {key: names[column] for key, names in TYPES.items()}, "type", FULL_EDITIONS))
-        for route, heading, names, field, available in tables:
+            tables.append(("type", TYPE_INDEX[column], {key: names[column] for key, names in TYPES.items()}, "type"))
+        for route, heading, names, field in tables:
             groups = defaultdict(list)
             for item in articles:
                 groups[item[field]].append(item)
             rows = sorted(((names[key], f"{route}/{key}", " · ".join(unique(organization_name(item["organization"]) for item in groups[key])[:3]),
                             len(groups[key])) for key in names if groups[key]), key=lambda row: (-row[3], row[0].casefold()))
-            self.index(edition, route, heading, "", rows, available=available)
+            self.index(edition, route, heading, "", rows)
             for key, name in names.items():
-                self.listing(edition, f"{route}/{key}", name, groups[key], available=available)
+                self.listing(edition, f"{route}/{key}", name, groups[key])
 
     def manufacturers(self, edition, articles):
         text = edition.text
@@ -202,7 +224,7 @@ class Magazine:
         older = "".join(f'<li><a href="{edition.path("daily/" + day)}">{edition.time(day)}</a></li>' for day in days[DAILY_ISSUES:])
         body = (f'<div class="wrap"><header class="page-head"><h1>{esc(title)}</h1></header>{sections}'
                 f'{f"<ul class=\"issue-dates\">{older}</ul>" if older else ""}</div>')
-        self.write(edition, "daily", title, f'{title}. {text["home_intro"]}', body)
+        self.write(edition, "daily", title, f'{title}. {text["home_description"]}', body)
         for day, records in issues.items():
             self.listing(edition, f"daily/{day}", f'{text["issue"]} {edition.date(day)}', records,
                          heading=f'{esc(text["issue"])} {edition.time(day)}')
@@ -247,7 +269,7 @@ class Magazine:
         maturity = prose["maturity"]
         if item.get("historical_archive"):
             maturity = f"{ARCHIVE_LABELS[edition.code]}. {maturity}"
-        about = edition_path(edition.code if edition.code in FULL_EDITIONS else "en", "editorial")
+        about = edition.path("editorial")
         source_list = "".join(f'<li><bdi>{external(source["url"], label)}</bdi></li>' for source, label in zip(item["sources"], sources, strict=True))
         others = sorted((other for other in articles if other is not item),
                         key=lambda other: (other["category"] == item["category"],
@@ -255,7 +277,7 @@ class Magazine:
                                            other.get("published_at") or ""), reverse=True)[:4]
         related = "".join(f'<li>{edition.article_link(other, esc(edition.prose(other)["title"]))}'
                           f'<span>{esc(text["topics"][other["category"]])}</span></li>' for other in others)
-        available = [code for code in EDITIONS if code in FULL_EDITIONS
+        available = [code for code in PUBLIC_EDITIONS if code in FULL_EDITIONS
                      or code in self.catalogue["articles"].get(item["slug"], {}).get("versions", {})]
         body = f"""<div class="wrap"><article class="story" itemscope itemtype="https://schema.org/Article">
 <header class="story-head"><p class="entry-kind">{edition.topic_link(item)} <span>{esc(text["types"][item["type"]])}</span></p>
@@ -275,18 +297,18 @@ class Magazine:
 
     def editorial(self, edition, articles):
         column = FULL_EDITIONS.index(edition.code)
-        for page in ("impressum", "privacy"):
-            route = edition.path(page)
+        # The approved legal pages keep their addresses and are copied without changes.
+        for route in LEGAL_ROUTES:
             target = legal_path(self.path, route)
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(legal_path(ROOT, route), target)
         title = f"{SITE_PAGES['editorial'][column]}: {CURATOR}"
-        self.write(edition, "editorial", title, title, f'<div class="wrap">{self.profiles[edition.code]}</div>', available=FULL_EDITIONS)
-        self.listing(edition, "sources", SITE_PAGES["sources"][column], articles, intro=SOURCES_INTRO[column], available=FULL_EDITIONS)
+        self.write(edition, "editorial", title, title, f'<div class="wrap">{self.profiles[edition.code]}</div>')
+        self.listing(edition, "sources", SITE_PAGES["sources"][column], articles, intro=SOURCES_INTRO[column])
         title, text = SITE_PAGES["corrections"][column], CORRECTIONS[column]
         body = (f'<div class="wrap"><article class="article"><h1>{title}</h1><p>{text}</p>'
-                f'<p><a href="{edition.path("impressum")}">{SITE_PAGES["impressum"][column]}</a></p></article></div>')
-        self.write(edition, "corrections", title, text, body, available=FULL_EDITIONS)
+                f'<p><a href="/en/impressum/">{SITE_PAGES["impressum"][column]}</a></p></article></div>')
+        self.write(edition, "corrections", title, text, body)
 
     # Site files ---------------------------------------------------------
 
@@ -294,7 +316,7 @@ class Magazine:
         rss = ET.Element("rss", version="2.0")
         channel = ET.SubElement(rss, "channel")
         ET.SubElement(channel, "title").text = "musterteil.de"
-        ET.SubElement(channel, "description").text = edition.text["home_intro"]
+        ET.SubElement(channel, "description").text = edition.text["home_description"]
         ET.SubElement(channel, "link").text = DOMAIN + edition.path()
         ET.SubElement(channel, "language").text = edition.code
         for item in self.articles if self.release else []:
@@ -310,11 +332,10 @@ class Magazine:
 
     def missing_page(self, edition):
         """GitHub Pages serves this file for unknown addresses."""
-        body = ('<div class="wrap"><header class="page-head"><h1>Diese Seite gibt es nicht</h1>'
-                '<p class="lead">Die Adresse ist falsch geschrieben oder der Beitrag ist umgezogen. Im Archiv finden Sie alle Beiträge.</p>'
-                '<p class="lead" lang="en">This page does not exist. The archive lists every article.</p></header>'
-                '<p class="more"><a class="button" href="/archive/">Alle Beiträge</a> <a class="button" href="/en/archive/" lang="en">All articles</a></p></div>')
-        html = edition.page("", "Seite nicht gefunden", "Diese Adresse gibt es auf musterteil.de nicht.", body, indexed=False)
+        body = ('<div class="wrap"><header class="page-head"><h1>This page does not exist</h1>'
+                '<p class="lead">The address is misspelled or the article has moved. The archive lists every article.</p></header>'
+                f'<p class="more"><a class="button" href="{edition.path("archive")}">All articles</a></p></div>')
+        html = edition.page("", "Page not found", "This address does not exist on musterteil.de.", body, indexed=False)
         html = re.sub(r'<link rel="(?:canonical|alternate)"[^>]*>\n|<meta (?:property="og:|name="google)[^>]*>\n', "", html)
         (self.path / "404.html").write_text(html, encoding="utf-8")
 
@@ -347,14 +368,33 @@ class Magazine:
             if code in FULL_EDITIONS:
                 self.editorial(edition, articles)
                 self.feed(edition)
-            if code == "de":
+            if code == DEFAULT_EDITION:
                 self.missing_page(edition)
+        self.redirects()
         self.sitemap()
         robots = f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n" if self.release else "User-agent: *\nDisallow: /\n"
         (self.path / "robots.txt").write_text(robots, encoding="utf-8")
         (self.path / ".nojekyll").touch()
         shutil.copyfile(ROOT / "CNAME", self.path / "CNAME")
         return len(self.routes) + len(LEGAL_ROUTES)
+
+    def redirects(self):
+        """Keep addresses of the former language editions working."""
+        for code in EDITIONS:
+            if code in {"de", *(set(PUBLIC_EDITIONS) - {DEFAULT_EDITION})}:
+                continue
+            for route in self.routes:
+                former = f"/{code}{route}"
+                if former in self.routes or former in LEGAL_ROUTES:
+                    continue
+                target = self.path / former.strip("/") / "index.html"
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>musterteil.de</title>
+<meta http-equiv="refresh" content="0; url={route}"><link rel="canonical" href="{DOMAIN}{route}">
+</head><body><p><a href="{route}">This page has moved</a></p></body></html>
+''', encoding="utf-8")
+        shutil.copyfile(self.path / "feed.xml", self.path / "en/feed.xml")
 
     def sitemap(self):
         sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
@@ -407,7 +447,7 @@ def main():
                 previous.rename(destination)
             raise
     mode = "release" if release else "draft"
-    print(f"Built {pages} pages in {len(EDITIONS)} languages ({mode}, {len(articles)} articles) in {destination}")
+    print(f"Built {pages} pages in {len(PUBLIC_EDITIONS)} language ({mode}, {len(articles)} articles) in {destination}")
 
 
 if __name__ == "__main__":
