@@ -129,7 +129,7 @@ def load_articles(path, fields):
             raise ValueError(f"R&D priority must be from 0 to 100: {key}")
         if row.get("freshness") and row["freshness"] not in FRESHNESS:
             raise ValueError(f"Unknown article freshness: {key}")
-        for language in FULL_EDITIONS:
+        for language in PUBLIC_EDITIONS:
             for field in fields:
                 if not row[language][field].strip():
                     raise ValueError(f"Missing {language} {field} in {key}")
@@ -137,14 +137,14 @@ def load_articles(path, fields):
             raise ValueError(f"No sources in {key}")
         for source in row["sources"]:
             require_https(source["url"])
-            if not all(source[language].strip() for language in FULL_EDITIONS):
+            if not all(source[language].strip() for language in PUBLIC_EDITIONS):
                 raise ValueError(f"Missing source label in {key}")
         for image in images_for(row):
             original = ROOT / image["path"]
             if (not re.fullmatch(r"assets/media/[a-zA-Z0-9._-]+", image["path"])
                     or not original.resolve().is_relative_to(media_root)
                     or not original.is_file() or original.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".gif"}
-                    or not all(image.get(field) for field in ("rights", "credit", "source_url", "de", "en"))):
+                    or not all(image.get(field) for field in ("rights", "credit", "source_url", *PUBLIC_EDITIONS))):
                 raise ValueError(f"Image is missing local provenance or publication rights: {key}")
             require_https(image["source_url"])
             if image.get("rights_url"):

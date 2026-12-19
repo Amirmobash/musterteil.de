@@ -50,6 +50,7 @@ class Magazine:
         self.release = release
         self.videos = load_video_reviews(ROOT)
         self.profiles = read_json(ROOT, "content/about_editorial.json")
+        self.awaiting = set(read_json(ROOT, "content/awaiting_review.json"))
         self.routes = {}
 
     def write(self, edition, segment, title, description, body, **options):
@@ -266,6 +267,7 @@ class Magazine:
             + "".join(f"<p>{esc(prose[part])}</p>" for part in parts) + "</section>"
             for titled, parts in ((False, ("principle", "novelty", "advantages")), (True, ("specifications",)),
                                   (True, ("limitations",)), (True, ("assessment", "applications"))))
+        pending = f". {esc(text['ai'])} {esc(text['awaiting'])}" if item["slug"] in self.awaiting else ""
         maturity = prose["maturity"]
         if item.get("historical_archive"):
             maturity = f"{ARCHIVE_LABELS[edition.code]}. {maturity}"
@@ -289,7 +291,7 @@ class Magazine:
 <div class="story-text"><p class="maturity"><strong>{esc(text["status"])}</strong> {esc(maturity)}</p>
 <div itemprop="articleBody">{sections}</div>{"".join(figures[1:])}{render_videos(videos, edition.code)}
 <section class="sources" id="original-sources"><h2>{esc(text["sources"])}</h2><ul>{source_list}</ul></section>
-<p class="byline">{esc(text["credit"])}: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="{about}"><bdi itemprop="name">{CURATOR}</bdi></a></span></p></div></div>
+<p class="byline">{esc(text["credit"])}: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="{about}"><bdi itemprop="name">{CURATOR}</bdi></a></span>{pending}</p></div></div>
 </article>
 <section class="related" aria-labelledby="related"><h2 class="section-title" id="related">{esc(text["more"])}</h2><ul>{related}</ul></section></div>"""
         self.write(edition, segment, prose["title"], prose["summary"], body, article=item, available=available,

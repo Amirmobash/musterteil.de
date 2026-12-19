@@ -1,5 +1,146 @@
 [
   {
+    "slug": "zeroukhi-nexans-stranded-conductor-contact-resistance-2014-07-30",
+    "organization": "Nexans / Université d’Artois",
+    "country": "FR",
+    "category": "cable",
+    "type": "research",
+    "model": "Sensors 14, 13925",
+    "source_date": "2014-07-30",
+    "original_source_publication_date": "2014-07-30",
+    "rd_priority": 70,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "How tightly and at what angle strands cross decides their contact resistance",
+      "summary": "Researchers from Artois, Lodz and the cable maker Nexans pressed copper wires together and measured what passes between them. Their 2014 study shows why lay length is an electrical choice as well as a mechanical one.",
+      "principle": "Current in a stranded conductor does not stay in one wire. It crosses to the neighbours wherever two strands touch, and each crossing adds a small resistance. The team built a press with a rotating plate, so two wires could be squeezed together at any angle between parallel and perpendicular. A micro-ohmmeter measured the contact with the four-wire method. Short pulses of 10 A for 0.5 s kept the sample from heating up.",
+      "novelty": "The measurements separate two influences that a finished cable mixes together: pressing force and crossing angle. The authors then fed the measured behaviour into a finite element model of a conductor with one central wire and six outer wires.",
+      "specifications": "The study used 200 copper samples, forces from 0.5 to 500 N and angles from 0 to 90°. With 1.80 mm wire at about 481 N the contact resistance was 0.684 mΩ at 90°, 0.413 mΩ at 60° and 0.276 mΩ at 45°. Resistance fell steeply up to about 30 N and was largely stable above 100 N. For the seven-wire conductor the model gave 0.7086 Ω/km, against 0.707 Ω/km for the real one.",
+      "advantages": "A model that includes the contacts lets a cable designer compare lay lengths and compaction before copper is drawn. That matters because the goal is to meet the resistance limit with as little metal as possible.",
+      "limitations": "All measurements used pulsed direct current, so they say nothing about alternating current effects. Parallel wires were hard to align, which can make their resistance look too high. The simulation assumes 20 °C and an even stress state. Tin-plated, aluminium and aged strands were not part of the figures quoted here.",
+      "applications": "Design of stranded and compacted power conductors, and a reference for crimp and splice work where strands are pressed together.",
+      "assessment": "The flat region above 100 N is the useful part for a workshop. It suggests a simple bench test: cross two strands from your own wire, raise the force in steps and note where the reading stops falling. Repeat this with oxidised strands. The difference shows how much margin a crimp needs on old stock.",
+      "maturity": "Published laboratory study, 30 July 2014."
+    },
+    "image": {
+      "path": "assets/media/zeroukhi-contact-resistance-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/3.0/",
+      "credit": "Drawing: musterteil.de, data: Zeroukhi et al. 2014",
+      "source_url": "https://doi.org/10.3390/s140813925",
+      "en": "Contact resistance of two copper wires at 90, 60 and 45 degrees, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://doi.org/10.3390/s140813925",
+        "en": "Original study in Sensors 14, 2014"
+      },
+      {
+        "kind": "research",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4179016/",
+        "en": "Full text at PubMed Central"
+      }
+    ],
+    "discovered_at": "2026-12-19",
+    "published_at": "2026-12-19",
+    "article_created_at": "2026-12-19",
+    "article_updated_at": "2026-12-19",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "97d85c85ac502c306362757bbd0951fd4eacaeb5439854e7145ee7f525a7e222",
+      "evidence_id": "2026-12-19: full text read in the CORE copy, publication date and licence confirmed there, figure drawn from Table 1 values"
+    }
+  },
+  {
+    "slug": "zumbach-simac-40-70-surface-inspection-2022-11-10",
+    "organization": "Zumbach Electronic AG",
+    "country": "CH",
+    "category": "quality",
+    "type": "machine",
+    "model": "SIMAC 40/70",
+    "source_date": "2022-11-10",
+    "original_source_publication_date": "2022-11-10",
+    "rd_priority": 78,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Four cameras watch the whole cable surface in the Zumbach SIMAC 40/70",
+      "summary": "In November 2022 the Swiss company Zumbach replaced its earlier surface inspection system. The SIMAC 40/70 checks cables, tubes and hoses while they leave the extrusion line.",
+      "principle": "The product runs through a ring of LED light. Four cameras look at it from different sides, and their fields of view overlap. The software compares the surface with defects it has learned from example images and stores what it finds.",
+      "novelty": "The detector is trained on examples instead of fixed limits alone. Recorded data can be used for later analysis and for further training. Very bright LED panels are meant to make faults visible on black jackets, which reflect little light.",
+      "specifications": "Zumbach names two measuring fields of 40 and 70 mm, product diameters from 2 to 63 mm and up to 140,000 scans per second. The housing opens at the side, so the unit can be placed around a running line.",
+      "advantages": "Overlapping cameras remove the blind strip that a single view leaves. A stored image of every fault also helps to find its cause, for example a damaged die or contamination in the compound.",
+      "limitations": "The announcements give neither the smallest detectable defect nor the line speed at which it is found. The scan rate does not replace these figures. Full coverage and suitability for every colour are statements by the manufacturer, and no independent test was found.",
+      "applications": "Inline inspection after extrusion of cable jackets, insulated wires, tubes and hoses.",
+      "assessment": "Ask for a trial with your own rejects. Mark known faults on a length of cable, run it at production speed and count hits, misses and false alarms separately for light and black jackets. Zumbach has since presented a newer SIMAC generation with automatic defect classification, so compare both versions before buying.",
+      "maturity": "Product introduced by the manufacturer in November 2022. A newer generation was shown in 2026."
+    },
+    "image": {
+      "path": "assets/media/zumbach-simac-40-70-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Zumbach 2022",
+      "source_url": "https://umformtechnik.net/wire/Content/Reports/Zumbach-introduces-the-Simac-generation",
+      "en": "The 70 mm and 40 mm measuring fields of the SIMAC 40/70, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.expometals.net/en/hall/control/measuring-instruments/stand/zumbach-electronic-ag/news/discover-the-new-simac-r-40-70-zumbach-in-line-inspection-system-for-all-extruded-products-id30948",
+        "en": "Zumbach’s announcement with technical data"
+      },
+      {
+        "kind": "publication",
+        "url": "https://umformtechnik.net/wire/Content/Reports/Zumbach-introduces-the-Simac-generation",
+        "en": "Trade press report, 10 November 2022"
+      },
+      {
+        "kind": "publication",
+        "url": "https://blog.zumbach.com/en/unveiling-our-next-generation-measurement-process-control-solutions-at-wire-tube-2026",
+        "en": "Zumbach on the newer SIMAC generation, 2026"
+      }
+    ],
+    "discovered_at": "2026-12-19",
+    "published_at": "2026-12-19",
+    "article_created_at": "2026-12-19",
+    "article_updated_at": "2026-12-19",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "614e50e0b6da77a5c78511dde627e02a3f46174acb8881ea921dba6121ccb942",
+      "evidence_id": "2026-12-19: both 2022 announcements read, figure drawn from the published field sizes, no official SIMAC video found"
+    }
+  },
+  {
     "slug": "rosenberger-gfc-expanded-beam-automotive",
     "featured": true,
     "organization": "Rosenberger Hochfrequenztechnik",

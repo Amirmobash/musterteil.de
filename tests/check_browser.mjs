@@ -24,6 +24,7 @@ await new Promise((done) => server.listen(0, "127.0.0.1", done));
 const origin = `http://127.0.0.1:${server.address().port}`;
 const read = async (name) => JSON.parse(await readFile(new URL(`../content/${name}`, import.meta.url), "utf-8"));
 const articles = (await read("articles.json")).filter((item) => item.published_at);
+const awaiting = await read("awaiting_review.json");
 const registry = await read("article_videos.json");
 const sitemap = await readFile(resolve(root, "sitemap.xml"), "utf-8");
 const routes = [...sitemap.matchAll(/<loc>https:\/\/musterteil\.de([^<]*)/g)].map((match) => match[1]);
@@ -106,6 +107,7 @@ try {
             assert.equal(await figure.locator("figcaption a[href^='https://']").count(), 2, item.slug);
         }
         assert.match(await page.locator(".byline").innerText(), /Amir Mobasheraghdam/, item.slug);
+        assert.equal(/AI-assisted/.test(await page.locator(".byline").innerText()), awaiting.includes(item.slug), item.slug);
     }
 
     for (const code of ["en", "fa", "zh-Hans"]) {

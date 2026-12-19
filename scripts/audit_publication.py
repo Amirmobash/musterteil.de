@@ -39,7 +39,7 @@ def image_ok(root, image, records):
             or local.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp", ".gif"}):
         return False
     evidence = records.get(path, {})
-    if (not all(text(image.get(key)) for key in ("credit", "rights", "de", "en"))
+    if (not all(text(image.get(key)) for key in ("credit", "rights", *PUBLIC_EDITIONS))
             or not all(https(image.get(key)) for key in ("source_url", "rights_url"))
             or not https(evidence.get("permission_evidence_url"))):
         return False

@@ -60,7 +60,8 @@
   ],
   "date": "{d}. {m} {y}",
   "month_year": "{m} {y}",
-  "home_description": "Was in der Industrie neu ist, was belegt ist und was noch offen bleibt. Zusammengestellt von Amir Mobasheraghdam."
+  "home_description": "Was in der Industrie neu ist, was belegt ist und was noch offen bleibt. Zusammengestellt von Amir Mobasheraghdam.",
+  "awaiting": "Awaiting the editor’s review."
  },
  "en": {
   "home_title": "Cables, connectors and the machines behind them",
@@ -123,7 +124,8 @@
   ],
   "date": "{d} {m} {y}",
   "month_year": "{m} {y}",
-  "home_description": "An engineering magazine on cables, connectors, wire processing machines and the research behind them, with original sources for every article."
+  "home_description": "An engineering magazine on cables, connectors, wire processing machines and the research behind them, with original sources for every article.",
+  "awaiting": "Awaiting the editor’s review."
  },
  "zh-Hans": {
   "home_title": "电缆、连接器，以及制造它们的机器",
@@ -173,7 +175,8 @@
   "months": [],
   "date": "{y}年{n}月{d}日",
   "month_year": "{y}年{n}月",
-  "home_description": "行业里有什么新东西，哪些已有依据，哪些尚待验证。由 Amir Mobasheraghdam 整理。"
+  "home_description": "行业里有什么新东西，哪些已有依据，哪些尚待验证。由 Amir Mobasheraghdam 整理。",
+  "awaiting": "Awaiting the editor’s review."
  },
  "ja": {
   "home_title": "電線、コネクタ、それをつくる機械",
@@ -223,7 +226,8 @@
   "months": [],
   "date": "{y}年{n}月{d}日",
   "month_year": "{y}年{n}月",
-  "home_description": "産業の新しい動きと、裏付けのある事実、まだ分からない点。編集：Amir Mobasheraghdam"
+  "home_description": "産業の新しい動きと、裏付けのある事実、まだ分からない点。編集：Amir Mobasheraghdam",
+  "awaiting": "Awaiting the editor’s review."
  },
  "ko": {
   "home_title": "케이블, 커넥터 그리고 이를 만드는 기계",
@@ -273,7 +277,8 @@
   "months": [],
   "date": "{y}년 {n}월 {d}일",
   "month_year": "{y}년 {n}월",
-  "home_description": "산업 현장의 새로운 소식, 확인된 사실, 아직 남은 질문. 정리: Amir Mobasheraghdam"
+  "home_description": "산업 현장의 새로운 소식, 확인된 사실, 아직 남은 질문. 정리: Amir Mobasheraghdam",
+  "awaiting": "Awaiting the editor’s review."
  },
  "fr": {
   "home_title": "Câbles, connecteurs et les machines qui les fabriquent",
@@ -336,7 +341,8 @@
   ],
   "date": "{d} {m} {y}",
   "month_year": "{m} {y}",
-  "home_description": "Ce qui est nouveau dans l’industrie, ce qui est documenté et ce qui reste ouvert. Sélection d’Amir Mobasheraghdam."
+  "home_description": "Ce qui est nouveau dans l’industrie, ce qui est documenté et ce qui reste ouvert. Sélection d’Amir Mobasheraghdam.",
+  "awaiting": "Awaiting the editor’s review."
  },
  "it": {
   "home_title": "Cavi, connettori e le macchine che li producono",
@@ -399,7 +405,8 @@
   ],
   "date": "{d} {m} {y}",
   "month_year": "{m} {y}",
-  "home_description": "Che cosa c’è di nuovo nell’industria, che cosa è documentato e che cosa resta aperto. A cura di Amir Mobasheraghdam."
+  "home_description": "Che cosa c’è di nuovo nell’industria, che cosa è documentato e che cosa resta aperto. A cura di Amir Mobasheraghdam.",
+  "awaiting": "Awaiting the editor’s review."
  },
  "es": {
   "home_title": "Cables, conectores y las máquinas que los fabrican",
@@ -462,7 +469,8 @@
   ],
   "date": "{d} de {m} de {y}",
   "month_year": "{m} de {y}",
-  "home_description": "Qué hay de nuevo en la industria, qué está documentado y qué queda por aclarar. Selección de Amir Mobasheraghdam."
+  "home_description": "Qué hay de nuevo en la industria, qué está documentado y qué queda por aclarar. Selección de Amir Mobasheraghdam.",
+  "awaiting": "Awaiting the editor’s review."
  },
  "ru": {
   "home_title": "Кабели, разъёмы и машины, которые их делают",
@@ -539,7 +547,8 @@
   ],
   "date": "{d} {m} {y}",
   "month_year": "{m} {y}",
-  "home_description": "Что нового в промышленности, что подтверждено и что пока неясно. Составитель: Amir Mobasheraghdam."
+  "home_description": "Что нового в промышленности, что подтверждено и что пока неясно. Составитель: Amir Mobasheraghdam.",
+  "awaiting": "Awaiting the editor’s review."
  },
  "pt": {
   "home_title": "Cabos, conectores e as máquinas que os fabricam",
@@ -602,7 +611,8 @@
   ],
   "date": "{d} de {m} de {y}",
   "month_year": "{m} de {y}",
-  "home_description": "O que há de novo na indústria, o que está documentado e o que continua em aberto. Seleção de Amir Mobasheraghdam."
+  "home_description": "O que há de novo na indústria, o que está documentado e o que continua em aberto. Seleção de Amir Mobasheraghdam.",
+  "awaiting": "Awaiting the editor’s review."
  },
  "tr": {
   "home_title": "Kablolar, konnektörler ve onları üreten makineler",
@@ -665,7 +675,8 @@
   ],
   "date": "{d} {m} {y}",
   "month_year": "{m} {y}",
-  "home_description": "Sanayide yeni olan, belgelenen ve hâlâ açık kalan noktalar. Derleyen: Amir Mobasheraghdam."
+  "home_description": "Sanayide yeni olan, belgelenen ve hâlâ açık kalan noktalar. Derleyen: Amir Mobasheraghdam.",
+  "awaiting": "Awaiting the editor’s review."
  },
  "fa": {
   "home_title": "کابل، کانکتور و ماشین‌هایی که آن‌ها را می‌سازند",
@@ -728,6 +739,7 @@
   ],
   "date": "{d} {m} {y}",
   "month_year": "{m} {y}",
-  "home_description": "در صنعت چه چیزی تازه است، چه چیزی سند دارد و چه چیزی هنوز روشن نیست. گردآوری: Amir Mobasheraghdam"
+  "home_description": "در صنعت چه چیزی تازه است، چه چیزی سند دارد و چه چیزی هنوز روشن نیست. گردآوری: Amir Mobasheraghdam",
+  "awaiting": "Awaiting the editor’s review."
  }
 }

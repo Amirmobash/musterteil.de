@@ -87,5 +87,17 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "credit": "Kun Zhao, Stefano Grivet-Talocia, Paolo Manfredi, Yuan Yan and Hongjie Li · Energies 18, 5214 (2025), Fig. 11 · CC BY 4.0 (unchanged)",
     "restrictions": "Attribution, licence link, indicate changes. Unchanged publisher JPEG."
+  },
+  "assets/media/zumbach-simac-40-70-drawing.png": {
+    "sha256": "5cc2c3e6a2fe1fe0960dfef841f5ed35902db07988351535afa5ab153d8f6e5b",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Zumbach 2022",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/zeroukhi-contact-resistance-drawing.png": {
+    "sha256": "914d0a43d815106bd363bcb49ae51bcaf531e38c65d5fdde0ff73d7f26efec88",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "Drawing: musterteil.de, data: Zeroukhi et al. 2014",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
   }
 }
