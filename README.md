@@ -43,6 +43,7 @@ Edit these files, never the generated HTML.
 
 ## Rules
 
+- The editor reads and approves every article before it is published and is responsible for its content.
 - Every article links its original sources, separates manufacturer claims from assessment and keeps event, source and publication dates apart.
 - No tracking, cookies, forms, advertising or automatic third-party requests. Videos load only after a click.
 - The four legal pages change only with the owner's approval. `publication.json` holds their fingerprints. Their address and email appear nowhere else.

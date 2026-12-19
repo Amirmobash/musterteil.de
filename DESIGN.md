@@ -32,4 +32,3 @@ Headings use Sofia Sans Semi Condensed, which holds long German compounds. Runni
 - Touch targets measure at least 24 px, controls 44 px. Layout shift stays at zero: images carry dimensions and fonts are preloaded.
 
 - Avoid template patterns. The homepage mixes story sizes, and an article runs as text with headings only for specifications, limits and assessment. Research bookkeeping such as discovery dates and priority scores stays in the catalogue and off the page.
-- The note on AI-assisted writing stays on every article and the about page until each article has documented human review and editorial responsibility (EU AI Act, Article 50(4)).

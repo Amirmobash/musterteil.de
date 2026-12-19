@@ -289,7 +289,7 @@ class Magazine:
 <div class="story-text"><p class="maturity"><strong>{esc(text["status"])}</strong> {esc(maturity)}</p>
 <div itemprop="articleBody">{sections}</div>{"".join(figures[1:])}{render_videos(videos, edition.code)}
 <section class="sources" id="original-sources"><h2>{esc(text["sources"])}</h2><ul>{source_list}</ul></section>
-<p class="byline">{esc(text["credit"])}: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="{about}"><bdi itemprop="name">{CURATOR}</bdi></a></span>. {esc(text["ai"])}</p></div></div>
+<p class="byline">{esc(text["credit"])}: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="{about}"><bdi itemprop="name">{CURATOR}</bdi></a></span></p></div></div>
 </article>
 <section class="related" aria-labelledby="related"><h2 class="section-title" id="related">{esc(text["more"])}</h2><ul>{related}</ul></section></div>"""
         self.write(edition, segment, prose["title"], prose["summary"], body, article=item, available=available,

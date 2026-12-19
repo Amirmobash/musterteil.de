@@ -105,7 +105,7 @@ try {
             assert(await image.evaluate(async (element) => { await element.decode(); return element.naturalWidth > 100 && Boolean(element.alt); }), item.slug);
             assert.equal(await figure.locator("figcaption a[href^='https://']").count(), 2, item.slug);
         }
-        assert.match(await page.locator(".byline").innerText(), /AI-assisted/, item.slug);
+        assert.match(await page.locator(".byline").innerText(), /Amir Mobasheraghdam/, item.slug);
     }
 
     for (const code of ["en", "fa", "zh-Hans"]) {

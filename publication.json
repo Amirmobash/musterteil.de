@@ -5,10 +5,10 @@
   "automatic_publication": true,
   "legal_source_commit": "0aa9cd6aa31e265224fcc53bdd4a7021e9e90824",
   "legal_page_sha256": {
-    "/en/impressum/": "e1c4ece0e5a4592e147e469c9d7fa27bd395720f03ad276a281a083472e4c10e",
-    "/en/privacy/": "f17e70d25cced31af34bfdd6f2354bc89f871a867dbeb9f15dcd89cd006901fd",
-    "/impressum/": "ecd0d00ab2b498a01eeb2f5713c12c7e1d2c4a0e350ef10cfcbb42c61b5cfeee",
-    "/privacy/": "f3d53b4f6c8b7916764536a3ec655b7f50ac51e83f874b3ef4c009ce5aa4b894"
+    "/en/impressum/": "82c9233a7ce96635f97fe544a7e02484bf1c49ccfa971e724a397cf6856610cf",
+    "/en/privacy/": "6cd7a254c4e1634dfe32f0550ac81f14d7f768143d812b4468d08c7e900ca2d1",
+    "/impressum/": "a6a9f3ed73a8b2a6cff0c06941715ce2c5a3ae80b950442482112960d5eb8ee4",
+    "/privacy/": "a916ce7bfa1303881d4b0dc422a818e87de4411eec00c84aa119d5819c767dcb"
   },
   "article_approvals": {
     "rosenberger-gfc-expanded-beam-automotive": "df40ab5dc84bc40a17c2243c7eaf0a7bfe3375d3e51dd137900809ac61be19c6",
@@ -44,5 +44,6 @@
     "zhaoke-julu-w725l-uv-marking-stripper-catalogue-2026-09-03": "3e45b41256dc1f1077c5fc60cf3d1bb15ff3fb5ad91f9798d475d8b9296d9047",
     "phoenix-contact-heavycon-ck16-selective-gold-crimp-2026-09-24": "117542cd13b7b7abce38b9aeca3ccd59502cdad1bc165b704725852b94e9ba56"
   },
-  "privacy_amendment_reference": "2026-12-16 owner V15 instruction to use optional click-to-load videos. Amendment discloses resulting third-party processing. Original legal-source commit and legal-notice hashes retained."
+  "privacy_amendment_reference": "2026-12-16 owner V15 instruction to use optional click-to-load videos. Amendment discloses resulting third-party processing. Original legal-source commit and legal-notice hashes retained.",
+  "legal_notice_amendment_reference": "2026-12-19 owner confirmed the legal notice details and instructed removal of the preview notice and the AI-assistance wording. No per-article review was recorded with this instruction."
 }
