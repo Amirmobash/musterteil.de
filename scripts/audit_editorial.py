@@ -4,7 +4,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from article_enhancements import load_article_editions
+from catalogue import load_article_editions
 from localized_editions import EDITIONS, edition_path
 
 ROOT = Path(__file__).resolve().parents[1]

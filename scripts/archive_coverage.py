@@ -6,7 +6,7 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
-from localized_directories import archive_periods
+from catalogue import archive_periods
 
 
 ROOT = Path(__file__).resolve().parents[1]

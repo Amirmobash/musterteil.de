@@ -8,7 +8,7 @@ from html import unescape
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from article_enhancements import load_article_editions
+from catalogue import load_article_editions
 from article_videos import article_policy, load_video_reviews, render_videos
 from localized_editions import EDITIONS, edition_path
 

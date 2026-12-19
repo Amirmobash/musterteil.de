@@ -1,0 +1,37 @@
+{
+  "assets/media/integral-romado-wire-handling-fig10.jpg": {
+    "sha256": "65c2404cc07f84a5541e8fd8a359c4614f53f13ebb0d5b7e0369602d156d90c4",
+    "card": "assets/media/preview/integral-romado-wire-handling-fig10-card.webp",
+    "full": "assets/media/preview/integral-romado-wire-handling-fig10-full.jpg"
+  },
+  "assets/media/nogay-cat6-fig2.jpg": {
+    "sha256": "9400b68bc9300bdaf92de08d39ce7de829cbd2b936fc0c05ce55ba9962a85bf1",
+    "card": "assets/media/preview/nogay-cat6-fig2-card.webp",
+    "full": "assets/media/preview/nogay-cat6-fig2-full.jpg"
+  },
+  "assets/media/rittal-wt-l-original.jpg": {
+    "sha256": "dc6eb2d7c1a1801a46ceb2066af599224e0d1420f0362330038b72176f764059",
+    "card": "assets/media/preview/rittal-wt-l-original-card.webp",
+    "full": "assets/media/preview/rittal-wt-l-original-full.jpg"
+  },
+  "assets/media/rosenberger-gfc-expanded-beam.jpg": {
+    "sha256": "c7a23982d2f6c552cb31407047476986ed6f02f39cd443383908952e74e98ffe",
+    "card": "assets/media/preview/rosenberger-gfc-expanded-beam-card.webp",
+    "full": "assets/media/preview/rosenberger-gfc-expanded-beam-full.jpg"
+  },
+  "assets/media/rosenberger-gfc-products.png": {
+    "sha256": "9763c33a51af916dff5290afadee6d5b077412e943cb4a88aac651d4f32a72cf",
+    "card": "assets/media/preview/rosenberger-gfc-products-card.webp",
+    "full": "assets/media/preview/rosenberger-gfc-products-full.jpg"
+  },
+  "assets/media/rosenberger-hyv-machine-vision.jpg": {
+    "sha256": "c3d075514ea3cfa91e4ed8e1d506a1a0263302c6f02614f82e48ed0a802eb2bf",
+    "card": "assets/media/preview/rosenberger-hyv-machine-vision-card.webp",
+    "full": "assets/media/preview/rosenberger-hyv-machine-vision-full.jpg"
+  },
+  "assets/media/wuerth-powerbusbar-pf.jpg": {
+    "sha256": "44b22c84505f44fcc073581278de33e5519041307c3d9bc244e8174b49b6754c",
+    "card": "assets/media/preview/wuerth-powerbusbar-pf-card.webp",
+    "full": "assets/media/preview/wuerth-powerbusbar-pf-full.jpg"
+  }
+}

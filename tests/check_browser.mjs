@@ -102,13 +102,18 @@ try {
     const desktop = await newCheckedContext(browser, { viewport: layouts[0].viewport });
     const page = await desktop.newPage();
     assert((await page.goto(origin)).ok());
-    await page.locator("#search").waitFor();
     assert.equal(await page.locator("html").getAttribute("lang"), "de");
     assert.match(await page.locator("main h1").innerText(), /Industrie/);
     await page.keyboard.press("Tab");
     assert(await page.locator("a.skip:focus-visible").isVisible());
     await page.keyboard.press("Enter");
     assert.equal(new URL(page.url()).hash, "#main");
+    const wires = page.locator(".wiring--wide path");
+    assert.equal(await wires.count(), await page.locator(".harness li").count());
+    await page.locator(".search-link").click();
+    assert.equal(new URL(page.url()).pathname, "/archive/");
+    await page.locator("#search").waitFor();
+    await page.waitForFunction(() => document.activeElement?.id === "search", null, { timeout: 5000 });
     const cards = page.locator("[data-article]");
     const visibleCards = page.locator("[data-article]:visible");
     const gfcCard = cards.filter({ has: page.locator(`a[href="${article}"]`) });
@@ -125,17 +130,25 @@ try {
     await page.locator('[data-filter=category]').selectOption(anotherCategory);
     assert.equal(await gfcCard.isVisible(), false);
     assert.equal(await page.locator(`[data-article]:visible:not([data-category="${anotherCategory}"])`).count(), 0);
+    assert.equal(new URL(page.url()).searchParams.get("category"), anotherCategory);
+    await page.reload();
+    assert.equal(await page.locator("#search").inputValue(), "Rosenberger");
+    assert.equal(await page.locator('[data-filter=category]').inputValue(), anotherCategory);
     await page.locator("#reset").click();
+    assert.equal(new URL(page.url()).search, "");
     await page.locator("#date-from").fill("2099-01-01");
     assert.equal(await visibleCards.count(), 0);
+    assert(await page.locator("#no-results").isVisible());
     await page.locator("#reset").click();
+    assert.equal(await page.locator("#no-results").isVisible(), false);
     if (screenshots) {
         await mkdir(screenshots, { recursive: true });
-        await page.locator("#search").blur();
+        await page.goto(origin);
         await page.evaluate(() => window.scrollTo(0, 0));
         await page.screenshot({ path: resolve(screenshots, "desktop-de.png") });
+        await page.goto(`${origin}/archive/`);
     }
-    await gfcCard.locator(`a[href="${article}"]`).click();
+    await gfcCard.locator(`h2 a[href="${article}"]`).click();
     assert.equal(new URL(page.url()).pathname, article);
     const figures = page.locator("article figure");
     assert.equal(await figures.count(), 2);
@@ -147,6 +160,7 @@ try {
         assert.match(await figure.getByRole("link", { name: "Image: Rosenberger" }).getAttribute("href"), /^https:\/\/www\.rosenberger\.com\//);
         assert(await figure.getByRole("link", { name: "Nutzungsrechte" }).isVisible());
     }
+    await page.locator(".languages summary").click();
     await page.locator('.article-languages a[lang="en"]').click();
     assert.equal(new URL(page.url()).pathname, `/en${article}`);
     assert.equal(await page.locator("html").getAttribute("lang"), "en");
@@ -192,7 +206,10 @@ try {
             const route = homePath(language);
             await checkPage(tab, route, language);
             responsivePages += 1;
+            await tab.locator(".languages summary").click();
             const editionLinks = tab.locator("nav.edition-languages a");
+            const panel = await tab.locator("nav.edition-languages").boundingBox();
+            assert(panel.x >= 0 && panel.x + panel.width <= tab.viewportSize().width, `${route} language menu leaves the screen`);
             const targets = await editionLinks.evaluateAll((links) => links.map((link) => ({
                 language: link.lang, path: new URL(link.href).pathname, width: link.offsetWidth, height: link.offsetHeight,
             })));
@@ -238,7 +255,7 @@ try {
     assert((await plain.goto(origin + "/en/archive/")).ok());
     assert.equal(await plain.locator("#search-controls").isVisible(), false);
     assert(await plain.locator("[data-article]:visible").count() >= 5);
-    await plain.locator(`[data-article] a[href="/en${article}"]`).click();
+    await plain.locator(`[data-article] h2 a[href="/en${article}"]`).click();
     assert.equal(new URL(plain.url()).pathname, `/en${article}`);
     assert.deepEqual(externalRequests, []);
     assert.deepEqual(browserErrors, []);

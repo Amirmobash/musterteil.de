@@ -15,10 +15,9 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://musterteil.de"
 sys.path.insert(0, str(ROOT / "scripts"))
-from localized_editions import EDITIONS, RTL, edition_path
-from article_enhancements import load_article_editions
+from localized_editions import EDITIONS, RTL, SECTIONS as DIRECTORY_SECTIONS, edition_path
+from catalogue import ORGANIZATION_ALIASES, load_article_editions, load_previews, slugify
 from article_videos import article_policy, load_video_reviews, player_url
-from localized_directories import SECTIONS as DIRECTORY_SECTIONS
 from release_gate import LEGAL_ROUTES, legal_hash, legal_path
 
 
@@ -72,6 +71,7 @@ class Page(HTMLParser):
             self.video_players.append(attrs["data-player"])
         if tag == "img":
             assert attrs["src"].startswith("/assets/media/") and attrs["alt"], attrs
+            assert int(attrs["width"]) > 0 and int(attrs["height"]) > 0, attrs
             self.images.add(attrs["src"])
         if tag == "time" and attrs.get("itemprop") == "datePublished":
             self.date_published = attrs["datetime"]
@@ -112,7 +112,7 @@ class Page(HTMLParser):
         elif rel == "alternate" and attrs.get("hreflang"):
             self.alternates[attrs["hreflang"]] = url
         else:
-            assert rel in {"stylesheet", "alternate"} and url.startswith("/") and not url.startswith("//"), attrs
+            assert rel in {"stylesheet", "alternate", "icon", "apple-touch-icon", "preload"} and url.startswith("/") and not url.startswith("//"), attrs
             self.links.append(url)
 
 
@@ -141,7 +141,10 @@ def internal_target(root, page, url):
 
 
 def verify(root, release):
-    pages = {path: Page(path) for path in root.rglob("*.html")}
+    missing = Page(root / "404.html")
+    assert missing.h1 == 1 and missing.robots.startswith("noindex") and not missing.canonical
+    assert all(internal_target(root, root / "404.html", url)[1] for url in missing.links)
+    pages = {path: Page(path) for path in root.rglob("*.html") if path != root / "404.html"}
     assert pages and root / "index.html" in pages and root / "en" / "index.html" in pages
     legal_pages = {route: pages[legal_path(root, route)] for route in LEGAL_ROUTES}
     protected = set().union(*(p.mail_links for p in legal_pages.values()))
@@ -156,6 +159,8 @@ def verify(root, release):
     catalogue = json.loads((ROOT / "content" / "articles.json").read_text(encoding="utf-8"))
     reviews = load_video_reviews(ROOT)
     localized = load_article_editions(ROOT, catalogue)["articles"]
+    previews = load_previews(ROOT)
+    aliases = {f"manufacturers/{slugify(alias)}" for alias in ORGANIZATION_ALIASES}
     for entry in ("research/languages.json", "research/locale_editions.json", "content/articles.json", "publication.json"):
         text = (ROOT / entry).read_text(encoding="utf-8")
         assert not any(token.casefold() in text.casefold() for token in protected), entry
@@ -198,7 +203,11 @@ def verify(root, release):
             assert legal_hash(path) == legal_hash(legal_path(ROOT, original)), path
         else:
             assert not page.mail_links and not any(token.casefold() in page.html.casefold() for token in protected), path
-            assert page.robots == ("index,follow" if release else "noindex,nofollow"), path
+            # Alias and empty directory pages stay reachable but are kept out of search engines.
+            segment = original.removeprefix(edition_path(page.lang)).strip("/")
+            thin = segment in aliases or (segment.split("/")[0] in {"topics", "type"} and "/" in segment and 'class="entries"' not in page.html)
+            expected_robots = "noindex,follow" if thin else "index,follow"
+            assert page.robots == (expected_robots if release else "noindex,nofollow"), path
             required = {"/en/impressum/", "/en/privacy/"} if page.lang == "en" else {"/impressum/", "/privacy/"}
             assert required <= page.footer_links, path
         assert page.referrer == "no-referrer" and page.policy, path
@@ -238,13 +247,16 @@ def verify(root, release):
             article = pages[path]
             assert {source["url"] for source in entry["sources"]}.issubset(article.sources), path
             for image in ([entry["image"]] if entry.get("image") else []) + entry.get("figures", []):
-                assert "/" + image["path"] in article.images and image["source_url"] in article.sources, path
+                shown = previews.get(image["path"], {}).get("full", image["path"])
+                assert "/" + shown in article.images and "/" + image["path"] in article.links, path
+                assert image["source_url"] in article.sources, path
                 assert not image.get("rights_url") or image["rights_url"] in article.sources, path
             if release:
                 assert article.date_published == entry["published_at"] and article.date_published, path
     sitemap = ET.parse(root / "sitemap.xml")
     assert {node.text for node in sitemap.findall(".//{*}loc")} == {page.canonical for path, page in pages.items()
-                                                                   if route(root, path) not in LEGAL_ROUTES}
+                                                                   if route(root, path) not in LEGAL_ROUTES
+                                                                   and page.robots != "noindex,follow"}
     robots = (root / "robots.txt").read_text(encoding="utf-8")
     assert ("Sitemap: " + DOMAIN in robots) if release else ("Disallow: /" in robots)
     for prefix in ("", "en"):

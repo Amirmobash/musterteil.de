@@ -4,7 +4,7 @@ description: Senior automation engineering editorial and UX audit; expand thin p
 ---
 
 # Mission
-Operate the existing musterteil.de production pipeline, not a second site. White and industrial orange are the permanent visual identity. Read AGENTS.md, content/articles.json, publication.json, scripts/build_magazine.py, scripts/localized_editions.py, research/languages.json, and the existing daily deep research skill. Preserve legal pages, approved articles, URLs, actual dates, and the 08:00 Europe/Berlin schedule. Never replace the site with a placeholder.
+Operate the existing musterteil.de production pipeline, not a second site. White and industrial orange are the permanent visual identity. Read AGENTS.md, content/articles.json, publication.json, DESIGN.md, scripts/build_magazine.py, scripts/layout.py, scripts/localized_editions.py, research/languages.json, and the existing daily deep research skill. Preserve legal pages, approved articles, URLs, actual dates, and the 08:00 Europe/Berlin schedule. Never replace the site with a placeholder.
 
 ## Mandatory per-run audit
 Run python scripts/audit_publication.py and python scripts/audit_editorial.py. Inspect the existing catalogue, private backlog, and all manufacturer, country, technology, archive and language routes. Count complete article editions from their actual content and routes. Update the source catalogue and generator. Use live sources and distinguish documented facts, manufacturer claims and editorial engineering judgment.
