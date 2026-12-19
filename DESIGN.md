@@ -29,6 +29,9 @@ Headings use Sofia Sans Semi Condensed, which holds long German compounds. Runni
 - Every page works without JavaScript. Scripts only add the archive filter and the consent-gated video player.
 - Touch targets measure at least 24 px, controls 44 px. Layout shift stays at zero: images carry dimensions and fonts are preloaded.
 
+- Avoid template patterns. The homepage mixes story sizes, and an article runs as text with headings only for specifications, limits and assessment. Research bookkeeping such as discovery dates and priority scores stays in the catalogue and off the page.
+- The note on AI-assisted writing stays on every article and the about page until each article has documented human review and editorial responsibility (EU AI Act, Article 50(4)).
+
 ## Public guidance consulted
 
 No code was copied. The rules above were checked against [Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines), [Web Quality Skills](https://github.com/addyosmani/web-quality-skills), [Taste Skill](https://github.com/Leonxlnx/taste-skill) and [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design).

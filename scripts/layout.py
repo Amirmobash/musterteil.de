@@ -5,7 +5,7 @@ from collections import Counter
 from html import escape
 
 from catalogue import ROOT, image_size, images_for, organization_name, require_https, slugify
-from localized_editions import (CSP, DOMAIN, EDITIONS, FULL_EDITIONS, OG_LOCALES, RTL, SCRIPT_CSP, SECTIONS,
+from localized_editions import (CSP, CURATOR, DOMAIN, EDITIONS, FULL_EDITIONS, OG_LOCALES, RTL, SCRIPT_CSP, SECTIONS,
                                 alternates, direction, edition_path)
 
 
@@ -120,7 +120,7 @@ class Edition:
         return (f'<figure class="evidence-image">{self.article_link(article, shown, " tabindex=\"-1\"")}'
                 f'<figcaption><bdi>{credit}</bdi></figcaption></figure>')
 
-    def entry(self, article, *, heading="h3", lead=False, searchable=False):
+    def entry(self, article, *, heading="h3", lead=False, searchable=False, size="card"):
         prose = self.prose(article)
         dated = article.get("published_at") if self.release else article.get("source_date")
         attributes = ""
@@ -134,7 +134,7 @@ class Edition:
             facts.append(self.time(dated))
         model = f'<span hidden>{esc(article["model"])}</span>' if searchable and article.get("model") else ""
         return (f'<article class="entry{" entry--lead" if lead else ""}"{attributes}>'
-                f'{self.thumbnail(article, size="full" if lead else "card", eager=lead)}'
+                f'{self.thumbnail(article, size="full" if lead else size, eager=lead)}'
                 f'<div class="entry-text"><p class="entry-kind">{self.topic_link(article)} '
                 f'{f"<span>{esc(kind)}</span>" if kind != topic else ""}</p>'
                 f'<{heading}>{self.article_link(article, esc(prose["title"]))}</{heading}>'
@@ -212,7 +212,7 @@ class Edition:
                       for column, code in enumerate(FULL_EDITIONS) for page in ("impressum", "privacy")]
         nav = "".join(f'<a href="{href}"{"" if language == self.code or name.startswith(self.text["about"]) else f" lang=\"{language}\""}>{esc(name)}</a>'
                       for href, name, language in links)
-        return (f'<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> {esc(self.text["ai"])}</p>'
+        return (f'<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> {esc(self.text["credit"])}: <a href="{edition_path(base or "en", "editorial")}"><bdi>{CURATOR}</bdi></a></p>'
                 f'<nav aria-label="{esc(self.text["legal"])}">{nav}</nav></div></footer>')
 
     def page(self, segment, title, description, body, *, available=tuple(EDITIONS), article=None, searchable=False,

@@ -1,7 +1,7 @@
 {
  "de": {
-  "home_title": "Industrie im Detail",
-  "home_intro": "Technische Berichterstattung über Kabel, Steckverbinder, Energieketten und ihre Fertigung.",
+  "home_title": "Kabel, Stecker und die Maschinen dahinter",
+  "home_intro": "Was in der Industrie neu ist, was belegt ist und was noch offen bleibt. Zusammengestellt von Amir Mobasheraghdam.",
   "latest": "Neu im Magazin",
   "all_articles": "Alle Beiträge",
   "topics_heading": "Nach Technologie",
@@ -62,8 +62,8 @@
   "month_year": "{m} {y}"
  },
  "en": {
-  "home_title": "Industry in detail",
-  "home_intro": "Technical reporting on cables, connectors, energy chains and the processes that make them.",
+  "home_title": "Cables, connectors and the machines behind them",
+  "home_intro": "What is new in industry, what is documented and what remains open. Compiled by Amir Mobasheraghdam.",
   "latest": "New in the magazine",
   "all_articles": "All articles",
   "topics_heading": "By technology",
@@ -124,8 +124,8 @@
   "month_year": "{m} {y}"
  },
  "zh-Hans": {
-  "home_title": "工业创新资讯",
-  "home_intro": "电缆、连接器及工业制造技术",
+  "home_title": "电缆、连接器，以及制造它们的机器",
+  "home_intro": "行业里有什么新东西，哪些已有依据，哪些尚待验证。由 Amir Mobasheraghdam 整理。",
   "latest": "最新文章",
   "all_articles": "全部文章",
   "topics_heading": "按技术浏览",
@@ -173,8 +173,8 @@
   "month_year": "{y}年{n}月"
  },
  "ja": {
-  "home_title": "産業イノベーション情報",
-  "home_intro": "電線・コネクタ・産業製造技術",
+  "home_title": "電線、コネクタ、それをつくる機械",
+  "home_intro": "産業の新しい動きと、裏付けのある事実、まだ分からない点。編集：Amir Mobasheraghdam",
   "latest": "新着記事",
   "all_articles": "すべての記事",
   "topics_heading": "技術から探す",
@@ -222,8 +222,8 @@
   "month_year": "{y}年{n}月"
  },
  "ko": {
-  "home_title": "산업 혁신 뉴스",
-  "home_intro": "케이블·커넥터 및 산업 제조 기술",
+  "home_title": "케이블, 커넥터 그리고 이를 만드는 기계",
+  "home_intro": "산업 현장의 새로운 소식, 확인된 사실, 아직 남은 질문. 정리: Amir Mobasheraghdam",
   "latest": "새 기사",
   "all_articles": "전체 기사",
   "topics_heading": "기술별 보기",
@@ -271,8 +271,8 @@
   "month_year": "{y}년 {n}월"
  },
  "fr": {
-  "home_title": "Actualités de l’innovation industrielle",
-  "home_intro": "Câbles, connecteurs et technologies de fabrication",
+  "home_title": "Câbles, connecteurs et les machines qui les fabriquent",
+  "home_intro": "Ce qui est nouveau dans l’industrie, ce qui est documenté et ce qui reste ouvert. Sélection d’Amir Mobasheraghdam.",
   "latest": "Nouveaux articles",
   "all_articles": "Tous les articles",
   "topics_heading": "Par technologie",
@@ -333,8 +333,8 @@
   "month_year": "{m} {y}"
  },
  "it": {
-  "home_title": "Notizie di innovazione industriale",
-  "home_intro": "Cavi, connettori e tecnologie di produzione",
+  "home_title": "Cavi, connettori e le macchine che li producono",
+  "home_intro": "Che cosa c’è di nuovo nell’industria, che cosa è documentato e che cosa resta aperto. A cura di Amir Mobasheraghdam.",
   "latest": "Nuovi articoli",
   "all_articles": "Tutti gli articoli",
   "topics_heading": "Per tecnologia",
@@ -395,8 +395,8 @@
   "month_year": "{m} {y}"
  },
  "es": {
-  "home_title": "Noticias de innovación industrial",
-  "home_intro": "Cables, conectores y tecnologías de fabricación",
+  "home_title": "Cables, conectores y las máquinas que los fabrican",
+  "home_intro": "Qué hay de nuevo en la industria, qué está documentado y qué queda por aclarar. Selección de Amir Mobasheraghdam.",
   "latest": "Artículos nuevos",
   "all_articles": "Todos los artículos",
   "topics_heading": "Por tecnología",
@@ -457,8 +457,8 @@
   "month_year": "{m} de {y}"
  },
  "ru": {
-  "home_title": "Новости промышленных инноваций",
-  "home_intro": "Кабели, разъёмы и производственные технологии",
+  "home_title": "Кабели, разъёмы и машины, которые их делают",
+  "home_intro": "Что нового в промышленности, что подтверждено и что пока неясно. Составитель: Amir Mobasheraghdam.",
   "latest": "Новые статьи",
   "all_articles": "Все статьи",
   "topics_heading": "По технологиям",
@@ -533,8 +533,8 @@
   "month_year": "{m} {y}"
  },
  "pt": {
-  "home_title": "Notícias de inovação industrial",
-  "home_intro": "Cabos, conectores e tecnologias de fabricação",
+  "home_title": "Cabos, conectores e as máquinas que os fabricam",
+  "home_intro": "O que há de novo na indústria, o que está documentado e o que continua em aberto. Seleção de Amir Mobasheraghdam.",
   "latest": "Novos artigos",
   "all_articles": "Todos os artigos",
   "topics_heading": "Por tecnologia",
@@ -595,8 +595,8 @@
   "month_year": "{m} de {y}"
  },
  "tr": {
-  "home_title": "Endüstriyel inovasyon haberleri",
-  "home_intro": "Kablo, konnektör ve üretim teknolojileri",
+  "home_title": "Kablolar, konnektörler ve onları üreten makineler",
+  "home_intro": "Sanayide yeni olan, belgelenen ve hâlâ açık kalan noktalar. Derleyen: Amir Mobasheraghdam.",
   "latest": "Yeni makaleler",
   "all_articles": "Tüm makaleler",
   "topics_heading": "Teknolojiye göre",
@@ -657,8 +657,8 @@
   "month_year": "{m} {y}"
  },
  "fa": {
-  "home_title": "اخبار نوآوری صنعتی",
-  "home_intro": "کابل، کانکتور و فناوری‌های تولید",
+  "home_title": "کابل، کانکتور و ماشین‌هایی که آن‌ها را می‌سازند",
+  "home_intro": "در صنعت چه چیزی تازه است، چه چیزی سند دارد و چه چیزی هنوز روشن نیست. گردآوری: Amir Mobasheraghdam",
   "latest": "تازه‌های مجله",
   "all_articles": "همهٔ مقاله‌ها",
   "topics_heading": "بر اساس فناوری",

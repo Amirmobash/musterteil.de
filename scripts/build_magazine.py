@@ -23,7 +23,6 @@ DAILY_ISSUES = 5
 ASSETS = ("edition.css", "magazine.css", "search.js", "article-video.js", "icon.svg", "icon-180.png")
 # Labels used only by the German and English editions.
 TYPE_INDEX = ("Beitragsarten", "Article types")
-PRIORITY_LABELS = {"de": "Redaktionelle F&E-Priorität", "en": "Editorial R&D priority", "zh-Hans": "编辑部研发优先级", "ja": "編集部の研究開発優先度", "ko": "편집부 연구개발 우선순위", "fr": "Priorité de R&D selon la rédaction", "it": "Priorità di R&S secondo la redazione", "es": "Prioridad editorial de I+D", "ru": "Редакционный приоритет НИОКР", "pt": "Prioridade editorial de I&D", "tr": "Editoryal Ar-Ge önceliği", "fa": "اولویت تحقیق و توسعه از دید تحریریه"}
 ARCHIVE_LABELS = {"de": "Historischer Archivbeitrag", "en": "Retrospective archive article", "zh-Hans": "档案回顾", "ja": "アーカイブ回顧記事", "ko": "아카이브 회고 기사", "fr": "Article rétrospectif", "it": "Articolo retrospettivo", "es": "Artículo retrospectivo", "ru": "Ретроспективная статья", "pt": "Artigo retrospetivo", "tr": "Arşiv retrospektifi", "fa": "مقالهٔ مروری آرشیو"}
 SOURCES_INTRO = ("Die direkten Belege stehen in jedem Beitrag. Herstellerangaben, Patentstatus und redaktionelle Bewertung werden getrennt.",
                  "Direct evidence is listed with each article. Manufacturer claims, patent status and editorial assessment are treated separately.")
@@ -68,9 +67,21 @@ class Magazine:
                 f'<p>{esc(text["home_intro"])}</p></div>{edition.harness(articles)}</div></div>'
                 f'<div class="wrap">{edition.entry(lead, heading="h2", lead=True)}'
                 f'<section aria-labelledby="latest"><h2 class="section-title" id="latest">{esc(text["latest"])}</h2>'
-                f'{edition.entries(latest)}'
+                f'{self.front(edition, latest)}'
                 f'<p class="more"><a class="button" href="{edition.path("archive")}">{esc(text["all_articles"])}</a></p></section></div>')
         self.write(edition, "", text["home_title"], text["home_intro"], body)
+
+    @staticmethod
+    def front(edition, articles):
+        """One large story, two smaller ones, then plain headlines."""
+        main, side, rest = articles[:1], articles[1:3], articles[3:]
+        field = "published_at" if edition.release else "source_date"
+        briefs = "".join(f'<li>{edition.article_link(item, esc(edition.prose(item)["title"]))}'
+                         f'<span>{esc(organization_name(item["organization"]))}{f", {edition.time(item[field])}" if item.get(field) else ""}</span></li>'
+                         for item in rest)
+        return (f'<div class="front"><div>{"".join(edition.entry(item, size="full") for item in main)}</div>'
+                f'<div class="front-side">{"".join(edition.entry(item) for item in side)}</div></div>'
+                f'{f"<ul class=\"briefs\">{briefs}</ul>" if briefs else ""}')
 
     def listing(self, edition, segment, title, articles, *, heading=None, intro="", before="", **options):
         """Title, optional introduction and a set of articles."""
@@ -95,7 +106,7 @@ class Magazine:
             for item in articles:
                 groups[item[field]].append(item)
             rows = sorted(((names[key], f"{route}/{key}", " · ".join(unique(organization_name(item["organization"]) for item in groups[key])[:3]),
-                            len(groups[key])) for key in names), key=lambda row: (-row[3], row[0].casefold()))
+                            len(groups[key])) for key in names if groups[key]), key=lambda row: (-row[3], row[0].casefold()))
             self.index(edition, route, heading, "", rows, available=available)
             for key, name in names.items():
                 self.listing(edition, f"{route}/{key}", name, groups[key], available=available)
@@ -199,18 +210,16 @@ class Magazine:
     def facts(self, edition, item):
         text, labels = edition.text, edition.labels
         rows = [(text["organization"], edition.maker_link(item)), (text["country"], esc(edition.country(item["country"])))]
-        for index, field in enumerate(("published_at", "source_date", "event_date", "discovered_at"), start=17):
+        for index, field in enumerate(("published_at", "source_date", "event_date"), start=17):
             if item.get(field):
                 rows.append((labels[index], edition.time(item[field], ' itemprop="datePublished"' if field == "published_at" else "")))
         for field, label in edition.date_extras.items():
-            if field in item:
-                rows.append((label, edition.time(item[field]) if item[field] else esc(labels[22])))
+            if item.get(field):
+                rows.append((label, edition.time(item[field])))
         if item.get("model"):
             rows.append((labels[21], f'<bdi>{esc(item["model"])}</bdi>'))
         if item.get("patent"):
             rows.append((text["types"]["patent"], f'<bdi>{esc(item["patent"])}</bdi>'))
-        if "rd_priority" in item:
-            rows.append((PRIORITY_LABELS[edition.code], f'<bdi>{edition.number(item["rd_priority"])}/{edition.number(100)}</bdi>'))
         return "".join(f'<div><dt>{esc(label)}</dt><dd>{value}</dd></div>' for label, value in rows)
 
     def article(self, edition, item, articles):
@@ -228,8 +237,13 @@ class Magazine:
             figures.append(f'<figure class="evidence-image"><a href="/{esc(image["path"])}">{edition.picture(image, caption, "full", eager=not index)}</a>'
                            f'<figcaption>{esc(caption)} <span><bdi>{external(image["source_url"], image["credit"])}</bdi>{rights}</span></figcaption></figure>')
         figure = figures[0] if figures else f'<p class="image-note">{esc(labels[8])}</p>'
-        sections = "".join(f'<section class="chapter"><h2>{esc(labels[index])}</h2><p>{esc(prose[key])}</p></section>'
-                           for index, key in enumerate(edition.keys[2:9]))
+        # The story runs as text. Only the parts readers look up get a heading.
+        headings = dict(zip(edition.keys[2:9], labels))
+        sections = "".join(
+            f'<section class="chapter">{f"<h2>{esc(headings[parts[0]])}</h2>" if titled else ""}'
+            + "".join(f"<p>{esc(prose[part])}</p>" for part in parts) + "</section>"
+            for titled, parts in ((False, ("principle", "novelty", "advantages")), (True, ("specifications",)),
+                                  (True, ("limitations",)), (True, ("assessment", "applications"))))
         maturity = prose["maturity"]
         if item.get("historical_archive"):
             maturity = f"{ARCHIVE_LABELS[edition.code]}. {maturity}"

@@ -103,7 +103,7 @@ try {
     const page = await desktop.newPage();
     assert((await page.goto(origin)).ok());
     assert.equal(await page.locator("html").getAttribute("lang"), "de");
-    assert.match(await page.locator("main h1").innerText(), /Industrie/);
+    assert.match(await page.locator("main h1").innerText(), /Kabel/);
     await page.keyboard.press("Tab");
     assert(await page.locator("a.skip:focus-visible").isVisible());
     await page.keyboard.press("Enter");
