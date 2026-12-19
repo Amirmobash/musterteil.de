@@ -99,5 +99,11 @@
     "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
     "credit": "Drawing: musterteil.de, data: Zeroukhi et al. 2014",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/pvc-insulation-ageing-drawing.png": {
+    "sha256": "031846e33ff52e98270fbf69ad22f70b043b99b395c60670734f558e4db8cb95",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Ali et al. 2026",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
   }
 }

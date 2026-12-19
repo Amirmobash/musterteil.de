@@ -1,5 +1,68 @@
 [
   {
+    "slug": "gomal-pvc-cable-insulation-cyclic-ageing-2026-12-13",
+    "organization": "Xi’an International University / Gomal University",
+    "country": "CN",
+    "category": "materials",
+    "type": "research",
+    "model": "Energies 19, 6090",
+    "source_date": "2026-12-13",
+    "original_source_publication_date": "2026-12-13",
+    "rd_priority": 76,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "within-7d",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Hardness alone says little about how far PVC cable insulation has aged",
+      "summary": "A PVC wire was bent and heated for 100 hours while researchers followed its electrical, chemical and mechanical state. The study, published on 13 December 2026, finds that a hardness tester barely follows the electrical ageing.",
+      "principle": "Heat drives plasticizer out of PVC and uses up its stabilizer. Both change how the insulation reacts to an alternating field. The team measured the loss factor from 100 Hz to 5 MHz and compared the area under each curve with that of the new cable. This ratio is their degradation index, and the new cable stands at 1. Infrared spectra showed chemical changes, and a durometer gave the Shore D hardness.",
+      "novelty": "The study puts three kinds of test side by side on the same cable after every heating cycle. It then calculates how well each one follows the degradation index. The work comes from Gomal University in Pakistan with co-authors at institutions including Xi’an International University and McGill University.",
+      "specifications": "The single-core cable has a tinned copper conductor of 2.2 mm, insulation 1.44 mm thick and an outside diameter of 5.08 mm. After 6 hours at 70 °C, ten samples of 0.5 m went through up to ten cycles of 10 hours at 90 °C, with bending. The authors report an index of 1.186 after 60 hours, 1.215 after 80 hours and 1.246 after 100 hours. Its correlation with the carbon-chlorine signal was −0.80, with the hydroxyl index −0.75 and with the carbonyl index −0.64. For Shore D hardness it was only 0.18.",
+      "advantages": "The electrical measurement covers the whole insulation wall, while a durometer presses on one spot. According to the authors, hardness first dipped, then rose and peaked after the ninth cycle. A single reading can therefore mislead, and they advise combining both methods.",
+      "limitations": "One cable type and eleven ageing steps are a small basis for a correlation. The article text gives no bend radius, names no cable manufacturer and states no hardness values in numbers. Ageing was not steady either. The index peaked at 30 hours, fell until 50 hours and then rose again unevenly. The results do not give a service life in years. The authors suggest oxidation induction time and thermogravimetric analysis as further tests.",
+      "applications": "Comparing PVC compounds, checking insulation after heat exposure and planning condition checks on low-voltage cables.",
+      "assessment": "A workshop with an LCR meter can try a simple version. Cut several equal lengths from one reel of wire and keep one as a reference. Wrap each length in foil over the same distance, so that conductor and foil form a capacitor. Age the others in a ventilated oven in steps, within the limits of the wire’s data sheet. Let them cool, then record loss factor and hardness at the same temperature and humidity. Plot both against time before trusting hardness as an acceptance test.",
+      "maturity": "Published laboratory study, 13 December 2026. No field trial is described."
+    },
+    "image": {
+      "path": "assets/media/pvc-insulation-ageing-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Ali et al. 2026",
+      "source_url": "https://www.mdpi.com/1996-1073/19/24/6090",
+      "en": "Strength of correlation with the degradation index for two infrared signals and Shore D hardness, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1996-1073/19/24/6090",
+        "en": "Original study in Energies 19, 2026"
+      }
+    ],
+    "discovered_at": "2026-12-20",
+    "published_at": "2026-12-20",
+    "article_created_at": "2026-12-20",
+    "article_updated_at": "2026-12-20",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "1aa433a0a524e7903d2c1ef149afd83d9b54ee34695060896d1ca50a631af89a",
+      "evidence_id": "Original article read at the publisher on 2026-12-20, including publication date, cable data and correlation values. The drawing uses values from its text. A search found no official video."
+    }
+  },
+  {
     "slug": "zeroukhi-nexans-stranded-conductor-contact-resistance-2014-07-30",
     "organization": "Nexans / Université d’Artois",
     "country": "FR",
