@@ -74,6 +74,7 @@ html:lang(ko) { word-break: keep-all; }
 .hero { --list: 390px; position: relative; overflow: hidden; padding-block: clamp(2rem, 4vw, 3.25rem) 2.5rem; border-bottom: 1px solid var(--line); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) var(--list); column-gap: clamp(7rem, 16vw, 15rem); }
 .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.75rem); font-weight: 800; letter-spacing: -.02em; line-height: 1; }
+:is(:lang(zh-Hans), :lang(ja), :lang(ko), :lang(fa)) .hero h1 { font-size: clamp(2.2rem, 4.4vw, 3.9rem); letter-spacing: 0; line-height: 1.3; }
 .hero-text p { margin-top: 1.1rem; max-width: 34ch; font-size: 1.3rem; line-height: 1.4; color: var(--grey); }
 .hero-text { padding-bottom: 9rem; }
 .harness { align-self: end; min-width: 0; }
