@@ -1,5 +1,68 @@
 [
   {
+    "slug": "xinyang-low-cost-fdr-cable-fault-locator-2026-12-16",
+    "organization": "Xinyang Normal University",
+    "country": "CN",
+    "category": "quality",
+    "type": "research",
+    "model": "Electronics 15, 5920",
+    "source_date": "2026-12-16",
+    "original_source_publication_date": "2026-12-16",
+    "rd_priority": 80,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "within-7d",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "A low-cost cable tester finds breaks, once it knows the cable",
+      "summary": "Researchers in China built a portable tester that locates breaks and short circuits from one end of a cable. Their study of 16 December 2026 reports material costs of 800 to 1,000 yuan. On a 50 m cable the raw distances were off by 2.66 m on average, and calibration reduced this to 0.43 m for eight of ten faults.",
+      "principle": "The tester sends a signal into the cable and steps its frequency from 1 to 100 MHz. A break or short circuit reflects part of the signal. A detector compares the outgoing and returning waves, and a calculation turns 991 frequency points into a distance. This is called frequency-domain reflectometry. The result depends on the assumed speed of the signal in the cable, here 200,000 km/s.",
+      "novelty": "The team at Xinyang Normal University combines several tests in one box. It checks connections, measures conductor resistance with four wires, estimates cable length and locates faults. The main parts are standard chips: an STM32F407 controller, an AD9959 signal source and an AD8302 detector.",
+      "specifications": "According to the authors, the prototype weighs about 1.5 kg and runs for about 5.5 hours on batteries. The fault test used one 50 m RVV cable with three cores of 1 mm². Five breaks and five short circuits were made at 5, 15, 25, 35 and 45 m. A short circuit at 45 m read 49.8 m, and one at 25 m read 27.5 m. Eight readings were about 8.8% too long, so the authors divided by 1.088. Their mean error then fell to 0.43 m.",
+      "advantages": "One free cable end is enough to locate a fault. The authors report that the tester told breaks and short circuits apart in all ten cases. The correction is a single number, so it is easy to apply.",
+      "limitations": "The abstract says that ten faults were located within 0.43 m. The results section shows that this is an average over eight. Two breaks were left out of the fit: the one at 5 m read 8.9 m and the one at 45 m read 40.5 m. Single corrected errors reached about 0.8 m. The correction also came from the same eight readings it was judged on, not from a second cable. Damp spots and other weak reflections were not tested. There was no side-by-side test with a commercial instrument.",
+      "applications": "Finding breaks and short circuits in installed or reeled cable, checking remaining lengths and teaching reflectometry.",
+      "assessment": "The useful lesson applies to any reflectometer with an adjustable velocity factor. Take a piece of the same cable type, at least 20 m long, and measure it with a tape. Leave the far end open and adjust the velocity factor until the display matches. Then check the setting on a second piece of a different known length. Write the value on the reel or in the test plan. Treat readings close to either end with caution and repeat them from the other side.",
+      "maturity": "Laboratory prototype on evaluation boards, published 16 December 2026. No product or sale is announced."
+    },
+    "image": {
+      "path": "assets/media/low-cost-fdr-fault-location-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Zhang et al. 2026",
+      "source_url": "https://www.mdpi.com/2079-9292/15/24/5920",
+      "en": "Mean distance error before calibration for ten faults and after calibration for eight faults, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2079-9292/15/24/5920",
+        "en": "Original study in Electronics 15, 2026"
+      }
+    ],
+    "discovered_at": "2026-12-20",
+    "published_at": "2026-12-20",
+    "article_created_at": "2026-12-20",
+    "article_updated_at": "2026-12-20",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "e46b866c0991e05f47b074775d5028229df0e7a3943419d938eda2d25fcae211",
+      "evidence_id": "Original article read at the publisher on 2026-12-20, including publication date, licence, fault table and stated limits. The mean errors before and after calibration were recalculated from the ten table values. A search found no official video."
+    }
+  },
+  {
     "slug": "gomal-pvc-cable-insulation-cyclic-ageing-2026-12-13",
     "organization": "Xi’an International University / Gomal University",
     "country": "CN",

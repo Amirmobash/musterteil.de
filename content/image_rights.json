@@ -105,5 +105,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Ali et al. 2026",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/low-cost-fdr-fault-location-drawing.png": {
+    "sha256": "02ff637cbf4f051522a7a077ce850c33b6c7e3424677f07129dc19a62f608de3",
+    "permission_evidence_url": "https://www.mdpi.com/2079-9292/15/24/5920",
+    "credit": "Drawing: musterteil.de, data: Zhang et al. 2026",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
   }
 }
