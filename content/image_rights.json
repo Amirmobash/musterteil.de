@@ -135,5 +135,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Madej et al. 2026",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/cluj-harness-fixture-test-time-drawing.png": {
+    "sha256": "ab78507ac8bb0edbea96bf2bc3378f96143adc7d594cf4e1d1b678f6808b26dc",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "Drawing: musterteil.de, data: Filip et al. 2026",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
   }
 }
