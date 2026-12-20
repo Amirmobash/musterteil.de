@@ -111,5 +111,11 @@
     "permission_evidence_url": "https://www.mdpi.com/2079-9292/15/24/5920",
     "credit": "Drawing: musterteil.de, data: Zhang et al. 2026",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/safecrimp-nxg-press-force-drawing.png": {
+    "sha256": "b81d2ce0671bb3eed2709881562392ca811b633432142f8cbbdace7cb62e4a5b",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Telegärtner",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }

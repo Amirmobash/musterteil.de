@@ -1,5 +1,73 @@
 [
   {
+    "slug": "telegaertner-safecrimp-nxg-crimp-force-monitoring-2026-10-27",
+    "organization": "Telegärtner Karl Gärtner GmbH",
+    "country": "DE",
+    "category": "crimping",
+    "type": "machine",
+    "model": "SafeCrimp NxG 10, 15 and 40",
+    "source_date": "2026-10-27",
+    "original_source_publication_date": "2026-10-27",
+    "rd_priority": 75,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A bench crimping press that can check the force of every crimp",
+      "summary": "Telegärtner announced on 27 October 2026 that it would demonstrate its SafeCrimp press at the electronica trade fair in Munich. The pneumatic SafeCrimp NxG series comes in three sizes with 10, 15 and 40 kN. Only the Pro version of each size compares the crimp force with a stored reference.",
+      "principle": "Compressed air drives a ram that closes the die around the contact and the wire. The ram first approaches with little force. According to the manufacturer, full force is available only in the last part of the stroke. The Pro version records pairs of force and displacement during the crimp. Software on a PC compares this curve with an envelope, a permitted band around a reference curve.",
+      "novelty": "The announcement does not call the press new, and the sources we read give no launch date. The technical interest lies in two functions. A mechanical system is meant to lock the press when a finger or another obstacle is in the way, without complex sensors. In the Pro version, a crimp outside the envelope stops the process. The ring light turns red, and the operator must confirm the error before the next crimp.",
+      "specifications": "Telegärtner states a power stroke of 0.2 to 4 mm for the NxG 10, 0.2 to 5 mm for the NxG 15 and 0.2 to 6 mm for the NxG 40. The wire range starts at 0.14 mm² and ends at 4, 6 and 35. The product page prints mm² only for the smallest press and mm for the other two, which we read as a typing error. The presses weigh about 37, 40 and 88 kg. They need 6.5 to 8 bar of compressed air and a mains supply. The housing tilts by up to 15 degrees.",
+      "advantages": "One series covers wire end ferrules, coaxial contacts and tubular cable lugs. Monitoring on the press can stop a faulty crimp before the part moves on. The manufacturer says that the protection also works during a power failure and that the mechanical system is certified by TÜV Product Service.",
+      "limitations": "The product page gives no cycle time, air consumption, price or delivery date. It also does not say how accurate the force measurement is or which faults the monitoring finds. Published test results are missing. The monitoring software runs on a separate PC connected by USB-C. A normal force curve is no complete proof of a good crimp, because a small fault can stay inside the permitted band.",
+      "applications": "Small and medium batches on the bench, for example ferrules and coaxial inner conductors on the NxG 10, coaxial connectors and crimp lugs on the NxG 15, and tubular lugs and connectors on the NxG 40.",
+      "assessment": "Test any crimp force monitor with deliberate faults before relying on it. Make about ten good crimps with one wire and one contact, and store the reference. Then make three sets of faulty samples: one strand cut off, insulation caught in the conductor crimp, and the wire not fully inserted. Note which faults the press stops. Measure crimp height and pull-out force for all samples as well. A fault that passes the monitor needs its own check in the work plan. Repeat the test for each new combination of wire and contact.",
+      "maturity": "Listed in the manufacturer's product range with part numbers for six versions. A live demonstration was announced for electronica, 10 to 13 November 2026."
+    },
+    "image": {
+      "path": "assets/media/safecrimp-nxg-press-force-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Telegärtner",
+      "source_url": "https://www.telegaertner.com/en/product-highlights/safecrimp",
+      "en": "Pressing force of the three SafeCrimp NxG sizes, 10, 15 and 40 kN, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.pressebox.de/pressemitteilung/telegaertner-karl-gaertner-gmbh/Telegrtner-prsentiert-Verbindungslsungen-fr-Elektronik-Gebudetechnik-und-industrielle-Netzwerke-auf-drei-Fachmessen-im-November-2026/boxid/1318129",
+        "en": "Telegärtner press release, 27 October 2026 (German)"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.telegaertner.com/en/product-highlights/safecrimp",
+        "en": "Telegärtner product page for the SafeCrimp NxG series"
+      }
+    ],
+    "discovered_at": "2026-12-20",
+    "published_at": "2026-12-20",
+    "article_created_at": "2026-12-20",
+    "article_updated_at": "2026-12-20",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "e2fc504e6d40ee4c1729b2f586bf73815e1ac251d9798dbbd90dd553495251b3",
+      "evidence_id": "Manufacturer press release and product page read on 2026-12-20. The release date comes from the page metadata. The drawing uses only the three stated force values. A possible video was found on YouTube, but its channel and embedding permission could not be verified, so it is not shown."
+    }
+  },
+  {
     "slug": "xinyang-low-cost-fdr-cable-fault-locator-2026-12-16",
     "organization": "Xinyang Normal University",
     "country": "CN",
