@@ -1,4 +1,9 @@
 {
+  "assets/media/cable-entry-defects-found-drawing.png": {
+    "sha256": "fcddab068837fc15f89ba38ba60339749310a8b9bbaadb494d5a4129b62ec27c",
+    "card": "assets/media/preview/cable-entry-defects-found-drawing-card.webp",
+    "full": "assets/media/preview/cable-entry-defects-found-drawing-full.jpg"
+  },
   "assets/media/integral-romado-wire-handling-fig10.jpg": {
     "sha256": "65c2404cc07f84a5541e8fd8a359c4614f53f13ebb0d5b7e0369602d156d90c4",
     "card": "assets/media/preview/integral-romado-wire-handling-fig10-card.webp",

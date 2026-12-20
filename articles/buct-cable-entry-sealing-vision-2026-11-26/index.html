@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27;; font-src &#x27;self&#x27;; script-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; worker-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<title>A camera check for badly sealed cable entries on an oil platform · musterteil.de</title>
+<meta name="description" content="Where a cable enters an explosion-proof housing, a poor seal can defeat the protection. Researchers in Beijing trained a small image recognition model to spot such faults in phone photos. In a field check on an oil production platform it found 91 of 99 confirmed defects. The study appeared on 26 November 2026.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://musterteil.de/articles/buct-cable-entry-sealing-vision-2026-11-26/">
+
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/sofia-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/edition.css">
+<meta property="og:site_name" content="musterteil.de">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A camera check for badly sealed cable entries on an oil platform">
+<meta property="og:description" content="Where a cable enters an explosion-proof housing, a poor seal can defeat the protection. Researchers in Beijing trained a small image recognition model to spot such faults in phone photos. In a field check on an oil production platform it found 91 of 99 confirmed defects. The study appeared on 26 November 2026.">
+<meta property="og:url" content="https://musterteil.de/articles/buct-cable-entry-sealing-vision-2026-11-26/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://musterteil.de/assets/media/preview/cable-entry-defects-found-drawing-full.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-20">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="musterteil.de">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap bar">
+<a class="brand" href="/" dir="ltr" translate="no">musterteil<span>.de</span></a>
+<nav class="sections" aria-label="Main navigation"><a href="/daily/">Daily edition</a><a href="/topics/">Technologies</a><a href="/manufacturers/">Manufacturers</a><a href="/countries/">Countries</a><a href="/archive/">Archive</a></nav>
+<a class="search-link" href="/archive/#search-panel">Search</a>
+
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap"><article class="story" itemscope itemtype="https://schema.org/Article">
+<header class="story-head"><p class="entry-kind"><a href="/topics/quality/">Quality and testing</a> <span>Research</span></p>
+<h1 itemprop="headline">A camera check for badly sealed cable entries on an oil platform</h1>
+<p class="lead" itemprop="description">Where a cable enters an explosion-proof housing, a poor seal can defeat the protection. Researchers in Beijing trained a small image recognition model to spot such faults in phone photos. In a field check on an oil production platform it found 91 of 99 confirmed defects. The study appeared on 26 November 2026.</p>
+<aside class="source-highlight"><h2>Original sources</h2><ul><li><bdi><a href="https://www.mdpi.com/1424-8220/26/23/7484" rel="noopener noreferrer" referrerpolicy="no-referrer">Original study in Sensors 26, 2026</a></bdi></li><li><a href="#original-sources">All (1)</a></li></ul></aside></header>
+<figure class="evidence-image"><a href="/assets/media/cable-entry-defects-found-drawing.png"><img src="/assets/media/preview/cable-entry-defects-found-drawing-full.jpg" alt="Defects in the field check, one dot each: the model found 91 of 99 and missed 8" width="1500" height="1000" fetchpriority="high"></a><figcaption>Defects in the field check, one dot each: the model found 91 of 99 and missed 8 <span><bdi><a href="https://www.mdpi.com/1424-8220/26/23/7484" rel="noopener noreferrer" referrerpolicy="no-referrer">Drawing: musterteil.de, data: Wang et al. 2026</a></bdi> <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" referrerpolicy="no-referrer">Reuse rights</a></span></figcaption></figure>
+<div class="story-body"><aside class="data-sheet"><dl class="facts"><div><dt>Organization</dt><dd><a href="/manufacturers/beijing-university-of-chemical-technology/"><bdi>Beijing University of Chemical Technology</bdi></a></dd></div><div><dt>Country</dt><dd>China</dd></div><div><dt>Article publication</dt><dd><time datetime="2026-12-20" itemprop="datePublished">20 December 2026</time></dd></div><div><dt>Original publication</dt><dd><time datetime="2026-11-26">26 November 2026</time></dd></div><div><dt>Model</dt><dd><bdi>Sensors 26, 7484</bdi></dd></div></dl></aside>
+<div class="story-text"><p class="maturity"><strong>Development status</strong> Retrospective archive article. Published research with one field check, 26 November 2026. The authors plan tests on other equipment and platforms and on mobile devices.</p>
+<div itemprop="articleBody"><section class="chapter"><p>Inspectors photograph the cable entries with an explosion-proof mobile phone. A neural network marks three kinds of fault. The first is an unused opening without a suitable blanking element. The second is a seal made with an unsuitable method or material, such as general-purpose sealant. The third is more than one cable in a single entry.</p><p>The authors start from the known detector YOLOv5s and change three parts of it. A lighter backbone, called GhostNet, is meant to reduce computation. An attention module keeps track of where a feature lies in the image. A modified fusion stage combines details of different sizes. The model file shrinks from 14.09 to 10.80 MB.</p><p>The photos come from real inspections, and the field result is listed by type of defect. The authors observed no false alarms in the field check. A small model is also a better starting point for use on a phone, although that step is still open.</p></section><section class="chapter"><h2>Documented specifications</h2><p>The data set began with 1,078 original photos and grew to 8,393 through augmentation, which means altered copies. On the test images the authors report a precision of 83.75%, a recall of 91.12% and a mean average precision of 90.60% at an overlap threshold of 0.5. Processing took 10.9 ms, compared with 14.2 ms for the original model. The field check covered 664 cable entries on 172 items of equipment. The model found 53 of 57 unsealed entries, 28 of 31 badly sealed ones and 10 of 11 with several cables.</p></section><section class="chapter"><h2>Limitations</h2><p>The authors split the photos after augmentation and not by equipment. Related images can therefore sit in both training and test data, and they warn that the results may be too good. The field check covered one area of one platform. The article does not describe in detail how the 99 defects were confirmed. Speed on a phone was not measured. A photo also cannot show faults hidden inside the gland, such as a wrong sealing ring or a loose clamp. That last point is our assessment.</p></section><section class="chapter"><h2>Engineering assessment</h2><p>A workshop can use the three fault types without any software. Photograph every cable entry of a cabinet from the same distance before delivery. Check each photo for open holes, improvised sealant and more than one cable in a single-cable gland. Let a second person judge the same photos without seeing the first result, and count the differences. These labelled photos also become a fair data set for a later camera trial, provided that all photos of one cabinet stay in the same group. For equipment in explosive atmospheres, the prescribed inspection by qualified staff remains necessary.</p><p>Support for visual inspection of cable entries on explosion-proof equipment. The idea could also help with ordinary control cabinets and junction boxes, but the study did not test that.</p></section></div>
+<section class="sources" id="original-sources"><h2>Original sources</h2><ul><li><bdi><a href="https://www.mdpi.com/1424-8220/26/23/7484" rel="noopener noreferrer" referrerpolicy="no-referrer">Original study in Sensors 26, 2026</a></bdi></li></ul></section>
+<p class="byline">Research and curation: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="/editorial/"><bdi itemprop="name">Amir Mobasheraghdam</bdi></a></span>. Research and writing are AI-assisted. Awaiting the editor’s review.</p></div></div>
+</article>
+<section class="related" aria-labelledby="related"><h2 class="section-title" id="related">More articles</h2><ul><li><a href="/articles/xinyang-low-cost-fdr-cable-fault-locator-2026-12-16/">A low-cost cable tester finds breaks, once it knows the cable</a><span>Quality and testing</span></li><li><a href="/articles/zumbach-simac-40-70-surface-inspection-2022-11-10/">Four cameras watch the whole cable surface in the Zumbach SIMAC 40/70</a><span>Quality and testing</span></li><li><a href="/articles/zhao-grivet-talocia-dual-frequency-tfdr-shield-damage-2025-09-30/">Two-frequency reflectometry estimates the size of cable shield damage</a><span>Quality and testing</span></li><li><a href="/articles/nogay-cat6-sheath-microscopy-benchmark-2026-11-26/">A 2,400-image microscope benchmark for CAT6 sheath defects</a><span>Quality and testing</span></li></ul></section></div></main>
+<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> Research and curation: <a href="/editorial/"><bdi>Amir Mobasheraghdam</bdi></a></p><nav aria-label="Editorial and legal"><a href="/editorial/">About me</a><a href="/sources/">Sources</a><a href="/corrections/">Corrections</a><a href="/en/impressum/">Legal notice</a><a href="/en/privacy/">Privacy</a><a href="/impressum/" lang="de">Impressum</a><a href="/feed.xml">RSS</a></nav></div></footer>
+</body>
+</html>

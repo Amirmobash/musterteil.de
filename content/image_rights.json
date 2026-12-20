@@ -117,5 +117,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Telegärtner",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/cable-entry-defects-found-drawing.png": {
+    "sha256": "fcddab068837fc15f89ba38ba60339749310a8b9bbaadb494d5a4129b62ec27c",
+    "permission_evidence_url": "https://www.mdpi.com/1424-8220/26/23/7484",
+    "credit": "Drawing: musterteil.de, data: Wang et al. 2026",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
   }
 }

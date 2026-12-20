@@ -1,5 +1,68 @@
 [
   {
+    "slug": "buct-cable-entry-sealing-vision-2026-11-26",
+    "organization": "Beijing University of Chemical Technology",
+    "country": "CN",
+    "category": "quality",
+    "type": "research",
+    "model": "Sensors 26, 7484",
+    "source_date": "2026-11-26",
+    "original_source_publication_date": "2026-11-26",
+    "rd_priority": 74,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A camera check for badly sealed cable entries on an oil platform",
+      "summary": "Where a cable enters an explosion-proof housing, a poor seal can defeat the protection. Researchers in Beijing trained a small image recognition model to spot such faults in phone photos. In a field check on an oil production platform it found 91 of 99 confirmed defects. The study appeared on 26 November 2026.",
+      "principle": "Inspectors photograph the cable entries with an explosion-proof mobile phone. A neural network marks three kinds of fault. The first is an unused opening without a suitable blanking element. The second is a seal made with an unsuitable method or material, such as general-purpose sealant. The third is more than one cable in a single entry.",
+      "novelty": "The authors start from the known detector YOLOv5s and change three parts of it. A lighter backbone, called GhostNet, is meant to reduce computation. An attention module keeps track of where a feature lies in the image. A modified fusion stage combines details of different sizes. The model file shrinks from 14.09 to 10.80 MB.",
+      "specifications": "The data set began with 1,078 original photos and grew to 8,393 through augmentation, which means altered copies. On the test images the authors report a precision of 83.75%, a recall of 91.12% and a mean average precision of 90.60% at an overlap threshold of 0.5. Processing took 10.9 ms, compared with 14.2 ms for the original model. The field check covered 664 cable entries on 172 items of equipment. The model found 53 of 57 unsealed entries, 28 of 31 badly sealed ones and 10 of 11 with several cables.",
+      "advantages": "The photos come from real inspections, and the field result is listed by type of defect. The authors observed no false alarms in the field check. A small model is also a better starting point for use on a phone, although that step is still open.",
+      "limitations": "The authors split the photos after augmentation and not by equipment. Related images can therefore sit in both training and test data, and they warn that the results may be too good. The field check covered one area of one platform. The article does not describe in detail how the 99 defects were confirmed. Speed on a phone was not measured. A photo also cannot show faults hidden inside the gland, such as a wrong sealing ring or a loose clamp. That last point is our assessment.",
+      "applications": "Support for visual inspection of cable entries on explosion-proof equipment. The idea could also help with ordinary control cabinets and junction boxes, but the study did not test that.",
+      "assessment": "A workshop can use the three fault types without any software. Photograph every cable entry of a cabinet from the same distance before delivery. Check each photo for open holes, improvised sealant and more than one cable in a single-cable gland. Let a second person judge the same photos without seeing the first result, and count the differences. These labelled photos also become a fair data set for a later camera trial, provided that all photos of one cabinet stay in the same group. For equipment in explosive atmospheres, the prescribed inspection by qualified staff remains necessary.",
+      "maturity": "Published research with one field check, 26 November 2026. The authors plan tests on other equipment and platforms and on mobile devices."
+    },
+    "image": {
+      "path": "assets/media/cable-entry-defects-found-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Wang et al. 2026",
+      "source_url": "https://www.mdpi.com/1424-8220/26/23/7484",
+      "en": "Defects in the field check, one dot each: the model found 91 of 99 and missed 8"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1424-8220/26/23/7484",
+        "en": "Original study in Sensors 26, 2026"
+      }
+    ],
+    "discovered_at": "2026-12-20",
+    "published_at": "2026-12-20",
+    "article_created_at": "2026-12-20",
+    "article_updated_at": "2026-12-20",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "1e808624e49cf9a6688b14dc909da7307def07fc3d466f106b9595af3f5e7c72",
+      "evidence_id": "Original article read at the publisher on 2026-12-20, including publication date, licence, test values and field results. The drawing uses the total field result. The original figures could not be downloaded in this environment. A search found no official video."
+    }
+  },
+  {
     "slug": "telegaertner-safecrimp-nxg-crimp-force-monitoring-2026-10-27",
     "organization": "Telegärtner Karl Gärtner GmbH",
     "country": "DE",
