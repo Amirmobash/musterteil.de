@@ -1,5 +1,78 @@
 [
   {
+    "slug": "hirose-bk19-fpc-board-connector-2026-06-17",
+    "organization": "Hirose Electric Co., Ltd.",
+    "country": "JP",
+    "category": "connectors",
+    "type": "product",
+    "model": "BK19 Series",
+    "source_date": "2026-06-17",
+    "original_source_publication_date": "2026-06-17",
+    "rd_priority": 70,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A 1.2 mm wide connector carries signals and power on a flexible circuit",
+      "summary": "Flexible printed circuits often replace wires where a device has no room for a cable. Hirose presented a connector for this job on 17 June 2026. The BK19 series is 1.2 mm wide and 0.5 mm high when mated. It is specified for only 10 mating cycles, which matters to anyone who tests such assemblies.",
+      "principle": "One half is soldered to the flexible circuit, the other to the circuit board. Both are surface-mounted and pressed together. The present version has a single row with six signal and two power positions. Armor surrounds the housing. Dimples in the contacts help to hold the two halves together.",
+      "novelty": "Power and signals share one narrow row, so a separate power connector can be left out. Hirose counts the series among the smallest single-row connectors of this kind in the world. The company also says that the parts guide themselves into place when they are up to 0.3 mm off, lengthwise or across.",
+      "specifications": "The contacts are 0.3 mm apart. The product page lists 30 V AC and DC, 10 mating cycles and an operating temperature from -55 to 85 °C. It also gives two current ratings, 5.0 A and 0.3 A, but does not assign them to a contact type. We assume that the higher value belongs to the power contacts. All values are manufacturer data.",
+      "advantages": "According to Hirose, the armor protects the housing from damage when the halves are misaligned during mating. The contacts are molded into the plastic, which is meant to stop solder from creeping up during soldering. Combining power and signals saves board area.",
+      "limitations": "The press release gives no holding force, contact resistance, drop test data or price. A size comparison on the same page mentions a width of 0.73 mm without explaining which part is meant. The specification lists 1.2 mm. A version with twelve signal and two power positions was still in development at the time of the release.",
+      "applications": "Hirose names smartphones, wearables, game consoles, compact medical devices and VR or AR glasses. The connector joins a flexible circuit to a board. It does not accept crimped wires.",
+      "assessment": "The alignment range of 0.3 mm equals the full distance between two contacts. That is helpful, but it does not replace careful positioning. The 10 mating cycles are the more practical limit. A workshop can start with a simple tally sheet for each prototype. Count every mating, including those for incoming inspection, electrical test and rework. If the count comes close to 10 before delivery, use a replaceable adapter on the test side and change it on a fixed schedule. Then check the remaining steps again. Ask the supplier which current rating applies to which contact before choosing the conductor width of the flexible circuit.",
+      "maturity": "Announced by the manufacturer on 17 June 2026 and listed on its product page. Larger versions were in development."
+    },
+    "image": {
+      "path": "assets/media/hirose-bk19-dimensions-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Hirose Electric",
+      "source_url": "https://www.hirose.com/corporate/en/additional/pressreleases/202606-bk19-series-connector",
+      "en": "Distance between contacts, stacking height and width of the BK19 connector, 0.3, 0.5 and 1.2 mm, drawn in proportion"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.hirose.com/corporate/en/additional/pressreleases/202606-bk19-series-connector",
+        "en": "Hirose press release, 17 June 2026"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.hirose.com/en/product/series/BK19",
+        "en": "Hirose product page with ratings for the BK19 series"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.eejournal.com/industry_news/hirose-develops-narrow-width-hybrid-fpc-to-board-connector-for-space-constrained-applications/",
+        "en": "Announcement by Hirose Electric Americas, 29 October 2026"
+      }
+    ],
+    "discovered_at": "2026-12-20",
+    "published_at": "2026-12-20",
+    "article_created_at": "2026-12-20",
+    "article_updated_at": "2026-12-20",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "b520cdbcb737969df399e41b2b2f52a8939ac2aac42450228575bfb0dca24c7c",
+      "evidence_id": "Manufacturer press release and product page read on 2026-12-20, including date and ratings. The date agrees with a trade press report of the same day. The drawing uses the published dimensions. Photos could not be downloaded in this environment. A search found no official video of this series."
+    }
+  },
+  {
     "slug": "buct-cable-entry-sealing-vision-2026-11-26",
     "organization": "Beijing University of Chemical Technology",
     "country": "CN",

@@ -123,5 +123,11 @@
     "permission_evidence_url": "https://www.mdpi.com/1424-8220/26/23/7484",
     "credit": "Drawing: musterteil.de, data: Wang et al. 2026",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/hirose-bk19-dimensions-drawing.png": {
+    "sha256": "3a89ea64863eb1ab98cc45851f2547e7d4f1959e3441121dcf36a182764d4e51",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Hirose Electric",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
