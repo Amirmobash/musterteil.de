@@ -1,5 +1,73 @@
 [
   {
+    "slug": "lukasiewicz-zigzag-copper-granulate-recycling-2026-03-04",
+    "organization": "Institute of Non-Ferrous Metals, Gliwice / Mercury HM",
+    "country": "PL",
+    "category": "recycling",
+    "type": "research",
+    "model": "Scientific Reports, 10.1038/s41598-026-42336-y",
+    "source_date": "2026-03-04",
+    "original_source_publication_date": "2026-03-04",
+    "rd_priority": 72,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Blowing recycled cable copper clean works for some granulates, not for all",
+      "summary": "Shredded cables give copper granules that still contain tin, zinc, aluminium and lead. Researchers in Poland sent four such granulates through an air separator. Their study, published on 4 March 2026, shows one clear success. It also shows that the same setting can make little difference, or do harm, with another granulate.",
+      "principle": "The separator is a vertical channel with a zig-zag shape. Air rises through it while granules fall. A granule that is heavy for its size and shape drops to the bottom outlet. A thin or light one is carried to the top. The copper can end up in either part, depending on what the granulate looks like.",
+      "novelty": "The team compared laboratory tests with a flow simulation of the same device. The material came from an industrial cable recycling line at Mercury HM in Bielsko-Biała. There the cable is shredded, freed of steel by magnets and ground to below 4.5 mm before separation.",
+      "specifications": "Each test used 500 g of granulate and an air flow of 30 or 50 m³/h at standard conditions. Granulate 2 started at 99.27% copper. Its heavy part reached 99.50% at the lower flow and 99.88% at the higher one. That part held 77% of the mass at the lower flow and 56% at the higher one. Granulate 4 started at 99.21%. At the higher flow only about 2% of it fell to the bottom, and that small part contained 94.62% copper.",
+      "advantages": "The method needs only air and gravity in the separator itself. For granulate 2 the share of other elements fell from 0.73% to 0.12%, calculated from the copper values. The tests also show where unwanted metal goes. In granulate 3, lead and steel granules of 1 to 2 mm collected in the heavy part, while clean thin wires went up with the air.",
+      "limitations": "Purity had a price in mass. At the higher flow, 44% of granulate 2 went into the lighter part, which had only 98.33% copper. The article does not state repeated runs, energy use or cost. It gives two different feed rates, one for the test and one for the simulation. The simulation used one shape value for all granulates and was far off for some of them. The authors conclude that this value must be set for each material.",
+      "applications": "Cleaning copper granulate from shredded power and signal cables, and choosing the air flow for a given type of scrap.",
+      "assessment": "The result speaks for sorting before shredding. A workshop can start with its own offcuts. Keep bare copper, tinned copper and cables with foil screens in separate, labelled bins for one month. Weigh each bin and ask the recycler for a price and a copper analysis per bin instead of one for the mix. Anyone who runs a separator should test each granulate at two air flows or more. Weigh and analyse both outlets every time. A purity figure without the matching mass says little.",
+      "maturity": "Laboratory tests with material from an industrial line, published on 4 March 2026. Results at production scale are not given."
+    },
+    "image": {
+      "path": "assets/media/zigzag-copper-granulate-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Madej et al. 2026",
+      "source_url": "https://www.nature.com/articles/s41598-026-42336-y",
+      "en": "Share of elements other than copper in granulate 2: 0.73% in the feed, 0.50% and 0.12% in the heavy part after separation, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.nature.com/articles/s41598-026-42336-y",
+        "en": "Original study in Scientific Reports, 2026"
+      },
+      {
+        "kind": "research",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13069082/",
+        "en": "Full text at PubMed Central"
+      }
+    ],
+    "discovered_at": "2026-12-20",
+    "published_at": "2026-12-20",
+    "article_created_at": "2026-12-20",
+    "article_updated_at": "2026-12-20",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "5367e16c339a5cea89b54d1c4129b27ece21247e637d1403ac9d5bc6872c5fe1",
+      "evidence_id": "Full text read at PubMed Central on 2026-12-20, including publication date, composition tables and mass shares. The share of other elements was calculated as 100% minus the copper content. The article gives conflicting feed rates, which the text mentions. The original figures could not be downloaded in this environment. A search found no official video."
+    }
+  },
+  {
     "slug": "hirose-bk19-fpc-board-connector-2026-06-17",
     "organization": "Hirose Electric Co., Ltd.",
     "country": "JP",

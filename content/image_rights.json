@@ -129,5 +129,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Hirose Electric",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/zigzag-copper-granulate-drawing.png": {
+    "sha256": "09feac67a76257c4a6e45f1642e7ca86513a9bbc7959fdd37d7c928baf9dc86f",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Madej et al. 2026",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
