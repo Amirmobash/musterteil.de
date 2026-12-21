@@ -1,5 +1,73 @@
 [
   {
+    "slug": "sdust-tcqi-yolov5-terminal-crimp-defects-2025-12-10",
+    "organization": "Shandong University of Science and Technology",
+    "country": "CN",
+    "category": "crimping",
+    "type": "research",
+    "model": "TCQI-YOLOv5 crimp defect detector · Sensors 25(24) 7498",
+    "source_date": "2025-12-10",
+    "original_source_publication_date": "2025-12-10",
+    "rd_priority": 72,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A camera network sorts eight kinds of crimped terminal",
+      "summary": "Researchers in Qingdao published a modified YOLOv5 network on 10 December 2025 that sorts photos of crimped terminals into eight classes. They report 98.3% mAP against 95.7% for the standard small model. Shallow insulation crimps were recognised in 92% of cases instead of 67%. The test images came from 4,000 pictures taken in a laboratory.",
+      "principle": "A camera photographs a crimped terminal from above. The network marks three zones in the image: the wire tip, the conductor crimp barrel and the insulation crimp. Each zone gets a class, for example shallow, normal or deep crimping, or copper visible at the barrel. The authors keep the YOLOv5 frame and change three parts. C2f and FasterNet blocks replace parts of the feature extractor. An attention block called EMA weights the image regions. The SIoU loss function places the boxes more closely.",
+      "novelty": "The work aims at the insulation crimp, which a crimp force monitor often does not see. The authors built their own data set with 500 images for each of the eight classes. They also measured how well the boxes fit: the mean overlap with the marked box rose from 0.891 to 0.923, and the centre error fell from 3.42 to 2.15 pixels.",
+      "specifications": "According to the paper, images were taken with a Hikvision MV-CU060-10GC industrial camera. The terminal is about 8 mm wide and 18 mm long, and the field of view is 27 by 16 mm. The 4,000 images were split 7:2:1 for training, validation and test. Training ran for 200 epochs at 640 by 640 pixels on a desktop PC with an RTX 3070 card. The reported mAP is 98.3%. The paper gives 95.7% for YOLOv5s and 96.6% for YOLOv5m, while the ablation table calls its 96.6% baseline only YOLOv5. Faster R-CNN reached 68.3% and SSD 73.4%. For shallow insulation crimps, precision rose from 89.4% to 96.3%.",
+      "advantages": "The eight classes match faults that an operator checks by eye at the bench. The data set is balanced, and the gain is shown class by class, not only as one average. The hardware is common and the training settings are listed, so the work can be repeated.",
+      "limitations": "The speed figures do not agree. The paper states 53 frames per second and, in the next sentence, 0.189 seconds per image, which would be about 5 images per second. Lighting, terminal type, wire cross-section and the source of the terminals are not stated. Each class has exactly 500 images, so real scrap rates are not represented, and false alarms on good parts are not counted separately. The authors write that small burrs, slight copper exposure, motion blur and poor light still cause misses, and that other terminal shapes were not tested. The images and code are not published. A top view also cannot show crimp height or pull-out force.",
+      "applications": "Visual checks of crimped open-barrel terminals after a crimping press, especially for the insulation crimp and for copper strands outside the barrel.",
+      "assessment": "A workshop can check the hardest case of this paper with its own parts. Take twenty terminals with the insulation crimp set slightly too shallow and twenty good ones. Photograph them from above with the same light and distance, then mix the pictures and let a second person sort them. If people cannot separate the two groups reliably from these images, a network trained on them will not do better, and a side view or better light is needed first. Crimp height and pull-out tests stay necessary either way.",
+      "maturity": "Peer-reviewed journal article in Sensors, published on 10 December 2025. Laboratory data only. No product or plant trial is reported."
+    },
+    "image": {
+      "path": "assets/media/tcqi-yolov5-shallow-insulation-crimp-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://www.mdpi.com/1424-8220/25/24/7498",
+      "credit": "Drawing: musterteil.de, data: Yu, Ren and Meng 2025",
+      "source_url": "https://www.mdpi.com/1424-8220/25/24/7498",
+      "en": "Share of shallow insulation crimps classified correctly, original YOLOv5, with SIoU loss and full TCQI-YOLOv5, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1424-8220/25/24/7498",
+        "en": "Original article in Sensors, published 10 December 2025"
+      },
+      {
+        "kind": "research",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12736603/",
+        "en": "Full text of the article in PubMed Central"
+      }
+    ],
+    "discovered_at": "2026-12-21",
+    "published_at": "2026-12-21",
+    "article_created_at": "2026-12-21",
+    "article_updated_at": "2026-12-21",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "8fc927939aee07f402b805859a4593107f47aa7b85eae4b3431559f66fd42303",
+      "evidence_id": "Article page on mdpi.com and full text in PubMed Central read on 2026-12-21, including submission, acceptance and publication dates, camera, data set, class table, results and stated limits. The mismatch between 53 fps and 0.189 s per image was checked by calculation. Direct downloads from mdpi.com and pmc.ncbi.nlm.nih.gov were refused by the network settings, so a drawing was made. A search found no official video."
+    }
+  },
+  {
     "slug": "gpv-lanka-wire-harness-colour-sequence-vision-2025-12-14",
     "organization": "Nanayakkara, Jayawickrama and Ekanayake",
     "country": "LK",

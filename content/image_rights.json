@@ -147,5 +147,11 @@
     "permission_evidence_url": "https://arxiv.org/abs/2512.12590v1",
     "credit": "Drawing: musterteil.de, data: Nanayakkara, Jayawickrama and Ekanayake 2025",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/tcqi-yolov5-shallow-insulation-crimp-drawing.png": {
+    "sha256": "682ede1f087aa90dfc46afef61c8a008abdc875b1ea040de5e4231cc5f7e2d91",
+    "permission_evidence_url": "https://www.mdpi.com/1424-8220/25/24/7498",
+    "credit": "Drawing: musterteil.de, data: Yu, Ren and Meng 2025",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
