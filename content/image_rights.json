@@ -171,5 +171,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: iiM GmbH",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/tkd-fiber-reeling-festoon-speed-drawing.png": {
+    "sha256": "5036d07dc9354b0f1082b5791106c453cc57999d042ad5e488b799af69045720",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: TKD KABEL GmbH",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }

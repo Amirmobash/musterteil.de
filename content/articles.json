@@ -1,5 +1,73 @@
 [
   {
+    "slug": "tkd-reeltec-festoontec-fiber-moving-optical-cables-2026-09-03",
+    "organization": "TKD KABEL GmbH",
+    "country": "DE",
+    "category": "cable",
+    "type": "product",
+    "model": "REELTEC FIBER and FESTOONTEC FIBER optical cables",
+    "source_date": "2026-09-03",
+    "original_source_publication_date": "2026-09-03",
+    "rd_priority": 70,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "TKD puts optical fibre on cranes and festoon trolleys",
+      "summary": "On 3 September 2026 TKD KABEL of Nettetal presented two optical fibre cables for moving machines. REELTEC FIBER is meant for reeling drums, FESTOONTEC FIBER for festoon systems and cable carriers. TKD states travel speeds of up to 120 and 240 m/min and a tensile load of up to 1,000 N.",
+      "principle": "Cranes, stacker reclaimers and shuttle systems move along a track. Their cables either wind onto a motor-driven drum or hang in loops from trolleys on a rail. Both motions bend the cable again and again and pull on it. Glass fibres carry data without electrical interference, but they break or lose light when bent too tightly. A moving fibre cable therefore needs a jacket and strain relief that keep the fibres above their critical radius.",
+      "novelty": "TKD sells two separate designs instead of one cable for every moving use. The drum cable is rated for horizontal and vertical reeling. The festoon cable is rated for twice the speed and allows a tighter radius in motion. The press release does not say whether the products are new to the market or new variants of earlier TKD cables.",
+      "specifications": "According to TKD, both cables have a PUR jacket, are halogen-free and resist UV, ozone and moisture. Both take tensile loads of up to 1,000 N. REELTEC FIBER: minimum bend radius 8 × d fixed and 15 × d in motion, travel speed up to 120 m/min. FESTOONTEC FIBER: minimum bend radius 8 × d fixed and 10 × d in motion, travel speed up to 240 m/min. Both can be ordered pre-assembled through TKD's CONNECTivity service.",
+      "advantages": "TKD stresses that the jacket resists UV, ozone and moisture, which matters for machines that stand outdoors. One cable type per kind of motion makes the choice simpler. Pre-assembled cables save splicing or connector work on site, if the lengths are known in advance.",
+      "limitations": "The release gives no fibre count, fibre type, outer diameter, weight or temperature range. It names no standard and no test for the bend and speed figures. The number of cycles the cables survive, and the light loss after those cycles, is not given. Price and delivery time are not stated. All values are manufacturer claims.",
+      "applications": "Data links to machines that move along a track and feed their cable from a reeling drum or a festoon system, for example cranes and shuttle trolleys. The release names the motions, not specific plants.",
+      "assessment": "Bend radius is given as a multiple of the outer diameter, so compare it in millimetres. For every 10 mm of diameter, the drum cable needs 150 mm in motion and the festoon cable 100 mm; this is our arithmetic. Measure the smallest guide roller or loop radius on your machine and divide it by the cable diameter. If the result is below 15 on a drum or 10 on a festoon, ask TKD for the diameter and a cycle test report before ordering.",
+      "maturity": "Products on sale according to TKD. Press release of 3 September 2026."
+    },
+    "image": {
+      "path": "assets/media/tkd-fiber-reeling-festoon-speed-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: TKD KABEL GmbH",
+      "source_url": "https://www.pressebox.de/pressemitteilung/tkd-kabel-gmbh/glasfaserleitungen-die-was-abknnen/boxid/1310631",
+      "en": "Maximum travel speed of REELTEC FIBER and FESTOONTEC FIBER as stated by TKD, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.pressebox.de/pressemitteilung/tkd-kabel-gmbh/glasfaserleitungen-die-was-abknnen/boxid/1310631",
+        "en": "Press release by TKD KABEL GmbH on PresseBox, 3 September 2026 (German)"
+      },
+      {
+        "kind": "publication",
+        "url": "https://instrumentation.co.uk/fibre-optic-cables/",
+        "en": "Instrumentation Monthly, report on the same cables, 7 September 2026"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "3d40fe37d18fe7ce334c22dd484dc005a967bb95bcd512879632a2095610a18e",
+      "evidence_id": "Values and date read in the TKD press release on PresseBox and checked against Instrumentation Monthly on 2026-12-22; the press photo has no documented right to publish, so a drawing of the stated speeds is used; no official video found."
+    }
+  },
+  {
     "slug": "visiocablepro-alphaone-at-line-wall-thickness-2026-03-25",
     "organization": "iiM GmbH (VisioCablePro)",
     "country": "DE",
