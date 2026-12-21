@@ -1,5 +1,83 @@
 [
   {
+    "slug": "visiocablepro-alphaone-at-line-wall-thickness-2026-03-25",
+    "organization": "iiM GmbH (VisioCablePro)",
+    "country": "DE",
+    "category": "quality",
+    "type": "product",
+    "model": "VisioCablePro AlphaOne wall thickness and geometry gauge",
+    "source_date": "2026-03-25",
+    "original_source_publication_date": "2026-03-25",
+    "rd_priority": 72,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "VisioCablePro moves its cable cross-section gauge next to the extruder",
+      "summary": "On 25 March 2026 iiM GmbH announced an improved AlphaOne, a camera gauge for the wall thickness and geometry of cable cross-sections. It is meant to stand at a single production line. The announcement names sample diameters of up to 200 mm. A datasheet with version V1025 names up to 95 mm.",
+      "principle": "An operator cuts a thin slice from the cable and lays it in the device. One camera takes a picture of the cross-section with light from the front and from behind. The VELOX software finds the edges of each layer and calculates wall thickness, eccentricity and outer diameter. Standards such as IEC 60811-201 describe how these values are taken from a slice.",
+      "novelty": "The AlphaOne is not new. iiM presented it in a 2021 newsletter. The 2026 news calls it improved and stresses automatic light control, automatic focus and remote maintenance without physical switches. It works with one camera and one field of view. The larger VCPX5 system uses up to three cameras.",
+      "specifications": "According to the datasheet with version V1025, the device measures up to 95 mm outer diameter. The resolution is given as 0.1% of the image field. On a 34 mm field this would be 34 µm, on a 5 mm field 5 µm; this is our arithmetic, not a figure from iiM. The device is 450 × 400 × 720 mm in size, weighs 25 kg and draws at most 100 W. The flyer names example ranges of 1–5, 3.5–18, 5–24 and 7–34 mm. Standards named are IEC 60811-201, -202 and -203, LV112 and ICEA S-94-649.",
+      "advantages": "The supplier says a gauge at the line saves walks to the laboratory and shortens the reaction to a drifting process. A small footprint allows several units in one plant. iiM claims that the measurement quality matches the VCPX5 at lower cost. No measurement data is given to support this.",
+      "limitations": "The two documents disagree on size. The news names up to 200 mm, the datasheet up to 95 mm, and neither says which variant covers what. No accuracy, repeatability or measuring time is stated. The resolution depends on the chosen field, so a device set up for large cables sees thin walls more coarsely. A sample still has to be cut by hand, so this is a spot check, not an inline measurement. No price or delivery date is given.",
+      "applications": "Wall thickness and concentricity checks of insulation and sheath on power, automotive and data cables, at the extrusion line instead of in the laboratory.",
+      "assessment": "Before buying a gauge with one fixed field, list the outer diameters made on that line. Check whether the thinnest wall you must judge is at least 20 times the stated resolution at the largest diameter. If not, plan for a second field or keep the laboratory gauge for thin-wall products. For a test, ask the supplier to measure the same five slices ten times each and compare the spread with your tolerance.",
+      "maturity": "Product on sale. Improved version announced on 25 March 2026; first presented in 2021."
+    },
+    "image": {
+      "path": "assets/media/visiocablepro-alphaone-diameter-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: iiM GmbH",
+      "source_url": "https://www.psirep.com/system/files/2026-02/VisioCablePro%20AlphaOne%20Datasheet.pdf",
+      "en": "Largest cable diameter for the AlphaOne as stated in the datasheet and in the news of March 2026, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.wire.de/de/Media_News/News/Ausstellernews/Precise_quality_inspection_directly_at-line_%E2%80%93_VisioCablePro%C2%AE_introduces_improved_measuring_device_for_the_cable_industry.",
+        "en": "Exhibitor news by iiM GmbH on wire.de, 25 March 2026"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.psirep.com/system/files/2026-02/VisioCablePro%20AlphaOne%20Datasheet.pdf",
+        "en": "iiM datasheet AlphaOne, version V1025, via a sales representative"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.iim-ag.com/fileadmin/user_upload/visiocablepro/download/Flyer_VisioCablePro_AlphaOne_EN.pdf",
+        "en": "iiM flyer AlphaOne and VCPX5, undated"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.iim-ag.com/fileadmin/user_upload/newsletter/2021/visiocablepro-01-2021/newsletter-kmt-en-01-2021.html",
+        "en": "iiM newsletter presenting the AlphaOne, 2021"
+      }
+    ],
+    "discovered_at": "2026-12-21",
+    "published_at": "2026-12-21",
+    "article_created_at": "2026-12-21",
+    "article_updated_at": "2026-12-21",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "b3ca136845db162f2f78cd77990ca171f0d9727088289b5bfa614eea76f19ad1",
+      "evidence_id": "Exhibitor news, datasheet, flyer and 2021 newsletter read at their original addresses on 2026-12-21, including the date line of 25 March 2026 and the diameter limits of 200 mm and 95 mm. The drawing uses only these two stated values. A search found no official video."
+    }
+  },
+  {
     "slug": "sikora-laser-pro-110-xy-large-cable-diameter-2026-04-01",
     "organization": "SIKORA AG",
     "country": "DE",

@@ -165,5 +165,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: SIKORA 2026",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/visiocablepro-alphaone-diameter-drawing.png": {
+    "sha256": "64e599e8c6ba8766fe6cae626c39934fb556caf1f3fc9c2cee28b410cfb75997",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: iiM GmbH",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
