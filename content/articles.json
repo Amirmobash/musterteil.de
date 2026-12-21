@@ -1,5 +1,73 @@
 [
   {
+    "slug": "gpv-lanka-wire-harness-colour-sequence-vision-2025-12-14",
+    "organization": "Nanayakkara, Jayawickrama and Ekanayake",
+    "country": "LK",
+    "category": "quality",
+    "type": "research",
+    "model": "Wire-harness colour sequence detector · arXiv 2512.12590",
+    "source_date": "2025-12-14",
+    "original_source_publication_date": "2025-12-14",
+    "rd_priority": 70,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Five cameras read the colour order of a harness in 10 seconds",
+      "summary": "A paper posted on 14 December 2025 describes a camera station that checks the colour order, position and connector polarity of wire harnesses. The authors report 500 harnesses tested at GPV Lanka, 10 instead of 18 seconds per unit and 100% detection. How many faulty harnesses were among the 500 is not stated.",
+      "principle": "The harness lies on a green background. The software uses HSV thresholds to separate the wires from that background. Templates based on image gradients split wires that lie close together. A wire is accepted as found when its template overlaps by at least 90%. Each wire colour is then compared with stored references by the mean squared error of the pixels, in RGB and in HSV. A trimmed MobileNetV3 network checks which way the connector faces. Symmetric connectors get a green marker instead.",
+      "novelty": "The station handles single-row and double-row linear connectors as well as circular ones. A linear harness is seen by two cameras, a single row by one, a circular connector by three cameras set 120 degrees apart. The user trains each batch with at least five good reference samples, six to eight if wanted, and the trained file is reused for similar harnesses. Gray cards and colour charts are used to set white balance, saturation and brightness.",
+      "specifications": "According to the authors, the station has five industrial CMOS cameras in a modular frame. In production, 500 harnesses were inspected. Manual inspection took 18 seconds per harness, 2.5 hours in total. The station took 10 seconds per harness, about 1.4 hours in total. This is the reported 44% reduction, and it follows from the two times. Detection accuracy is given as 100%. When a picture is unclear, the screen shows a message and an operator decides. The paper was accepted at the IEEE conference ICIIS 2025.",
+      "advantages": "Colour order is checked against the actual batch, not against a colour table, so the shade of a given wire supplier is learned. Polarity and position are checked in the same step. The time saving is easy to verify from the stated numbers.",
+      "limitations": "The paper does not say how many of the 500 harnesses had a fault, so 100% accuracy says little about missed errors. False rejects are not counted separately. Camera models, resolution and lighting values are not given, nor are the threshold for the connector check or the cost of the station. Wires with a spiral stripe in a second colour cannot be identified. The inspection is started by a foot switch, and a conveyor is only planned. The 18 seconds for manual inspection were measured at one plant and may differ elsewhere.",
+      "applications": "End-of-line checks of small harnesses and cable sets with coloured single wires, where wires of similar colour can be swapped at the connector, for example in electronics contract manufacturing.",
+      "assessment": "Before buying a vision system, a workshop can test the weak point of this method. Photograph a few good harnesses on a plain green card under the light that is used at the bench. Then sort the wire colours that are most often confused, such as white, grey and light blue, and compare their values in a free image tool. If those colours overlap under the bench light, better lighting is needed first, whatever software follows. Wires with a tracer stripe should stay with a manual or electrical check.",
+      "maturity": "Conference paper posted on arXiv on 14 December 2025, with a reported deployment at one plant. No commercial product is announced."
+    },
+    "image": {
+      "path": "assets/media/wire-harness-colour-sequence-time-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://arxiv.org/abs/2512.12590v1",
+      "credit": "Drawing: musterteil.de, data: Nanayakkara, Jayawickrama and Ekanayake 2025",
+      "source_url": "https://arxiv.org/html/2512.12590v1",
+      "en": "Inspection time per wire harness, manual check against the vision station, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://arxiv.org/abs/2512.12590v1",
+        "en": "Original paper on arXiv, submitted 14 December 2025"
+      },
+      {
+        "kind": "research",
+        "url": "https://arxiv.org/html/2512.12590v1",
+        "en": "Full text of the paper with method and results"
+      }
+    ],
+    "discovered_at": "2026-12-21",
+    "published_at": "2026-12-21",
+    "article_created_at": "2026-12-21",
+    "article_updated_at": "2026-12-21",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "47228f563d667be001025d558fb974780a005ff64e4792b306675eeec5d5e658",
+      "evidence_id": "Abstract page and full HTML text read on arXiv on 2026-12-21, including submission date, hardware, method, test of 500 harnesses and stated limits. The 44% reduction and total hours were recalculated from 18 and 10 seconds per harness. PDF download from arxiv.org was refused by the network settings, so a drawing was made. A search found no official video."
+    }
+  },
+  {
     "slug": "cluj-harness-pin-mapping-fixture-2026-04-28",
     "organization": "Technical University of Cluj-Napoca",
     "country": "RO",

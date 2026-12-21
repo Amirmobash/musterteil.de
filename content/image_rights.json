@@ -141,5 +141,11 @@
     "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
     "credit": "Drawing: musterteil.de, data: Filip et al. 2026",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/wire-harness-colour-sequence-time-drawing.png": {
+    "sha256": "7886e995a9c389dc2a125951ccdd394bc96e5ff22c03fb52b1b7b1d9d801a15a",
+    "permission_evidence_url": "https://arxiv.org/abs/2512.12590v1",
+    "credit": "Drawing: musterteil.de, data: Nanayakkara, Jayawickrama and Ekanayake 2025",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
