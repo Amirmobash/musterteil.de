@@ -1,5 +1,83 @@
 [
   {
+    "slug": "cersa-mci-dln-10-inline-ghost-defects-2025-10-03",
+    "organization": "CERSA-MCI SAS",
+    "country": "FR",
+    "category": "quality",
+    "type": "product",
+    "model": "DLN 10 three-axis in-line diameter gauge",
+    "source_date": "2025-10-03",
+    "original_source_publication_date": "2025-10-03",
+    "rd_priority": 70,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "CERSA-MCI says its DLN 10 ignored lumps that other gauges only imagined",
+      "summary": "A false alarm on an extrusion line costs time: the operator stops, cuts or rewinds, and finds nothing. In news dated 3 October 2025, the French measuring company CERSA-MCI described a test in which its DLN 10 gauge ran next to the existing gauges on a European line. The other gauges reported lumps and necks on a multi-conductor copper cable. The DLN 10 reported none. According to CERSA-MCI, the cable was rewound and checked by hand, and no defect was found.",
+      "principle": "The DLN 10 uses light shadow projection. A collimated LED beam crosses the moving cable, and the cable throws a shadow onto fast CMOS image sensors. The positions of the shadow edges give the diameter, and short changes in the edges show lumps and necks. The gauge does this on three axes at once, so it sees the cable from three directions.",
+      "novelty": "The claim is not a new measuring principle but a high reading rate with a very short exposure. CERSA-MCI gives 250,000 readings per second on each axis, 750,000 in total, and an exposure time of 1 µs. The test story is about the opposite of a missed defect: fewer alarms that turn out to be false.",
+      "specifications": "Manufacturer figures: measuring range 0.3 to 10.0 mm. Accuracy ±0.005 mm. Repeatability ±0.001 mm (3σ, without averaging). Smallest detectable defect 0.04 mm long and 0.005 mm high. Housing 313 × 310 × 89 mm, 6.3 kg, IP54, LED light source, no moving parts. Interfaces named in a trade press report from 26 September 2025: USB, Ethernet, digital I/O, optional Modbus-TCP, EtherNet/IP or Profinet, and analog outputs. Data go to the company's CIM software for display and statistics.",
+      "advantages": "Three axes make it less likely that a lump on one side of an oval cable is missed. The short exposure limits blur on a fast line. If the test result holds in other plants, fewer false stops would mean less scrap and less rewinding.",
+      "limitations": "Everything here comes from the manufacturer. The plant, the line speed, the cable diameter and the number of conductors are not given. The competing gauges are not named, and neither are their settings or alarm limits, so the false alarms may have come from tolerances set too tight rather than from the gauges. The length of cable checked by hand and the number of alarms are not stated. No figures show that the DLN 10 would have found a real lump on the same cable. Our own calculation: at 250,000 readings per second, a cable running at 600 m/min moves 0.04 mm between two readings, so the stated 0.04 mm defect length can only be reached at or below about that speed. The price is not published.",
+      "applications": "In-line diameter and lump and neck control on extrusion lines for wires and small cables from 0.3 to 10 mm, for example building wire, automotive wire or multi-conductor control cable.",
+      "assessment": "Before trusting any lump detector, count its alarms against reality. For one week, mark every lump or neck alarm on the take-up reel, then rewind and inspect the marked spots. Write down how many were real. If most are not, check the alarm limit and the averaging setting before buying a new gauge, and ask any supplier for a trial run with your own cable and line speed, side by side with the existing gauge.",
+      "maturity": "Commercial product. The side-by-side test is reported only by the manufacturer, in news dated 3 October 2025 on its trade fair stand page and on its own website, which shows no date. A trade press report followed on 20 November 2025. No independent test is published."
+    },
+    "image": {
+      "path": "assets/media/cersa-mci-dln-10-smallest-defect-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: CERSA-MCI 2025",
+      "source_url": "https://www.cersa-mci.com/news-articles/dln-10-put-to-the-test-accuracy-and-defect-detection-in-real-production-conditions",
+      "en": "Smallest defect length and height that CERSA-MCI states for the DLN 10, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.cersa-mci.com/news-articles/dln-10-put-to-the-test-accuracy-and-defect-detection-in-real-production-conditions",
+        "en": "CERSA-MCI on the side-by-side test, undated page"
+      },
+      {
+        "kind": "publication",
+        "url": "https://ssr.expometals.net/en/hall/control/measuring-instruments/stand/cersa-mci/news/dln-10-put-to-the-test-accuracy-and-defect-detection-in-real-production-conditions",
+        "en": "The same news on CERSA-MCI's trade fair stand page, 3 October 2025"
+      },
+      {
+        "kind": "publication",
+        "url": "https://umformtechnik.net/wire/Content/Reports/Diameter-measurement-at-ultra-high-speed",
+        "en": "Trade press report on the measuring principle and interfaces, 26 September 2025"
+      },
+      {
+        "kind": "publication",
+        "url": "https://umformtechnik.net/wire/Content/Reports/Accuracy-and-defect-detection",
+        "en": "Trade press report on the test, 20 November 2025"
+      }
+    ],
+    "discovered_at": "2026-12-21",
+    "published_at": "2026-12-21",
+    "article_created_at": "2026-12-21",
+    "article_updated_at": "2026-12-21",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "a0e041aad28e68d2885fe6153a03952d5b29c6ecef40e5d1d04485620f815d3e",
+      "evidence_id": "CERSA-MCI news page, its expometals stand page and two umformtechnik.net reports read on 2026-12-21; the earliest dated version is the stand page of 3 October 2025, and all figures agree across the sources. The 600 m/min limit is our own calculation from 0.04 mm × 250,000 per second. Direct access to cersa-mci.com and youtube.com was refused by the network settings, so a drawing was made and a YouTube video titled 'DLN 10 - How does it work ?' could not be checked for creator or embedding permission and was left out."
+    }
+  },
+  {
     "slug": "sdust-tcqi-yolov5-terminal-crimp-defects-2025-12-10",
     "organization": "Shandong University of Science and Technology",
     "country": "CN",

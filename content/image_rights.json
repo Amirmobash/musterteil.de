@@ -153,5 +153,11 @@
     "permission_evidence_url": "https://www.mdpi.com/1424-8220/25/24/7498",
     "credit": "Drawing: musterteil.de, data: Yu, Ren and Meng 2025",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/cersa-mci-dln-10-smallest-defect-drawing.png": {
+    "sha256": "189552d153b7480a2913d441704da4881c25842b13286e2903c6c576784936f3",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: CERSA-MCI 2025",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
