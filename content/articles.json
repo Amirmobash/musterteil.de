@@ -1,5 +1,78 @@
 [
   {
+    "slug": "sikora-laser-pro-110-xy-large-cable-diameter-2026-04-01",
+    "organization": "SIKORA AG",
+    "country": "DE",
+    "category": "quality",
+    "type": "product",
+    "model": "LASER 110 XY diameter gauge (LASER PRO series)",
+    "source_date": "2026-04-01",
+    "original_source_publication_date": "2026-04-01",
+    "rd_priority": 72,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "SIKORA stretches its LASER PRO diameter gauge to 110 mm cables",
+      "summary": "A gauge can only measure a cable that fits through its light field. On 1 April 2026, SIKORA announced a new model in its LASER PRO series that measures cable diameters up to 110 mm. The earlier models stopped at 51 mm. The release came from the US group Dover, which had agreed to buy the German measuring company. SIKORA aims the new head at high-voltage cables and large sheathing lines. It was shown at the wire 2026 fair in Düsseldorf from 13 to 17 April.",
+      "principle": "A laser gauge of this kind measures the shadow of the cable. Light from the head crosses the cable, and sensors on the other side see where the light is blocked. The edges of that shadow give the diameter. The XY in the model name points to two measuring directions, although the flyer does not state the number of axes. SIKORA's flyer names pulse-controlled laser diodes with an exposure time below 1 µs, which keeps a moving cable from blurring.",
+      "novelty": "The measuring principle is not new. What is new is the size. According to the series flyer, the LASER 110 XY has a measuring field from 2 to 110 mm and a visible range of 135 mm. The same press release also announced the LM PRO, a contact-free length and speed meter, and two X-ray systems for wall thickness.",
+      "specifications": "Manufacturer figures from the flyer, LASER 110 XY: measuring field 2 to 110 mm, visible range 135 mm, accuracy ±5.0 µm, repeatability ±1.0 µm. For comparison, LASER 51 XY: 0.5 to 51 mm, accuracy ±1.0 µm, repeatability ±0.5 µm. The smallest model, LASER 13 XY, starts at 0.1 mm. The flyer gives two measuring rates, 5,000 and 2,500 precise values per second per axis, but does not say which applies to which model. Interfaces: USB and Ethernet, with field buses, analog outputs and digital contacts as options. Supply 100 to 240 V AC. LM PRO, from the press release: length and speed accuracy ±0.05%, readings from 0 m/min, detection of direction and standstill.",
+      "advantages": "A cable maker with both thin and thick products can use one gauge family and one way of working. If the head measures in two directions, as its name suggests, it can show ovality that a single axis would miss. If the LM PRO holds its stated accuracy, it avoids the slip and wear of a measuring wheel.",
+      "limitations": "All values come from SIKORA. The press release and the flyer give no test conditions, no line speed and no figure for the smallest lump or neck the 110 mm head can find. The two measuring rates in the flyer are not assigned to models. Price and delivery date are not published. No independent test was found. Our own arithmetic: ±5 µm on a 110 mm cable is about 0.005% of the diameter, so for a sheath the gauge would not be the limiting factor in tolerance checks; temperature and cable sag are more likely to be. For the LM PRO, ±0.05% means up to ±0.5 m on a 1,000 m drum.",
+      "applications": "Diameter and ovality control on lines for large power cables, high-voltage cable sheathing, and other round products between 2 and 110 mm. The LM PRO is meant for length and speed on the same lines.",
+      "assessment": "Before trusting a new diameter gauge on a thick cable, check it against a simple reference. Take a calibrated steel rod or a gauge ring close to your cable size, run it through the measuring field at several positions, and record the reading at each position. Then measure a cooled sample of your own cable with a tape at the same spot. If the in-line and off-line values differ by more than your tolerance, look at cable temperature and position in the field first. For a length meter, measure one finished drum by a second method and compare it with the stated ±0.05%.",
+      "maturity": "Commercial product series. The 110 mm model was announced in a Dover press release on 1 April 2026 and shown at wire 2026. Delivery status was not stated. No independent test is published."
+    },
+    "image": {
+      "path": "assets/media/sikora-laser-pro-110-measuring-field-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: SIKORA 2026",
+      "source_url": "https://sikora.net/wp-content/uploads/Flyer_LASER_PRO_wc.pdf",
+      "en": "Upper limit of the measuring field of the LASER 51 XY and the new LASER 110 XY, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.prnewswire.com/news-releases/sikora-unveils-three-new-product-innovations-for-the-wire-and-cable-industry-302731497.html",
+        "en": "Dover press release on the new SIKORA products, 1 April 2026"
+      },
+      {
+        "kind": "publication",
+        "url": "https://sikora.net/wp-content/uploads/Flyer_LASER_PRO_wc.pdf",
+        "en": "SIKORA flyer with technical data of the LASER PRO series, undated"
+      },
+      {
+        "kind": "publication",
+        "url": "https://sikora.net/en/wire2026/",
+        "en": "SIKORA's page on its products at wire 2026"
+      }
+    ],
+    "discovered_at": "2026-12-21",
+    "published_at": "2026-12-21",
+    "article_created_at": "2026-12-21",
+    "article_updated_at": "2026-12-21",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "0d6b78f3c3fe8fcd1eaab7adbe5cc9850ed97f0729f66d97de6f3c1729d131f0",
+      "evidence_id": "2026-12-21: press release, SIKORA wire 2026 page and series flyer read; figure drawn from flyer field sizes; no official video of the 110 mm model found"
+    }
+  },
+  {
     "slug": "cersa-mci-dln-10-inline-ghost-defects-2025-10-03",
     "organization": "CERSA-MCI SAS",
     "country": "FR",

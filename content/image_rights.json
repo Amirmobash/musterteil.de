@@ -159,5 +159,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: CERSA-MCI 2025",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sikora-laser-pro-110-measuring-field-drawing.png": {
+    "sha256": "7e2be3f289043cd7fee40182d5b9aa33b0157dfdc901f2a0b436cfea3da41eb8",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: SIKORA 2026",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
