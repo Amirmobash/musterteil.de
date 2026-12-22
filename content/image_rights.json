@@ -177,5 +177,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: TKD KABEL GmbH",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/micro-epsilon-scancontrol-line-width-drawing.png": {
+    "sha256": "695057776f9da4a46832361ad8ec00369330db8da285c2d5bd9464c633c05892",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Micro-Epsilon",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }

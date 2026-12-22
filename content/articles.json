@@ -1,5 +1,73 @@
 [
   {
+    "slug": "micro-epsilon-scancontrol-3010-200-cable-insertion-2026-01-16",
+    "organization": "Micro-Epsilon Messtechnik GmbH & Co. KG",
+    "country": "DE",
+    "category": "automation",
+    "type": "product",
+    "model": "scanCONTROL 3010-200",
+    "source_date": "2026-01-16",
+    "original_source_publication_date": "2026-01-16",
+    "rd_priority": 65,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A laser line guides robots that push wires into housings",
+      "summary": "On 16 January 2026 Micro-Epsilon described laser profile scanners that help robots insert flexible wires into connector housings of wiring harnesses. The note names the scanCONTROL 3010-200. It gives no figures for the application. The datasheet lists a 200 mm wide laser line with 2,048 points at mid range.",
+      "principle": "A laser profile scanner projects a line onto the part and watches it with a camera from an angle. Height changes shift the line in the image. From that shift the sensor calculates one height profile per frame. A moving robot or conveyor turns many profiles into a 3D picture. For insertion, the profile shows where the wire end and the housing cavity really are.",
+      "novelty": "The note places the scanner directly in the robot cell. According to Micro-Epsilon, robots use it to detect flexible cables and insert them into connector housings, and its software synchronises the measurement data with the robot's movements. The note does not name a customer, an integrator or a gripper.",
+      "specifications": "From the Micro-Epsilon datasheet for the 30x0 series, which covers the 3010-200: measuring range in height 200 to 420 mm, with 310 mm at mid range. The line is 130 mm wide at the start, 200 mm at mid range and 270 mm at the end. Each profile has 2,048 points. The profile rate is up to 10,000 per second. Linearity is given as 26 µm, measured on a Micro-Epsilon standard object. The housing is rated IP67 when connected, for 0 to 45 °C.",
+      "advantages": "A wide line can see a whole multi-pin housing and the wire ends in one profile. The scanner measures height directly, so it does not depend on contrast between a dark wire and a dark housing. The large stand-off of 200 mm or more leaves room for the robot gripper.",
+      "limitations": "The January note contains no measured values from the application: no insertion success rate, cycle time, wire cross-section, terminal size or pitch. It does not say how the scanner is mounted or how robot and scanner are calibrated to each other. The datasheet gives linearity, not resolution in height. Width and point count mean that the spacing between points grows with distance. All values are manufacturer statements.",
+      "applications": "Robot insertion of crimped wires into connector housings, checking the position of wire ends before gripping, and other harness steps where the position of a flexible part must be measured.",
+      "assessment": "Before choosing a scanner, divide the line width at your working distance by the number of points. For the 3010-200 that gives about 0.1 mm between points at mid range and about 0.13 mm at the far end; this is our arithmetic. Then measure your smallest feature, for example the width of a terminal tip, and count how many points will fall on it. If only a few do, choose a narrower model or work closer to the start of the range, and confirm with a test scan of a real wire end.",
+      "maturity": "Scanner series on sale according to Micro-Epsilon. The insertion application was described in a note of 16 January 2026 without a named installation."
+    },
+    "image": {
+      "path": "assets/media/micro-epsilon-scancontrol-line-width-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Micro-Epsilon",
+      "source_url": "https://www.micro-epsilon.com/fileadmin/download/excerpts/dax--scanCONTROL-30x0--en.pdf",
+      "en": "Width of the laser line at mid range for two scanCONTROL 30x0 models, as stated in the Micro-Epsilon datasheet, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://wileyindustrynews.com/en/products/automated-connector-assembly-using-laser-profile-scanners",
+        "en": "Micro-Epsilon product note on Wiley Industry News, 16 January 2026"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://www.micro-epsilon.com/fileadmin/download/excerpts/dax--scanCONTROL-30x0--en.pdf",
+        "en": "Micro-Epsilon datasheet for the scanCONTROL 30x0 series"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "4236a3843091fda6ddfeb25306aa55fd2e08eaba771eed137c8c553d24e7eb70",
+      "evidence_id": "Product note read on Wiley Industry News on 2026-12-22, including its date of 16 January 2026 and the named model; technical values taken from the Micro-Epsilon 30x0 datasheet; point spacing recalculated from width and point count. The original photo carries no credit, so a drawing was made. No official video of this application was found in the note."
+    }
+  },
+  {
     "slug": "tkd-reeltec-festoontec-fiber-moving-optical-cables-2026-09-03",
     "organization": "TKD KABEL GmbH",
     "country": "DE",
