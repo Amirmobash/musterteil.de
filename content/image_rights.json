@@ -243,5 +243,11 @@
     "permission_evidence_url": "https://arxiv.org/abs/2309.13746",
     "credit": "Drawing: musterteil.de, data: Wang and Johansson 2023",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/komax-2017-revenue-share-drawing.png": {
+    "sha256": "52147d2d19c1c7b6ad510ec24f8a531fe4791e655deef3d2ca2490f0198523fd",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Komax 2017",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }

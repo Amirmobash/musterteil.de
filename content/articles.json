@@ -1,5 +1,68 @@
 [
   {
+    "slug": "komax-laselec-aerospace-wire-processing-order-2017-11-07",
+    "organization": "Komax",
+    "country": "CH",
+    "category": "manufacturing",
+    "type": "machine",
+    "model": "Automated wire processing systems for aerospace",
+    "source_date": "2017-11-07",
+    "original_source_publication_date": "2017-11-07",
+    "rd_priority": 55,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Komax takes an aerospace order for automated wire processing",
+      "summary": "On 7 November 2017 Komax announced an order from an unnamed aerospace company for several large automated wire processing systems. The laser equipment came from Laselec, which Komax had owned for five weeks.",
+      "principle": "Komax said the ordered systems are built on its serial production machines that are approved for the aviation industry. The laser applications come from Laselec, a laser specialist that had just joined the group. The release does not say which processing steps the systems perform.",
+      "novelty": "According to Komax, this level of automation in aerospace wire processing was unique at the time. The order followed a successful preliminary project with the same customer.",
+      "specifications": "Komax put the order value in the low double-digit million range, without an exact figure. Delivery was planned from 2018 to 2020. Laselec had been fully owned by the Komax Group since 1 October 2017. Komax stated that over 85 % of its revenue came from the automotive sector.",
+      "advantages": "Komax said the project depended on partners from several fields. With Laselec in the group, one supplier could offer both its standard wire processing machines and the laser applications.",
+      "limitations": "The release names no customer, no machine types, no process steps, no wire sizes and no throughput. The claim that the automation level is unique is the manufacturer's own. Whether delivery stayed on schedule is not stated in this source.",
+      "applications": "Wire preparation for aircraft harnesses, where many wire types and low volumes are common.",
+      "assessment": "The release shows a shift that harness shops outside automotive can follow: start with a small pilot project before ordering a full line, as this customer did. List the wire types and lot sizes from one month of orders first, because they decide whether an automated line can stay busy.",
+      "maturity": "Order announced by Komax on 7 November 2017, with delivery planned for 2018 to 2020."
+    },
+    "image": {
+      "path": "assets/media/komax-2017-revenue-share-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Komax 2017",
+      "source_url": "https://www.komaxgroup.com/media-releases/komax-receives-major-order-from-the-aerospace-sector",
+      "en": "Share of Komax revenue from automotive and from all other segments, as stated in the 2017 release, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.komaxgroup.com/media-releases/komax-receives-major-order-from-the-aerospace-sector",
+        "en": "Komax media release, 7 November 2017"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "77b88aa8626de2a36c163f3037fcc01e1a7de59387269b06f52e529eab5914a5",
+      "evidence_id": "2026-12-22: Komax media release read, date 7 November 2017 confirmed, figure drawn from the stated revenue share, no third-party image used"
+    }
+  },
+  {
     "featured": false,
     "event_date": null,
     "product_introduction_date": null,
