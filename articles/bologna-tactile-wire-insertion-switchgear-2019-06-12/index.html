@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27;; font-src &#x27;self&#x27;; script-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; worker-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<title>A gripper feels where the wire end is before pushing it into a terminal · musterteil.de</title>
+<meta name="description" content="Researchers from Bologna and Campania let a robot insert wires into switchgear terminals by touch. The results from the WIRES project were published on 12 June 2019.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://musterteil.de/articles/bologna-tactile-wire-insertion-switchgear-2019-06-12/">
+
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/sofia-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/edition.css">
+<meta property="og:site_name" content="musterteil.de">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A gripper feels where the wire end is before pushing it into a terminal">
+<meta property="og:description" content="Researchers from Bologna and Campania let a robot insert wires into switchgear terminals by touch. The results from the WIRES project were published on 12 June 2019.">
+<meta property="og:url" content="https://musterteil.de/articles/bologna-tactile-wire-insertion-switchgear-2019-06-12/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://musterteil.de/assets/media/bologna-tactile-wire-insertion-drawing.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-22">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="musterteil.de">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap bar">
+<a class="brand" href="/" dir="ltr" translate="no">musterteil<span>.de</span></a>
+<nav class="sections" aria-label="Main navigation"><a href="/daily/">Daily edition</a><a href="/topics/">Technologies</a><a href="/manufacturers/">Manufacturers</a><a href="/countries/">Countries</a><a href="/archive/">Archive</a></nav>
+<a class="search-link" href="/archive/#search-panel">Search</a>
+
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap"><article class="story" itemscope itemtype="https://schema.org/Article">
+<header class="story-head"><p class="entry-kind"><a href="/topics/automation/">Robotics and automation</a> <span>Research</span></p>
+<h1 itemprop="headline">A gripper feels where the wire end is before pushing it into a terminal</h1>
+<p class="lead" itemprop="description">Researchers from Bologna and Campania let a robot insert wires into switchgear terminals by touch. The results from the WIRES project were published on 12 June 2019.</p>
+<aside class="source-highlight"><h2>Original sources</h2><ul><li><bdi><a href="https://www.mdpi.com/2218-6581/8/2/46" rel="noopener noreferrer" referrerpolicy="no-referrer">Original study in Robotics 8, 2019</a></bdi></li><li><a href="#original-sources">All (1)</a></li></ul></aside></header>
+<figure class="evidence-image"><a href="/assets/media/bologna-tactile-wire-insertion-drawing.png"><img src="/assets/media/bologna-tactile-wire-insertion-drawing.png" alt="Expected and measured insertion success rates, drawn to scale" width="1500" height="1000" fetchpriority="high"></a><figcaption>Expected and measured insertion success rates, drawn to scale <span><bdi><a href="https://www.mdpi.com/2218-6581/8/2/46" rel="noopener noreferrer" referrerpolicy="no-referrer">Drawing: musterteil.de, data: Palli and Pirozzi 2019</a></bdi> <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" referrerpolicy="no-referrer">Reuse rights</a></span></figcaption></figure>
+<div class="story-body"><aside class="data-sheet"><dl class="facts"><div><dt>Organization</dt><dd><a href="/manufacturers/university-of-bologna/"><bdi>University of Bologna</bdi></a></dd></div><div><dt>Country</dt><dd>Italy</dd></div><div><dt>Article publication</dt><dd><time datetime="2026-12-22" itemprop="datePublished">22 December 2026</time></dd></div><div><dt>Original publication</dt><dd><time datetime="2019-06-12">12 June 2019</time></dd></div><div><dt>Model</dt><dd><bdi>Robotics 8, 46</bdi></dd></div></dl></aside>
+<div class="story-text"><p class="maturity"><strong>Development status</strong> Retrospective archive article. Published laboratory study, 12 June 2019.</p>
+<div itemprop="articleBody"><section class="chapter"><p>A flexible wire never sits exactly where the robot expects it. Tactile pads with 16 sensing points in the gripper fingers measure the local shape of the wire, treated as a straight line. From this, the controller computes how far the wire end is offset and corrects the robot position before insertion.</p><p>Switchgear wiring is still done by hand. The study shows that touch alone, without a camera at the terminal, can correct the wire position enough for insertion.</p><p>Tactile sensing works where a camera view is blocked by the gripper or by other wires.</p></section><section class="chapter"><h2>Documented specifications</h2><p>The wire was 3 mm in diameter and the hole twice as wide, so the allowed offset was 1.5 mm. Static tests predicted an 85 % success rate. In 40 insertion trials, 33 succeeded, or 82.5 %. The wire end stood 22 mm out of the fingers.</p></section><section class="chapter"><h2>Limitations</h2><p>The problem is treated in two dimensions. The wire is assumed straight with a known cross-section, and the pose of the switchgear is assumed known. No insertion forces are reported.</p></section><section class="chapter"><h2>Engineering assessment</h2><p>Record how far wire ends stick out of your manual crimp or strip station. A consistent protrusion, like the 22 mm here, makes any later robot insertion much easier.</p><p>Automated wiring of switchgear cabinets and control panels.</p></section></div>
+<section class="sources" id="original-sources"><h2>Original sources</h2><ul><li><bdi><a href="https://www.mdpi.com/2218-6581/8/2/46" rel="noopener noreferrer" referrerpolicy="no-referrer">Original study in Robotics 8, 2019</a></bdi></li></ul></section>
+<p class="byline">Research and curation: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="/editorial/"><bdi itemprop="name">Amir Mobasheraghdam</bdi></a></span>. Research and writing are AI-assisted. Awaiting the editor’s review.</p></div></div>
+</article>
+<section class="related" aria-labelledby="related"><h2 class="section-title" id="related">More articles</h2><ul><li><a href="/articles/micro-epsilon-scancontrol-3010-200-cable-insertion-2026-01-16/">A laser line guides robots that push wires into housings</a><span>Robotics and automation</span></li><li><a href="/articles/chalmers-yolov5-harness-connector-detection-2023-09-24/">YOLOv5 beats Faster R-CNN at spotting harness connectors</a><span>Robotics and automation</span></li><li><a href="/articles/osaka-aist-entangled-harness-bin-picking-2021-12-11/">A robot pulls tangled harnesses out of a bin in circles</a><span>Robotics and automation</span></li><li><a href="/articles/mit-tactile-reactive-gripper-cable-following-2019-10-03/">MIT robot slides its fingers along a loose cable and plugs it in</a><span>Robotics and automation</span></li></ul></section></div></main>
+<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> Research and curation: <a href="/editorial/"><bdi>Amir Mobasheraghdam</bdi></a>. Free news magazine without cookies or tracking.</p><nav aria-label="Editorial and legal"><a href="/editorial/">About me</a><a href="/sources/">Sources</a><a href="/corrections/">Corrections</a><a href="/en/impressum/">Legal notice</a><a href="/en/privacy/">Privacy</a><a href="/impressum/" lang="de">Impressum</a><a href="/feed.xml">RSS</a></nav></div></footer>
+</body>
+</html>

@@ -1,5 +1,1076 @@
 [
   {
+    "slug": "wonkwang-xlpe-electrical-tree-weibull-2017-11-07",
+    "organization": "Wonkwang University",
+    "country": "KR",
+    "category": "cable",
+    "type": "research",
+    "model": "Energies 10, 1789",
+    "source_date": "2017-11-07",
+    "original_source_publication_date": "2017-11-07",
+    "rd_priority": 60,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A metal particle in XLPE gave the longest time to breakdown in a Korean tree test",
+      "summary": "Two researchers in Korea filmed electrical trees growing through XLPE cable insulation until it failed. Their study, published on 7 November 2017, fits the growth times to Weibull statistics to help predict cable life.",
+      "principle": "An electrical tree is a branching channel of damage that grows from a defect under high voltage. The specimens were cut from the insulation of a 13.2 kV distribution cable and given one of three built-in defects: a needle, a void on the needle tip, or a metal particle. Under 13.2 kV in oil, a microscope camera recorded the tree while partial discharges were measured.",
+      "novelty": "Instead of one time to failure, the study splits tree growth into three stages, initiation, middle and failure, and fits a Weibull distribution to each.",
+      "specifications": "Each defect type had 16 specimens. Mean time to failure was 307 min with a needle, 215 min with a void and 377 min with a metal particle. Discharge inception voltage was about 16 kV, with 2 pC background noise and a 5 pC threshold. All Weibull shape parameters were 1 or higher, which the authors read as wear-out failure.",
+      "advantages": "Splitting growth into stages shows how much time remains once a tree has been seen.",
+      "limitations": "These are needle-plane models in oil, not complete cables. Sixteen specimens per type is a small sample, and a few were outliers. One scale value differs between text and table.",
+      "applications": "Life assessment and defect analysis of XLPE distribution cables.",
+      "assessment": "Voids shortened the time most. When cutting a failed XLPE cable for analysis, look for voids near conductor screen protrusions first.",
+      "maturity": "Published laboratory study, 7 November 2017."
+    },
+    "image": {
+      "path": "assets/media/wonkwang-xlpe-tree-failure-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Jang and Park 2017",
+      "source_url": "https://www.mdpi.com/1996-1073/10/11/1789",
+      "en": "Mean time to failure for three defect types, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1996-1073/10/11/1789",
+        "en": "Original study in Energies 10, 2017"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "3b3506dc9e4e730bbda475965f1305928b1894e8cac66d0b7571759d0d5bb17c",
+      "evidence_id": "2026-12-22: article page read, publication date 7 November 2017 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "tohoku-neural-network-ball-milling-cable-waste-2023-05-19",
+    "organization": "Tohoku University",
+    "country": "JP",
+    "category": "recycling",
+    "type": "research",
+    "model": "DOI 10.1038/s44172-023-00079-y",
+    "source_date": "2023-05-19",
+    "original_source_publication_date": "2023-05-19",
+    "rd_priority": 58,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A neural network predicts how well a ball mill strips copper from thin cable",
+      "summary": "Tohoku University and Shanghai University of Engineering Science trained a neural network on ball mill trials to predict how copper and PVC separate from cable waste. The study appeared on 19 May 2023.",
+      "principle": "In a ball mill, steel balls hit cable pieces until the PVC insulation comes off the copper. Separation depends on cable size, ball size, load and impact energy. A recurrent neural network learned from six experimental datasets how separation develops over milling time. A sensitivity analysis then ranked the factors.",
+      "novelty": "The model reuses earlier experiments by the same group and replaces many new trials with predictions.",
+      "specifications": "Cable diameters were 1.5, 2.1 and 2.7 mm, and grinding balls 15 and 20 mm. Impact energy ranged from about 0.13 to 0.47 J/s. The prediction error ranged from 0.0015 to 0.0145, with R² above 0.95 in most cases. Copper purity exceeded 99 %. Laboratory electricity use was 1.28 kWh per kg of cable. The cable load and impact energy mattered most.",
+      "advantages": "A trained model can suggest mill settings without many trial runs.",
+      "limitations": "Training data was limited, and the model is less accurate for 2.7 mm cable. It has not been validated for other mills or scales. The industrial potential the authors calculate is an estimate, not a measurement.",
+      "applications": "Recycling of thin cable and harness scrap where shredding loses fine copper.",
+      "assessment": "Load matters most according to this study. If you test ball milling on cable scrap, change the charge weight first and keep everything else fixed.",
+      "maturity": "Published laboratory study with modelling, 19 May 2023."
+    },
+    "image": {
+      "path": "assets/media/tohoku-ball-mill-cable-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Lu et al. 2023",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10956031/",
+      "en": "Estimated yearly cable waste and recoverable PVC and copper, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10956031/",
+        "en": "Original study, PubMed Central copy, 2023"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "c41c1336598a61970a6e30027875433df75f015cfb309377a411f467627811e7",
+      "evidence_id": "2026-12-22: PubMed Central copy read, publication date 19 May 2023 confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "shanghai-fiber-optic-acoustic-pd-sensor-hv-cable-2016-11-30",
+    "organization": "Shanghai University",
+    "country": "CN",
+    "category": "quality",
+    "type": "research",
+    "model": "Sensors 16, 2026",
+    "source_date": "2016-11-30",
+    "original_source_publication_date": "2016-11-30",
+    "rd_priority": 62,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Optical fibre wound on silicone hears discharges in high-voltage cable fittings",
+      "summary": "Researchers at Shanghai University built an acoustic sensor from optical fibre that needs no power supply or ground wire at the measuring point. The study appeared on 30 November 2016.",
+      "principle": "Partial discharges inside a cable accessory emit sound. In this sensor, 1.5 m of fibre is wound in 15 turns around a soft silicone cylinder. Sound pressure squeezes the cylinder and stretches the fibre, which shifts the phase of the light. A Michelson interferometer turns the phase shift into a change in brightness that a photodetector reads. Faraday rotator mirrors stop the signal from fading with polarisation.",
+      "novelty": "The sensing head is purely optical, so it adds no metal or electronics near the high-voltage parts.",
+      "specifications": "Sensitivity is 1.7 rad/(m·Pa) at 20 kHz and the response is flat from 20 to 150 kHz. The signal-to-noise ratio is 66.7 dB at 20 kHz. The cylinder has a radius of 1.5 cm and a height of 2 cm. In a lab test with two copper wires 1 cm apart, discharges started near 4 kV peak-to-peak, with AC up to 8 kV. A second test used a 220 kV model switchgear at about 80 kV with the sensor about 10 cm from the source.",
+      "advantages": "No electrical connection is needed at the cable joint, and the fibre is immune to electromagnetic interference.",
+      "limitations": "Detection was shown only at about 10 cm. Low-frequency drift had to be filtered out, and temperature changes affect the reading. The comparison with a standard transient earth voltage sensor is qualitative, and the paper gives the optical signal as 4 V in one place and 4.5 V in another.",
+      "applications": "Monitoring of cable terminations, joints and gas-insulated switchgear.",
+      "assessment": "The weak point is distance. Before trusting any acoustic sensor on a joint, test it with a known discharge source at the real mounting distance, not only at 10 cm.",
+      "maturity": "Published laboratory study, 30 November 2016."
+    },
+    "image": {
+      "path": "assets/media/shanghai-fiber-acoustic-pd-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Zhang et al. 2016",
+      "source_url": "https://mdpi.com/1424-8220/16/12/2026/htm",
+      "en": "Discharge onset and highest test voltage in the laboratory test, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://mdpi.com/1424-8220/16/12/2026/htm",
+        "en": "Original study in Sensors 16, 2016"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "98716738f5c0024248ba3ff94e459ea08652c41d51bd047a1e05d4a966debbf3",
+      "evidence_id": "2026-12-22: article page read, publication date 30 November 2016 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "scut-compression-connector-resistance-cable-joint-2018-06-26",
+    "organization": "South China University of Technology",
+    "country": "CN",
+    "category": "crimping",
+    "type": "research",
+    "model": "Energies 11, 1667",
+    "source_date": "2018-06-26",
+    "original_source_publication_date": "2018-06-26",
+    "rd_priority": 61,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A new model predicts the resistance of crimped ferrules in cable joints within 4 %",
+      "summary": "Engineers from Guangzhou and Brisbane worked out how to calculate the resistance of the crimped compression connector inside a power cable joint. The paper appeared on 26 June 2018.",
+      "principle": "The compression ferrule joins the two conductors in a cable joint and is a frequent cause of overheating. The model splits its resistance into contact resistance at the rough surfaces and the resistance of the current paths through each crimp zone. A structural model of four hexagonal crimps gives the contact pressure, and an electric field model gives the current paths.",
+      "novelty": "Four contact models were compared against measurements on five connector sizes. The best one, after Bahrami, came much closer than the usual empirical formula.",
+      "specifications": "Measured connection resistance ranged from 90.8 µΩ for 120 mm² to 9.4 µΩ for 630 mm². The Bahrami model predicted 87.4 and 8.7 µΩ for these sizes. Average relative error was 160.66 % for the empirical formula, 35.29 % for Hertz, 24.48 % for Greenwood and 3.95 % for Bahrami.",
+      "advantages": "Design and quality checks can estimate the resistance of a crimped joint before installing it.",
+      "limitations": "Only five connectors were measured. The model ignores strand compaction, skin effect in the field model, creep and stress relaxation, so long-term behaviour is not covered.",
+      "applications": "Medium- and high-voltage cable joints and terminations with compression connectors.",
+      "assessment": "Measure the resistance of a few crimped ferrules from each new die set and compare them with a reference joint. A large difference points to the crimp, before the joint is buried.",
+      "maturity": "Published study with laboratory measurements, 26 June 2018."
+    },
+    "image": {
+      "path": "assets/media/scut-connector-resistance-model-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Yang et al. 2018",
+      "source_url": "https://mdpi.com/1996-1073/11/7/1667/htm",
+      "en": "Average error of three resistance models, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://mdpi.com/1996-1073/11/7/1667/htm",
+        "en": "Original study in Energies 11, 2018"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "514002b5808a2665599e02b484f23cdb2e70cf60a160462f08e4cdd3c8d06741",
+      "evidence_id": "2026-12-22: article page read, publication date 26 June 2018 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "psg-ultrasonic-copper-wire-sheet-temperature-2018-06-14",
+    "organization": "PSG College of Technology",
+    "country": "IN",
+    "category": "contacts",
+    "type": "research",
+    "model": "Materials 11, 1010",
+    "source_date": "2018-06-14",
+    "original_source_publication_date": "2018-06-14",
+    "rd_priority": 59,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Weld temperature predicts the strength of an ultrasonic wire-to-sheet joint",
+      "summary": "A researcher in Coimbatore modelled the heat in ultrasonic welds of copper wire on copper sheet and checked it with a thermocouple. The paper was published on 14 June 2018.",
+      "principle": "In ultrasonic welding, a vibrating tool rubs two metal parts together under pressure until they bond without melting. Friction and plastic deformation produce heat at the interface. The study calculates both heat sources and feeds them into a finite element model.",
+      "novelty": "The work links the simulated interface temperature directly to the tensile strength of the joint across a planned set of trials.",
+      "specifications": "A 2.5 kW, 20 kHz welder joined 1.2 mm copper wire to 0.2 mm copper sheet with a 6 mm overlap. Nine trials varied clamping force from 795 to 1195 N, amplitude from 30 to 57 µm and weld time from 2 to 3 s. The weakest setting gave 79.85 °C measured and 187.7 N joint strength. The strongest gave 141.5 °C and 231.4 N. Simulated and measured temperatures agreed within about 0.6 °C in these trials. The correlation between temperature and strength was 0.99.",
+      "advantages": "A temperature reading during welding could serve as a simple quality signal.",
+      "limitations": "Only one geometry was tested, in nine trials with two repeats each. The model assumes full contact. Electrical resistance of the joint was not measured.",
+      "applications": "Ultrasonic welding of wires to busbars, terminals and battery tabs.",
+      "assessment": "If your welder logs energy but not temperature, try a thermocouple on a few sample joints. If strength tracks temperature as here, it is a cheap extra check.",
+      "maturity": "Published study with experiments, 14 June 2018."
+    },
+    "image": {
+      "path": "assets/media/psg-ultrasonic-wire-weld-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Pradeep Kumar 2018",
+      "source_url": "https://www.mdpi.com/1996-1944/11/6/1010",
+      "en": "Joint strength at three weld settings, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1996-1944/11/6/1010",
+        "en": "Original study in Materials 11, 2018"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "67e66e449f14a8470fd5bc1a1039613dd51e4187cabcba073ef0c133744c4875",
+      "evidence_id": "2026-12-22: article page read, publication date 14 June 2018 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "osaka-aist-entangled-harness-bin-picking-2021-12-11",
+    "organization": "Osaka University",
+    "country": "JP",
+    "category": "automation",
+    "type": "research",
+    "model": "arXiv 2112.05941",
+    "source_date": "2021-12-11",
+    "original_source_publication_date": "2021-12-11",
+    "rd_priority": 65,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A robot pulls tangled harnesses out of a bin in circles",
+      "summary": "Researchers at Osaka University and AIST taught a robot to separate wire harnesses that hook into each other in a bin. The preprint was first posted on 11 December 2021.",
+      "principle": "Lifting a harness straight up often drags others with it. This robot grasps a harness and then moves it along a circle or helix until it comes free. A ResNet-50 network looks at a depth image and chooses both the grasp point and the separating motion.",
+      "novelty": "The network was trained only on real picks, collected with active learning, without simulation.",
+      "specifications": "The dataset had 722 real samples. Overall success was 84.6 % against 49.2 % for a baseline. With 18 to 20 harnesses in the bin, success was 92.6 % against 46.6 % for a deep learning baseline. With 22 to 25 harnesses, it was 76.9 % against 23.3 %. A direct lift took 1.2 s, a helix 2.3 s and a full circle 5 s. Throughput reached 156 picks per hour with five objects.",
+      "advantages": "Separating motions solve a problem that better grasp points alone cannot.",
+      "limitations": "A 115 cm harness mostly failed because it was beyond the arm's reach. The policy depends on the harness shapes in the training data. Detailed figures come from the 2023 version, published in IEEE Robotics and Automation Letters.",
+      "applications": "Feeding harnesses or cable sets from bulk bins to assembly or test stations.",
+      "assessment": "Count how often an operator untangles harnesses from a bin per shift. If it is frequent, flat trays or hooks may save more time than any robot.",
+      "maturity": "Research prototype. Preprint first posted 11 December 2021, journal version 2022."
+    },
+    "image": {
+      "path": "assets/media/osaka-entangled-harness-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Zhang et al. 2021",
+      "source_url": "https://arxiv.org/abs/2112.05941",
+      "en": "Picking success of a baseline and the new policy, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://arxiv.org/abs/2112.05941",
+        "en": "Original preprint on arXiv, 2021"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "f9ff57a9f8d99e1e301f402c16feafe3e9c8363985339b7f453b82933983a5f5",
+      "evidence_id": "2026-12-22: arXiv page and HTML version read, first submission date 11 December 2021 confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "neu-cold-drawn-aluminium-wire-fatigue-2016-09-08",
+    "organization": "Northeastern University",
+    "country": "CN",
+    "category": "materials",
+    "type": "research",
+    "model": "Materials 9, 764",
+    "source_date": "2016-09-08",
+    "original_source_publication_date": "2016-09-08",
+    "rd_priority": 57,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Cold-drawn aluminium wire lasts ten million cycles at 90 MPa",
+      "summary": "A team from Shenyang tested how the aluminium wires of overhead line conductors crack under repeated load. The paper came out on 8 September 2016.",
+      "principle": "Overhead conductors such as ACSR and ACAR have outer strands of pure aluminium wire. Wind makes the line vibrate, so the strands see millions of load cycles. The researchers drew wire to 3.25 mm in nine passes and loaded it in tension again and again, then examined the fracture surfaces under the electron microscope.",
+      "novelty": "The study describes four stages of fatigue fracture. Cracks first run along grain boundaries and later follow the plane of maximum shear stress.",
+      "specifications": "The wire is at least 99.7 % aluminium, 3.25 mm in diameter. Yield strength is about 203.5 MPa, tensile strength about 212.5 MPa and elongation at break about 2.8 %. Fatigue strength at 10 million cycles is about 90 MPa. Tests ran at a load ratio of 0.1 and 40 Hz, at stress levels from 90 to 200 MPa. Average grain size was 0.39 µm before and 0.45 µm after fatigue at 200 MPa.",
+      "advantages": "The results give designers a measured fatigue limit for this wire, together with an explanation of how the crack grows.",
+      "limitations": "Only one wire diameter and one alloy were tested. Surface roughness and residual stress were ignored when comparing with a commercial conductor.",
+      "applications": "Overhead line conductors and other stranded aluminium wire under vibration.",
+      "assessment": "Fatigue strength is less than half the tensile strength here. When a stranded aluminium product will vibrate, check the stress amplitude against the fatigue value, not the tensile value from the data sheet.",
+      "maturity": "Published laboratory study, 8 September 2016."
+    },
+    "image": {
+      "path": "assets/media/neu-aluminium-wire-fatigue-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Hou et al. 2016",
+      "source_url": "https://www.mdpi.com/1996-1944/9/9/764",
+      "en": "Yield, tensile and fatigue strength of the aluminium wire, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1996-1944/9/9/764",
+        "en": "Original study in Materials 9, 2016"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "187131edf09f13f3966ce137c149d5c4d5aa58e99a563d986cbe7b8df230cb18",
+      "evidence_id": "2026-12-22: article page read, publication date 8 September 2016 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "mit-tactile-reactive-gripper-cable-following-2019-10-03",
+    "organization": "Massachusetts Institute of Technology",
+    "country": "US",
+    "category": "automation",
+    "type": "research",
+    "model": "arXiv 1910.02860",
+    "source_date": "2019-10-03",
+    "original_source_publication_date": "2019-10-03",
+    "rd_priority": 66,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "MIT robot slides its fingers along a loose cable and plugs it in",
+      "summary": "Researchers at MIT built a gripper that follows a freely hanging cable by touch and then inserts its plug. The preprint was first posted on 3 October 2019.",
+      "principle": "GelSight tactile sensors in the fingers image the cable where it touches. One controller adjusts grip force so the cable can slide. A second controller keeps the cable centred in the fingers by moving the robot arm. When the cable slips out of control, the robot regrasps.",
+      "novelty": "The robot handles the cable without fixtures, while it hangs freely, at speeds much higher than earlier work.",
+      "specifications": "Across five cables, including USB and HDMI cables and ropes, the tactile controller followed 98.2 % of the cable length, compared with 36 % for an open-loop controller. One metre of cable took 2 to 3 regrasps. Speeds reached 6.5 cm/s. Plug insertion alone succeeded in 85 % of 20 trials. The gripper opens to 100 mm.",
+      "advantages": "The approach copes with cables of different stiffness without a model of each cable.",
+      "limitations": "The thin rope needed the most regrasps, and faster motion needed more. The model was fitted on one cable at one speed. These figures come from the revised version of June 2020, presented at RSS 2020.",
+      "applications": "Cable routing, harness assembly and plugging connectors with robots.",
+      "assessment": "Compare the 98.2 % and 36 % figures. A robot that only follows a planned path loses the cable most of the time. Ask any harness robotics supplier which sensor closes the loop on the cable.",
+      "maturity": "Research prototype. Preprint first posted 3 October 2019, revised 23 June 2020."
+    },
+    "image": {
+      "path": "assets/media/mit-cable-following-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: She et al. 2019",
+      "source_url": "https://arxiv.org/abs/1910.02860",
+      "en": "Share of cable length followed with and without tactile control, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://arxiv.org/abs/1910.02860",
+        "en": "Original preprint on arXiv, 2019"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "ab1a3107ffbbdc8f00ced93881fd6f2bc8050a908f0552ef5c16102ba9c3ddf6",
+      "evidence_id": "2026-12-22: arXiv page and revised PDF read, first submission date 3 October 2019 confirmed, video embedding checked by oEmbed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "ljubljana-ultrasonic-welding-vs-soldering-solid-wire-2024-01-09",
+    "organization": "University of Ljubljana",
+    "country": "SI",
+    "category": "contacts",
+    "type": "research",
+    "model": "Materials 17, 334",
+    "source_date": "2024-01-09",
+    "original_source_publication_date": "2024-01-09",
+    "rd_priority": 62,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Ultrasonic welds beat silver solder on thin copper wire after thermal shock",
+      "summary": "The University of Ljubljana, KU Leuven and an industrial partner compared two ways to join thin solid copper wire. The study was published on 9 January 2024.",
+      "principle": "Soldering with a silver-phosphorus alloy is done by hand and depends on the worker. In ultrasonic welding, the wire is pressed together with a small copper ring and bonded by 20 kHz vibration. Joints of both kinds were tested before and after thermal shock between −30 and 150 °C.",
+      "novelty": "The study compares resistance, hardness and strength of both joint types under the same conditions, with an industrial application in mind.",
+      "specifications": "The wire was 0.75 mm copper and the ring 3 mm in outer diameter. The best weld energy was 141 J with a ring. Peel strength before thermal shock was 91.3 N for welds and 53.1 N for solder. Resistance was 275 µΩ for welds and 353 µΩ for solder, against 308 µΩ for bare wire. Weld microhardness was 97 HV0.2 against 41 for solder. 50 welded and 30 soldered joints went through thermal shock.",
+      "advantages": "Welds were stronger, harder and had lower resistance, and the process can be automated.",
+      "limitations": "One wire size and one thermal shock profile were tested. Without a ring, peel force dropped by 50 to 85 %. Manual soldering adds variation. Varnish peeling affected some curves after thermal shock.",
+      "applications": "Joining of enamelled or bare solid wire in coils, motors and sensors.",
+      "assessment": "Do not skip the copper ring. In this study it made the difference between a weak and a strong weld on thin wire.",
+      "maturity": "Published study with industrial samples, 9 January 2024."
+    },
+    "image": {
+      "path": "assets/media/ljubljana-weld-vs-solder-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Logar et al. 2024",
+      "source_url": "https://mdpi.com/1996-1944/17/2/334",
+      "en": "Peel strength of ultrasonic welded and soldered wire joints, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://mdpi.com/1996-1944/17/2/334",
+        "en": "Original study in Materials 17, 2024"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "f667083527ffcdb1e4672b22712b18737e3fb3fcfb66b1368328970514afaafc",
+      "evidence_id": "2026-12-22: article page read, publication date 9 January 2024 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "jeonbuk-kitech-magnetic-pulse-crimping-terminal-2023-11-17",
+    "organization": "Korea Institute of Industrial Technology",
+    "country": "KR",
+    "category": "crimping",
+    "type": "research",
+    "model": "Metals 13, 1903",
+    "source_date": "2023-11-17",
+    "original_source_publication_date": "2023-11-17",
+    "rd_priority": 64,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Magnetic pulses crimp a cable lug without touching it",
+      "summary": "Researchers from Jeonbuk National University and KITECH tested magnetic pulse crimping on copper cable lugs. The study was published on 17 November 2023.",
+      "principle": "A capacitor bank discharges into a coil around the terminal. A concentrator focuses the magnetic force, which drives the terminal wall onto the wire strands at very high speed. No die touches the terminal. The results were compared with lugs pressed by a conventional compressor.",
+      "novelty": "The study varied crimp length and charge energy to find settings that beat compressor crimping on strength and resistance.",
+      "specifications": "The terminal was copper, 1.3 mm thick and 12 mm in diameter, on 35 mm² stranded copper wire. The capacitor bank has 613 µF and up to 60 kJ. Pull-out strength was 2.041 kN for the compressor at 14 mm. Magnetic pulse crimping reached 2.936 kN at 10 mm and 22 kJ, and 3.147 kN at 14 mm and 24 kJ. Contact resistance fell from 32.3 to 34.1 mΩ with the compressor to 23.1 to 30.8 mΩ.",
+      "advantages": "Crimping is even around the circumference, and lower resistance means less heating in use.",
+      "limitations": "Too much energy cut strands and reduced strength. Only one terminal and wire size were tested, with few samples. The conclusions of the paper contradict its own results in two figures, so only the results section is used here.",
+      "applications": "Terminals and lugs on power cables, for example in vehicles and energy storage.",
+      "assessment": "Pressed lugs vary with the operator. Measure the contact resistance of ten lugs from your hydraulic tool. A large spread is a reason to look at more controlled crimping methods.",
+      "maturity": "Published laboratory study, 17 November 2023."
+    },
+    "image": {
+      "path": "assets/media/kitech-magnetic-pulse-crimp-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Kim and Shim 2023",
+      "source_url": "https://www.mdpi.com/2075-4701/13/11/1903",
+      "en": "Pull-out strength of compressor and magnetic pulse crimps, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2075-4701/13/11/1903",
+        "en": "Original study in Metals 13, 2023"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "996a5b8a62cf9f16a33c215ebad7991f8e72603ce01ed07f67d0a607a8c2a740",
+      "evidence_id": "2026-12-22: article page read, publication date 17 November 2023 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "ge-underground-cable-defect-sensor-patent-2014-10-21",
+    "organization": "General Electric",
+    "country": "US",
+    "category": "quality",
+    "type": "patent",
+    "model": "US 8,868,360 B2",
+    "source_date": "2014-10-21",
+    "original_source_publication_date": "2014-10-21",
+    "rd_priority": 58,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A GE patent listens for cable defects with sensor pairs buried along the line",
+      "summary": "A U.S. patent granted to General Electric on 21 October 2014 describes a network of sensors that watches underground power cables for insulation defects and sends compact reports by radio.",
+      "principle": "An insulation defect in a power cable produces small electrical pulses, called partial discharges, long before the cable fails. Sensor pairs placed along the cable pick up these pulses. Each node analyses the signal itself with wavelet transforms and passes on only a short set of features.",
+      "novelty": "The claim lies in the system around the sensor: spacing along the route, local data reduction and wireless forwarding from node to node, so that long cable runs can be watched without a data cable.",
+      "specifications": "The patent gives sensor spacing of about 90 to 300 m, with an example of about 290 m, and a second sensor pair at about 60 to 350 m. Wireless range is about 900 m. Raw data of about 2500 bytes is cut to about 100 bytes of features, a 96 % reduction. Data is grouped in 5000-byte blocks of 100 frames with 50 samples each.",
+      "advantages": "Sending features instead of raw waveforms saves radio bandwidth and battery energy in remote nodes.",
+      "limitations": "A patent describes what is claimed, not what was proven. It gives no detection sensitivity, no false alarm rate and no field results. Whether GE built or sold the system is not stated in the patent.",
+      "applications": "Monitoring of buried medium- and high-voltage cable routes.",
+      "assessment": "If you plan partial discharge monitoring, ask any supplier how much data each node sends and what it throws away. A 96 % reduction is only useful if the discarded part does not hold the early warning.",
+      "maturity": "Granted U.S. patent, 21 October 2014, filed 29 April 2011."
+    },
+    "image": {
+      "path": "assets/media/ge-cable-sensor-data-reduction-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: US 8,868,360 B2",
+      "source_url": "https://patents.google.com/patent/US8868360B2/en",
+      "en": "Raw data and transmitted features per block, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/US8868360B2/en",
+        "en": "Patent US 8,868,360 B2"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "68e61b4b34f33d7c4bb8c21420e089671b126cff887ed4369ad05ef97fc9140d",
+      "evidence_id": "2026-12-22: patent page read, grant date 21 October 2014 and filing date confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "fraunhofer-ivv-pbt-copper-contact-recycling-2017-06-08",
+    "organization": "Fraunhofer IVV",
+    "country": "DE",
+    "category": "recycling",
+    "type": "research",
+    "model": "Recycling 2, 9",
+    "source_date": "2017-06-08",
+    "original_source_publication_date": "2017-06-08",
+    "rd_priority": 58,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A solvent frees copper contacts from glass-fibre PBT",
+      "summary": "Fraunhofer IVV in Freising recovered both materials from rejected parts in which flat copper contacts are moulded into plastic. The study was published on 8 June 2017.",
+      "principle": "Many electromechanical parts consist of copper contacts overmoulded with glass-fibre reinforced PBT. Shredding such parts gives a mix that is hard to sort. Here, the CreaSolv process dissolves the PBT and leaves the copper intact. The solvent is then recovered by vacuum distillation and degassing extrusion.",
+      "novelty": "The process was scaled from the laboratory to a 50 L technical unit and the recycled plastic was tested against virgin material.",
+      "specifications": "Each part weighed 74.5 g, with 48.3 % copper. Only two of six screened solvents dissolved the PBT. At technical scale the plastic was dissolved at 190 °C for 60 min, and 996 ppm of solvent remained after drying at 170 °C. Recycled PBT reached a breaking stress of 30 MPa against 120 MPa for virgin PBT. A blend with 90 % virgin material also reached 120 MPa. The authors estimate €750,000 for a 1 t per day pilot plant.",
+      "advantages": "Copper comes out intact, and the plastic can be reused in blends.",
+      "limitations": "The recycled plastic is much weaker and lost its glass fibres. The solvents are proprietary. The cost figures are the authors' assumptions. The parts are copper contact assemblies in general, not cable connectors specifically.",
+      "applications": "Production scrap of overmoulded contacts, connectors and switch parts.",
+      "assessment": "Keep moulding scrap with copper inserts separate from mixed waste. A clean, single-type stream is what makes a dissolution process like this worth asking about.",
+      "maturity": "Published study with technical-scale trials, 8 June 2017."
+    },
+    "image": {
+      "path": "assets/media/fraunhofer-pbt-copper-recycling-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Knappich et al. 2017",
+      "source_url": "https://www.mdpi.com/2313-4321/2/2/9",
+      "en": "Breaking stress of recycled, blended and virgin PBT, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2313-4321/2/2/9",
+        "en": "Original study in Recycling 2, 2017"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "bea6ff62a9305e5cac1db644c9a077bd41e06c1f399f0890ca9df09e8528c83a",
+      "evidence_id": "2026-12-22: article page read, publication date 8 June 2017 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "dongguk-crimp-force-fault-detection-good-curves-2024-02-08",
+    "organization": "Dongguk University",
+    "country": "KR",
+    "category": "crimping",
+    "type": "research",
+    "model": "Mathematics 12, 537",
+    "source_date": "2024-02-08",
+    "original_source_publication_date": "2024-02-08",
+    "rd_priority": 66,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A crimp monitor learns faults from good crimps only",
+      "summary": "Dongguk University and the harness maker SUNG CHANG trained a fault detector for crimp force curves without collecting bad crimps first. The study was published on 8 February 2024.",
+      "principle": "Crimp force monitors compare each force curve with a reference and must be set up again for every terminal. Here, normal curves are scaled in the region before, at or after the force peak to create six kinds of synthetic faults. A small neural network learns to tell these from normal curves and is then applied to real production data.",
+      "novelty": "Defective crimps are rare, so training data for them is scarce. Generating faults from good curves avoids that problem.",
+      "specifications": "Data came from a production crimping machine with a piezoelectric sensor, over 15 datasets from April and May 2023, with 97 labelled bad crimps. Each curve has 200 points. Ten normal samples were expanded to 770. Average accuracy was 99.95 %, against 99.56 % for HBOS and 95.39 % for k-means. But the share of bad crimps caught was 85.72 %, lower than k-means at 93.44 % and Isolation Forest at 96.0 %.",
+      "advantages": "Setup needs only a few good curves, which suits frequent terminal changes.",
+      "limitations": "The high accuracy hides a lower catch rate for bad crimps than several simpler methods. There were only 97 defective samples, the paper gives two different totals for the dataset, and there is no direct comparison with the machine's own crimp force monitor.",
+      "applications": "Crimp quality monitoring in harness production with many terminal types.",
+      "assessment": "Judge any crimp monitor by the share of bad crimps it catches, not by overall accuracy. With few defects, 99.95 % accuracy can still miss one bad crimp in seven.",
+      "maturity": "Published study on production data, 8 February 2024."
+    },
+    "image": {
+      "path": "assets/media/dongguk-crimp-fault-detection-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/3.0/",
+      "credit": "Drawing: musterteil.de, data: Song et al. 2024",
+      "source_url": "https://www.mdpi.com/2227-7390/12/4/537",
+      "en": "Share of bad crimps detected by three methods, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2227-7390/12/4/537",
+        "en": "Original study in Mathematics 12, 2024"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "171f09b8537a5e616a3144acf59e68b4fc8d4bf5f1c393049d5702840bcb91cd",
+      "evidence_id": "2026-12-22: article page read, publication date 8 February 2024 and CC BY 3.0 licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "chemnitz-ultrasonic-niticu-wire-ferrule-2021-11-30",
+    "organization": "Chemnitz University of Technology",
+    "country": "DE",
+    "category": "contacts",
+    "type": "research",
+    "model": "Metals 11, 1936",
+    "source_date": "2021-11-30",
+    "original_source_publication_date": "2021-11-30",
+    "rd_priority": 56,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Ultrasonic welding joins shape-memory wire as thin as 200 µm to copper ferrules",
+      "summary": "Chemnitz University of Technology and Fraunhofer IWU welded thin NiTiCu shape-memory wires into silver-coated copper ferrules. The study was published on 30 November 2021.",
+      "principle": "Shape-memory wires contract when heated by current and serve as small actuators. They are hard to connect because crimping and soldering suit the alloy poorly. Here a linear ultrasonic welder pressed the wire inside a ferrule and bonded it by vibration. The joints were pulled apart while their resistance was measured.",
+      "novelty": "After welding, a short heat treatment at 170 °C for 10 minutes restored the shape-memory behaviour of the wire near the joint.",
+      "specifications": "The ferrule was 5 mm long with a 1 mm bore. Best settings were 60 N, 16 µm amplitude and 30 J. The base wire reached 996 MPa. One untreated joint broke in the wire at 988 MPa, while two others failed at 558 and 651 MPa. Heat-treated joints reached 579, 799 and 914 MPa, and all three wires pulled out of the ferrule.",
+      "advantages": "The method gives an electrical and mechanical connection without solder or adhesive.",
+      "limitations": "Only six joints were tensile tested, and only one reached full wire strength. Cracks were found in the weld zone, and the authors suggest the energy may be too high.",
+      "applications": "Connections for shape-memory actuators in valves, locks and small mechanisms.",
+      "assessment": "The spread from 579 to 914 MPa is the warning. Before relying on ultrasonic welding of thin special wires, pull-test at least ten joints per setting and look at the weakest, not the best.",
+      "maturity": "Published laboratory study, 30 November 2021."
+    },
+    "image": {
+      "path": "assets/media/chemnitz-niticu-weld-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Sprigode et al. 2021",
+      "source_url": "https://www.mdpi.com/2075-4701/11/12/1936",
+      "en": "Tensile strength of the base wire and of the best and weakest welded joints, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2075-4701/11/12/1936",
+        "en": "Original study in Metals 11, 2021"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "d3096cd9735171681b2f8fcf0969c1e2987c01d6dfd4b6524eda824b72c5e651",
+      "evidence_id": "2026-12-22: article page read, publication date 30 November 2021 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "changchun-aviation-crimp-indentation-pull-out-2022-12-19",
+    "organization": "Changchun University of Science and Technology",
+    "country": "CN",
+    "category": "crimping",
+    "type": "research",
+    "model": "DOI 10.1038/s41598-022-26563-7",
+    "source_date": "2022-12-19",
+    "original_source_publication_date": "2022-12-19",
+    "rd_priority": 68,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A 0.03 mm window decides whether an aviation crimp holds",
+      "summary": "Engineers from Changchun and AVIC Xi'an Aircraft simulated and tested how crimp depth affects the pull-out force of an aviation wire terminal. The study was published on 19 December 2022.",
+      "principle": "The terminal is a size 20 contact with a beryllium-copper barrel, crimped onto 22 AWG copper wire with 19 strands by four indenters that make eight indentations. A finite element model simulated the crimp and the following pull test. Real crimps were made with hand pliers at five tool settings.",
+      "novelty": "The study turns simulation and tests into a recommended indentation depth, instead of a single go or no-go pull value.",
+      "specifications": "Simulated and measured pull-out force differed by 2.6 %. The standard requires at least 60 N. Setting 1, over-crimped, gave 39.7 to 43.6 N. Setting 3 gave 81.3 to 83.3 N. Setting 5, under-crimped, gave 31.8 to 36.1 N because the strands slipped. Only settings 2 to 4 passed. The recommended depth is 0.38 to 0.41 mm, and strands start breaking completely above about 0.395 mm.",
+      "advantages": "The model shows both failure modes: strands cut by too deep a crimp and strands slipping from too shallow a crimp.",
+      "limitations": "One contact and wire combination, five samples per setting. The simulation used a rigid indenter and a raised indenter speed. Tolerances were treated only qualitatively.",
+      "applications": "Crimp tool setup and qualification for aircraft and other high-reliability harnesses.",
+      "assessment": "Pull-test crimps at both ends of the tool range, not only at the nominal setting. Here both too deep and too shallow fell below 60 N, so a single passing test proves little.",
+      "maturity": "Published study with laboratory tests, 19 December 2022."
+    },
+    "image": {
+      "path": "assets/media/changchun-aviation-crimp-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Li et al. 2022",
+      "source_url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC9763498",
+      "en": "Pull-out force of over-crimped, correctly crimped and under-crimped terminals, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://ncbi.nlm.nih.gov/pmc/articles/PMC9763498",
+        "en": "Original study, PubMed Central copy, 2022"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "eb6bf8981c13b8557b7740217c5d161bf05629b2794c3e973a7e2891a69530bf",
+      "evidence_id": "2026-12-22: PubMed Central copy read, publication date 19 December 2022 confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "bologna-tactile-wire-insertion-switchgear-2019-06-12",
+    "organization": "University of Bologna",
+    "country": "IT",
+    "category": "automation",
+    "type": "research",
+    "model": "Robotics 8, 46",
+    "source_date": "2019-06-12",
+    "original_source_publication_date": "2019-06-12",
+    "rd_priority": 64,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A gripper feels where the wire end is before pushing it into a terminal",
+      "summary": "Researchers from Bologna and Campania let a robot insert wires into switchgear terminals by touch. The results from the WIRES project were published on 12 June 2019.",
+      "principle": "A flexible wire never sits exactly where the robot expects it. Tactile pads with 16 sensing points in the gripper fingers measure the local shape of the wire, treated as a straight line. From this, the controller computes how far the wire end is offset and corrects the robot position before insertion.",
+      "novelty": "Switchgear wiring is still done by hand. The study shows that touch alone, without a camera at the terminal, can correct the wire position enough for insertion.",
+      "specifications": "The wire was 3 mm in diameter and the hole twice as wide, so the allowed offset was 1.5 mm. Static tests predicted an 85 % success rate. In 40 insertion trials, 33 succeeded, or 82.5 %. The wire end stood 22 mm out of the fingers.",
+      "advantages": "Tactile sensing works where a camera view is blocked by the gripper or by other wires.",
+      "limitations": "The problem is treated in two dimensions. The wire is assumed straight with a known cross-section, and the pose of the switchgear is assumed known. No insertion forces are reported.",
+      "applications": "Automated wiring of switchgear cabinets and control panels.",
+      "assessment": "Record how far wire ends stick out of your manual crimp or strip station. A consistent protrusion, like the 22 mm here, makes any later robot insertion much easier.",
+      "maturity": "Published laboratory study, 12 June 2019."
+    },
+    "image": {
+      "path": "assets/media/bologna-tactile-wire-insertion-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Palli and Pirozzi 2019",
+      "source_url": "https://www.mdpi.com/2218-6581/8/2/46",
+      "en": "Expected and measured insertion success rates, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2218-6581/8/2/46",
+        "en": "Original study in Robotics 8, 2019"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "57a318dd8c4853c68620cd55d30d2e320aa9354a23719fcc489f141785fc636c",
+      "evidence_id": "2026-12-22: article page read, publication date 12 June 2019 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
+    "slug": "asu-cable-xlpe-recycled-polyurethane-foam-2022-06-26",
+    "organization": "Arizona State University",
+    "country": "US",
+    "category": "recycling",
+    "type": "research",
+    "model": "Polymers 14, 2589",
+    "source_date": "2022-06-26",
+    "original_source_publication_date": "2022-06-26",
+    "rd_priority": 57,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Ground XLPE from scrap cable makes polyurethane foam three times stronger",
+      "summary": "Arizona State University and the utility Salt River Project turned the crosslinked insulation of scrap power cable into a filler for rigid foam. The study was published on 26 June 2022.",
+      "principle": "Crosslinked polyethylene cannot be melted and remoulded, so XLPE insulation from old cable usually ends up in landfill. The team separated it from copper and aluminium with water flotation and sonication, milled it to about 9.4 µm and mixed it into polyurethane foam.",
+      "novelty": "The project uses the crosslinked plastic as a functional filler instead of trying to melt it.",
+      "specifications": "The utility's site produces about 540 tons of cable waste per year. XLPE contents of up to 47.37 wt% were tested. Compressive strength at 95 % strain rose from 23.8 MPa for plain foam to 73.6 MPa with 33.33 wt% XLPE. Thermal conductivity was about 0.04 to 0.06 W/mK. In a fluctuating temperature test, the inside temperature swung about 12 °C with filler against 22 °C without.",
+      "advantages": "A waste stream that is otherwise landfilled becomes a filler for insulating panels.",
+      "limitations": "Above 47.37 wt% the foam structure broke down. Steady-state insulation did not improve, tests stayed below 100 °C, and density and cell size are not reported. Some modulus values in the paper have inconsistent units.",
+      "applications": "Recycling of XLPE insulation from medium- and high-voltage cable scrap.",
+      "assessment": "Ask your cable recycler what happens to the XLPE fraction after the metal is recovered. If it is landfilled, a filler use like this one could be worth testing.",
+      "maturity": "Published laboratory study, 26 June 2022."
+    },
+    "image": {
+      "path": "assets/media/asu-xlpe-foam-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Bawareth et al. 2022",
+      "source_url": "https://www.mdpi.com/2073-4360/14/13/2589",
+      "en": "Compressive strength of plain foam and foam with XLPE from scrap cable, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2073-4360/14/13/2589",
+        "en": "Original study in Polymers 14, 2022"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "47c49fd7249acd9b07907c5f78b2461e2a97a8b1b5c81e5aeaab81f1c48d7ea5",
+      "evidence_id": "2026-12-22: article page read, publication date 26 June 2022 and CC BY licence confirmed; figure drawn from reported values"
+    }
+  },
+  {
     "slug": "komax-laselec-aerospace-wire-processing-order-2017-11-07",
     "organization": "Komax",
     "country": "CH",

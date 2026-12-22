@@ -249,5 +249,107 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Komax 2017",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/asu-xlpe-foam-drawing.png": {
+    "sha256": "8036002ee0917b8bfc57ac3085ac1778421eb3003d977d0e523b26422ea0b1fa",
+    "permission_evidence_url": "https://www.mdpi.com/2073-4360/14/13/2589",
+    "credit": "Drawing: musterteil.de, data: Bawareth et al. 2022",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/bologna-tactile-wire-insertion-drawing.png": {
+    "sha256": "d0d90cd04b88a3211b7e44b320b75a6093e3ade744b3c19637dc90e84227b90a",
+    "permission_evidence_url": "https://www.mdpi.com/2218-6581/8/2/46",
+    "credit": "Drawing: musterteil.de, data: Palli and Pirozzi 2019",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/changchun-aviation-crimp-drawing.png": {
+    "sha256": "00329a1f39a5052197f82121384a3f8e3cb74b71478ab0b11b080f3f0aa5b8c8",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Li et al. 2022",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/chemnitz-niticu-weld-drawing.png": {
+    "sha256": "1a09d9cb7ad39a5c5966d0b5f22343eac7be7d66c4145a3b33dfda24fa0505fe",
+    "permission_evidence_url": "https://www.mdpi.com/2075-4701/11/12/1936",
+    "credit": "Drawing: musterteil.de, data: Sprigode et al. 2021",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/dongguk-crimp-fault-detection-drawing.png": {
+    "sha256": "0cb7aa1ecbd6911518b602056175e48d72132d13c62d93bd531e7cc59297da60",
+    "permission_evidence_url": "https://www.mdpi.com/2227-7390/12/4/537",
+    "credit": "Drawing: musterteil.de, data: Song et al. 2024",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/fraunhofer-pbt-copper-recycling-drawing.png": {
+    "sha256": "0cd841b1076072433b82f3f813c413c0a681b053ceedef14eed96a0b1ba5584e",
+    "permission_evidence_url": "https://www.mdpi.com/2313-4321/2/2/9",
+    "credit": "Drawing: musterteil.de, data: Knappich et al. 2017",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/ge-cable-sensor-data-reduction-drawing.png": {
+    "sha256": "cfd2f3dad003d29cf594c16d979456069dc98579f49b11b758097bdc2fcdfd67",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: US 8,868,360 B2",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/kitech-magnetic-pulse-crimp-drawing.png": {
+    "sha256": "dbc31d72531baf864e6a6545da222fb8dcd5f3e02af935b7b5abb3e20459f8c7",
+    "permission_evidence_url": "https://www.mdpi.com/2075-4701/13/11/1903",
+    "credit": "Drawing: musterteil.de, data: Kim and Shim 2023",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/ljubljana-weld-vs-solder-drawing.png": {
+    "sha256": "f8135caff6eb402416a956eedb852bcfcb75d39e55e8f40443bebdf435326ba1",
+    "permission_evidence_url": "https://mdpi.com/1996-1944/17/2/334",
+    "credit": "Drawing: musterteil.de, data: Logar et al. 2024",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/mit-cable-following-drawing.png": {
+    "sha256": "093a66c58eb2833a685113d5a85ed863fd571e11f91a4cd3561dbcda7556ff2a",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: She et al. 2019",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/neu-aluminium-wire-fatigue-drawing.png": {
+    "sha256": "3fb2575a496d7cfe9fcb65de4d1be47ea42a94705877590d2431c745bb7b7e1f",
+    "permission_evidence_url": "https://www.mdpi.com/1996-1944/9/9/764",
+    "credit": "Drawing: musterteil.de, data: Hou et al. 2016",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/osaka-entangled-harness-drawing.png": {
+    "sha256": "7ac977c9e6690ca4dd6c81f960fcd2686af075e6a516c7e132ec2192d44761d9",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Zhang et al. 2021",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/psg-ultrasonic-wire-weld-drawing.png": {
+    "sha256": "aa6986878602c9e9f36168257e333169aeac9eb96adf0addb30c7f68735dc972",
+    "permission_evidence_url": "https://www.mdpi.com/1996-1944/11/6/1010",
+    "credit": "Drawing: musterteil.de, data: Pradeep Kumar 2018",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/scut-connector-resistance-model-drawing.png": {
+    "sha256": "691a89bb70e083d85ad32b4f7737c84a812a27e54e6cd56d4662d42d13a16649",
+    "permission_evidence_url": "https://mdpi.com/1996-1073/11/7/1667/htm",
+    "credit": "Drawing: musterteil.de, data: Yang et al. 2018",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/shanghai-fiber-acoustic-pd-drawing.png": {
+    "sha256": "efdc08e658ad5f0fe7a03bd054363266b27fa3600d7ca84f11376a59f667e606",
+    "permission_evidence_url": "https://mdpi.com/1424-8220/16/12/2026/htm",
+    "credit": "Drawing: musterteil.de, data: Zhang et al. 2016",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/tohoku-ball-mill-cable-drawing.png": {
+    "sha256": "c594c04024ff5c2ddefa286dc4470f481854fec5248b1146540c1b1cd3fadba7",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Lu et al. 2023",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/wonkwang-xlpe-tree-failure-drawing.png": {
+    "sha256": "cbf7a0f02795bbc8697531414c62888a0ae4a2734248162c310f2a0e0ea30cd7",
+    "permission_evidence_url": "https://www.mdpi.com/1996-1073/10/11/1789",
+    "credit": "Drawing: musterteil.de, data: Jang and Park 2017",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
   }
 }

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27;; font-src &#x27;self&#x27;; script-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; worker-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<title>A neural network predicts how well a ball mill strips copper from thin cable · musterteil.de</title>
+<meta name="description" content="Tohoku University and Shanghai University of Engineering Science trained a neural network on ball mill trials to predict how copper and PVC separate from cable waste. The study appeared on 19 May 2023.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://musterteil.de/articles/tohoku-neural-network-ball-milling-cable-waste-2023-05-19/">
+
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/sofia-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/edition.css">
+<meta property="og:site_name" content="musterteil.de">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A neural network predicts how well a ball mill strips copper from thin cable">
+<meta property="og:description" content="Tohoku University and Shanghai University of Engineering Science trained a neural network on ball mill trials to predict how copper and PVC separate from cable waste. The study appeared on 19 May 2023.">
+<meta property="og:url" content="https://musterteil.de/articles/tohoku-neural-network-ball-milling-cable-waste-2023-05-19/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://musterteil.de/assets/media/tohoku-ball-mill-cable-drawing.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-22">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="musterteil.de">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap bar">
+<a class="brand" href="/" dir="ltr" translate="no">musterteil<span>.de</span></a>
+<nav class="sections" aria-label="Main navigation"><a href="/daily/">Daily edition</a><a href="/topics/">Technologies</a><a href="/manufacturers/">Manufacturers</a><a href="/countries/">Countries</a><a href="/archive/">Archive</a></nav>
+<a class="search-link" href="/archive/#search-panel">Search</a>
+
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap"><article class="story" itemscope itemtype="https://schema.org/Article">
+<header class="story-head"><p class="entry-kind"><a href="/topics/recycling/">Recycling</a> <span>Research</span></p>
+<h1 itemprop="headline">A neural network predicts how well a ball mill strips copper from thin cable</h1>
+<p class="lead" itemprop="description">Tohoku University and Shanghai University of Engineering Science trained a neural network on ball mill trials to predict how copper and PVC separate from cable waste. The study appeared on 19 May 2023.</p>
+<aside class="source-highlight"><h2>Original sources</h2><ul><li><bdi><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10956031/" rel="noopener noreferrer" referrerpolicy="no-referrer">Original study, PubMed Central copy, 2023</a></bdi></li><li><a href="#original-sources">All (1)</a></li></ul></aside></header>
+<figure class="evidence-image"><a href="/assets/media/tohoku-ball-mill-cable-drawing.png"><img src="/assets/media/tohoku-ball-mill-cable-drawing.png" alt="Estimated yearly cable waste and recoverable PVC and copper, drawn to scale" width="1500" height="1000" fetchpriority="high"></a><figcaption>Estimated yearly cable waste and recoverable PVC and copper, drawn to scale <span><bdi><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10956031/" rel="noopener noreferrer" referrerpolicy="no-referrer">Drawing: musterteil.de, data: Lu et al. 2023</a></bdi> <a href="https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md" rel="noopener noreferrer" referrerpolicy="no-referrer">Reuse rights</a></span></figcaption></figure>
+<div class="story-body"><aside class="data-sheet"><dl class="facts"><div><dt>Organization</dt><dd><a href="/manufacturers/tohoku-university/"><bdi>Tohoku University</bdi></a></dd></div><div><dt>Country</dt><dd>Japan</dd></div><div><dt>Article publication</dt><dd><time datetime="2026-12-22" itemprop="datePublished">22 December 2026</time></dd></div><div><dt>Original publication</dt><dd><time datetime="2023-05-19">19 May 2023</time></dd></div><div><dt>Model</dt><dd><bdi>DOI 10.1038/s44172-023-00079-y</bdi></dd></div></dl></aside>
+<div class="story-text"><p class="maturity"><strong>Development status</strong> Retrospective archive article. Published laboratory study with modelling, 19 May 2023.</p>
+<div itemprop="articleBody"><section class="chapter"><p>In a ball mill, steel balls hit cable pieces until the PVC insulation comes off the copper. Separation depends on cable size, ball size, load and impact energy. A recurrent neural network learned from six experimental datasets how separation develops over milling time. A sensitivity analysis then ranked the factors.</p><p>The model reuses earlier experiments by the same group and replaces many new trials with predictions.</p><p>A trained model can suggest mill settings without many trial runs.</p></section><section class="chapter"><h2>Documented specifications</h2><p>Cable diameters were 1.5, 2.1 and 2.7 mm, and grinding balls 15 and 20 mm. Impact energy ranged from about 0.13 to 0.47 J/s. The prediction error ranged from 0.0015 to 0.0145, with R² above 0.95 in most cases. Copper purity exceeded 99 %. Laboratory electricity use was 1.28 kWh per kg of cable. The cable load and impact energy mattered most.</p></section><section class="chapter"><h2>Limitations</h2><p>Training data was limited, and the model is less accurate for 2.7 mm cable. It has not been validated for other mills or scales. The industrial potential the authors calculate is an estimate, not a measurement.</p></section><section class="chapter"><h2>Engineering assessment</h2><p>Load matters most according to this study. If you test ball milling on cable scrap, change the charge weight first and keep everything else fixed.</p><p>Recycling of thin cable and harness scrap where shredding loses fine copper.</p></section></div>
+<section class="sources" id="original-sources"><h2>Original sources</h2><ul><li><bdi><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10956031/" rel="noopener noreferrer" referrerpolicy="no-referrer">Original study, PubMed Central copy, 2023</a></bdi></li></ul></section>
+<p class="byline">Research and curation: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="/editorial/"><bdi itemprop="name">Amir Mobasheraghdam</bdi></a></span>. Research and writing are AI-assisted. Awaiting the editor’s review.</p></div></div>
+</article>
+<section class="related" aria-labelledby="related"><h2 class="section-title" id="related">More articles</h2><ul><li><a href="/articles/tohoku-harness-pvc-swelling-ball-milling-2020-07-01/">Soak the harness first, then the insulation lets go of the copper</a><span>Recycling</span></li><li><a href="/articles/asu-cable-xlpe-recycled-polyurethane-foam-2022-06-26/">Ground XLPE from scrap cable makes polyurethane foam three times stronger</a><span>Recycling</span></li><li><a href="/articles/coimbra-copper-cable-waste-gravity-separation-2018-11-08/">Jig and shaking table pull 97 % pure copper out of shredded cable</a><span>Recycling</span></li><li><a href="/articles/fraunhofer-ivv-pbt-copper-contact-recycling-2017-06-08/">A solvent frees copper contacts from glass-fibre PBT</a><span>Recycling</span></li></ul></section></div></main>
+<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> Research and curation: <a href="/editorial/"><bdi>Amir Mobasheraghdam</bdi></a>. Free news magazine without cookies or tracking.</p><nav aria-label="Editorial and legal"><a href="/editorial/">About me</a><a href="/sources/">Sources</a><a href="/corrections/">Corrections</a><a href="/en/impressum/">Legal notice</a><a href="/en/privacy/">Privacy</a><a href="/impressum/" lang="de">Impressum</a><a href="/feed.xml">RSS</a></nav></div></footer>
+</body>
+</html>
