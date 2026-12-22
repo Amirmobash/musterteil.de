@@ -1,5 +1,204 @@
 [
   {
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "original_event_date": null,
+    "slug": "chalmers-yolov5-harness-connector-detection-2023-09-24",
+    "organization": "Chalmers University of Technology",
+    "country": "SE",
+    "category": "automation",
+    "type": "research",
+    "model": "arXiv 2309.13746",
+    "source_date": "2023-09-24",
+    "original_source_publication_date": "2023-09-24",
+    "rd_priority": 66,
+    "freshness": "historical",
+    "historical_archive": true,
+    "en": {
+      "title": "YOLOv5 beats Faster R-CNN at spotting harness connectors",
+      "summary": "Two researchers at Chalmers trained two image detectors to find automotive harness connectors, a first step towards robots that mate them. Their 2023 paper also shows which connectors the software keeps confusing.",
+      "principle": "Before a robot can plug a harness connector, a camera has to find it and tell its type. The study compares a two-stage detector, Faster R-CNN, which first proposes regions and then classifies them, with a one-stage detector, YOLOv5, which does both in one pass.",
+      "novelty": "Earlier vision work on harness connectors rarely used deep learning. The authors built their own dataset of 20 connector types supplied by Wiretronic and published a direct comparison.",
+      "specifications": "The dataset has 360 photos taken with an iPhone 11 at 4032 × 3024 pixels. On the test images, YOLOv5 reached a mean average precision of 88.5 % at IoU 0.5. Faster R-CNN reached 69.4 % at a threshold of 0.1 and 54.4 % at 0.5. Training ran on an NVIDIA RTX 4090. Inference speed is not reported.",
+      "advantages": "Both detectors work on ordinary RGB photos. YOLOv5 was clearly more accurate on the same data.",
+      "limitations": "The dataset is small. Box-shaped labels fit rotated connectors poorly. Connectors that differ only in width, or only in the colour of a hidden seal ring, were often confused, with precision below 50 % for some types. No robot test is reported.",
+      "applications": "Vision for robotic connector mating in automotive harness installation and testing.",
+      "assessment": "Look at your own connector list before buying a vision system. Pairs that differ only in width or in a hidden colour will trouble any camera. The authors suggest several views, or asking the connector maker for a visible marking.",
+      "maturity": "Preprint posted on arXiv on 24 September 2023. Paper in the proceedings of IEEE CASE 2023. Laboratory dataset only."
+    },
+    "image": {
+      "path": "assets/media/chalmers-connector-detection-map-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "credit": "Drawing: musterteil.de, data: Wang and Johansson 2023",
+      "source_url": "https://arxiv.org/abs/2309.13746",
+      "en": "Mean average precision of Faster R-CNN and YOLOv5 on harness connectors, drawn to scale",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://arxiv.org/abs/2309.13746",
+        "en": "Original preprint on arXiv, 2023"
+      },
+      {
+        "kind": "secondary",
+        "url": "https://research.chalmers.se/en/publication/538117",
+        "en": "Chalmers publication record, IEEE CASE 2023"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "3ad27ae0fed0f66d6cc125aee31725bfd98c6e752cba9e384673328935bd6f62",
+      "evidence_id": "2026-12-22: preprint and abstract page read, submission date 24 September 2023 confirmed, conference record checked at Chalmers, figure drawn from reported mAP values"
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "original_event_date": null,
+    "slug": "pnnl-fdr-bandwidth-nuclear-cable-nde-2016-09-13",
+    "organization": "Pacific Northwest National Laboratory",
+    "country": "US",
+    "category": "quality",
+    "type": "research",
+    "model": "PNNL-25634",
+    "source_date": "2016-09-13",
+    "original_source_publication_date": "2016-09-13",
+    "rd_priority": 64,
+    "freshness": "historical",
+    "historical_archive": true,
+    "en": {
+      "title": "More bandwidth lets reflectometry find more cable faults",
+      "summary": "A 2016 report from Pacific Northwest National Laboratory compares electrical tests for ageing cables in nuclear power plants. Frequency domain reflectometry came out as the most practical field method, provided it uses enough bandwidth.",
+      "principle": "Frequency domain reflectometry, or FDR, sends a sweep of frequencies into a cable and records what comes back. A spot where the insulation has aged or been damaged changes the impedance and reflects part of the signal. A transform turns the sweep into a plot of reflections along the cable length, so a fault can be located from one end.",
+      "novelty": "The authors combined a literature review with hands-on tests. They ran three FDR systems on the same set of aged and damaged cables: a Keysight network analyzer, Wirescan LIRA and the AMS CHAR system.",
+      "specifications": "At 100 MHz bandwidth, about half of the induced faults were detected. Above 200 MHz, detection rose to over 75 %. The three systems agreed on local thermal ageing in five of eight cables. Neither cable exposed to 60,000 Gy of radiation showed a detectable FDR peak. The authors recommend at least 300 MHz for short cables like these.",
+      "advantages": "FDR is non-destructive and works from a cable end. The usual benchmark, elongation at break of the insulation, destroys the sample.",
+      "limitations": "The test cables were short laboratory samples. The instruments gave slightly different spectra, and unshielded cable was noisier. Uniform ageing along a whole cable may produce no clear peak. The report states that no single test works for all cables and that FDR does not yet estimate remaining life.",
+      "applications": "Condition monitoring of low- and medium-voltage cables in power plants and other installations with long service lives.",
+      "assessment": "Record a baseline trace on new cable and keep using the same instrument for later checks, as the report advises. When choosing an FDR or TDR unit for short cables, ask the supplier for its bandwidth before anything else.",
+      "maturity": "Laboratory milestone report for the U.S. Department of Energy, published 13 September 2016."
+    },
+    "image": {
+      "path": "assets/media/pnnl-fdr-bandwidth-detection-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "credit": "Drawing: musterteil.de, data: Glass et al. 2016, PNNL",
+      "source_url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-25634.pdf",
+      "en": "Share of induced faults detected at 100 MHz and above 200 MHz bandwidth, drawn to scale",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-25634.pdf",
+        "en": "Original report PNNL-25634, 2016"
+      },
+      {
+        "kind": "secondary",
+        "url": "https://www.pnnl.gov/publications/bulk-electrical-cable-non-destructive-examination-methods-nuclear-power-plant-cable",
+        "en": "PNNL publication record with date"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "89e01ee57a44173399ed5e9b7ee5acc53a62840a7cb8d6729550793904eab9cf",
+      "evidence_id": "2026-12-22: report PDF read, publication date 13 September 2016 confirmed on the PNNL record, figure drawn from the reported detection shares, no third-party image used"
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "original_event_date": null,
+    "slug": "cluj-harness-cobot-ai-digital-twin-review-2026-10-10",
+    "organization": "Technical University of Cluj-Napoca",
+    "country": "RO",
+    "category": "assembly",
+    "type": "research",
+    "model": "Machines 14, 1178",
+    "source_date": "2026-10-10",
+    "original_source_publication_date": "2026-10-10",
+    "rd_priority": 70,
+    "freshness": "historical",
+    "historical_archive": true,
+    "en": {
+      "title": "Review finds no harness cell that runs cobots, AI and digital twins together",
+      "summary": "Four engineers in Cluj-Napoca sorted the research on automating automotive wire harness production. Their review, published on 10 October 2026, shows where the evidence is solid and where it is still thin.",
+      "principle": "A wire harness is a branched bundle of limp wires, so most of its assembly is still done by hand. The review groups the research into three tools. Collaborative robots share a bench with the worker. AI handles perception and grasping of the flexible wires. Digital twins are virtual models of a cell, used for planning and safety checks.",
+      "novelty": "The authors rate each study by how close it is to the factory floor, using their own readiness criteria. This separates measured results from simulation estimates.",
+      "specifications": "The search covered Scopus, Web of Science, IEEE Xplore and Google Scholar from 2015 to early 2026. It returned 123 records, of which 64 studies were kept. An update to 30 August 2026 added 19, for 83 in total. The strongest measured result is cobot taping: in one prototype, cycle time fell from 40 to 35 s and the RULA ergonomics score from 6 to 7 down to about 3. Simulated cobot cells projected 12.3 to 22.3 % shorter cycles and a payback of about 11 to 20 months.",
+      "advantages": "The review keeps laboratory, simulation and factory results apart. It also lists the figures that studies rarely report, such as changeover and tool-change times.",
+      "limitations": "It is a narrative review, so there is no meta-analysis and no formal risk-of-bias score. Outcome measures differ widely between studies. The readiness ratings are the authors' own. A correction to the article appeared on 26 November 2026.",
+      "applications": "Planning automation steps in automotive harness plants, and choosing research topics in harness robotics.",
+      "assessment": "The review points to single tasks, not full cells. A plant can list its bench tasks, note which ones repeat at fixed positions, such as taping or cable ties, and score their strain with RULA. Those tasks are the ones with measured results behind them.",
+      "maturity": "Published review, 10 October 2026. The authors found no continuously operating cell that combines cobots, AI and digital twins."
+    },
+    "image": {
+      "path": "assets/media/cluj-harness-review-evidence-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/3.0/",
+      "credit": "Drawing: musterteil.de, data: Șut et al. 2026",
+      "source_url": "https://www.mdpi.com/2075-1702/14/10/1178",
+      "en": "Records found, studies kept and total studies after the update, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2075-1702/14/10/1178",
+        "en": "Original review in Machines 14, 2026"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "c30292bcc66e17a5ddac6f49827a81ca23cce3e4baa48af8f110285dfd4a9bfd",
+      "evidence_id": "2026-12-22: article page read, publication date 10 October 2026, CC BY 3.0 licence and correction notice confirmed, figure drawn from the reported study counts"
+    }
+  },
+  {
     "slug": "bolzano-collaborative-wire-harness-taping-station-2021-03-05",
     "organization": "Free University of Bozen-Bolzano",
     "country": "IT",

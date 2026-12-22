@@ -225,5 +225,23 @@
     "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
     "credit": "Drawing: musterteil.de, data: Palomba et al. 2021",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/cluj-harness-review-evidence-drawing.png": {
+    "sha256": "a2899eeb68223b819716b5a863659568565325d36e7fe19a9b0fb169496270f5",
+    "permission_evidence_url": "https://www.mdpi.com/2075-1702/14/10/1178",
+    "credit": "Drawing: musterteil.de, data: Șut et al. 2026",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/pnnl-fdr-bandwidth-detection-drawing.png": {
+    "sha256": "1a370303c92d4ca00f79ad447acbce34ffc7cfdd8ce3d9d5292c015732cb3cbb",
+    "permission_evidence_url": "https://www.pnnl.gov/publications/bulk-electrical-cable-non-destructive-examination-methods-nuclear-power-plant-cable",
+    "credit": "Drawing: musterteil.de, data: Glass et al. 2016, PNNL",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/chalmers-connector-detection-map-drawing.png": {
+    "sha256": "235a72ec39764ab12d7b628225b8cf0482b8359982b66eab9bb9614d00f7fc23",
+    "permission_evidence_url": "https://arxiv.org/abs/2309.13746",
+    "credit": "Drawing: musterteil.de, data: Wang and Johansson 2023",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }

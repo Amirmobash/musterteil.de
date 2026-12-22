@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27;; font-src &#x27;self&#x27;; script-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; worker-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<title>YOLOv5 beats Faster R-CNN at spotting harness connectors · musterteil.de</title>
+<meta name="description" content="Two researchers at Chalmers trained two image detectors to find automotive harness connectors, a first step towards robots that mate them. Their 2023 paper also shows which connectors the software keeps confusing.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://musterteil.de/articles/chalmers-yolov5-harness-connector-detection-2023-09-24/">
+
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/sofia-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/edition.css">
+<meta property="og:site_name" content="musterteil.de">
+<meta property="og:type" content="article">
+<meta property="og:title" content="YOLOv5 beats Faster R-CNN at spotting harness connectors">
+<meta property="og:description" content="Two researchers at Chalmers trained two image detectors to find automotive harness connectors, a first step towards robots that mate them. Their 2023 paper also shows which connectors the software keeps confusing.">
+<meta property="og:url" content="https://musterteil.de/articles/chalmers-yolov5-harness-connector-detection-2023-09-24/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://musterteil.de/assets/media/chalmers-connector-detection-map-drawing.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-22">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="musterteil.de">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap bar">
+<a class="brand" href="/" dir="ltr" translate="no">musterteil<span>.de</span></a>
+<nav class="sections" aria-label="Main navigation"><a href="/daily/">Daily edition</a><a href="/topics/">Technologies</a><a href="/manufacturers/">Manufacturers</a><a href="/countries/">Countries</a><a href="/archive/">Archive</a></nav>
+<a class="search-link" href="/archive/#search-panel">Search</a>
+
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap"><article class="story" itemscope itemtype="https://schema.org/Article">
+<header class="story-head"><p class="entry-kind"><a href="/topics/automation/">Robotics and automation</a> <span>Research</span></p>
+<h1 itemprop="headline">YOLOv5 beats Faster R-CNN at spotting harness connectors</h1>
+<p class="lead" itemprop="description">Two researchers at Chalmers trained two image detectors to find automotive harness connectors, a first step towards robots that mate them. Their 2023 paper also shows which connectors the software keeps confusing.</p>
+<aside class="source-highlight"><h2>Original sources</h2><ul><li><bdi><a href="https://arxiv.org/abs/2309.13746" rel="noopener noreferrer" referrerpolicy="no-referrer">Original preprint on arXiv, 2023</a></bdi></li><li><a href="#original-sources">All (2)</a></li></ul></aside></header>
+<figure class="evidence-image"><a href="/assets/media/chalmers-connector-detection-map-drawing.png"><img src="/assets/media/chalmers-connector-detection-map-drawing.png" alt="Mean average precision of Faster R-CNN and YOLOv5 on harness connectors, drawn to scale" width="1500" height="1000" fetchpriority="high"></a><figcaption>Mean average precision of Faster R-CNN and YOLOv5 on harness connectors, drawn to scale <span><bdi><a href="https://arxiv.org/abs/2309.13746" rel="noopener noreferrer" referrerpolicy="no-referrer">Drawing: musterteil.de, data: Wang and Johansson 2023</a></bdi> <a href="https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md" rel="noopener noreferrer" referrerpolicy="no-referrer">Reuse rights</a></span></figcaption></figure>
+<div class="story-body"><aside class="data-sheet"><dl class="facts"><div><dt>Organization</dt><dd><a href="/manufacturers/chalmers-university-of-technology/"><bdi>Chalmers University of Technology</bdi></a></dd></div><div><dt>Country</dt><dd>Sweden</dd></div><div><dt>Article publication</dt><dd><time datetime="2026-12-22" itemprop="datePublished">22 December 2026</time></dd></div><div><dt>Original publication</dt><dd><time datetime="2023-09-24">24 September 2023</time></dd></div><div><dt>Model</dt><dd><bdi>arXiv 2309.13746</bdi></dd></div></dl></aside>
+<div class="story-text"><p class="maturity"><strong>Development status</strong> Retrospective archive article. Preprint posted on arXiv on 24 September 2023. Paper in the proceedings of IEEE CASE 2023. Laboratory dataset only.</p>
+<div itemprop="articleBody"><section class="chapter"><p>Before a robot can plug a harness connector, a camera has to find it and tell its type. The study compares a two-stage detector, Faster R-CNN, which first proposes regions and then classifies them, with a one-stage detector, YOLOv5, which does both in one pass.</p><p>Earlier vision work on harness connectors rarely used deep learning. The authors built their own dataset of 20 connector types supplied by Wiretronic and published a direct comparison.</p><p>Both detectors work on ordinary RGB photos. YOLOv5 was clearly more accurate on the same data.</p></section><section class="chapter"><h2>Documented specifications</h2><p>The dataset has 360 photos taken with an iPhone 11 at 4032 × 3024 pixels. On the test images, YOLOv5 reached a mean average precision of 88.5 % at IoU 0.5. Faster R-CNN reached 69.4 % at a threshold of 0.1 and 54.4 % at 0.5. Training ran on an NVIDIA RTX 4090. Inference speed is not reported.</p></section><section class="chapter"><h2>Limitations</h2><p>The dataset is small. Box-shaped labels fit rotated connectors poorly. Connectors that differ only in width, or only in the colour of a hidden seal ring, were often confused, with precision below 50 % for some types. No robot test is reported.</p></section><section class="chapter"><h2>Engineering assessment</h2><p>Look at your own connector list before buying a vision system. Pairs that differ only in width or in a hidden colour will trouble any camera. The authors suggest several views, or asking the connector maker for a visible marking.</p><p>Vision for robotic connector mating in automotive harness installation and testing.</p></section></div>
+<section class="sources" id="original-sources"><h2>Original sources</h2><ul><li><bdi><a href="https://arxiv.org/abs/2309.13746" rel="noopener noreferrer" referrerpolicy="no-referrer">Original preprint on arXiv, 2023</a></bdi></li><li><bdi><a href="https://research.chalmers.se/en/publication/538117" rel="noopener noreferrer" referrerpolicy="no-referrer">Chalmers publication record, IEEE CASE 2023</a></bdi></li></ul></section>
+<p class="byline">Research and curation: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="/editorial/"><bdi itemprop="name">Amir Mobasheraghdam</bdi></a></span>. Research and writing are AI-assisted. Awaiting the editor’s review.</p></div></div>
+</article>
+<section class="related" aria-labelledby="related"><h2 class="section-title" id="related">More articles</h2><ul><li><a href="/articles/micro-epsilon-scancontrol-3010-200-cable-insertion-2026-01-16/">A laser line guides robots that push wires into housings</a><span>Robotics and automation</span></li><li><a href="/articles/rittal-wire-terminal-wt-l5-l10-2026-04-20/">Wire Terminal WT L automates wire preparation on a compact footprint</a><span>Robotics and automation</span></li><li><a href="/articles/source-robotics-stepfoc-v111-2026-12-08/">STEPFOC V111 fixes calibration status for a stepper-driven gripper</a><span>Robotics and automation</span></li><li><a href="/articles/patent-wo2022014520a1-us12822367b2-grant-2026-12-08/">US12822367B2 · A harness gripper for tight mating spaces</a><span>Robotics and automation</span></li></ul></section></div></main>
+<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> Research and curation: <a href="/editorial/"><bdi>Amir Mobasheraghdam</bdi></a>. Free news magazine without cookies or tracking.</p><nav aria-label="Editorial and legal"><a href="/editorial/">About me</a><a href="/sources/">Sources</a><a href="/corrections/">Corrections</a><a href="/en/impressum/">Legal notice</a><a href="/en/privacy/">Privacy</a><a href="/impressum/" lang="de">Impressum</a><a href="/feed.xml">RSS</a></nav></div></footer>
+</body>
+</html>
