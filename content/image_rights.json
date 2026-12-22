@@ -189,5 +189,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Komax",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/hfct-uhf-partial-discharge-range-drawing.png": {
+    "sha256": "41d6e3689bf344f898a51e6e3e0f5223db0b363f435fa017dc9a74dd97276b9b",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "Drawing: musterteil.de, data: Álvarez et al. 2015",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
   }
 }

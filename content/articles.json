@@ -1,5 +1,68 @@
 [
   {
+    "slug": "upm-lcoe-hfct-uhf-online-partial-discharge-2015-03-25",
+    "organization": "Polytechnic University of Madrid / LCOE-FFII",
+    "country": "ES",
+    "category": "quality",
+    "type": "research",
+    "model": "Sensors 15, 7360",
+    "source_date": "2015-03-25",
+    "original_source_publication_date": "2015-03-25",
+    "rd_priority": 70,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Two sensors for one cable fault, and why the clamp went further",
+      "summary": "A Spanish team tested how to find partial discharges in a medium-voltage cable system while it stays energised. Their study of 25 March 2015 combines high-frequency clamps on the earth connections with UHF couplers. In their 867 m test cable, the clamps located sources along the line. A UHF pulse in the cable was no longer detectable after 5 m.",
+      "principle": "A partial discharge is a small spark inside a void or at an edge in the insulation. Each spark sends a short current pulse along the cable. A high-frequency current transformer (HFCT) is a clamp around the earth connection. It picks up pulses from about 100 kHz to 20 MHz. A UHF coupler listens much higher, at hundreds of MHz. Two clamps at both cable ends compare arrival times. The time difference gives the position of the source.",
+      "novelty": "The authors, from the Polytechnic University of Madrid, the test laboratory LCOE-FFII and the company DIAEL, use both sensor types in one system. A converter shifts UHF pulses down so that the same HF instrument can record them. The instruments are synchronised by GPS to within 15 ns. Software filters noise, sorts pulses by their shape and maps them to positions.",
+      "specifications": "According to the paper, the test set had a gas-insulated switchgear compartment and 867 m of 12/20 kV XLPE cable with 240 mm² aluminium conductor. The cable was made of two lengths of 350 m and 517 m with a splice between them. It ran at 20 kV and 51 Hz. Four defects were built in: corona in the switchgear, corona in air, and internal defects in a termination and in the splice. The two HFCT sensors were 867 m apart. The recorder sampled at 100 MS/s with 14-bit resolution. In a separate measurement on a 500 m cable, a UHF pulse lost 67% of its amplitude in the first 2 m.",
+      "advantages": "The clamps go around existing earth leads, so the cable stays in service. With two clamps the team located sources at the termination and the splice. UHF couplers were nearly free of background noise and confirmed the internal defect at the termination.",
+      "limitations": "The paper gives no discharge levels in picocoulombs and no detection limit. HFCT and UHF are compared in words, not in numbers. One corona source was seen by only one clamp and could not be located. A source near a clamp could lie at that point or beyond it. The 10 ns sampling interval was too coarse to locate sources inside the 3 m switchgear compartment. All tests were in a laboratory set-up that imitated a grid, not on a cable in the field.",
+      "applications": "On-line condition checks on medium- and high-voltage cable systems, terminations, splices and switchgear.",
+      "assessment": "The 5 m figure is the practical lesson. A UHF coupler only sees discharges in the accessory it sits on. Cable sections between accessories need the HF clamps at both ends. A test team can check its own set-up before an on-line campaign. Inject a calibration pulse at one end of a known cable length. Record it with a clamp at each end and compare the computed position with the real one. Repeat with the pulse at a joint, if one is reachable.",
+      "maturity": "Published laboratory study, 25 March 2015."
+    },
+    "image": {
+      "path": "assets/media/hfct-uhf-partial-discharge-range-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/3.0/",
+      "credit": "Drawing: musterteil.de, data: Álvarez et al. 2015",
+      "source_url": "https://doi.org/10.3390/s150407360",
+      "en": "Distance after which a UHF pulse was no longer detectable in the cable, compared with the distance between the two HFCT clamps, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://doi.org/10.3390/s150407360",
+        "en": "Original study in Sensors 15, 2015"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "c6e1b078299acde94bbc8644306ee07fe8fd55afb0145615c0cf0089f77d4bbd",
+      "evidence_id": "Original article read at the publisher on 2026-12-22, including publication date, licence, test set-up, attenuation values and stated limits. The publisher's site could not be downloaded here, so the image is a drawing of two published values. A search found no official video."
+    }
+  },
+  {
     "slug": "komax-coaxcenter-6000-plus-twisting-tinning-2025-10-29",
     "organization": "Komax Group",
     "country": "CH",
