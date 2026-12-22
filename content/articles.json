@@ -1,5 +1,262 @@
 [
   {
+    "slug": "bolzano-collaborative-wire-harness-taping-station-2021-03-05",
+    "organization": "Free University of Bozen-Bolzano",
+    "country": "IT",
+    "category": "assembly",
+    "type": "research",
+    "model": "Robotics 10, 43",
+    "source_date": "2021-03-05",
+    "original_source_publication_date": "2021-03-05",
+    "rd_priority": 72,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A cobot takes over the taping at a wire harness station",
+      "summary": "Engineers from Bolzano and Padua rebuilt a manual harness bench for a Slovenian supplier so that a robot does the taping. The 2021 study reports time, cost and strain.",
+      "principle": "The station has two panels with assembly jigs. While the worker lays wire bundles into one panel, a UR10 collaborative robot with a taping gun wraps the harness on the other at seven spots. A clamping system holds the wires still during taping. Then the two swap.",
+      "novelty": "Instead of trying to automate the whole harness, which is still unsolved, the project gives the robot only the repetitive and tiring taping and leaves the handling of limp wires to the person.",
+      "specifications": "Cycle time fell from about 40 s to about 35 s per harness, a reduction of 12.3 %. The RULA ergonomics score fell by 50 % for the left side of the body and 57 % for the right. The authors estimate an investment of about €55,000 with a payback under 1.5 years.",
+      "advantages": "Taping causes repetitive wrist and shoulder strain. Moving it to the robot helps workers more than the time saving suggests.",
+      "limitations": "The station is a prototype at technology readiness level 7 from a single industrial case. The robot cannot yet detect a product change on its own, bench height is adjusted by hand, and the risk assessment covers only operators.",
+      "applications": "Harness benches with fixed taping positions and medium batch sizes, for example in automotive and appliance wiring.",
+      "assessment": "Start with the ergonomic score, not the cycle time. Film one shift at an existing taping bench, count the taping motions per hour and score them with RULA. If the score is high, a cobot for this single task can pay off even without a big speed gain.",
+      "maturity": "Published prototype study, 5 March 2021."
+    },
+    "image": {
+      "path": "assets/media/bolzano-harness-taping-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/3.0/",
+      "credit": "Drawing: musterteil.de, data: Palomba et al. 2021",
+      "source_url": "https://www.mdpi.com/2218-6581/10/1/43",
+      "en": "Cycle time per harness at the manual and the collaborative station, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2218-6581/10/1/43",
+        "en": "Original study in Robotics 10, 2021"
+      },
+      {
+        "kind": "publication",
+        "url": "https://wirecobots.com",
+        "en": "Wire cobots project site"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "e5a560b4c476e47d5e929533bc51911641c6fe7eec56733eded2d3c1d070df80",
+      "evidence_id": "2026-12-22: article page read, date and CC BY 3.0 licence confirmed, figure drawn from the reported cycle times"
+    }
+  },
+  {
+    "slug": "daejeon-low-voltage-cable-insulation-resistance-heat-2020-07-13",
+    "organization": "Daejeon University",
+    "country": "KR",
+    "category": "cable",
+    "type": "research",
+    "model": "Energies 13, 3611",
+    "source_date": "2020-07-13",
+    "original_source_publication_date": "2020-07-13",
+    "rd_priority": 60,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Aged cable loses insulation resistance at far lower temperatures",
+      "summary": "Fire safety engineers at Daejeon University heated, burned and overloaded two low voltage cables. Their 2020 results show how much margin ageing takes away.",
+      "principle": "Insulation resistance is measured with a high DC voltage between conductor and outside. As plastic warms up or ages, it conducts more and the resistance falls. The team aged samples in an oven to simulate 10 to 40 years of service, then raised the temperature in steps of 20 °C and recorded when the resistance dropped.",
+      "novelty": "The study compares external heat, flame and current overload on the same cables, and combines them with accelerated ageing.",
+      "specifications": "Two 2.5 mm² cables were tested: a fire-resistant TFR-8 with mica tape and XLPE, and a PVC cord. New TFR-8 kept its resistance up to about 140 °C and began to fall at 160 °C. After simulated ageing of 10, 20 and 30 years the fall began at 80, 60 and 40 °C. Under overload the TFR-8 showed no leakage up to 80 A and a sudden drop at 85 A. Heating from inside by current did more damage than oven heat: 0.76 TΩ at 125 °C against 1.73 TΩ at 160 °C.",
+      "advantages": "The tests show clearly why a fire-resistant construction matters: the TFR-8 recovered after the flame was removed, while the PVC cord broke down and did not recover.",
+      "limitations": "Only one sample type per cable was tested, averaged over three readings. The ageing model used an activation energy from PVC literature, although the TFR-8 also contains XLPE. The flame test did not follow IEC 60331 exactly.",
+      "applications": "Planning of inspection intervals and fire protection for building and plant wiring.",
+      "assessment": "The warning lies in the ageing curve, not in the new cable. When a plant measures insulation resistance during maintenance, it should note the cable temperature with every reading. The authors found that resistance roughly halves for every 10 °C, so readings taken at different temperatures cannot be compared directly.",
+      "maturity": "Published laboratory study, 13 July 2020."
+    },
+    "image": {
+      "path": "assets/media/daejeon-insulation-resistance-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Kang and Kim 2020",
+      "source_url": "https://www.mdpi.com/1996-1073/13/14/3611",
+      "en": "Temperature at which insulation resistance begins to fall, for new and aged cable, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1996-1073/13/14/3611",
+        "en": "Original study in Energies 13, 2020"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "fb5ea45b66d480813ad4bcab32819c5548dfa9d4496c05b4ad1a9e78e1e3b151",
+      "evidence_id": "2026-12-22: article page read, date and open licence confirmed, figure drawn from the reported temperatures"
+    }
+  },
+  {
+    "slug": "wuhan-monocular-cable-cross-section-measurement-2019-08-06",
+    "organization": "Wuhan University",
+    "country": "CN",
+    "category": "quality",
+    "type": "research",
+    "model": "Energies 12, 3034",
+    "source_date": "2019-08-06",
+    "original_source_publication_date": "2019-08-06",
+    "rd_priority": 66,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "One camera and a chessboard measure the layers of a power cable",
+      "summary": "Checking the layers of a cut power cable is usually done by hand with a magnifier. Researchers at Wuhan University showed in 2019 how a single calibrated photo can do it.",
+      "principle": "A chessboard is placed in the same plane as the cut cable face and photographed together with it. The known squares let the software convert pixels into millimetres and correct the lens distortion. Image processing then finds the boundaries between conductor, screens and insulation and computes diameters, layer thickness and eccentricity.",
+      "novelty": "The method needs no special optics or fixture, only one ordinary camera and a printed calibration pattern next to the sample.",
+      "specifications": "On photos of real single-core cables the average root mean square error was 0.768 mm for diameter, 0.327 mm for mean thickness and 0.308 mm for minimum thickness. On simulated images the diameter error was 0.42 mm without noise and 0.50 mm with added noise.",
+      "advantages": "Results are recorded as images and numbers, so they can be checked later and do not depend on who held the magnifier.",
+      "limitations": "The authors call the eccentricity error on real cables comparatively large. Wrapped semiconductive tape cannot be separated from the conductor screen, and the boundary between insulation screen and buffer layer is hard to find. Only single-core cables were studied, and no comparison with manual measurement is reported.",
+      "applications": "Incoming and outgoing inspection of medium and high voltage cable samples, and type tests that require layer thickness.",
+      "assessment": "An error of about 0.3 mm on thickness is too large for thin insulation but can still catch gross faults on thick layers. Before trusting such a system, photograph ten samples that were also measured with a calibrated microscope and compare the two lists.",
+      "maturity": "Published research method, 6 August 2019."
+    },
+    "image": {
+      "path": "assets/media/wuhan-cable-cross-section-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/3.0/",
+      "credit": "Drawing: musterteil.de, data: Zhang and Yin 2019",
+      "source_url": "https://www.mdpi.com/1996-1073/12/15/3034",
+      "en": "Measurement errors for diameter and layer thickness, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1996-1073/12/15/3034",
+        "en": "Original study in Energies 12, 2019"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "63c7e58d34b3c7ae7daa075e311a126a79719e751dbfb642a274e9cd37e142ec",
+      "evidence_id": "2026-12-22: article page read, date and licence confirmed, figure drawn from the reported errors"
+    }
+  },
+  {
+    "slug": "coimbra-copper-cable-waste-gravity-separation-2018-11-08",
+    "organization": "University of Coimbra",
+    "country": "PT",
+    "category": "recycling",
+    "type": "research",
+    "model": "Minerals 8, 517",
+    "source_date": "2018-11-08",
+    "original_source_publication_date": "2018-11-08",
+    "rd_priority": 62,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Jig and shaking table pull 97 % pure copper out of shredded cable",
+      "summary": "Two geologists at the University of Coimbra treated cable scrap like ore. Their 2018 study compares three mineral processing methods for separating copper from plastic insulation.",
+      "principle": "Copper is more than six times denser than the insulation around it. Once the cable is ground into small pieces, water can sort them by weight. A jig pulses water up through a bed of particles so the heavy copper sinks. A shaking table lets a film of water wash light plastic off a sloping, vibrating deck. Froth flotation works differently: air bubbles carry water-repellent plastic to the surface while a chemical keeps the copper down.",
+      "novelty": "The study applies standard mining equipment to cable waste and compares all three methods on the same material, across seven particle size classes below 2 mm.",
+      "specifications": "The jig reached a separation efficiency of 95.5 %, with 96.7 % copper in the heavy product and 97.8 % of the copper recovered. The shaking table reached about 95 %, with 97.4 % grade and 96.6 % recovery. Flotation managed about 85 % and did worst on the coarsest particles. The samples weighed 1.5 to 2.5 kg for the gravity tests and 50 g for flotation.",
+      "advantages": "Gravity separation needs only water and no chemicals. Jigs and shaking tables are robust machines that are widely available from the mining industry.",
+      "limitations": "All tests ran on laboratory machines with small samples from one batch of cable. Cable with tinned copper, fine strands, aluminium or several plastics was not examined, and the plastic fraction was not analysed for reuse.",
+      "applications": "Recovery of copper from production scrap, cable cut-offs and end-of-life cable.",
+      "assessment": "Particle size matters most. A plant that already shreds cable can test this cheaply: sieve a sample into a few size classes and run each class over a small shaking table. If the coarse class performs badly, as flotation did here, finer grinding is the first thing to change.",
+      "maturity": "Published laboratory study, 8 November 2018."
+    },
+    "image": {
+      "path": "assets/media/coimbra-copper-separation-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Pita and Castilho 2018",
+      "source_url": "https://www.mdpi.com/2075-163x/8/11/517",
+      "en": "Separation efficiency of jigging, shaking table and froth flotation, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2075-163x/8/11/517",
+        "en": "Original study in Minerals 8, 2018"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "e68d38ecc501000c20259097f42b662aa694639572e25f826d41cc896ef5ef31",
+      "evidence_id": "2026-12-22: article page read, date and CC BY 4.0 licence confirmed, figure drawn from the reported efficiencies"
+    }
+  },
+  {
     "slug": "tohoku-harness-pvc-swelling-ball-milling-2020-07-01",
     "organization": "Tohoku University",
     "country": "JP",

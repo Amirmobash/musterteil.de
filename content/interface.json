@@ -65,7 +65,7 @@
  },
  "en": {
   "home_title": "Cables, connectors and the machines behind them",
-  "home_intro": "What is new, what is documented and what is still open.",
+  "home_intro": "A free news magazine: what is new in industry, what is documented and what is still open.",
   "latest": "New in the magazine",
   "all_articles": "All articles",
   "topics_heading": "By technology",
@@ -124,7 +124,7 @@
   ],
   "date": "{d} {m} {y}",
   "month_year": "{m} {y}",
-  "home_description": "An engineering magazine on cables, connectors, wire processing machines and the research behind them, with original sources for every article.",
+  "home_description": "A free news magazine on cables, connectors, wire processing machines and the research behind them. No cookies, no tracking, original sources for every article.",
   "awaiting": "Awaiting the editor’s review."
  },
  "zh-Hans": {

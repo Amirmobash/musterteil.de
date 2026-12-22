@@ -30,6 +30,19 @@ CORRECTIONS = ("Sachliche Korrekturen werden mit Datum, betroffener Aussage und 
                "Factual corrections are recorded on the article with the date, affected statement and supporting evidence. The legal notice provides contact details.")
 
 
+HOUSE_RULES = '''<section class="house" aria-labelledby="house"><div class="wrap house-grid">
+<h2 id="house">A news magazine that asks nothing of you</h2>
+<ul>
+<li><strong>News, not a shop.</strong> musterteil.de reports on new and historical developments in cables, connectors and wire processing. Nothing is sold here and no services are offered.</li>
+<li><strong>Free.</strong> Reading costs nothing. There are no advertisements, sponsored posts, paid links or subscriptions.</li>
+<li><strong>Nothing is stored about you.</strong> No cookies, no tracking, no analytics, no accounts, no forms. Your browser keeps nothing from this site.</li>
+<li><strong>Videos only on request.</strong> A video loads from its provider only after you press play on it.</li>
+<li><strong>Ask for removal.</strong> If a post concerns you or your company and you want it changed or removed, send an email to the address in the <a href="/en/impressum/">legal notice</a>.</li>
+</ul>
+<p class="house-note">To deliver pages, our host GitHub Pages processes your IP address. The <a href="/en/privacy/">privacy notice</a> explains this.</p>
+</div></section>'''
+
+
 BENCH = '''<section class="bench" aria-labelledby="bench"><div><h2 id="bench">From the editor\u2019s workbench</h2>
 <p>Amir Mobasheraghdam compiles this magazine. He works in mechanical design, embedded systems and industrial automation, and publishes his own test equipment as open projects.</p>
 <p><a href="/editorial/">About Amir</a></p></div>
@@ -74,7 +87,7 @@ class Magazine:
         latest = [item for item in articles if item is not lead][:HOME_ARTICLES]
         body = (f'<div class="hero"><div class="wrap hero-grid"><div class="hero-text"><h1>{esc(text["home_title"])}</h1>'
                 f'<p>{esc(text["home_intro"])}</p></div>{edition.harness(articles)}</div></div>'
-                f'<div class="wrap">{edition.entry(lead, heading="h2", lead=True)}</div>'
+                f'{HOUSE_RULES}<div class="wrap">{edition.entry(lead, heading="h2", lead=True)}</div>'
                 f'{self.comparisons(edition, articles)}<div class="wrap">'
                 f'<section aria-labelledby="latest"><h2 class="section-title" id="latest">{esc(text["latest"])}</h2>'
                 f'{self.front(edition, latest)}'

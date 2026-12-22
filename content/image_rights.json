@@ -201,5 +201,29 @@
     "permission_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
     "credit": "Drawing: musterteil.de, data: Kumar et al. 2020",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/coimbra-copper-separation-drawing.png": {
+    "sha256": "2962d7302636664a8c0e8a11a57b6d955c2cd9242b8b6bba23632e641b87c39a",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Drawing: musterteil.de, data: Pita and Castilho 2018",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/wuhan-cable-cross-section-drawing.png": {
+    "sha256": "6db9fff64599be4c662875d3f998dc65f576e4f532122029b7e54681eb8c8250",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "Drawing: musterteil.de, data: Zhang and Yin 2019",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/daejeon-insulation-resistance-drawing.png": {
+    "sha256": "b5936f0083c0ed159bffab02aa66665f9b9d78cd594e35f271ff9af76c265e17",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Drawing: musterteil.de, data: Kang and Kim 2020",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/bolzano-harness-taping-drawing.png": {
+    "sha256": "7d501a5ffded6a82ef392924fc19d6c8eaa5ec8933d38a3245d425b7a97ba0ba",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "Drawing: musterteil.de, data: Palomba et al. 2021",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
   }
 }

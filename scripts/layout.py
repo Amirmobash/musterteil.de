@@ -209,7 +209,7 @@ class Edition:
                   ("/impressum/", "Impressum", "de"), (self.path() + "feed.xml", "RSS", self.code)]
         nav = "".join(f'<a href="{href}"{"" if language == self.code else f" lang=\"{language}\""}>{esc(name)}</a>'
                       for href, name, language in links)
-        return (f'<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> {esc(self.text["credit"])}: <a href="{self.path("editorial")}"><bdi>{CURATOR}</bdi></a></p>'
+        return (f'<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> {esc(self.text["credit"])}: <a href="{self.path("editorial")}"><bdi>{CURATOR}</bdi></a>. Free news magazine without cookies or tracking.</p>'
                 f'<nav aria-label="{esc(self.text["legal"])}">{nav}</nav></div></footer>')
 
     def page(self, segment, title, description, body, *, available=PUBLIC_EDITIONS, article=None, searchable=False,

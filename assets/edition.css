@@ -172,6 +172,15 @@ html:lang(ko) { word-break: keep-all; }
 .sheath, .hit { fill: var(--ink); }
 .miss { fill: none; stroke: var(--ink); stroke-width: 2; }
 
+/* What the site is and what it does not do */
+.house { padding-block: clamp(2rem, 4vw, 3rem); background: var(--tile); }
+.house-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 1.25rem clamp(2rem, 5vw, 4.5rem); }
+.house h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+.house li { padding-block: .55rem; border-bottom: 1px solid var(--line); }
+.house li:first-child { padding-top: 0; }
+.house strong { margin-inline-end: .3rem; }
+.house-note { grid-column: 2; color: var(--grey); font-size: 1rem; }
+
 /* The editor's own projects */
 .bench { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2rem clamp(2rem, 6vw, 5.5rem); margin-top: clamp(3.5rem, 7vw, 6rem); }
 .bench h2 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); }
@@ -322,7 +331,8 @@ footer { margin-top: clamp(3rem, 7vw, 5.5rem); padding-block: 1.75rem; backgroun
     .wiring { bottom: 1.5rem; width: calc(var(--gutter) + 5.5rem); }
     .wiring--wide { display: none; }
     .wiring--narrow { display: block; }
-    .front, .bench, .scale-grid { grid-template-columns: minmax(0, 1fr); }
+    .house-note { grid-column: 1; }
+    .front, .bench, .house-grid, .scale-grid { grid-template-columns: minmax(0, 1fr); }
     .briefs { columns: 1; }
     .entry--lead, .profile, .story-body { grid-template-columns: minmax(0, 1fr); }
     .register li { grid-template-columns: minmax(0, 1fr) auto; }
