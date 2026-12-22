@@ -1,5 +1,73 @@
 [
   {
+    "slug": "komax-coaxcenter-6000-plus-twisting-tinning-2025-10-29",
+    "organization": "Komax Group",
+    "country": "CH",
+    "category": "assembly",
+    "type": "machine",
+    "model": "CoaxCenter 6000 Plus with STW 1100 and X1585",
+    "source_date": "2025-10-29",
+    "original_source_publication_date": "2025-10-29",
+    "rd_priority": 60,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A coax centre learns to twist and tin single wires",
+      "summary": "On 29 October 2025 Komax announced two new stations for its CoaxCenter 6000 Plus: one twists stripped strands, one tins them. The machine was built for microcoax and coax cables. With the new stations it also takes small single-conductor wires. Komax gives lengths, but no cycle time or cross-sections.",
+      "principle": "The CoaxCenter processes both ends of a cable in one cycle. A linear feed with a gripper moves the cable from station to station. Each station does one step: cutting, stripping layer by layer, crimping or, now, twisting and tinning. Twisting packs loose strands into a tight bundle. Tinning then fixes the bundle with solder so it does not splay before crimping or soldering.",
+      "novelty": "According to Komax, the STW 1100 station twists strands up to a stripping length of 25 mm, with programmable twisting and pulling speeds. It sits on a quick-change applicator base plate, so the line can switch between crimping and twisting without new calibration. The X1585 module tins strand ends lead-free, with a constant tin flow, variable pump speed and adjustable temperature.",
+      "specifications": "Komax states on its product page: up to six processing stations; shortest cable with both ends processed 0.59 in, about 15 mm, or 0.35 in, about 9 mm, as an option; strip length on side 1 from 0.004 in up to 2.28 in, about 58 mm. The conversions to millimetres are ours. The announcement adds a QCam 360 camera that checks every layer and cable end and sorts out rejects, a symmetrically closing crimp press with crimp force monitoring, and a claim that the RotaryUnit 6000 is the fastest rotation unit on the market. Komax gives no figure for that claim.",
+      "advantages": "Twisting, tinning and crimping on one machine remove a manual step and a second handling of very short parts. The quick-change base plate means a twisting job and a crimping job can share the same station position. A camera check after each step can catch a splayed strand before the part leaves the machine.",
+      "limitations": "Komax names no conductor cross-sections, strand counts or insulation types for twisting and tinning. It gives no cycle time, no solder alloy, no tin temperature range and no data on wicking under the insulation. The defect sizes that the QCam 360 can detect are not stated. There is no price or delivery date. All values are manufacturer statements.",
+      "applications": "Short coax and microcoax leads for sensors, cameras and antennas, and small single wires that must be twisted and tinned before crimping or hand soldering.",
+      "assessment": "Before moving twisting and tinning onto one machine, run your finest stranded wire through both steps and cut five tinned ends lengthwise. Measure how far the solder has climbed under the insulation and whether outer strands stand away from the bundle. If the solder runs further than your crimp or soldering drawing allows, shorten the tinned length or lower the bath time before you release the program for production.",
+      "maturity": "Stations offered for the existing CoaxCenter 6000 Plus according to Komax since its announcement of 29 October 2025. No customer installation is named."
+    },
+    "image": {
+      "path": "assets/media/komax-coaxcenter-6000-plus-lengths-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Komax",
+      "source_url": "https://www.komaxgroup.com/en-us/products/wire-processing/higher-automation-platforms/automatic-crimping/coaxcenter-6000-plus",
+      "en": "Shortest processable cable length, standard and optional, and the longest twisted strip end of the CoaxCenter 6000 Plus as stated by Komax, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.komaxgroup.com/stories/coaxcenter-6000-plus-new-with-twisting-and-tinning-function",
+        "en": "Komax story: CoaxCenter 6000 Plus new with twisting- and tinning function, 29 October 2025"
+      },
+      {
+        "kind": "datasheet",
+        "url": "https://www.komaxgroup.com/en-us/products/wire-processing/higher-automation-platforms/automatic-crimping/coaxcenter-6000-plus",
+        "en": "Komax product page for the CoaxCenter 6000 Plus with technical data"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "7b9d920c9003ab0a42e7fc310a15f99cf1031b0cad6af06a8c5b483416af54fb",
+      "evidence_id": "Komax story read on 2026-12-22 with its date of 29 October 2025 and the station names STW 1100 and X1585; lengths taken from the Komax product page and converted from inches; the Komax photo carries no licence and the datasheet host was refused by the network, so a drawing was made. No official video of the twisting and tinning stations was found."
+    }
+  },
+  {
     "slug": "micro-epsilon-scancontrol-3010-200-cable-insertion-2026-01-16",
     "organization": "Micro-Epsilon Messtechnik GmbH & Co. KG",
     "country": "DE",

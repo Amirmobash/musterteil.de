@@ -183,5 +183,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Micro-Epsilon",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/komax-coaxcenter-6000-plus-lengths-drawing.png": {
+    "sha256": "4ca83a63289b1d0e43029ef6583fcc9b87bc97a14f6667ed2cc0d075831e8863",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Komax",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
