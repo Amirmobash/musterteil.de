@@ -1,5 +1,73 @@
 [
   {
+    "slug": "tohoku-harness-pvc-swelling-ball-milling-2020-07-01",
+    "organization": "Tohoku University",
+    "country": "JP",
+    "category": "recycling",
+    "type": "research",
+    "model": "Scientific Reports 10, 10754",
+    "source_date": "2020-07-01",
+    "original_source_publication_date": "2020-07-01",
+    "rd_priority": 70,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "Soak the harness first, then the insulation lets go of the copper",
+      "summary": "Copper and PVC from old vehicle harnesses are hard to separate without fine shredding. A team at Tohoku University in Sendai first let the cables swell in a solvent, then tumbled them in a ball mill. In their study of 1 July 2020, wires up to 20 cm long came out as bare copper and loose insulation.",
+      "principle": "Harness insulation is PVC softened with a plasticiser, here DINP. Some solvents enter the PVC, make it swell and wash out the plasticiser. The swollen coating sits loosely on the conductor and turns brittle. Steel balls in a rotating drum then crack the coating and strip it off. The copper stays in long pieces instead of being cut into granulate.",
+      "novelty": "Earlier work of this kind, according to the authors, was limited to cable pieces of about 3 cm or less. This study separated 20 cm pieces. The solvent is distilled afterwards, and the plasticiser is recovered as a second product.",
+      "specifications": "According to the paper, the harness came from end-of-life vehicles with connectors and banding removed. The wires had diameters of 1.0, 1.2 and 2.0 mm. On average they held 71.1 wt% copper and 28.9 wt% coating. The coating contained 21.4 wt% DINP. Fifteen solvents were screened, and acetone, n-butyl acetate and ethyl acetate were tested further. Cables were soaked in 100 mL of solvent at about 18 °C for up to 80 min. With shaking, acetone extracted 99% of the DINP, n-butyl acetate 97% and ethyl acetate 91%. Each milling run used 12.8 g of cable in a stainless steel drum of 160 mm diameter with 20 balls of 20 mm. Pieces of 5 cm were fully separated after 40 min with acetone or n-butyl acetate. Pieces of 20 cm needed 55 min after n-butyl acetate and 65 min after acetone. Distillation regenerated about 90% of the solvent.",
+      "advantages": "Cables that had not been soaked did not separate at all in the mill. With n-butyl acetate, more than 90% of the recovered copper pieces were 10 cm or longer. Long, clean copper is easier to sort than mixed granulate. The plasticiser is recovered instead of staying in the PVC waste.",
+      "limitations": "The paper calls the copper and PVC high-purity but gives no purity figure. It gives the drum speed as 35 rpm in the methods and as 45 rpm in the results. Ethyl acetate failed on longer pieces: after 80 min only 63% of the 10 cm pieces and 21% of the 20 cm pieces were separated. Acetone dried off quickly, which lengthened the milling. All runs were laboratory batches of about 13 g. Throughput, energy use, cost and solvent losses at industrial scale are not given. About 10% of the solvent was not regenerated, and its handling is not described.",
+      "applications": "Recycling of wire harnesses from scrapped vehicles and of production waste from harness assembly where long copper is worth more than granulate.",
+      "assessment": "The study is a laboratory result, not a process ready to buy. Its lesson for harness makers is that the coating, not the copper, decides how easy recycling is. A workshop that collects offcuts can keep PVC-insulated wire separate from wire with other insulation materials. It can also cut offcuts to similar lengths before they go to the recycler. Ask the recycler whether long, sorted offcuts earn a better price than mixed scrap, and record the answer per type.",
+      "maturity": "Laboratory study, published on 1 July 2020 in Scientific Reports."
+    },
+    "image": {
+      "path": "assets/media/harness-pvc-swelling-milling-time-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Kumar et al. 2020",
+      "source_url": "https://doi.org/10.1038/s41598-020-67795-9",
+      "en": "Ball milling time until 20 cm harness wires were completely separated: 55 min after soaking in n-butyl acetate, 65 min after acetone, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://doi.org/10.1038/s41598-020-67795-9",
+        "en": "Original study in Scientific Reports, 2020"
+      },
+      {
+        "kind": "research",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7329881/",
+        "en": "Full text at PubMed Central"
+      }
+    ],
+    "discovered_at": "2026-12-22",
+    "published_at": "2026-12-22",
+    "article_created_at": "2026-12-22",
+    "article_updated_at": "2026-12-22",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "998993469614427bcfa6cf0e034fdd1947602dce965047781cad594c068dc332",
+      "evidence_id": "Full text read at PubMed Central and at the publisher on 2026-12-22, including publication date, CC BY 4.0 licence, composition, solvent and milling values and the inconsistent drum speed. The publisher and PubMed Central could not be downloaded here, so the image is a drawing of two published values. A search found no official video."
+    }
+  },
+  {
     "slug": "upm-lcoe-hfct-uhf-online-partial-discharge-2015-03-25",
     "organization": "Polytechnic University of Madrid / LCOE-FFII",
     "country": "ES",

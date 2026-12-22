@@ -195,5 +195,11 @@
     "permission_evidence_url": "https://creativecommons.org/licenses/by/3.0/",
     "credit": "Drawing: musterteil.de, data: Álvarez et al. 2015",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/harness-pvc-swelling-milling-time-drawing.png": {
+    "sha256": "1cde605e9bd8a68d1bf9e3215a77f0c56ca6d4db8addcede31094fb3abffb929",
+    "permission_evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Drawing: musterteil.de, data: Kumar et al. 2020",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
   }
 }
