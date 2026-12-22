@@ -2,15 +2,14 @@
 
 This file describes how a new article is researched, written and published. The scheduled editorial run follows it step by step.
 
-## One run, one article
+## One run each morning, up to four articles
 
-Each run publishes one article, at most two. Work through these stages and stop at the first one that yields a story that meets the rules:
+The editorial run starts every morning and publishes up to four articles:
 
-1. News from the last 24 hours, then 7, 30 and 90 days.
-2. The current year.
-3. Earlier years, starting with 2014 and moving forward. Choose the year with the fewest articles in the archive.
+1. One current article. Search the last 24 hours, then 7, 30 and 90 days, then the current year.
+2. Up to three archive articles. Fill the years 2014 to 2025 so that every year, and later every month, has articles. Always take the year with the fewest articles in the archive first.
 
-There is almost always a documented development in stage 3, so a run should normally end with an article. If no candidate can be proven from its original source, publish nothing and say why. An invented or doubtful article is worse than a missing one.
+There is almost always a documented development for an empty year, so a run should normally end with several articles. If a candidate cannot be proven from its original source, leave it out and say why. An invented or doubtful article is worse than a missing one.
 
 ## Subjects
 
