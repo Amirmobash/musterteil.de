@@ -351,5 +351,29 @@
     "permission_evidence_url": "https://www.mdpi.com/1996-1073/10/11/1789",
     "credit": "Drawing: musterteil.de, data: Jang and Park 2017",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 4.0."
+  },
+  "assets/media/telsonic-tt4-cross-section-drawing.png": {
+    "sha256": "4480b1396567652b3389e91a7d72bb9e4e5907857ba840028638b2a43daec23e",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Telsonic 2026",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/cable-tree-wiring-solvers-drawing.png": {
+    "sha256": "8044a7c3e98d21199069b82012dda6a5d9ec6c98a7668b697d48274f98aa2655",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Koehler et al. 2020",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/ishou-copper-arc-bead-dendrite-drawing.png": {
+    "sha256": "7a8cfd4f54f4b343ba242bda701fdbc692998836f4fcc15c8a10fb7844e87116",
+    "permission_evidence_url": "https://mdpi.com/1996-1944/8/6/3776/htm",
+    "credit": "Drawing: musterteil.de, data: Liu, Shih, Chen and Chou 2015",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/kepri-dts-optical-switch-loss-drawing.png": {
+    "sha256": "3b93dc04858df2efb599b0f0a36e455c960195fdf0beb40282f7d9dbdf312877",
+    "permission_evidence_url": "https://www.mdpi.com/1996-1073/7/2/1076",
+    "credit": "Drawing: musterteil.de, data: Cho et al. 2014",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
   }
 }
