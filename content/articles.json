@@ -1,5 +1,703 @@
 [
   {
+    "slug": "sanao-tape-cutting-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "manufacturing",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's tape and sleeving cutters work with hot, cold and ultrasonic blades",
+      "summary": "Sanao lists machines that cut tape, webbing and braided sleeving to length over two catalogue pages. The twelve models on the first page cut widths up to about 100 mm.",
+      "principle": "A cold blade cuts cleanly but lets synthetic fibres fray. A hot blade melts and seals the cut edge. An ultrasonic blade vibrates and seals the edge by friction heat without a heated blade. Angle cutters turn the blade to cut at a slant.",
+      "novelty": "One page covers all three cutting methods, plus angle cutting and label cutting, so the method can be chosen to suit the material.",
+      "specifications": "According to Sanao: SA-105R and SA-105R-T cut hot or cold at up to 400 °C, with a 100 mm blade, widths up to 97 mm and lengths up to 9.9 m. SA-H110 cuts ultrasonically up to 100 mm wide, with the length fixed by the mould. SA-W100 cuts braided sleeve up to 98 mm wide with a 500 W heater. Other models on the page are SA-ZCUT-9, ALC-103, ALC-203, SA-BZB100, SA-BZS100 and SA-105CXC, and two without a model number.",
+      "advantages": "Sealed edges on braided sleeving and webbing stop fraying during harness assembly.",
+      "limitations": "The first page gives no cutting rate and no length tolerance. One further catalogue page was not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Cutting braided sleeving, adhesive tape, webbing and labels for harness and textile work.",
+      "assessment": "Cut ten pieces of braided sleeving with your chosen blade and slide each over the harness. Frayed or hard, sharp edges show the temperature is too low or too high.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-tape-cutting-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/tape-cutting-machine/",
+      "en": "Maximum cutting width of three Sanao tape cutters, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/tape-cutting-machine/",
+        "en": "Sanao catalogue, page 1 of 2 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "496bf18288ba3c0de1024122621451c54b4e8033fb93b7380927483148beb916",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 2 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-tube-cutting-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "manufacturing",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's tube cutters handle PVC pipe up to 125 mm and capillary tube",
+      "summary": "Sanao lists tube and pipe cutting machines over three catalogue pages. The twelve models on the first page cut PVC pipe, corrugated tube, metal hose, heat-shrink tubing and steel wire rope.",
+      "principle": "Soft tube is cut with a blade that drops or swings through it. Rigid pipe is cut by a rotating blade that turns around it, which leaves a square edge without cracking. A hot blade melts the ends of wire rope or braided material so they do not fray.",
+      "novelty": "The first page shows machines with vision for locating the cut on a drain hose, cutting combined with laser marking of ID tubes, and inline cutting behind an extruder.",
+      "specifications": "According to Sanao: SA-BW50-BF cuts rigid PVC pipe from 4 to 125 mm outside diameter with 0.5 to 7 mm wall. SA-BW50-IN cuts inline from 10 to 125 mm with the same wall range. SA-400ST cuts and laser-marks ID tubes on six channels. SA-F256 fuses and cuts steel wire rope. Other models on the page are SA-FH593, SA-1060S, SA-HB45, SA-100S-H, SA-CT8150, SA-500B, SA-CBW32P and SA-5700.",
+      "advantages": "Rotary cutting of rigid pipe avoids the cracks and burrs of a press cut, and inline cutting removes a separate step after extrusion.",
+      "limitations": "The first page gives figures for only two models, and no cutting length tolerance or rate. Two further catalogue pages were not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Cutting cable protection tubes, heat-shrink sleeves, ID tubes, hoses and wire rope.",
+      "assessment": "Check cut tube ends for burrs and for the squareness of the cut on your stiffest material. Both decide whether the tube slides over a connector without catching.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-tube-cutting-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/tube-cutting-machine/",
+      "en": "Smallest and largest pipe for one Sanao rotary pipe cutter, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/tube-cutting-machine/",
+        "en": "Sanao catalogue, page 1 of 3 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "f6452f76adbbcdd851a1e6549ea6b3ae17bdba1bbfeabb2d6444f2b2fe12f160",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 3 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-shield-and-braid-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "assembly",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Half of Sanao's harness accessory machines work on cable shields",
+      "summary": "Sanao groups special harness machines as accessories over three catalogue pages. Six of the twelve machines on the first page brush, twist, cut or fold back the braided shield of a cable.",
+      "principle": "Shielded cable has a braid of fine wires under the jacket. Before a connector is fitted, the braid is brushed open, cut to length and folded back over the jacket or a ferrule. Other machines on the page wrap copper foil or braid nylon around a harness.",
+      "novelty": "Shield preparation is usually manual and slow. These machines do the brushing, cutting and folding with a rotating brush and stored settings.",
+      "specifications": "According to Sanao: SA-SBT10 and SA-SBT20 brush and twist coaxial cable shields. SA-PB3510 cuts shields pneumatically. SA-BSJT50 and two machines without a model number brush with a full 360° turn and store 20 sets of settings; SA-BSJT50 also tapes. SA-HB-90-48 braids nylon with 48 spindles. SA-TPB10 and SA-TPB20 wrap copper foil, the latter with a servo drive for new-energy cables. Also listed: SA-PT001 for corrugated tube, the glue robot SA-331 and the dip soldering machine SA-02A.",
+      "advantages": "Machine shield preparation repeats the fold-back length, which matters for shielding performance and for fitting the connector.",
+      "limitations": "The first page gives almost no figures: no cable diameter range, no cycle time and no shield types. Two further catalogue pages were not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Preparation of shielded high-voltage and data cables, foil wrapping and protective braiding of harnesses.",
+      "assessment": "After machine shield processing, inspect ten ends under a magnifier for cut strands lying across the insulation. A single stray strand can short to the inner conductor.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-shield-and-braid-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/wire-harness-accessories/",
+      "en": "Twelve Sanao accessory machines grouped by task"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/wire-harness-accessories/",
+        "en": "Sanao catalogue, page 1 of 3 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "e249b1945b237e7e50db51b7c090fa053be766b5ba37d1ccb232b2eba9cc0785",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 3 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-testing-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "quality",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's test equipment checks crimps by force, pull and cross-section",
+      "summary": "Sanao lists test equipment for wires and harnesses over two catalogue pages. The twelve devices on the first page check crimp force, terminal pull-off force, wire colour order and crimp cross-sections.",
+      "principle": "A pull tester clamps the wire and pulls the crimped terminal until it comes off, and records the peak force. A crimp force monitor measures the force curve during crimping. A colour sequence detector uses a camera to check that the wires in a flat cable or connector are in the right order. Cross-sectioning cuts and polishes a crimp so the compression can be inspected.",
+      "novelty": "The first page covers the main crimp checks on one list, from manual pull testers to a portable cross-section kit.",
+      "specifications": "According to Sanao: TM-50 pulls up to 500 N and TE-100 up to 1,000 N, in kg, N or lb. SA-DC01-W monitors crimp force on up to two channels. SA-SC1010 checks colour order in one row, SA-SC1020 adds a continuity tester and SA-SC1030 checks two rows with a 64-point tester. SA-TZ5 makes a crimp cross-section in about five minutes per terminal. Other devices are SA-1000EN, SA-DN300, SA-Ll20, SA-Ll03 and SA-Ll10.",
+      "advantages": "Pull test, force monitoring and cross-section answer different questions, and having all three lets a shop check a new crimp setup completely.",
+      "limitations": "The first page gives no measuring accuracy, no pull speed and no camera resolution. One further catalogue page was not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Crimp qualification, incoming checks and harness end-of-line testing.",
+      "assessment": "Pull-test at a constant speed. Use the same speed for every test and write it down with the result, because pull-off force depends on it.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-testing-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/automatic-testing-machine/",
+      "en": "Maximum pull force of two Sanao terminal testers, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/automatic-testing-machine/",
+        "en": "Sanao catalogue, page 1 of 2 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "015093308866aec88e1987152fee6bcb7880d5ace289c2c61a60fc47a2a9d280",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 2 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-wire-feeding-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "intralogistics",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's prefeeders take reels from 15 kg to 2,000 kg",
+      "summary": "Sanao lists machines that unwind wire from heavy reels ahead of a processing machine, over two catalogue pages. The twelve models on the first page carry reels from 15 kg to 2,000 kg.",
+      "principle": "A cut-and-strip machine pulls wire in short, fast steps. A prefeeder turns the reel with its own motor and keeps a loop of slack wire ready, so the processing machine does not have to pull the heavy reel itself. A dancer arm or sensor controls the loop.",
+      "novelty": "The first page covers a wide load range, from a small single-spool unit to a mobile lifting pay-off with a servo drive for large drums.",
+      "specifications": "According to Sanao: SA-F001 takes 15 kg and SA-PS001 14 kg with a 0.1 kW motor and 380 mm reel diameter. SA-F100 takes 40 kg, SA-N001 and SA-FS500 50 kg, SA-F300 60 kg and SA-F750 75 kg. SA-F600 takes 200 kg, SA-AF800 1,000 kg, SA-AF815 1,500 kg and SA-F2000 2,000 kg. SA-AF100 holds drums of 400 to 800 mm on a 500 mm wide shaft.",
+      "advantages": "Taking the reel's weight off the feed rollers of the processing machine reduces slip and length errors on heavy cable.",
+      "limitations": "The first page gives no feeding speed, no reel size for most models and no information on wire tension. One further catalogue page was not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Feeding wire and cable to cutting, stripping and crimping machines.",
+      "assessment": "If cut lengths vary on heavy cable, measure the length of 20 pieces with and without a prefeeder. A smaller spread with the prefeeder points to slip at the feed rollers.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-wire-feeding-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/automatic-feeding-machine/",
+      "en": "Maximum reel load of three Sanao prefeeders, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/automatic-feeding-machine/",
+        "en": "Sanao catalogue, page 1 of 2 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "f880eab4688f5f18029e2a8942497e4ec5e7e1e7af70bceb80eb967ac5982342",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 2 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-labeling-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "marking",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's ten wire labelers: half print the label themselves",
+      "summary": "Sanao lists ten machines that put adhesive labels on wires and cables. Five of them also print the label, either one at a time or with a ribbon printer. The others apply labels that were printed before.",
+      "principle": "A label is peeled from its backing and pressed onto the cable. Wrap-around machines roll it around the cable. Flag labellers fold it so both halves stick together and stand out from the cable. Machines with a printer print text or a barcode just before applying.",
+      "novelty": "Printing and labelling in one pass avoids a stack of pre-printed labels that can get mixed up between cables.",
+      "specifications": "According to Sanao: SA-TB1183, SA-TB1182 and SA-TB1182-1 print and apply one label at a time. SA-L40 folds flag labels and SA-L50 wraps labels, both with ribbon printing controlled by a computer. SA-L10, SA-L20 and SA-L30 start by foot switch or sensor, and SA-L10 suits only round objects. SA-L60 and SA-L70 wrap labels with an adjustable wrapping circle.",
+      "advantages": "A machine places labels at the same position and with the same overlap every time, which helps scanners read barcodes.",
+      "limitations": "The page gives no wire diameter range, label size or speed for any model. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Identification of wires in harnesses, control cabinets and cable assemblies.",
+      "assessment": "Test a labeller with your thinnest cable first. Wrap-around labels on very thin wire often lift at the edge, and a flag label may be the better choice there.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-labeling-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/wire-labeling-machine-products/",
+      "en": "How many of Sanao's ten wire labelers print the label themselves"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/wire-labeling-machine-products/",
+        "en": "Sanao catalogue, one catalogue page, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "2b64b51f8ac6422981f6b5ce23ca79ae621d5a0228cdc26cbb1c3eab2e33176b",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (one catalogue page); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-heat-shrink-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "assembly",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's heat-shrink machines use infrared heaters from 1.5 to 3 kW",
+      "summary": "Sanao lists machines that shrink tubing onto wires, harnesses and busbars over two catalogue pages. The twelve models on the first page include bench heaters, ovens and a tunnel for busbars.",
+      "principle": "Heat-shrink tubing contracts when heated. The machines heat it with electric or infrared heaters, either at one station where the operator places the part, or in a tunnel where a conveyor carries parts through.",
+      "novelty": "The first page shows bench heaters in three power sizes, ovens for longer harness sections and machines for copper busbar sleeves.",
+      "specifications": "According to Sanao: SA-D01, SA-D02 and SA-D03 are semi-automatic electric heaters of 1.5, 2 and 3 kW. SA-1826L reaches 260 °C with infrared heating and a set heating time. SA-HP100 heats from both sides with adjustable temperature, shrink time and cooling time. SA-650B-2M is an automatic heater with stepless temperature and conveyor speed. Other models on the page are SA-BH3000, SA-HP300, SA-1040PL, SA-848PL and SA-200A, and a busbar tunnel without a model number.",
+      "advantages": "Machine heating with set time and temperature shrinks the tubing evenly and lowers the risk of scorching the insulation compared with a hand-held hot-air gun.",
+      "limitations": "The first page gives no tube diameter, heating length or cycle time. Most temperatures are adjustable without a stated range. One further catalogue page was not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Shrinking sleeves over splices, terminals and busbars in harness and switchgear production.",
+      "assessment": "Check shrink results by cutting one sleeve open after heating. Trapped air or unmelted adhesive shows whether time or temperature needs to rise.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-heat-shrink-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/shrinkable-tube-heating-machine/",
+      "en": "Heater power of three Sanao heat-shrink machines, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/shrinkable-tube-heating-machine/",
+        "en": "Sanao catalogue, page 1 of 2 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "cfc2e5a6a8b767f95fef91994da2aed86594f5bd21fab24b42ce67531fcce69c",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 2 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-taping-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "assembly",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's taping machines wrap harness bundles at one point or along a length",
+      "summary": "Sanao lists machines that wrap tape around wire harness bundles over three catalogue pages. The twelve models on the first page wrap a single spot, several spots or a continuous length.",
+      "principle": "The bundle is clamped, and a rotating head carries a tape roll around it. For spot wrapping the head winds several turns in one place and cuts the tape. For continuous wrapping the bundle or head moves along while the head turns, so the tape forms a spiral.",
+      "novelty": "The first page shows machines for spot, multi-spot, pull-through and continuous wrapping, some with automatic feeding of the bundle.",
+      "specifications": "According to Sanao: SA-CR6900 wraps bundles of 2 to 6 mm, with other sizes on request. SA-CR900 wraps continuously along up to 900 mm. SA-CR3900 and SA-CR4900 wrap single spots with a set number of turns and clamp automatically. SA-CR5900 and SA-XR500 wrap several spots. Other models on the page are SA-X7800, SA-CR3400, SA-XR800, SA-X7600, SA-XR600 and the tape cutter SA-ZCUT-9.",
+      "advantages": "Machine wrapping gives the same number of turns and the same tension at every spot, which hand wrapping rarely does.",
+      "limitations": "Only one model on the first page gives a bundle size. No tape width, wrapping speed or overlap is stated. Two further catalogue pages were not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Spot fixing and continuous wrapping of automotive and appliance harnesses.",
+      "assessment": "Measure your thickest and thinnest bundle at the taping points before asking for a quote, because the head size limits both.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-taping-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/wire-taping-machine/",
+      "en": "Smallest and largest bundle for one Sanao taping machine, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/wire-taping-machine/",
+        "en": "Sanao catalogue, page 1 of 3 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "c38ce8b4355be5652afa6ddd01efb7375ece8633c311e34e6ea7aeb59eaa5107",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 3 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-coiling-tying-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "winding",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's coiling machines carry from 1.5 kg to 50 kg of cable",
+      "summary": "Sanao lists machines that wind finished cable into coils and tie them, over four catalogue pages. The twelve models on the first page range from small winders for charger cables to a winder for coils of 50 kg.",
+      "principle": "A coiling machine winds cable around a mandrel to a set number of turns or a set length, then ties the coil with wire ties, tape or plastic staples. Some models measure and cut the cable first, so a bulk reel turns into packaged coils.",
+      "novelty": "Sanao lists combined machines: one winds, ties and tests finished cables with plugs, another winds in a figure-eight and strips the ends, and one is meant for 3D printer filament.",
+      "specifications": "According to Sanao: SA-C01-T carries up to 1.5 kg and ties bundles of 18 to 45 mm. SA-C02 carries up to 3 kg with coils up to 350 mm across. SA-CM50 carries up to 50 kg with coils up to 600 mm across. SA-T40 ties 20 to 65 mm and winds coils of 50 to 230 mm. SA-S100 shoots plastic staples from 15 to 240 mm. Other models on the page are SA-B10-T, SA-TK50230, SA-CR8B-81TH, SA-1040, SA-200S-Y and SA-BJ0.",
+      "advantages": "Coiling and tying at the end of a line removes a repetitive manual step, and coils of equal size pack better.",
+      "limitations": "The first page gives no winding speed and no tolerance on cable length. Several models have no figures at all. Three further catalogue pages were not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Packaging of power cords, USB and HDMI cables, hoses and cable cut to length.",
+      "assessment": "Wind ten coils at the highest speed and measure the cable length of each. The spread shows whether the length counter is good enough for your customer's tolerance.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-coiling-tying-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/wire-coil-and-tying-machine-products/",
+      "en": "Maximum cable load of three Sanao winding machines, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/wire-coil-and-tying-machine-products/",
+        "en": "Sanao catalogue, page 1 of 4 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "09cd0e47084a360c703eb4db0b8aca7afadd686ff62c64647ab43e13910c9ddb",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 4 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-cutting-crimping-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "crimping",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's crimping machines add seals, ID tubes and housing insertion",
+      "summary": "Sanao's catalogue of wire cutting and crimping machines runs to sixteen pages. The twelve models on the first page range from a semi-automatic seal inserter to a harness cell that cuts, crimps, inserts seals and pushes terminals into housings.",
+      "principle": "A crimping machine strips the wire end and presses a metal terminal around the conductor with a die. Fully automatic machines feed the wire, cut it to length and crimp one or both ends. Extra stations can slide on a rubber seal, a heat-shrink sleeve or a printed ID tube before the crimp.",
+      "novelty": "Several models combine steps that are often separate. Sanao lists machines that print and insert ID tubes, insert heat-shrink tubing with an inkjet marker, or feed loose terminals from a vibratory bowl instead of a reel.",
+      "specifications": "According to Sanao: SA-YJ1600-25 crimps pre-insulated ferrules on 0.5 to 16 mm² with servo crimping. SA-YJY2000-HW crimps loose ring and fork terminals on 0.5 to 6 mm². SA-RL902 cuts, strips, crimps, inserts seals and housings and checks with a camera and crimp force control. SA-SS01 crimps both ends and seals one end. Other models on the page are SA-LK6224, SA-LK6300, SA-8050-B-P, SA-FT02, SA-ZH1900-C, SA-ZH708, SA-NT30-C and SA-400-3.",
+      "advantages": "Combining ID tube insertion with crimping removes a manual step in control cabinet wiring. Loose-terminal feeding suits terminals that are not sold on reels.",
+      "limitations": "The first page gives no crimp force, no cycle rate and no wire range for most models. Crimp force monitoring is optional on some machines, and its accuracy is not stated. Fifteen further catalogue pages were not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Control cabinet wiring, automotive harnesses with sealed connectors, ferrule and ring terminal preparation.",
+      "assessment": "For any crimp machine, make cross-sections of the first good crimps at the smallest and largest wire before production, and keep them as the reference for later checks.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-cutting-crimping-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/wire-cutting-crimping-machine/",
+      "en": "Largest wire cross-section of two Sanao crimping machines, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/wire-cutting-crimping-machine/",
+        "en": "Sanao catalogue, page 1 of 16 of the catalogue, undated"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "21ce23e780f94af318784f06102e61cf3a157d18b3dc9813a392fb58781c9a57",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 16 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
+    "slug": "sanao-cutting-stripping-machines-overview",
+    "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
+    "country": "CN",
+    "category": "manufacturing",
+    "type": "machine",
+    "model": "Product range overview",
+    "source_date": null,
+    "original_source_publication_date": null,
+    "rd_priority": 45,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "original_event_date": null,
+    "en": {
+      "title": "Sanao's cut-and-strip machines run from 0.1 mm² wire to 400 mm² cable",
+      "summary": "Suzhou Sanao, a machine builder in Kunshan, China, lists its wire cutting and stripping machines over seven catalogue pages. This overview covers the twelve models on the first page, from a stripping and twisting machine for thin wire to machines for 400 mm² power cable.",
+      "principle": "A cut-and-strip machine pulls wire from a reel, measures the length, cuts it and removes the insulation at the ends with blades. Rotary machines turn the blades around the cable, which suits thick or multi-layer cable. One model on the page strips with a laser instead of blades.",
+      "novelty": "The range spans a wide size band and several extra steps in the same machine. Sanao lists models that also twist the strands, coil the cut wire, print on the cable with an inkjet printer, or mark and insert ID tubes.",
+      "specifications": "According to Sanao: SA-806CN strips and twists 0.1 to 4 mm². SA-HW03LS strips by laser from 1 to 30 mm² with cut lengths up to 99 m. SA-880B is listed for new-energy cable of 4 to 16 mm. SA-XZ120 and SA-XZ150 are rotary machines for up to 120 and 150 mm². SA-FVH120-P cuts, strips and prints 10 to 120 mm². SA-HS400 and SA-FW6400 reach 400 mm², the latter from 10 mm². Further models on the page are SA-DM-9610 for coaxial cable, SA-FXZ03 for multi-layer coaxial stripping, SA-FH03-DC with a coiling function and SA-NT30-S with ID tube marking and insertion.",
+      "advantages": "One supplier covers thin signal wire, coaxial cable and large power cable, so spare parts and operation can stay similar across lines.",
+      "limitations": "The first page gives no strip length range, no cycle rate and no cutting accuracy. For SA-HS400 the unit is printed as square metres, which we read as mm². Six further catalogue pages were not covered here. The page carries no date, no price and no delivery time. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Wire preparation for harnesses, control cabinets, battery and charging cables, and coaxial assemblies.",
+      "assessment": "Ask for the strip length tolerance at your smallest and largest cross-section, then cut 20 pieces of each and measure length and strip length with a calliper before accepting the machine.",
+      "maturity": "Offered in the manufacturer's online catalogue, read on 23 December 2026. The catalogue is undated."
+    },
+    "image": {
+      "path": "assets/media/sanao-cutting-stripping-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Sanao",
+      "source_url": "https://www.sanaoequipment.com/wire-cutting-stripping-machine/",
+      "en": "Largest cross-section of three Sanao cut-and-strip machines, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/wire-cutting-stripping-machine/",
+        "en": "Sanao catalogue, page 1 of 7 of the catalogue, undated"
+      },
+      {
+        "kind": "manufacturer",
+        "url": "https://www.sanaoequipment.com/",
+        "en": "Sanao home page with company address"
+      }
+    ],
+    "discovered_at": "2026-12-23",
+    "published_at": "2026-12-23",
+    "article_created_at": "2026-12-23",
+    "article_updated_at": "2026-12-23",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "efca50bf6937d780a3f00245facae29ae38e9251de76547ec95340cce8108111",
+      "evidence_id": "2026-12-23: Sanao catalogue page read (page 1 of 7 of the catalogue); text written in our own words with model names and stated values; undated, so no original date; no official video checked"
+    }
+  },
+  {
     "slug": "kepri-dts-underground-cable-monitoring-2014-02-24",
     "organization": "KEPCO Research Institute and Chonnam National University",
     "country": "KR",

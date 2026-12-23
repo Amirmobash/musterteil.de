@@ -375,5 +375,71 @@
     "permission_evidence_url": "https://www.mdpi.com/1996-1073/7/2/1076",
     "credit": "Drawing: musterteil.de, data: Cho et al. 2014",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/sanao-cutting-stripping-drawing.png": {
+    "sha256": "fd5b754f1a530119b7562c88b525ec926d4382b9d3d5d87656c4cebe650f9b67",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-cutting-crimping-drawing.png": {
+    "sha256": "28c326d523409fa408768c0d0e67eff9d2f7efcfce591857ede368b1655cf863",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-coiling-tying-drawing.png": {
+    "sha256": "2eb478ad1879cd0cce9b23682d5710ce5f55f5366d570448c0d45e0e3b1e587d",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-taping-drawing.png": {
+    "sha256": "dcc4b8be10bc220031332e3aeca9e8bd87e2a7fb448de936e6589105dff15faa",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-heat-shrink-drawing.png": {
+    "sha256": "6a543619232c50580826e7931982753190cc77b42815b9750dbd222402522ecc",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-labeling-drawing.png": {
+    "sha256": "b2ade3cee9b07c9eee57e1d5013aa3e7e205d4404ae39d64a3c6457e58d172ed",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-wire-feeding-drawing.png": {
+    "sha256": "fcf7d2093295f76f36253cd0b3b9f2163f67153563e0e0228e549929b11e0279",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-testing-drawing.png": {
+    "sha256": "2b0fa02bb7ef56889c4e7cd944dc80666549faa80360255dd4f95ded738ed558",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-shield-and-braid-drawing.png": {
+    "sha256": "4764cf6a5ab9891e165d3e2cdf1cd8988dcaa3692fa89e957326c522e43f5718",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-tube-cutting-drawing.png": {
+    "sha256": "c69c8e0bf79b18e821fa24494ceef2fcf27012ba0c29e1af1591126d47447407",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/sanao-tape-cutting-drawing.png": {
+    "sha256": "96b3c8235fe36c3d9b33335dbcc230f1c5b85310fe4eafa174fc1dac13e049e5",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Sanao",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }
