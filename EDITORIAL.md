@@ -17,6 +17,20 @@ Cables, wires, connectors, terminals, crimping, stripping, cutting, soldering, e
 
 Search in English, German, Chinese, Japanese, Korean, French, Italian, Spanish, Russian, Portuguese and Turkish. Change the subject and language from run to run.
 
+Wire processing machines. Search each class regularly, from every maker and from research. One maker is not enough, so prefer a manufacturer or study that the archive does not have yet for this class:
+
+1. Cutting and stripping machines (0.1 to 400 mm²)
+2. Cutting and crimping machines
+3. Coiling and tying machines
+4. Taping machines
+5. Heat-shrink machines
+6. Wire labelers
+7. Wire prefeeders (15 to 2,000 kg)
+8. Test equipment
+9. Shield and braid machines
+10. Tube cutters
+11. Tape cutters
+
 Always keep these on the watch list:
 
 - Zumbach SIMAC, inline surface defect detection for cables, pipes and hoses
