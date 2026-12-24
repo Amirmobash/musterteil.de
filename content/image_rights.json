@@ -441,5 +441,29 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Sanao",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/chongqing-crimp-joint-temperature-drawing.png": {
+    "sha256": "83ea4c9516a426b8dd7e23959200ed8ad147be8b93397a80f0aad87998091792",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Chongqing University et al. 2016",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0."
+  },
+  "assets/media/komax-laselec-2015-staff-drawing.png": {
+    "sha256": "36fef7993b6451c6c69ff598081db30e0eb02767da8e6b74fe5ba1bb2061ae25",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Komax 2015",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/nhv-eb-xw-voltage-drawing.png": {
+    "sha256": "70830940458bd86f049b209620271f19b915d117d30972279a16869e0a7c09a8",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Nissin Electric",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
+  },
+  "assets/media/purdue-harness-tester-times-drawing.png": {
+    "sha256": "3e3a6068b30172864cb19e8f227858929bf5c15ae4d44e313974bb7f79e69bb1",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: Purdue University Fort Wayne 2017",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY."
   }
 }

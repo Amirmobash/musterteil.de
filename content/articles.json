@@ -1,5 +1,262 @@
 [
   {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "original_event_date": null,
+    "slug": "purdue-fort-wayne-cable-harness-test-fixture-2017-12-21",
+    "organization": "Purdue University Fort Wayne",
+    "country": "US",
+    "category": "quality",
+    "type": "research",
+    "model": "Robotics 7, 1",
+    "source_date": "2017-12-21",
+    "original_source_publication_date": "2017-12-21",
+    "rd_priority": 55,
+    "product_introduction_date": null,
+    "historical_archive": true,
+    "en": {
+      "title": "A pin fixture and a PLC test a cable harness in under 20 seconds",
+      "summary": "Engineers at Purdue University Fort Wayne built a semi-automated tester for the cable harnesses of a small manufacturer. Their paper in the journal Robotics went online on 21 December 2017. It aims at small firms that make many harness variants in small lots.",
+      "principle": "The harness plug is pressed against an array of spring-loaded stainless steel pins by a linear actuator. A PLC puts 24 V DC on one conductor at a time and scans the far ends to see which pins carry the voltage. Opens and crossed wires show up as missing or wrong connections. An operator starts and stops the test on a touchscreen.",
+      "novelty": "The fixture is modular, so it can be changed over between harness types in minutes instead of being built for one product. The design uses standard industrial parts: an Allen-Bradley CompactLogix PLC and ladder logic.",
+      "specifications": "According to the authors: design targets were under 20 s per harness and under 5 min for a changeover. They measured 11.8 s set-up, 4.2 s test run, under 4 s for removal and under 2 min for reconfiguration. In a comparison with six operators testing ten harnesses each, the average time per harness ranged from 20.7 to 32 s. The plug pins sit on a 4 × 2 grid with 4.166 mm spacing. The company had more than 20 harness types.",
+      "advantages": "All crossed and open connections included in the comparison were found, according to the paper. Operators needed less than 2 min of training.",
+      "limitations": "The paper gives no detection rate and no exact number of harnesses tested. Plugs are placed by hand, so the system is semi-automated. Only continuity is checked; insulation resistance, crimp quality and short circuits to the shield are not covered.",
+      "applications": "End-of-line continuity tests of small-batch cable harnesses in small and medium firms.",
+      "assessment": "Time your current manual continuity test with a stopwatch for ten harnesses. If set-up takes longer than the test itself, a quick-change pin fixture like this one is where to start.",
+      "maturity": "Prototype at one company, published 21 December 2017."
+    },
+    "image": {
+      "path": "assets/media/purdue-harness-tester-times-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY.",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Drawing: musterteil.de, data: Purdue University Fort Wayne 2017",
+      "source_url": "https://www.mdpi.com/2218-6581/7/1/1",
+      "en": "Target cycle time and measured set-up and test times of the harness tester, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/2218-6581/7/1/1",
+        "en": "Original study in Robotics 7, 2018, online 21 December 2017"
+      }
+    ],
+    "discovered_at": "2026-12-24",
+    "published_at": "2026-12-24",
+    "article_created_at": "2026-12-24",
+    "article_updated_at": "2026-12-24",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "ebc969bbbfa11bd6feac77e6795fc833e1c4eb472698975825903c10d87f8d63",
+      "evidence_id": "2026-12-24: article page read, online date 21 December 2017 and CC BY licence confirmed (metadata names 3.0, footer 4.0); figure drawn from reported values; no video found"
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "original_event_date": null,
+    "slug": "nhv-eb-xw-electron-beam-wire-crosslinking-2026-01-07",
+    "organization": "NHV Corporation",
+    "country": "JP",
+    "category": "cable",
+    "type": "machine",
+    "model": "EB-XW",
+    "source_date": "2026-01-07",
+    "original_source_publication_date": "2026-01-07",
+    "rd_priority": 60,
+    "product_introduction_date": "2026-01-07",
+    "historical_archive": true,
+    "en": {
+      "title": "NHV shrinks its electron beam unit for crosslinking thin wire",
+      "summary": "NHV Corporation, part of the Nissin Electric group, announced the EB-XW for wire and cable crosslinking in an exhibitor note for wire 2026, dated 7 January 2026. NHV says the unit needs about 30 % less floor space than its earlier scan-type systems.",
+      "principle": "An electron beam crosslinks the polymer insulation of a wire as it passes under the beam. Crosslinked insulation keeps its shape at higher temperatures than the same plastic left uncrosslinked. A scan-type system sweeps the beam across the width of the wire path. In the EB-XW the accelerator and the DC power supply sit in one tank.",
+      "novelty": "According to NHV, the tank can be pulled out for maintenance, so staff do not have to work at height. NHV also says it uses steel instead of lead for radiation shielding.",
+      "specifications": "According to NHV: target products are automotive wire of the AV type and electronic cable up to 2 mm² (AWG 14); footprint about 30 % smaller than before. According to Nissin Electric, the EB-XW works at 800 kV. Nissin lists self-shielded scan systems up to 800 kV for wire crosslinking and concrete-shielded systems up to 5,000 kV for thick wire for electric vehicles.",
+      "advantages": "A smaller self-shielded unit may fit into an existing wire plant without a concrete bunker. Steel shielding avoids handling lead.",
+      "limitations": "Neither source gives beam current, line speed, dose range, wire speed per conductor size, absolute dimensions or price. The 30 % figure is compared with NHV's own earlier systems, not with other makers. All values are the manufacturer's own; we found no independent tests.",
+      "applications": "Crosslinking the insulation of thin automotive and electronic wire.",
+      "assessment": "Before asking for a quote, list your wire sizes, insulation materials and target line speed. Ask the supplier for the dose each product needs at that speed, because the announcement does not state throughput.",
+      "maturity": "Announced for wire 2026 in an exhibitor note dated 7 January 2026; listed on the Nissin Electric product page when read on 24 December 2026."
+    },
+    "image": {
+      "path": "assets/media/nhv-eb-xw-voltage-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Nissin Electric",
+      "source_url": "https://nissin.jp/e/product/eps/",
+      "en": "Highest acceleration voltage of NHV's self-shielded and concrete-shielded electron beam systems, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://www.wire-tradefair.com/en/Media_News/News/Exhibitor_News/Introducing_EB-XW_The_Game-Changer_in_Wire_Cross-linking_(Booth_13C81)",
+        "en": "NHV exhibitor note on the wire 2026 website, 7 January 2026"
+      },
+      {
+        "kind": "manufacturer",
+        "url": "https://nissin.jp/e/product/eps/",
+        "en": "Nissin Electric product page on electron beam processing systems, undated"
+      }
+    ],
+    "discovered_at": "2026-12-24",
+    "published_at": "2026-12-24",
+    "article_created_at": "2026-12-24",
+    "article_updated_at": "2026-12-24",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "75a03d208b6407308ace7ae9a64f6cb0cc0ae59dc5fd0a4c92484ff124ebdb34",
+      "evidence_id": "2026-12-24: exhibitor note read, date 07.01.2026 shown on the page; Nissin Electric product page read for the 800 kV value; figure drawn from stated values; no official video found"
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "original_event_date": null,
+    "slug": "komax-laselec-stake-laser-stripping-2015-01-20",
+    "organization": "Komax",
+    "country": "CH",
+    "category": "manufacturing",
+    "type": "machine",
+    "model": "20 % stake in Laselec SA",
+    "source_date": "2015-01-20",
+    "original_source_publication_date": "2015-01-20",
+    "rd_priority": 50,
+    "product_introduction_date": null,
+    "historical_archive": true,
+    "en": {
+      "title": "Komax buys a fifth of Laselec, a maker of laser wire strippers",
+      "summary": "On 20 January 2015 Komax announced that it had taken a 20 % stake in Laselec SA of Toulouse through a capital increase. Laselec made laser stripping and marking equipment and layout boards for harness building, mostly for aerospace.",
+      "principle": "A laser strips insulation without a blade touching the conductor, which suits the thin-walled and fluoropolymer insulations common in aircraft wire. Laser marking writes identifiers onto the insulation. A layout board guides the operator when wires are laid out to form a harness.",
+      "novelty": "Komax built its wire business mainly on automotive harness machines. The stake gave it a link to laser processing and to aerospace harness work. The release says the two firms already ran joint customer projects.",
+      "specifications": "According to the release: stake 20 %, bought through a capital increase; Laselec had about 60 staff and branches in the US and Mexico; the Komax Group had about 1,500 staff and sold in about 60 countries. Komax also said it had bought a plot of land next to its Dierikon site.",
+      "advantages": "A harness maker serving aircraft programmes could expect blade-based and laser-based preparation from partners who already worked together.",
+      "limitations": "The release gives no purchase price, no Laselec revenue, no product names and no technical data on the laser equipment. It does not say whether Komax planned to buy the rest of the company.",
+      "applications": "Wire preparation and harness layout for aerospace, where laser stripping and marking are common.",
+      "assessment": "If you strip thin fluoropolymer aircraft wire with blades, section a sample of stripped ends under a microscope and look for nicked strands. Nicks there are the usual reason to test laser stripping.",
+      "maturity": "Minority stake announced on 20 January 2015. Komax took full ownership of Laselec on 1 October 2017, see our article on its later aerospace order."
+    },
+    "image": {
+      "path": "assets/media/komax-laselec-2015-staff-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: Komax 2015",
+      "source_url": "https://script.finanzen.at/nachrichten/aktien/press-release-komax-holding-ag-further-strengthening-of-komax-wire-1000457871",
+      "en": "Approximate staff of the Komax Group and of Laselec, as stated in January 2015, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "manufacturer",
+        "url": "https://script.finanzen.at/nachrichten/aktien/press-release-komax-holding-ag-further-strengthening-of-komax-wire-1000457871",
+        "en": "Komax press release of 20 January 2015, as republished by finanzen.at"
+      }
+    ],
+    "discovered_at": "2026-12-24",
+    "published_at": "2026-12-24",
+    "article_created_at": "2026-12-24",
+    "article_updated_at": "2026-12-24",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "fe36548f8b060b7eef9a52c652440cf37c58a187fb710f85791ce485b71e987c",
+      "evidence_id": "2026-12-24: press release text read with date 20 January 2015; later full ownership from 1 October 2017 taken from our existing article based on the Komax release of 7 November 2017; figure drawn from stated values; no video found"
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "original_event_date": null,
+    "slug": "chongqing-crimp-defect-cable-joint-coupled-fields-2016-11-09",
+    "organization": "Chongqing University",
+    "country": "CN",
+    "category": "crimping",
+    "type": "research",
+    "model": "Energies 9, 932",
+    "source_date": "2016-11-09",
+    "original_source_publication_date": "2016-11-09",
+    "rd_priority": 55,
+    "product_introduction_date": null,
+    "historical_archive": true,
+    "en": {
+      "title": "Reading a bad crimp inside a cable joint from the surface temperature",
+      "summary": "Researchers from Chongqing University and three State Grid organisations modelled how a poorly crimped connector heats a medium-voltage cable joint. Their study appeared in Energies on 9 November 2016. They propose judging the crimp from temperature and stress differences on the joint surface.",
+      "principle": "A poor crimp raises the contact resistance between conductor and connector. More resistance means more heat in the joint, and the heat changes the temperature and mechanical stress at the joint surface. The team built a three-dimensional finite element model that couples current, heat and stress, and described the crimp quality by a contact coefficient k.",
+      "novelty": "The study fits an equation that links the surface temperature difference to the load current and to k. Measuring the temperature difference and the current then gives an estimate of k, and so of crimp quality.",
+      "specifications": "According to the authors: cable 8.7/15 kV YJV 1 × 400 mm² XLPE with a cold-shrink joint. At 645 A, the computed temperature rise was 37.77 to 39.89 °C for k from 1 to 3, and 46.19 to 48.48 °C for k from 9 to 11. Loss in the joint cross-section was 82.8 W/m, about 4.85 times that of the cable body. In a worked example, a 3 °C difference at 500 A gave k of about 5.7. The fit had a correlation coefficient of 0.99115.",
+      "advantages": "An infrared camera and a current reading could give a number for crimp quality without opening the joint.",
+      "limitations": "The physical check used a simplified model with graphite rods at one current (15 A) and one ambient temperature, not a real 400 mm² joint. The authors call the results identical to the computation, but give no error analysis. Wind, sun and installation depth, which change surface temperatures in the field, are not studied.",
+      "applications": "Condition assessment of medium-voltage cable joints and checking crimp quality after installation.",
+      "assessment": "When you thermograph cable joints, record the load current with every image. A temperature difference means little without the current, as this model shows.",
+      "maturity": "Published simulation study with a simplified laboratory check, 9 November 2016."
+    },
+    "image": {
+      "path": "assets/media/chongqing-crimp-joint-temperature-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY 3.0.",
+      "rights_url": "https://creativecommons.org/licenses/by/3.0/",
+      "credit": "Drawing: musterteil.de, data: Chongqing University et al. 2016",
+      "source_url": "https://www.mdpi.com/1996-1073/9/11/932",
+      "en": "Computed temperature rise of the joint for a good and a poor crimp, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1996-1073/9/11/932",
+        "en": "Original study in Energies 9, 2016"
+      }
+    ],
+    "discovered_at": "2026-12-24",
+    "published_at": "2026-12-24",
+    "article_created_at": "2026-12-24",
+    "article_updated_at": "2026-12-24",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "e3f34ef4333ee0f60fc8e6c0f1ce5076027ce297235972e4cccc3a78f8740216",
+      "evidence_id": "2026-12-24: article page read in full, publication date 9 November 2016 and CC BY 3.0 licence confirmed; figure drawn from reported values; no video found"
+    }
+  },
+  {
     "slug": "sanao-tape-cutting-machines-overview",
     "organization": "Suzhou Sanao Electronic Equipment Co., Ltd.",
     "country": "CN",

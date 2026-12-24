@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27;; font-src &#x27;self&#x27;; script-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; worker-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<title>A pin fixture and a PLC test a cable harness in under 20 seconds · musterteil.de</title>
+<meta name="description" content="Engineers at Purdue University Fort Wayne built a semi-automated tester for the cable harnesses of a small manufacturer. Their paper in the journal Robotics went online on 21 December 2017. It aims at small firms that make many harness variants in small lots.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://musterteil.de/articles/purdue-fort-wayne-cable-harness-test-fixture-2017-12-21/">
+
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/sofia-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/edition.css">
+<meta property="og:site_name" content="musterteil.de">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A pin fixture and a PLC test a cable harness in under 20 seconds">
+<meta property="og:description" content="Engineers at Purdue University Fort Wayne built a semi-automated tester for the cable harnesses of a small manufacturer. Their paper in the journal Robotics went online on 21 December 2017. It aims at small firms that make many harness variants in small lots.">
+<meta property="og:url" content="https://musterteil.de/articles/purdue-fort-wayne-cable-harness-test-fixture-2017-12-21/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://musterteil.de/assets/media/purdue-harness-tester-times-drawing.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-24">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="musterteil.de">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap bar">
+<a class="brand" href="/" dir="ltr" translate="no">musterteil<span>.de</span></a>
+<nav class="sections" aria-label="Main navigation"><a href="/daily/">Daily edition</a><a href="/topics/">Technologies</a><a href="/manufacturers/">Manufacturers</a><a href="/countries/">Countries</a><a href="/archive/">Archive</a></nav>
+<a class="search-link" href="/archive/#search-panel">Search</a>
+
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap"><article class="story" itemscope itemtype="https://schema.org/Article">
+<header class="story-head"><p class="entry-kind"><a href="/topics/quality/">Quality and testing</a> <span>Research</span></p>
+<h1 itemprop="headline">A pin fixture and a PLC test a cable harness in under 20 seconds</h1>
+<p class="lead" itemprop="description">Engineers at Purdue University Fort Wayne built a semi-automated tester for the cable harnesses of a small manufacturer. Their paper in the journal Robotics went online on 21 December 2017. It aims at small firms that make many harness variants in small lots.</p>
+<aside class="source-highlight"><h2>Original sources</h2><ul><li><bdi><a href="https://www.mdpi.com/2218-6581/7/1/1" rel="noopener noreferrer" referrerpolicy="no-referrer">Original study in Robotics 7, 2018, online 21 December 2017</a></bdi></li><li><a href="#original-sources">All (1)</a></li></ul></aside></header>
+<figure class="evidence-image"><a href="/assets/media/purdue-harness-tester-times-drawing.png"><img src="/assets/media/purdue-harness-tester-times-drawing.png" alt="Target cycle time and measured set-up and test times of the harness tester, drawn to scale" width="1500" height="1000" fetchpriority="high"></a><figcaption>Target cycle time and measured set-up and test times of the harness tester, drawn to scale <span><bdi><a href="https://www.mdpi.com/2218-6581/7/1/1" rel="noopener noreferrer" referrerpolicy="no-referrer">Drawing: musterteil.de, data: Purdue University Fort Wayne 2017</a></bdi> <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" referrerpolicy="no-referrer">Reuse rights</a></span></figcaption></figure>
+<div class="story-body"><aside class="data-sheet"><dl class="facts"><div><dt>Organization</dt><dd><a href="/manufacturers/purdue-university-fort-wayne/"><bdi>Purdue University Fort Wayne</bdi></a></dd></div><div><dt>Country</dt><dd>United States</dd></div><div><dt>Article publication</dt><dd><time datetime="2026-12-24" itemprop="datePublished">24 December 2026</time></dd></div><div><dt>Original publication</dt><dd><time datetime="2017-12-21">21 December 2017</time></dd></div><div><dt>Model</dt><dd><bdi>Robotics 7, 1</bdi></dd></div></dl></aside>
+<div class="story-text"><p class="maturity"><strong>Development status</strong> Retrospective archive article. Prototype at one company, published 21 December 2017.</p>
+<div itemprop="articleBody"><section class="chapter"><p>The harness plug is pressed against an array of spring-loaded stainless steel pins by a linear actuator. A PLC puts 24 V DC on one conductor at a time and scans the far ends to see which pins carry the voltage. Opens and crossed wires show up as missing or wrong connections. An operator starts and stops the test on a touchscreen.</p><p>The fixture is modular, so it can be changed over between harness types in minutes instead of being built for one product. The design uses standard industrial parts: an Allen-Bradley CompactLogix PLC and ladder logic.</p><p>All crossed and open connections included in the comparison were found, according to the paper. Operators needed less than 2 min of training.</p></section><section class="chapter"><h2>Documented specifications</h2><p>According to the authors: design targets were under 20 s per harness and under 5 min for a changeover. They measured 11.8 s set-up, 4.2 s test run, under 4 s for removal and under 2 min for reconfiguration. In a comparison with six operators testing ten harnesses each, the average time per harness ranged from 20.7 to 32 s. The plug pins sit on a 4 × 2 grid with 4.166 mm spacing. The company had more than 20 harness types.</p></section><section class="chapter"><h2>Limitations</h2><p>The paper gives no detection rate and no exact number of harnesses tested. Plugs are placed by hand, so the system is semi-automated. Only continuity is checked; insulation resistance, crimp quality and short circuits to the shield are not covered.</p></section><section class="chapter"><h2>Engineering assessment</h2><p>Time your current manual continuity test with a stopwatch for ten harnesses. If set-up takes longer than the test itself, a quick-change pin fixture like this one is where to start.</p><p>End-of-line continuity tests of small-batch cable harnesses in small and medium firms.</p></section></div>
+<section class="sources" id="original-sources"><h2>Original sources</h2><ul><li><bdi><a href="https://www.mdpi.com/2218-6581/7/1/1" rel="noopener noreferrer" referrerpolicy="no-referrer">Original study in Robotics 7, 2018, online 21 December 2017</a></bdi></li></ul></section>
+<p class="byline">Research and curation: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="/editorial/"><bdi itemprop="name">Amir Mobasheraghdam</bdi></a></span>. Research and writing are AI-assisted. Awaiting the editor’s review.</p></div></div>
+</article>
+<section class="related" aria-labelledby="related"><h2 class="section-title" id="related">More articles</h2><ul><li><a href="/articles/kepri-dts-underground-cable-monitoring-2014-02-24/">One temperature sensor, switched between many underground cables</a><span>Quality and testing</span></li><li><a href="/articles/sanao-testing-machines-overview/">Sanao&#x27;s test equipment checks crimps by force, pull and cross-section</a><span>Quality and testing</span></li><li><a href="/articles/wuhan-monocular-cable-cross-section-measurement-2019-08-06/">One camera and a chessboard measure the layers of a power cable</a><span>Quality and testing</span></li><li><a href="/articles/shanghai-fiber-optic-acoustic-pd-sensor-hv-cable-2016-11-30/">Optical fibre wound on silicone hears discharges in high-voltage cable fittings</a><span>Quality and testing</span></li></ul></section></div></main>
+<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> Research and curation: <a href="/editorial/"><bdi>Amir Mobasheraghdam</bdi></a>. Free news magazine without cookies or tracking.</p><nav aria-label="Editorial and legal"><a href="/editorial/">About me</a><a href="/sources/">Sources</a><a href="/corrections/">Corrections</a><a href="/en/impressum/">Legal notice</a><a href="/en/privacy/">Privacy</a><a href="/impressum/" lang="de">Impressum</a><a href="/feed.xml">RSS</a></nav></div></footer>
+</body>
+</html>
