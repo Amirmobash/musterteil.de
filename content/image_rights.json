@@ -465,5 +465,11 @@
     "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
     "credit": "Drawing: musterteil.de, data: Purdue University Fort Wayne 2017",
     "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced. Values from an article under CC BY."
+  },
+  "assets/media/schleuniger-filler-removal-patent-drawing.png": {
+    "sha256": "25ccbc61f1b9d572ba7826be58b1c76bcd68ae82da5b9da0dd09c42551cfd60f",
+    "permission_evidence_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+    "credit": "Drawing: musterteil.de, data: EP2871735A1",
+    "scope": "Drawing made for musterteil.de from published values. No third-party image is reproduced."
   }
 }

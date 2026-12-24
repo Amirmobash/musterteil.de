@@ -1,5 +1,68 @@
 [
   {
+    "slug": "schleuniger-hsd-cable-filler-removal-patent-2013-11-11",
+    "organization": "Schleuniger",
+    "country": "CH",
+    "category": "automation",
+    "type": "patent",
+    "model": "EP2871735A1",
+    "source_date": "2013-11-11",
+    "original_source_publication_date": null,
+    "rd_priority": 55,
+    "featured": false,
+    "event_date": null,
+    "product_introduction_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "historical_archive": true,
+    "original_event_date": null,
+    "en": {
+      "title": "A Schleuniger patent bends the conductors aside to cut out the filler of a data cable",
+      "summary": "A European patent application from Schleuniger describes a device that removes the central filler of a multi-conductor cable such as an HSD data cable. The listed date, 11 November 2013, is the filing date; we could not confirm the date on which the application was published.",
+      "principle": "In a cable with four inner conductors, a plastic filler sits in the middle. After the sheath is stripped, a clamp holds the cable. One gripper takes the two upper conductors and another the two lower ones. Each gripper swings by about 90° so that the conductors bend away and the filler stands free near the sheath. A separate unit with two tong-like cutting edges then moves in between the bent conductors, cuts the filler close to the sheath and sucks the piece away.",
+      "novelty": "According to the application, HSD cables were still processed by hand or semi-automatically, including filler removal. The device is meant to make this step part of a fully automatic cable processing line.",
+      "specifications": "From the patent text: four inner conductors in the example, one gripper per conductor pair, pivot of about 90°, two cutting edges whose planes meet at an angle of about 90° or less, suction for the cut pieces. Afterwards both grippers can return, or one can stay bent so that one conductor pair remains open for the next step.",
+      "advantages": "Bending the conductors away before cutting keeps the blades clear of the conductor insulation, as described in the application.",
+      "limitations": "A patent describes what is claimed, not what was proven. The text gives no cycle time, no cable diameters and no reject rate. It does not say whether or in which Schleuniger machine the device was built. The publication date of the application could not be confirmed from the page we read.",
+      "applications": "Preparing HSD and similar four-conductor data cables for connector assembly in automated lines.",
+      "assessment": "If you remove fillers by hand, check ten finished ends under a magnifier for nicks in the inner insulation near the sheath. That is the area this design tries to protect, and it shows whether your manual step needs a fixture.",
+      "maturity": "European patent application filed on 11 November 2013; the page lists the patent as granted and in force, with an intention-to-grant notice dated 29 September 2020."
+    },
+    "image": {
+      "path": "assets/media/schleuniger-filler-removal-patent-drawing.png",
+      "rights": "Drawing made for musterteil.de from published values. No third-party image is reproduced.",
+      "rights_url": "https://github.com/Amirmobash/musterteil.de/blob/main/EDITORIAL.md",
+      "credit": "Drawing: musterteil.de, data: EP2871735A1",
+      "source_url": "https://patents.google.com/patent/EP2871735A1/de",
+      "en": "Numbers of conductors, grippers and cutting edges in the patent example, drawn to scale"
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/EP2871735A1/de",
+        "en": "Patent application EP2871735A1, filed 11 November 2013"
+      }
+    ],
+    "discovered_at": "2026-12-24",
+    "published_at": "2026-12-24",
+    "article_created_at": "2026-12-24",
+    "article_updated_at": "2026-12-24",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "6021c9a13a2d9da0759aba4cd1804c8b40d67e6663ce2c2045d3e8bf4c10dcc7",
+      "evidence_id": "2026-12-24: patent page read; filing date 11 November 2013 shown as legal-event effective date; publication date of the A1 not shown and not confirmed, so the filing date is used as source date at the owner's request; figure drawn from counts in the text; no video found"
+    }
+  },
+  {
     "featured": false,
     "event_date": null,
     "linkedin_post_date": null,
