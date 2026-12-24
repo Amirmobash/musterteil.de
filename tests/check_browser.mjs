@@ -99,7 +99,7 @@ try {
         await page.goto(`${origin}/articles/${item.slug}/`);
         assert(await page.locator("article .source-highlight a[href^='https://']").count(), item.slug);
         const figures = page.locator("article figure.evidence-image");
-        assert.equal(await figures.count(), 1 + (item.figures?.length ?? 0), item.slug);
+        assert.equal(await figures.count(), (item.image ? 1 : 0) + (item.figures?.length ?? 0), item.slug);
         for (const figure of await figures.all()) {
             const image = figure.locator("img");
             await image.scrollIntoViewIfNeeded();

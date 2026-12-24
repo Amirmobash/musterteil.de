@@ -60,7 +60,7 @@ def publication_report(root, rows, rendered=None):
     gaps = []
     for item in public:
         slug = item["slug"]
-        image = image_ok(root, item.get("image"), rights)
+        image = "image" not in item or image_ok(root, item["image"], rights)
         figures = all(image_ok(root, figure, rights) for figure in item.get("figures", []))
         versions = data["articles"].get(slug, {}).get("versions", {})
         review = video_reviews.get(slug)

@@ -3,7 +3,8 @@
 Usage: python scripts/add_article.py draft.json
 The draft has the fields of content/articles.json without `review`, plus:
   `videos`: entries for content/article_videos.json (may be empty)
-  `permission_evidence_url`: page that documents the right to publish the image
+  `permission_evidence_url`: page that documents the right to publish the image (may be empty if there is no image)
+Leave out `image` when no original image with a documented right to publish exists.
   `evidence`: one sentence on how sources, dates and rights were checked
 """
 
@@ -43,7 +44,7 @@ def main():
                        "content_sha256": article_hash(draft), "evidence_id": evidence}
     articles.insert(0, draft)
     rights = load("image_rights.json")
-    for image in [draft["image"], *draft.get("figures", [])]:
+    for image in [*([draft["image"]] if draft.get("image") else []), *draft.get("figures", [])]:
         rights[image["path"]] = {"sha256": hashlib.sha256((ROOT / image["path"]).read_bytes()).hexdigest(),
                                  "permission_evidence_url": permission, "credit": image["credit"], "scope": image["rights"]}
     reviews = load("article_videos.json")

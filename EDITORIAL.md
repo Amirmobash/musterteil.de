@@ -57,12 +57,11 @@ Good sources with reusable figures: MDPI, Frontiers, arXiv and PubMed Central ar
 
 ## Image and video
 
-Every article has an image.
+Use the original image of the article itself: a photo or figure of exactly this subject from the source, with a documented right to publish. Store it unchanged in `assets/media`, record credit, licence and evidence page. Run `python scripts/make_previews.py` for files above 150 KB.
 
-1. Preferred: an original photo or figure of exactly this subject with a documented right to publish. Store it unchanged in `assets/media`, record credit, licence and evidence page. Run `python scripts/make_previews.py` for files above 150 KB.
-2. Otherwise: a drawing made from documented values with `python scripts/make_figure.py`. It must show a real comparison from the article.
+Do not draw orange comparison figures with `scripts/make_figure.py` in place of an original image. If no original image with a documented right to publish exists or can be downloaded, publish the article without an image (leave out `image` in the draft) and name the reason in the report. Existing drawings stay until their original image is added.
 
-Never use generated pictures, stock photos, screenshots of other sites or images without permission. Never draw a product as if the drawing were a photo.
+Never use generated pictures, stock photos, screenshots of other sites or images without permission.
 
 Look for an official video of exactly this subject on the channel of the manufacturer, university or author. If the provider allows embedding, add it with `"mode": "embed"` so readers can play it on the page after a click. Otherwise link it with `"mode": "external"` and a reason. The fields are shown in `content/article_videos.json` and checked by `scripts/article_videos.py`.
 
