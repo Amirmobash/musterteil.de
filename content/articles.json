@@ -1,5 +1,235 @@
 [
   {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "original_event_date": null,
+    "product_introduction_date": null,
+    "historical_archive": true,
+    "slug": "zumbach-wire-2014-two-colour-led-diameter-heads-2014-01-28",
+    "organization": "Zumbach Electronic",
+    "country": "CH",
+    "category": "quality",
+    "type": "product",
+    "model": "Linear Sensor Technology MSD heads, WALLMASTER",
+    "source_date": "2014-01-28",
+    "original_source_publication_date": "2014-01-28",
+    "rd_priority": 55,
+    "en": {
+      "title": "Zumbach prepared two-colour LED gauges and adjustable ultrasonic scanners for wire 2014",
+      "summary": "In a preview published on 28 January 2014, the Swiss maker Zumbach Electronic listed the measuring systems it planned to show at the wire 2014 fair in Düsseldorf from 7 to 11 April. The new items included diameter heads with two-colour LED light and ultrasonic scanners for wall thickness with a pending patent.",
+      "principle": "The MSD diameter and ovality heads of the Linear Sensor Technology series measure each axis at the same time with LED light. Each axis uses its own colour, and filters suppress outside light. The ultrasonic scanners measure wall thickness and eccentricity of cable jackets, tubes and hoses without contact while the product runs through the line.",
+      "novelty": "According to Zumbach, measuring all axes simultaneously keeps the reading stable when the product vibrates, and the separate colours help with shiny surfaces. In the new ultrasonic scanners the transducers can be set to the best measuring position individually or together within seconds.",
+      "specifications": "Manufacturer figures: MSD heads for products up to 200 mm outside diameter, a 4-axis version up to 54 mm; ultrasonic scanners up to 180 mm outside diameter. Also announced: new 1-, 2- and 3-axis ODAC gauges, LSV length and speed gauges that measure down to zero speed, new AC and DST spark testers, and USYS data units. The preview gives no accuracy, scan rate in numbers or price.",
+      "advantages": "Zumbach claims that its WALLMASTER wall-thickness system pays back within a few months and shortens start-up. These are manufacturer statements without supporting figures.",
+      "limitations": "The text is a trade-fair preview. It gives no measuring uncertainty, no minimum product size and no line speed. It does not say when the patent-pending scanners would be delivered.",
+      "applications": "Inline diameter, ovality, wall thickness and eccentricity control on cable, tube and hose extrusion lines.",
+      "assessment": "If your diameter readings jump when the line vibrates, log the gauge signal for one minute at standstill and at full speed. A large difference points to the mounting or guiding of the product, which any new gauge would still have to cope with.",
+      "maturity": "Products announced for wire 2014; preview published 28 January 2014."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.expometals.net/en/hall/control/measuring-instruments/stand/zumbach-electronic-ag/news/zumbach-electronic-wire-2014-preview-id8029",
+        "en": "Zumbach wire 2014 preview on expometals.net, 28 January 2014"
+      }
+    ],
+    "discovered_at": "2026-12-25",
+    "published_at": "2026-12-25",
+    "article_created_at": "2026-12-25",
+    "article_updated_at": "2026-12-25",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "b8ccbf683a211702a0eeca0bcb0aa51514256942cd2b3b9ba996acffe81ba32e",
+      "evidence_id": "Content and date were read on the expometals.net exhibitor page. No image: the page gives no licence for its product photo."
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "original_event_date": null,
+    "product_introduction_date": null,
+    "historical_archive": true,
+    "slug": "toronto-wirecraft-industrial-wire-manipulation-benchmark-2026-06-16",
+    "organization": "University of Toronto",
+    "country": "CA",
+    "category": "automation",
+    "type": "research",
+    "model": "WireCraft (arXiv:2606.18097)",
+    "source_date": "2026-06-16",
+    "original_source_publication_date": "2026-06-16",
+    "rd_priority": 70,
+    "en": {
+      "title": "WireCraft puts connector insertion, clip routing and channel seating into one robot simulator",
+      "summary": "A team at the University of Toronto, with one co-author from CREFLE Inc. in Korea, released WireCraft, a simulation benchmark for robots that handle wires in industrial assembly. The paper appeared on arXiv on 16 June 2026. It compares learning methods on three harness-like tasks and tests a few of them on a real UR5 arm.",
+      "principle": "WireCraft runs on NVIDIA Isaac Sim and Isaac Lab. A simulated arm has to insert a wire-mounted plug into a socket, route a wire through one to three clips, or press a wire into a straight or curved channel. The wire can be modelled as a chain of rigid segments with joints, or as a finite-element body. Demonstrations come from scripts, from reinforcement learning and from a physical UR5.",
+      "novelty": "According to the authors, earlier wire benchmarks were tied to one hardware set-up or had no industrial fixtures. WireCraft adds configurable connectors, clips and channels and supports UR5, Franka and Trossen robot models.",
+      "specifications": "From the paper: the articulated wire is 0.4 m long with 12 segments and a 4 mm radius and runs in up to 8,192 parallel environments; the finite-element wire is 0.4 m long with a 3 mm radius and ran in up to 2,048 environments on an RTX A4000. Five connector geometries are included, among them Ethernet-style, DisplayPort and USB-A. A policy trained on the true simulator state reached 95.9% insertion success for an Ethernet-style plug with 3 mm clearance, 95.3% for routing through one clip and 82.3% for straight channel seating. Camera-based policies scored far lower, for example 29.7% insertion with ACT. On the real UR5, with about 50 human demonstrations per task and 20 trials per set-up, adding simulated data raised insertion success from 15% to 80%, one-clip routing from 45% to 65% and channel seating from 75% to 90%.",
+      "advantages": "Industrial wire tasks can be compared on the same scenes and metrics. The real-robot tests suggest that cheap simulated demonstrations can partly replace human demonstrations.",
+      "limitations": "The authors state that neither wire model is calibrated to a real wire, that force and torque feedback is not used and that simulated contact forces are not validated. Hardware tests cover one UR5 and 20 trials per configuration, which the authors say cannot firmly rank the data mixes. The success metric ignores contact loads and wire damage. No cycle times are given.",
+      "applications": "Research and pre-development for robotic plug insertion, clip routing and harness laying in assembly lines.",
+      "assessment": "Before training any robot on wire handling, film 20 manual clip-routing cycles and note where the wire slips or kinks. Those failure points tell you which of the three task families matters for your line and what a robot test has to measure besides plain success.",
+      "maturity": "Research benchmark with open-source code, first posted on arXiv on 16 June 2026."
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://arxiv.org/abs/2606.18097",
+        "en": "Original paper on arXiv, version 1 dated 16 June 2026"
+      },
+      {
+        "kind": "secondary",
+        "url": "https://www.emergentmind.com/papers/2606.18097",
+        "en": "Index page showing the arXiv posting date"
+      }
+    ],
+    "discovered_at": "2026-12-25",
+    "published_at": "2026-12-25",
+    "article_created_at": "2026-12-25",
+    "article_updated_at": "2026-12-25",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "1be96d1cb7c53cb33c86207dd4bf4f7b05b1b03290fff96fa80ffd2f02bfcf10",
+      "evidence_id": "Figures were read from the arXiv paper itself; the posting date of version 1 was taken from an index page because the arXiv page did not show it. No image: arxiv.org is blocked by this run's network settings and no licence was stated."
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "original_event_date": null,
+    "product_introduction_date": null,
+    "historical_archive": true,
+    "slug": "komax-crimp-gripper-length-compensation-patent-2015-10-28",
+    "organization": "Komax",
+    "country": "CH",
+    "category": "crimping",
+    "type": "patent",
+    "model": "EP2937953A1",
+    "source_date": "2015-10-28",
+    "original_source_publication_date": "2015-10-28",
+    "rd_priority": 60,
+    "en": {
+      "title": "A Komax patent lets the cable gripper give way while an aluminium conductor is crimped",
+      "summary": "European patent application EP2937953A1, published on 28 October 2015, describes a crimping station in which the gripper that feeds the cable moves back during the crimp stroke. The application was filed on 25 April 2014. Komax Holding AG is recorded as assignee in the US member of the family.",
+      "principle": "A gripper pushes the stripped cable end into the crimping press. When the press closes, the conductor is squeezed and grows in length. If the gripper holds still, the cable has nowhere to go and bulges or kinks between gripper and crimp. In the described method the gripper moves backwards along the cable axis during crimping to absorb this growth.",
+      "novelty": "According to the patent family text, the problem is most pronounced with aluminium conductors. Two modes are described. In the passive mode the servomotor's holding torque is lowered, for example from 100% to 5% or 30%, so the cable can push the gripper back. In the active mode a drive moves the gripper by a set compensation distance while cable tension is monitored.",
+      "specifications": "From the US family member US9985404: compensation starts when contact between press and crimp contact is detected, or when a set crimp force is exceeded; the holding torque is restored after about half of the press upstroke. A force sensor, a position encoder and a motor control are shown. The text gives no conductor cross-sections, no compensation distances in millimetres and no cycle times.",
+      "advantages": "A cable that does not bulge stays straight for the following steps and is less likely to be scrapped, as the application argues.",
+      "limitations": "A patent describes a claim, not a proven result. The pages we read give no test data and do not say in which machine the method is used. The European page lists no applicant; the assignee comes from the US record.",
+      "applications": "Fully automatic cut-strip-crimp machines that process aluminium cables, for example in vehicle harnesses.",
+      "assessment": "If you crimp aluminium conductors on an automatic machine, inspect 20 finished leads for a slight S-bend just behind the crimp. If you see one, ask the machine maker whether the gripper can release or follow during the stroke.",
+      "maturity": "European patent application published 28 October 2015; a US patent of the same family exists."
+    },
+    "sources": [
+      {
+        "kind": "patent",
+        "url": "https://data.epo.org/gpi/EP2937953A1",
+        "en": "EPO bibliographic record of EP2937953A1, published 28 October 2015"
+      },
+      {
+        "kind": "patent",
+        "url": "https://patents.google.com/patent/US9985404",
+        "en": "US family member US9985404B2 with full description"
+      }
+    ],
+    "discovered_at": "2026-12-25",
+    "published_at": "2026-12-25",
+    "article_created_at": "2026-12-25",
+    "article_updated_at": "2026-12-25",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "adf13cfd443536408b0896667fb60d710f21cf1ea3ce9bb93025ab9418190b20",
+      "evidence_id": "Dates come from the EPO record; technical details and assignee from the US family member's full text. No image: patent drawing servers (image-ppubs.uspto.gov, data.epo.org) are blocked by this run's network settings."
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "freshness": "historical",
+    "original_event_date": null,
+    "product_introduction_date": null,
+    "historical_archive": true,
+    "slug": "chongqing-thermal-density-cable-joint-defects-2018-06-27",
+    "organization": "Chongqing University / State Grid Zhoushan Power",
+    "country": "CN",
+    "category": "quality",
+    "type": "research",
+    "model": "Energies 11(7), 1674",
+    "source_date": "2018-06-27",
+    "original_source_publication_date": "2018-06-27",
+    "rd_priority": 55,
+    "en": {
+      "title": "Chongqing researchers read cable joint defects from the shape of a temperature histogram",
+      "summary": "Researchers at Chongqing University and the State Grid power company in Zhoushan proposed a way to spot hidden defects in medium-voltage cable joints from an infrared picture of the joint surface. Their paper in the journal Energies was published on 27 June 2018.",
+      "principle": "An infrared camera records the surface temperature of the joint. The method does not look at the hottest point alone. It turns all temperature points into a smoothed probability curve, the thermal probability density. A healthy joint gives a narrow curve. Insulation eccentricity widens it, and a bad conductor connection adds a second peak.",
+      "novelty": "The authors use statistics of the whole temperature field instead of a single temperature limit. Two values describe the curve: its variance and the gap between its peaks.",
+      "specifications": "From the paper: the simulated cable was an 8.7/15 kV XLPE cable with a 400 mm² conductor and 41 mm outer diameter, loaded with 1,000 A at 20 °C ambient. With 0 to 6 mm eccentricity the curve variance rose from 2.68×10⁻⁶ to 0.0136 and the peak gap from 0 to 0.20 °C. For the conductor connection, the variance fell from 17.3 to 2.6 as the resistance ratio K went from 1 to 11. The test used graphite rods powered at 5 to 30 A in place of a real cable and a FLIR SC7000 camera with 0.1 °C accuracy.",
+      "advantages": "The method needs no contact with the joint and no partial discharge equipment. It gives a trend value that grows with the size of the defect.",
+      "limitations": "Most results are simulations. The experiment used a graphite model, not a real cable joint. The paper reports no detection rate, no number of samples and no field trial. Real joints under a sheath and in varying ambient air may show much smaller temperature differences than 0.20 °C.",
+      "applications": "Condition checks of medium-voltage cable joints with handheld or fixed infrared cameras.",
+      "assessment": "When you photograph joints with a thermal camera, save the raw temperature data, not only the colour image. Plot a histogram of each joint and compare it with the same joint a year later; a widening histogram is worth a closer look even if the maximum temperature looks normal.",
+      "maturity": "Simulation and laboratory model, published 27 June 2018."
+    },
+    "sources": [
+      {
+        "kind": "research",
+        "url": "https://www.mdpi.com/1996-1073/11/7/1674",
+        "en": "Original study in Energies 11(7), published 27 June 2018"
+      }
+    ],
+    "discovered_at": "2026-12-25",
+    "published_at": "2026-12-25",
+    "article_created_at": "2026-12-25",
+    "article_updated_at": "2026-12-25",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "bc9de940a75dea468141c0fb1ba661a415d530326235ee6d71647eec932f5e07",
+      "evidence_id": "All values were read from the open-access paper. No image: the paper is under CC BY, but mdpi.com is blocked for downloads by this run's network settings."
+    }
+  },
+  {
     "slug": "schleuniger-hsd-cable-filler-removal-patent-2013-11-11",
     "organization": "Schleuniger",
     "country": "CH",

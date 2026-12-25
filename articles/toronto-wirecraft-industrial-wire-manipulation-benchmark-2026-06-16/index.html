@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; img-src &#x27;self&#x27;; font-src &#x27;self&#x27;; script-src &#x27;none&#x27;; connect-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; worker-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<title>WireCraft puts connector insertion, clip routing and channel seating into one robot simulator · musterteil.de</title>
+<meta name="description" content="A team at the University of Toronto, with one co-author from CREFLE Inc. in Korea, released WireCraft, a simulation benchmark for robots that handle wires in industrial assembly. The paper appeared on arXiv on 16 June 2026. It compares learning methods on three harness-like tasks and tests a few of them on a real UR5 arm.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://musterteil.de/articles/toronto-wirecraft-industrial-wire-manipulation-benchmark-2026-06-16/">
+
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/sofia-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/sofia-sans-semi-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/edition.css">
+<meta property="og:site_name" content="musterteil.de">
+<meta property="og:type" content="article">
+<meta property="og:title" content="WireCraft puts connector insertion, clip routing and channel seating into one robot simulator">
+<meta property="og:description" content="A team at the University of Toronto, with one co-author from CREFLE Inc. in Korea, released WireCraft, a simulation benchmark for robots that handle wires in industrial assembly. The paper appeared on arXiv on 16 June 2026. It compares learning methods on three harness-like tasks and tests a few of them on a real UR5 arm.">
+<meta property="og:url" content="https://musterteil.de/articles/toronto-wirecraft-industrial-wire-manipulation-benchmark-2026-06-16/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://musterteil.de/assets/icon-180.png">
+<meta property="article:published_time" content="2026-12-25">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="musterteil.de">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap bar">
+<a class="brand" href="/" dir="ltr" translate="no">musterteil<span>.de</span></a>
+<nav class="sections" aria-label="Main navigation"><a href="/daily/">Daily edition</a><a href="/topics/">Technologies</a><a href="/manufacturers/">Manufacturers</a><a href="/countries/">Countries</a><a href="/archive/">Archive</a></nav>
+<a class="search-link" href="/archive/#search-panel">Search</a>
+
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap"><article class="story" itemscope itemtype="https://schema.org/Article">
+<header class="story-head"><p class="entry-kind"><a href="/topics/automation/">Robotics and automation</a> <span>Research</span></p>
+<h1 itemprop="headline">WireCraft puts connector insertion, clip routing and channel seating into one robot simulator</h1>
+<p class="lead" itemprop="description">A team at the University of Toronto, with one co-author from CREFLE Inc. in Korea, released WireCraft, a simulation benchmark for robots that handle wires in industrial assembly. The paper appeared on arXiv on 16 June 2026. It compares learning methods on three harness-like tasks and tests a few of them on a real UR5 arm.</p>
+<aside class="source-highlight"><h2>Original sources</h2><ul><li><bdi><a href="https://arxiv.org/abs/2606.18097" rel="noopener noreferrer" referrerpolicy="no-referrer">Original paper on arXiv, version 1 dated 16 June 2026</a></bdi></li><li><a href="#original-sources">All (2)</a></li></ul></aside></header>
+<p class="image-note">No cleared original image available.</p>
+<div class="story-body"><aside class="data-sheet"><dl class="facts"><div><dt>Organization</dt><dd><a href="/manufacturers/university-of-toronto/"><bdi>University of Toronto</bdi></a></dd></div><div><dt>Country</dt><dd>Canada</dd></div><div><dt>Article publication</dt><dd><time datetime="2026-12-25" itemprop="datePublished">25 December 2026</time></dd></div><div><dt>Original publication</dt><dd><time datetime="2026-06-16">16 June 2026</time></dd></div><div><dt>Model</dt><dd><bdi>WireCraft (arXiv:2606.18097)</bdi></dd></div></dl></aside>
+<div class="story-text"><p class="maturity"><strong>Development status</strong> Retrospective archive article. Research benchmark with open-source code, first posted on arXiv on 16 June 2026.</p>
+<div itemprop="articleBody"><section class="chapter"><p>WireCraft runs on NVIDIA Isaac Sim and Isaac Lab. A simulated arm has to insert a wire-mounted plug into a socket, route a wire through one to three clips, or press a wire into a straight or curved channel. The wire can be modelled as a chain of rigid segments with joints, or as a finite-element body. Demonstrations come from scripts, from reinforcement learning and from a physical UR5.</p><p>According to the authors, earlier wire benchmarks were tied to one hardware set-up or had no industrial fixtures. WireCraft adds configurable connectors, clips and channels and supports UR5, Franka and Trossen robot models.</p><p>Industrial wire tasks can be compared on the same scenes and metrics. The real-robot tests suggest that cheap simulated demonstrations can partly replace human demonstrations.</p></section><section class="chapter"><h2>Documented specifications</h2><p>From the paper: the articulated wire is 0.4 m long with 12 segments and a 4 mm radius and runs in up to 8,192 parallel environments; the finite-element wire is 0.4 m long with a 3 mm radius and ran in up to 2,048 environments on an RTX A4000. Five connector geometries are included, among them Ethernet-style, DisplayPort and USB-A. A policy trained on the true simulator state reached 95.9% insertion success for an Ethernet-style plug with 3 mm clearance, 95.3% for routing through one clip and 82.3% for straight channel seating. Camera-based policies scored far lower, for example 29.7% insertion with ACT. On the real UR5, with about 50 human demonstrations per task and 20 trials per set-up, adding simulated data raised insertion success from 15% to 80%, one-clip routing from 45% to 65% and channel seating from 75% to 90%.</p></section><section class="chapter"><h2>Limitations</h2><p>The authors state that neither wire model is calibrated to a real wire, that force and torque feedback is not used and that simulated contact forces are not validated. Hardware tests cover one UR5 and 20 trials per configuration, which the authors say cannot firmly rank the data mixes. The success metric ignores contact loads and wire damage. No cycle times are given.</p></section><section class="chapter"><h2>Engineering assessment</h2><p>Before training any robot on wire handling, film 20 manual clip-routing cycles and note where the wire slips or kinks. Those failure points tell you which of the three task families matters for your line and what a robot test has to measure besides plain success.</p><p>Research and pre-development for robotic plug insertion, clip routing and harness laying in assembly lines.</p></section></div>
+<section class="sources" id="original-sources"><h2>Original sources</h2><ul><li><bdi><a href="https://arxiv.org/abs/2606.18097" rel="noopener noreferrer" referrerpolicy="no-referrer">Original paper on arXiv, version 1 dated 16 June 2026</a></bdi></li><li><bdi><a href="https://www.emergentmind.com/papers/2606.18097" rel="noopener noreferrer" referrerpolicy="no-referrer">Index page showing the arXiv posting date</a></bdi></li></ul></section>
+<p class="byline">Research and curation: <span itemprop="author" itemscope itemtype="https://schema.org/Person"><a itemprop="url" href="/editorial/"><bdi itemprop="name">Amir Mobasheraghdam</bdi></a></span>. Research and writing are AI-assisted. Awaiting the editor’s review.</p></div></div>
+</article>
+<section class="related" aria-labelledby="related"><h2 class="section-title" id="related">More articles</h2><ul><li><a href="/articles/schleuniger-hsd-cable-filler-removal-patent-2013-11-11/">A Schleuniger patent bends the conductors aside to cut out the filler of a data cable</a><span>Robotics and automation</span></li><li><a href="/articles/koehler-cable-tree-wiring-solver-benchmark-2020-11-25/">Which solver plans the order of wire insertion in a cable tree</a><span>Robotics and automation</span></li><li><a href="/articles/micro-epsilon-scancontrol-3010-200-cable-insertion-2026-01-16/">A laser line guides robots that push wires into housings</a><span>Robotics and automation</span></li><li><a href="/articles/chalmers-yolov5-harness-connector-detection-2023-09-24/">YOLOv5 beats Faster R-CNN at spotting harness connectors</a><span>Robotics and automation</span></li></ul></section></div></main>
+<footer><div class="wrap foot"><p><strong translate="no">musterteil.de</strong> Research and curation: <a href="/editorial/"><bdi>Amir Mobasheraghdam</bdi></a>. Free news magazine without cookies or tracking.</p><nav aria-label="Editorial and legal"><a href="/editorial/">About me</a><a href="/sources/">Sources</a><a href="/corrections/">Corrections</a><a href="/en/impressum/">Legal notice</a><a href="/en/privacy/">Privacy</a><a href="/impressum/" lang="de">Impressum</a><a href="/feed.xml">RSS</a></nav></div></footer>
+</body>
+</html>
