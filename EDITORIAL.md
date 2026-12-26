@@ -31,7 +31,7 @@ Wire processing machines. Search each class regularly, from every maker and from
 10. Tube cutters
 11. Tape cutters
 
-Tools for cable installation also belong to the subject: cable pulling equipment, spool and reel stands, payoff and material handling for heavy spools, conduit bending, holemaking, and hand and hydraulic crimping tools. Include makers such as iTOOLco (Clinton, Tennessee) and Kabelmat Wickeltechnik (cable reel holders, unwinders and storage racks, also offered by HELUKABEL) next to the large brands. A product page without a date needs a dated source, such as a press release, a trade-press report or a dated video, before it can become an article.
+Tools for cable installation also belong to the subject: cable pulling equipment, spool and reel stands, payoff and material handling for heavy spools, conduit bending, holemaking, and hand and hydraulic crimping tools. Include makers such as iTOOLco (Clinton, Tennessee) and Kabelmat Wickeltechnik (cable reel holders, unwinders and storage racks, also offered by HELUKABEL) next to the large brands. A product page without a date can still become an article. Do not guess a date: leave `source_date` and `original_source_publication_date` empty (null), set `freshness` to `historical`, and the article is filed under "Undated" at the end of the archive, among the older articles. If a dated source turns up later, the date can be added.
 
 Always keep these on the watch list:
 
@@ -55,7 +55,7 @@ Good sources with reusable figures: MDPI, Frontiers, arXiv and PubMed Central ar
 
 ## Dates
 
-`source_date` is the date of the original publication, and the archive sorts by it. A development from 2014 therefore appears under 2014. The day the article went online is recorded separately and never set back.
+`source_date` is the date of the original publication, and the archive sorts by it. A development from 2014 therefore appears under 2014. The day the article went online is recorded separately and never set back. When the original source has no date, leave it empty instead of guessing; such articles appear under "Undated" in the archive.
 
 ## Image and video
 

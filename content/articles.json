@@ -6,6 +6,121 @@
     "original_event_date": null,
     "product_introduction_date": null,
     "freshness": "historical",
+    "historical_archive": false,
+    "source_date": null,
+    "original_source_publication_date": null,
+    "slug": "kabelmat-tromboi-ringo-cable-unwinders",
+    "organization": "Kabelmat Wickeltechnik",
+    "country": "DE",
+    "category": "winding",
+    "type": "product",
+    "model": "TROMBOI 500, TROMBOI 2003, RINGO 500, LAGBOI 2200 M",
+    "rd_priority": 50,
+    "en": {
+      "title": "Kabelmat’s unwinders range from a 140 kg workshop stand to a 4 t drum jack",
+      "summary": "Kabelmat Wickeltechnik, a German subsidiary of the HELU Group, builds manual cable unwinders, mobile racks and automatic winders. HELUKABEL lists the range with load limits from 140 kg for a small reel stand to 4,000 kg for drums up to 2 m in diameter.",
+      "principle": "A manual unwinder holds the cable reel on an axle so that the cable can be pulled off without rolling the drum across the floor. Larger drums are lifted with a hydraulic hand pump. For coils without a reel, a turntable carries the coil so the cable comes off without twisting. Mobile racks carry several reels at once and act as storage and payoff.",
+      "novelty": "The range covers the whole path of a cable in a workshop: unwinding from reel or coil, mobile storage of several reels, and automatic winders that measure and wind cut lengths onto spools or into coils.",
+      "specifications": "HELUKABEL figures: TROMBOI 500 for reels of 150 to 700 mm diameter and up to 520 mm width, 140 kg; TROMBOI 2003 for reels of 900 to 2,000 mm with a hydraulic hand pump, 4,000 kg; RINGO 500 for coils and spools from 120 mm inner to 500 mm outer diameter, 380 kg; LAGBOI 2200 M for 8 reels of 300 mm, 6 of 600 mm or 4 of 900 mm, 2,200 kg. Winders MOTROL 800 EASY, 800 and 1000 for spools up to 800 or 1,000 mm and 100 to 350 kg.",
+      "advantages": "According to HELUKABEL, Kabelmat makes cable handling easier and is a market leader in winding, measuring and storage technology for the cable and wire industry. This is the seller’s own description.",
+      "limitations": "The product page has no publication date, so the article is filed as undated. It gives no prices, no braking details for the unwinders and no winding speed or length accuracy for the MOTROL winders.",
+      "applications": "Electrical workshops, panel builders, cable distributors and installers who cut cable from reels and coils.",
+      "assessment": "Weigh your heaviest full reel and measure its flange diameter before choosing an unwinder. Many stands fail not on weight but on the smallest or largest reel diameter they accept.",
+      "maturity": "Products offered through HELUKABEL. No launch dates on the page."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://www.helu.com/us-en/products-solutions/winding-measuring-warehouse-systems/kabelmat",
+        "en": "HELUKABEL page on Kabelmat winding, measuring and storage systems"
+      },
+      {
+        "kind": "publication",
+        "url": "https://www.directindustry.com/soc/kabelmat-wickeltechnik-gmbh-178501.html",
+        "en": "Kabelmat Wickeltechnik company page on DirectIndustry (country)"
+      }
+    ],
+    "discovered_at": "2026-12-26",
+    "published_at": "2026-12-26",
+    "article_created_at": "2026-12-26",
+    "article_updated_at": "2026-12-26",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "e1ceb959e5ce206a413527ae2d4b4508b6c8b49572bda082ad2bdedb6c1460ea",
+      "evidence_id": "Specifications and the subsidiary relation were read on the HELUKABEL page, the country on DirectIndustry; no date is given, so source_date stays empty. Video from the Kabelmat channel, embedding confirmed by YouTube oEmbed. No image: no licence for the product photos."
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "original_event_date": null,
+    "product_introduction_date": null,
+    "freshness": "historical",
+    "historical_archive": false,
+    "source_date": null,
+    "original_source_publication_date": null,
+    "slug": "itoolco-spool-rack-bearing-system",
+    "organization": "iTOOLco",
+    "country": "US",
+    "category": "intralogistics",
+    "type": "product",
+    "model": "Spool Rack Bearing System (RB42, RB48, RB60)",
+    "rd_priority": 50,
+    "en": {
+      "title": "iTOOLco puts bearing carriages under heavy cable spools on a storage rack",
+      "summary": "The Spool Rack Bearing System from iTOOLco in Clinton, Tennessee, turns a spool storage rack into a payoff station. Axles with spools sit in bearing carriages, so electricians can pull several conductors from the rack at the same time.",
+      "principle": "A pair of carriages is mounted on the rack. Each carriage has three pockets for axles, and each axle runs in bearings. The spools stay on the rack while the cable is pulled off. When conductors are laid in parallel, all spools turn freely side by side instead of being lifted onto separate stands.",
+      "novelty": "According to iTOOLco, all four conductors can be loaded at once when paralleling or loading spools. The rack serves as storage and as payoff at the same time. The maker also offers custom sizes on request.",
+      "specifications": "Manufacturer figures: carriage pairs for 42, 48 and 60 inch racks, weighing 86, 104 and 120 lb per pair. Standard axles have an outside diameter of 2.75 inch and are rated 6,000 lb; a solid 60 inch axle of 1.5 inch is rated 3,000 lb. Three axle pockets per carriage. The page gives no maximum spool diameter, no number of spools per axle, no bearing type and no price.",
+      "advantages": "iTOOLco claims that the system cuts wasted man hours by up to 75%. The video title speaks of tripling the existing storage footprint. Neither figure comes with a description of how it was measured.",
+      "limitations": "The product page has no publication or launch date, so the article is filed as undated. The load rating refers to the axle; the page does not say what the rack itself must carry. There is no information on braking, which matters when a heavy spool keeps turning after the pull stops.",
+      "applications": "Electrical contractors and cable yards that store large conductor spools on racks and pull several conductors in parallel.",
+      "assessment": "Before mounting spools on bearings in a rack, check how far a full spool keeps turning when the pull stops. If it overruns by more than a turn, add a simple brake or a person at the rack, or the loose cable will tangle on the floor.",
+      "maturity": "Product offered by iTOOLco, price on request. No launch date on the product page."
+    },
+    "sources": [
+      {
+        "kind": "publication",
+        "url": "https://itoolco.com/product/itoolco-spool-rack-bearing-system/",
+        "en": "iTOOLco product page Spool Rack Bearing System"
+      }
+    ],
+    "discovered_at": "2026-12-26",
+    "published_at": "2026-12-26",
+    "article_created_at": "2026-12-26",
+    "article_updated_at": "2026-12-26",
+    "review": {
+      "policy_version": "V7",
+      "checks": {
+        "dates": true,
+        "deduplication": true,
+        "primary_sources": true,
+        "public_data": true,
+        "rights": true,
+        "technical_review": true,
+        "translation": true
+      },
+      "content_sha256": "e63662c585c4c5302c5d3785986c2c94c2c01d627a3dff9a4018f3bb5b194457",
+      "evidence_id": "Specifications were read on the iTOOLco product page; it carries no date, so source_date stays empty. Video embedded on the maker's page, embedding confirmed by YouTube oEmbed. No image: the page gives no licence for its photos."
+    }
+  },
+  {
+    "featured": false,
+    "event_date": null,
+    "linkedin_post_date": null,
+    "original_event_date": null,
+    "product_introduction_date": null,
+    "freshness": "historical",
     "historical_archive": true,
     "slug": "te-connectivity-rotating-blade-coax-cable-preparation-2020-03-05",
     "organization": "TE Connectivity",

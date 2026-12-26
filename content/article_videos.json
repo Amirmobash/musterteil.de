@@ -528,5 +528,35 @@
     "checked_on": "2026-12-26",
     "videos": [],
     "result": "unavailable"
+  },
+  "itoolco-spool-rack-bearing-system": {
+    "checked_on": "2026-12-26",
+    "videos": [
+      {
+        "provider": "youtube",
+        "mode": "embed",
+        "source_url": "https://www.youtube.com/watch?v=u9O0c_cS9dI",
+        "title": "Spool Rack Bearing System Product Video - Triple Your Existing Storage Footprint.",
+        "creator": "iTOOLco",
+        "captions": [],
+        "permission": "provider_embed_enabled",
+        "permission_url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Du9O0c_cS9dI&format=json"
+      }
+    ]
+  },
+  "kabelmat-tromboi-ringo-cable-unwinders": {
+    "checked_on": "2026-12-26",
+    "videos": [
+      {
+        "provider": "youtube",
+        "mode": "embed",
+        "source_url": "https://www.youtube.com/watch?v=V0OiEPDnrL4",
+        "title": "EN | TROMBOI 500 | Cable unwinder from KABELMAT",
+        "creator": "KABELMAT MediaCenter",
+        "captions": [],
+        "permission": "provider_embed_enabled",
+        "permission_url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DV0OiEPDnrL4&format=json"
+      }
+    ]
   }
 }
