@@ -44,6 +44,15 @@ Always keep these on the watch list:
 
 Good sources with reusable figures: MDPI, Frontiers, arXiv and PubMed Central articles under CC BY, Wikimedia Commons, patent drawings, and press areas that allow editorial use.
 
+## Rules of each source
+
+Always follow the publication rules of this file and of every source. Before using a source, look at its terms of use, legal notice, copyright line and press or media terms where they exist.
+
+- If a site says that its content must not be published, reproduced, used or embedded, do not use it: not the text, not the images, not the data, not the videos. Leave the candidate out and name the reason in the report.
+- Use an image only with a documented right to publish. Embed a video only when the provider allows embedding.
+- If the rules are unclear, do not use the content and report the question to the editor.
+- Never work around a block, paywall, login or a refusal by the network settings.
+
 ## Text
 
 - English, plain and concrete. Short sentences with one thought each. Vary how articles begin.
