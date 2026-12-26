@@ -325,6 +325,44 @@ class Magazine:
                 f'<p><a href="/en/impressum/">{SITE_PAGES["impressum"][column]}</a></p></article></div>')
         self.write(edition, "corrections", title, text, body)
 
+    def art(self, edition):
+        """Art engineering: the editor's own works, with his photographs."""
+        data = read_json(ROOT, "content/art_engineering.json")
+        works = data["works"]
+
+        def picture(image, *, eager=False):
+            return edition.picture(image, image["alt"], "full", eager=eager)
+
+        cards = "".join(
+            f'<article class="work"><a class="work-image" href="{edition.path("art-engineering/" + work["slug"])}" tabindex="-1">'
+            f'{picture(work["images"][0])}</a><p class="entry-kind"><span>{esc(work["kind"])}</span></p>'
+            f'<h2><a href="{edition.path("art-engineering/" + work["slug"])}">{esc(work["title"])}</a></h2>'
+            f'<p class="entry-summary">{esc(work["tagline"])}</p></article>' for work in works)
+        body = (f'<div class="wrap"><header class="page-head"><h1>{esc(data["title"])}</h1><p class="lead">{esc(data["intro"])}</p></header>'
+                f'<div class="works">{cards}</div></div>')
+        self.write(edition, "art-engineering", data["title"], data["intro"], body)
+        for work in works:
+            first, *rest = work["images"]
+            chapters = "".join(f'<section class="chapter"><h2>{esc(chapter["heading"])}</h2>'
+                               + "".join(f"<p>{esc(text)}</p>" for text in chapter["paragraphs"]) + "</section>"
+                               for chapter in work["chapters"])
+            build = work["build"]
+            chapters += (f'<section class="chapter"><h2>Build your own</h2><p>{esc(build["text"])} '
+                         f'{external(build["url"], build["label"])}</p></section>')
+            facts = "".join(f"<div><dt>{esc(name)}</dt><dd>{esc(value)}</dd></div>" for name, value in work["facts"])
+            gallery = "".join(f'<figure><a href="/{esc(image["path"])}">{picture(image)}</a></figure>' for image in rest)
+            body = f"""<div class="wrap"><article class="story artwork">
+<header class="story-head"><p class="entry-kind"><a href="{edition.path("art-engineering")}">{esc(data["title"])}</a> <span>{esc(work["kind"])}</span></p>
+<h1>{esc(work["title"])}</h1>
+<p class="lead">{esc(work["tagline"])}</p></header>
+<figure class="evidence-image"><a href="/{esc(first["path"])}">{picture(first, eager=True)}</a><figcaption>{esc(work["credit"])}</figcaption></figure>
+<div class="story-body"><aside class="data-sheet"><dl class="facts">{facts}</dl></aside>
+<div class="story-text"><p class="maturity">{esc(work["lead"])}</p>{chapters}
+{f'<div class="gallery">{gallery}</div>' if gallery else ""}
+<p class="byline">{esc(work["credit"])}. <a href="{edition.path("art-engineering")}">All works</a></p></div></div>
+</article></div>"""
+            self.write(edition, "art-engineering/" + work["slug"], work["title"], work["lead"], body)
+
     # Site files ---------------------------------------------------------
 
     def feed(self, edition):
@@ -361,6 +399,7 @@ class Magazine:
             for image in images_for(item):
                 wanted.append(image["path"])
                 wanted += [path for size, path in previews.get(image["path"], {}).items() if size != "sha256"]
+        wanted += [image["path"] for work in read_json(ROOT, "content/art_engineering.json")["works"] for image in work["images"]]
         for name in unique(wanted):
             target = self.path / name
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -384,6 +423,7 @@ class Magazine:
                 self.editorial(edition, articles)
                 self.feed(edition)
             if code == DEFAULT_EDITION:
+                self.art(edition)
                 self.missing_page(edition)
         self.redirects()
         self.sitemap()

@@ -16,7 +16,7 @@ FULL_EDITIONS = ("de", "en")
 DEFAULT_EDITION = "en"
 PUBLIC_EDITIONS = ("en",)
 RTL = {"fa"}
-SECTIONS = ("daily", "topics", "manufacturers", "countries", "archive")
+SECTIONS = ("daily", "topics", "manufacturers", "countries", "archive", "art-engineering")
 CSP = (
     "default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; "
     "script-src 'none'; connect-src 'none'; frame-src 'none'; object-src 'none'; "

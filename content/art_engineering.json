@@ -1,0 +1,91 @@
+{
+  "title": "Art engineering",
+  "intro": "Works by Amir Mobasheraghdam that turn the materials of this magazine, wire, electronics and 3D printing, into objects that tell stories.",
+  "works": [
+    {
+      "slug": "unter-strom",
+      "title": "Unter Strom",
+      "kind": "Wire sculpture with display",
+      "tagline": "A man made of wire, a red heart and 115 chapters.",
+      "lead": "“Unter Strom” (German for “live”, as in a live wire) is a sculpture that tells a story. The figure is wound from wire by hand and stands on a black base. A red light beats in its chest. At its feet, a small display shows a story, one sentence at a time.",
+      "chapters": [
+        {
+          "heading": "The story",
+          "paragraphs": [
+            "A man comes to Germany. He carries a suitcase, a pair of pliers and a big plan. He struggles with forms and the dative case, collects rejections, repairs his neighbour’s lamp and finds his way. In the end he has his own company.",
+            "The story is also about exclusion, and about the people who stand by his side. The chapters are invented and inspired by real experiences."
+          ]
+        },
+        {
+          "heading": "The heart",
+          "paragraphs": [
+            "The heart plays along. It races during the exam, slows down with homesickness and dances at good news. Sometimes it skips a beat. You can see the mood of a sentence before you have read it."
+          ]
+        },
+        {
+          "heading": "The technology",
+          "paragraphs": [
+            "A full run takes about two hours. When it is switched off, the figure remembers which chapter it was on. Between many chapters it mixes in small everyday scenes, in a new order each time."
+          ]
+        },
+        {
+          "heading": "About the project",
+          "paragraphs": [
+            "I am Amir, a mechanical engineer. In my job everything has to be straight. Here everything was allowed to be crooked.",
+            "The figure is a symbol of me. I am writing a book about my own path. The figure has already begun to tell it."
+          ]
+        }
+      ],
+      "facts": [
+        [
+          "Figure",
+          "Wire, shaped by hand"
+        ],
+        [
+          "Base",
+          "3D printed"
+        ],
+        [
+          "Controller",
+          "Seeed Studio XIAO ESP32-C3"
+        ],
+        [
+          "Display",
+          "OLED, 1.3 inch, 128 × 64 pixels"
+        ],
+        [
+          "Heart",
+          "Red LED"
+        ],
+        [
+          "Power",
+          "Battery, 3.7 volts"
+        ],
+        [
+          "Content",
+          "115 chapters, 48 pictures, 25 short animations"
+        ]
+      ],
+      "build": {
+        "text": "The code, the wiring diagram as a table and the instructions are open.",
+        "url": "https://github.com/Amirmobash/Drahtfigur",
+        "label": "github.com/Amirmobash/Drahtfigur"
+      },
+      "images": [
+        {
+          "path": "assets/media/art/unter-strom-1.jpg",
+          "alt": "The wire figure Unter Strom on its round black base, with the display at its feet"
+        },
+        {
+          "path": "assets/media/art/unter-strom-2.jpg",
+          "alt": "Unter Strom up close: hundreds of loops of wire form body, arms and legs"
+        },
+        {
+          "path": "assets/media/art/unter-strom-3.jpg",
+          "alt": "Unter Strom at an angle, the display on the base showing a word of the story"
+        }
+      ],
+      "credit": "Photos: Amir Mobasheraghdam"
+    }
+  ]
+}

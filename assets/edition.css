@@ -300,6 +300,20 @@ header > .top nav a { display: inline-flex; align-items: center; min-height: 44p
 header > .top nav a:hover { color: var(--orange-text); }
 body > header { border-bottom: 1px solid var(--line); }
 
+/* Art engineering: the editor's own works. Photographs keep their full frame on the grey tile. */
+.works { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 2.75rem clamp(1.5rem, 2.6vw, 2.25rem); }
+.work { min-width: 0; }
+.work-image { display: grid; place-items: center; aspect-ratio: 3 / 4; background: var(--tile); }
+.work-image img { width: 100%; height: 100%; object-fit: contain; }
+.work .entry-kind { margin-top: .9rem; }
+.work h2 { margin-top: .3rem; font-size: clamp(1.4rem, 2.4vw, 1.75rem); }
+.work h2 a { color: var(--ink); text-decoration: none; }
+.work h2 a:hover { color: var(--orange-text); }
+.artwork > .evidence-image img { mix-blend-mode: normal; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 1rem; margin-top: 2.25rem; }
+.gallery a { display: block; background: var(--tile); }
+.gallery img { width: 100%; height: auto; }
+
 footer { margin-top: clamp(3rem, 7vw, 5.5rem); padding-block: 1.75rem; background: var(--tile); }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 2rem; color: var(--grey); }
 .foot nav { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
