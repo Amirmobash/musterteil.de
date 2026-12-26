@@ -31,6 +31,8 @@ Wire processing machines. Search each class regularly, from every maker and from
 10. Tube cutters
 11. Tape cutters
 
+Tools for cable installation also belong to the subject: cable pulling equipment, spool and reel stands, payoff and material handling for heavy spools, conduit bending, holemaking, and hand and hydraulic crimping tools. Include makers such as iTOOLco (Clinton, Tennessee) next to the large brands. A product page without a date needs a dated source, such as a press release, a trade-press report or a dated video, before it can become an article.
+
 Always keep these on the watch list:
 
 - Zumbach SIMAC, inline surface defect detection for cables, pipes and hoses
